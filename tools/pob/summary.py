@@ -63,6 +63,12 @@ def main() -> int:
             print(f"{fmt(value) if value is not None else '-':>12}{fmt_delta(delta):>10}", end="")
         print()
 
+    tree = report.get("tree") or {}
+    if tree:
+        print(f"tree: {tree.get('version')} (latest {tree.get('latest')}), "
+              f"nodes {tree.get('allocatedNodes')}/{tree.get('declaredNodes')}, "
+              f"target {tree.get('targetVersion')}")
+
     config = report.get("config") or {}
     interesting = {k: v for k, v in config.items() if k in {
         "enemyIsBoss", "enemyLevel", "conditionStationary", "configPowerCharges",

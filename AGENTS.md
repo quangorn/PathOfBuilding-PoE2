@@ -174,6 +174,42 @@ tools/pob/pob.sh tools/pob/probe.lua /tmp/build.xml \
 3. **Not computed by PoB at all** — only then patch `CalcOffence.lua` /
    `CalcDefence.lua`. This diverges from upstream; needs an explicit decision.
 
+## Tree and build versions
+
+Builds saved by older PoB versions routinely declare an older tree, and that is
+**not** a problem. Do not warn the user about it and do not try to "fix" it.
+
+- `targetVersion` in the XML is the **build format** version, not the tree
+  version. `liveTargetVersion = "0_1"` (`src/GameVersions.lua:6`), so
+  `targetVersion="0_1"` means *current*. `Build.lua:76` clears it only for
+  genuinely legacy files, which then stop drawing until converted
+  (`Build.lua:1287`).
+- `<Spec>` usually has no `treeVersion` attribute at all — that is the legacy
+  single-tree export format. The spec is always created on
+  `latestTreeVersion` (`Build.lua:780`, `:812`), in the GUI and headless alike,
+  so agent numbers and the UI agree.
+- Node IDs are stable across the supported trees, so old exports allocate
+  cleanly. `showConvert` stays `false` and no conversion prompt appears.
+
+If a tree version is ever added to `GameVersions.lua`, re-check the counts
+below before trusting a build; that is the only situation where nodes can be
+dropped silently.
+
+`probe.lua` reports them in its `tree` block:
+
+```json
+"tree": {"version": "0_5", "latest": "0_5", "targetVersion": "0_1",
+         "declaredNodes": 152, "allocatedNodes": 152, "showConvert": false}
+```
+
+`allocatedNodes >= declaredNodes` is healthy — the class and ascendancy start
+nodes are added on top of the saved list. A *lower* number means allocations
+were dropped, and every metric in that report is understated.
+
+The `missing node <id>` lines printed during boot are normal — an empty build
+prints the same 14 (ascendancy start nodes of classes absent from the tree).
+Compare against a baseline before treating them as a symptom.
+
 ## Correctness gotchas
 
 - **Config decides the numbers.** `enemyIsBoss` defaults to `None`

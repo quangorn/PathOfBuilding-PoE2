@@ -103,7 +103,22 @@ end
 local opts = parseArgs({ ... })
 
 newBuild()
-loadBuildFromXML(readFile(opts.build), opts.build)
+local xml = readFile(opts.build)
+loadBuildFromXML(xml, opts.build)
+
+-- Passive tree sanity: how many nodes the file declares vs how many PoB
+-- actually allocated.  A gap means allocations were dropped (usually a tree
+-- version change), which silently deflates every number below.
+local declared = 0
+for count in xml:gmatch('<Spec [^>]*nodes="([%d,]+)"') do
+	for _ in count:gmatch("%d+") do
+		declared = declared + 1
+	end
+end
+local allocated = 0
+for _ in pairs(build.spec.allocNodes) do
+	allocated = allocated + 1
+end
 
 local calcFunc, calcBase = build.calcsTab:GetMiscCalculator()
 local base = pick(calcBase, opts.metrics)
@@ -146,6 +161,14 @@ local report = {
 	mainSkill = build.calcsTab.mainEnv and build.calcsTab.mainEnv.player.mainSkill
 		and build.calcsTab.mainEnv.player.mainSkill.activeEffect
 		and build.calcsTab.mainEnv.player.mainSkill.activeEffect.grantedEffect.name or nil,
+	tree = {
+		version = build.spec.treeVersion,
+		latest = latestTreeVersion,
+		targetVersion = build.targetVersion,
+		declaredNodes = declared,
+		allocatedNodes = allocated,
+		showConvert = build.treeTab.showConvert,
+	},
 	config = build.configTab.input,
 	base = base,
 	items = results,
