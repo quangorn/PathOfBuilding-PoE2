@@ -5,8 +5,12 @@ Accepts any of:
 
   * a share code            e.g. `eJxdV...`
   * a pob:// protocol link  e.g. `pob://pobb.in/abcd1234`
+  * a pob2:// protocol link e.g. `pob2://poeninja/profile/code/acct/realm/char`
   * a website URL           maxroll.gg, pobb.in, poe.ninja, poe2db.tw,
                             pastebin.com, pastebinp.com, rentry.co
+  * a poe.ninja character page
+                            e.g. `poe.ninja/poe2/profile/<acct>/<realm>/character/<char>`
+  * a poe.ninja build page  e.g. `poe.ninja/poe2/builds/<realm>/character/<acct>/<char>`
   * raw XML (passed through unchanged)
   * a local .xml path
 
@@ -31,16 +35,42 @@ import urllib.request
 import zlib
 
 # Mirrors buildSites.websiteList in src/Modules/BuildSiteTools.lua.
-SITES: list[tuple[str, str, str]] = [
-    # label, URL pattern, download URL template (%1 = id)
-    ("Maxroll", r"^https?://maxroll\.gg/poe2/pob/(\S+?)/?$", "https://maxroll.gg/poe2/api/pob/%1"),
-    ("POBBin", r"^https?://pobb\.in/(\S+?)/?$", "https://pobb.in/pob/%1"),
-    ("PoeNinja", r"^https?://poe2?\.ninja/?p?o?e?2?/pob/(\S+?)/?$", "https://poe.ninja/poe2/pob/raw/%1"),
-    ("PoE2DB", r"^https?://poe2db\.tw/pob/(\S+?)/?$", "https://poe2db.tw/pob/%1/raw"),
-    ("Pastebin", r"^https?://pastebin\.com/(\w+)/?$", "https://pastebin.com/raw/%1"),
-    ("PastebinP", r"^https?://pastebinp\.com/(\w+)/?$", "https://pastebinp.com/raw/%1"),
-    ("Rentry", r"^https?://rentry\.co/(\w+)/?$", "https://rentry.co/%1/raw"),
+# (label, protocol id, URL pattern, download URL template with %1 = id)
+SITES: list[tuple[str, str, str, str]] = [
+    ("Maxroll", "maxroll", r"^https?://maxroll\.gg/poe2/pob/(\S+?)/?$", "https://maxroll.gg/poe2/api/pob/%1"),
+    ("POBBin", "pobbin", r"^https?://pobb\.in/(\S+?)/?$", "https://pobb.in/pob/%1"),
+    ("PoeNinja", "poeninja", r"^https?://poe2?\.ninja/?p?o?e?2?/pob/(\S+?)/?$", "https://poe.ninja/poe2/pob/raw/%1"),
+    ("PoE2DB", "poe2db", r"^https?://poe2db\.tw/pob/(\S+?)/?$", "https://poe2db.tw/pob/%1/raw"),
+    ("Pastebin", "pastebin", r"^https?://pastebin\.com/(\w+)/?$", "https://pastebin.com/raw/%1"),
+    ("PastebinP", "pastebinp", r"^https?://pastebinp\.com/(\w+)/?$", "https://pastebinp.com/raw/%1"),
+    ("Rentry", "rentry", r"^https?://rentry\.co/(\w+)/?$", "https://rentry.co/%1/raw"),
 ]
+
+# Endpoints that already return a build code, plus the poe.ninja character page.
+# Checked before SITES so the more specific shape wins.
+DIRECT: list[tuple[str, str]] = [
+    # poe.ninja "Open in PoB" on a character or build page: both the page URL
+    # and the pob2:// link resolve to .../pob/raw/profile/code/<acct>/<realm>/<char>
+    (
+        r"^https?://poe2?\.ninja/poe2/profile/([^/]+)/([^/]+)/character/(\S+?)/?$",
+        "https://poe.ninja/poe2/pob/raw/profile/code/%1/%2/%3",
+    ),
+    (
+        r"^https?://poe2?\.ninja/poe2/profile/([^/]+)/([^/]+)/(\S+?)/?$",
+        "https://poe.ninja/poe2/pob/raw/profile/code/%1/%2/%3",
+    ),
+    # /builds/<realm>/character/<account>/<character> - note the swapped order
+    (
+        r"^https?://poe2?\.ninja/poe2/builds/([^/]+)/character/([^/]+)/(\S+?)/?$",
+        "https://poe.ninja/poe2/pob/raw/profile/code/%2/%1/%3",
+    ),
+    # already-resolved raw endpoints, passed through untouched
+    (r"^https?://poe2?\.ninja/poe2/pob/raw/\S+$", "%0"),
+]
+
+# pob2://<site>/<rest> -> https://<download template with %1 = rest>
+PROTOCOL = re.compile(r"^pob2:[/\\]*([A-Za-z0-9]+)[/\\]+(.+)$")
+PROTOCOL_SITES = {site_id: template for _, site_id, _, template in SITES}
 
 USER_AGENT = "PathOfBuilding-agent/1.0 (+https://github.com/quangorn/PathOfBuilding-PoE2)"
 
@@ -70,6 +100,13 @@ def decode_code(code: str) -> str:
         raise ValueError("not a base64/zlib build code") from exc
 
 
+def fill(template: str, match: re.Match[str]) -> str:
+    """Expand `%1`/`%2`/... in a download template from a regex match."""
+    if template == "%0":
+        return match.group(0)
+    return match.expand(re.sub(r"%(\d)", r"\\\1", template))
+
+
 def resolve(link: str) -> tuple[str, str]:
     """Return (kind, payload) where kind is 'xml', 'url' or 'code'."""
     link = link.strip()
@@ -90,10 +127,24 @@ def resolve(link: str) -> tuple[str, str]:
     if link.startswith("pob://"):
         link = "https://" + link[len("pob://"):]
 
-    for label, pattern, template in SITES:
+    # pob2://<site>/<rest> - the protocol handler PoB registers.
+    protocol = PROTOCOL.match(link)
+    if protocol:
+        site_id, rest = protocol.group(1).lower(), protocol.group(2)
+        template = PROTOCOL_SITES.get(site_id)
+        if not template:
+            raise ValueError(f"unknown pob2:// site '{site_id}'")
+        return "url", template.replace("%1", rest)
+
+    for pattern, template in DIRECT:
         m = re.match(pattern, link)
         if m:
-            return "url", template.replace("%1", m.group(1))
+            return "url", fill(template, m)
+
+    for _label, _site_id, pattern, template in SITES:
+        m = re.match(pattern, link)
+        if m:
+            return "url", fill(template, m)
 
     if re.fullmatch(r"[A-Za-z0-9_\-]{40,}", link):
         return "code", link

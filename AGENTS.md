@@ -96,8 +96,21 @@ A build is `base64url(zlib_deflate(xml))` with `+`/`/` rewritten to `-`/`_`.
 | poe2db.tw | `poe2db.tw/pob/<id>/raw` |
 | pastebin / rentry | `…/raw/<id>` |
 
-`tools/pob/fetch.py` accepts a code, a `pob://` link, a site URL, raw XML or a
-local path, and writes XML:
+poe.ninja also serves characters and builds; the "Open in PoB" button yields a
+`pob2://` link, and both forms end up at the same endpoint:
+
+```
+poe.ninja/poe2/profile/<account>/<realm>/character/<char>
+poe.ninja/poe2/builds/<realm>/character/<account>/<char>
+pob2://poeninja/profile/code/<account>/<realm>/<char>
+    -> poe.ninja/poe2/pob/raw/profile/code/<account>/<realm>/<char>
+```
+
+`pob2://<site>/<rest>` is handled generically (PoB's own protocol handler maps it
+to `https://<download URL>/<rest>`).
+
+`tools/pob/fetch.py` accepts a code, a `pob://`/`pob2://` link, a site URL, a
+poe.ninja page, raw XML or a local path, and writes XML:
 
 ```bash
 python tools/pob/fetch.py "<link or code>" -o /tmp/build.xml
