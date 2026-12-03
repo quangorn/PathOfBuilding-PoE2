@@ -174,6 +174,76 @@ tools/pob/pob.sh tools/pob/probe.lua /tmp/build.xml \
 3. **Not computed by PoB at all** — only then patch `CalcOffence.lua` /
    `CalcDefence.lua`. This diverges from upstream; needs an explicit decision.
 
+## Party support analysis
+
+How a support character's auras / curses / banners / gear change a target build's
+DPS and EHP. The GUI Party tab does this interactively; the same path is scripted
+for agents.
+
+- `tools/pob/party.py` — entry point. `save <name> <link>` remembers a support
+  under `tools/pob/supports/<name>.xml` (+ `manifest.json`); `list` shows them;
+  `python tools/pob/party.py <target> [name...]` runs a target against all (or
+  chosen) saved supports and prints DPS/EHP deltas. `--main-skill <name>` overrides
+  the target's main skill (e.g. `Fireball`); `--no-max-support` uses the target's
+  own config instead of the forced max-support config.
+- `tools/pob/party.lua` — headless worker: loads the target, regenerates each
+  support's "Export Support" payload (`enableExportBuffs` + `exportBuffs`), injects
+  it as `<ImportedBuffs>` via `partyTab:Load`, rebuilds, diffs `mainOutput`.
+- `tools/pob/party_dump.lua <support.xml>` — prints exactly what a support exports
+  (PlayerMods / Aura / Curse / Warcry / Link / EnemyConditions / EnemyMods).
+- `python tools/pob/party.py breakdown <target> <name>` — per-unit breakdown for one
+  support: applies each aura / curse / enemy-mod group / PlayerMods line, and each
+  `Item:`/`Tree:` source inside the gear "extraAura", one at a time, and reports the
+  DPS/EHP delta of each (via `party_breakdown.lua`). The per-unit deltas multiply to
+  roughly the full-support delta, which is a good self-check.
+- `--fix-parent-stats` (run + breakdown, **default on**) flattens `PerStat
+  actor=parent` mods (Blackened Heart) using the support's own stats, which the
+  Party-tab import drops. Disable with `--no-fix-parent-stats`.
+- `--fix-party-conditions` (run + breakdown, **default on**) adds the bare
+  `Condition:<name>` on import so conditional enemy mods (Malice's Critical
+  Weakness) actually apply. Disable with `--no-fix-party-conditions`.
+- `--replace-curses` (run, **default on**) disables the target's own curse gem when
+  the support brings the same curse, so the support's (higher-effect) version takes
+  the slot — PoB itself always keeps the target's curse (ally priority 0, no effect
+  compare). Disable with `--no-replace-curses`.
+- `--fix-ally-weapon-buffs` (run + breakdown, **default on**) adds 25% of the
+  support's main-hand weapon damage as flat added attack physical damage to allies
+  (Tactician's "Watch How I Do It"). Exported by PoB only as the player-only
+  `GainMainHandDmgFromParent` flag (no parent in the target's calc), so the flat
+  value is baked in. Disable with `--no-fix-ally-weapon-buffs`.
+- Enemy the DPS/EHP is measured against (run, default **Boss lvl 82**):
+  `--enemy None|Boss|Pinnacle|Uber`, `--enemy-level N`, `--enemy-res fire=40`
+  (repeatable). The summary prints the effective resists. Boss 82 defaults to
+  fire/cold/lightning 30%, chaos 0%.
+- Minion builds: `--top-minions N` sums the top-N minion groups by damage
+  (default 1). The auto max-DPS pick and the reported DPS use
+  `max(TotalDPS, Minion.TotalDPS)`, so summon builds are handled (their player
+  `TotalDPS` is 0; the minions' DPS lives in `Minion.TotalDPS`).
+- The breakdown merges interdependent nodes into one row so their real combined
+  value shows: "Unholy Might (+Blackened Heart)" and "Malice (Critical Weakness)".
+
+Known PoB party-support bugs/limitations (Blackened Heart, curse slots, the
+`Condition:Party:` prefix mismatch that kills Malice, etc.) are documented in
+`docs/agents/pob-party-limitations.md`.
+
+Gotchas:
+
+- A support link is only useful if it was exported with **Export Support** (the
+  Import tab checkbox). If `<ExportedBuffs>` is absent, `party.lua` regenerates it
+  at run time, so a plain link still works.
+- **Max support** (default) forces `bannerPlanted = true` and
+  `multiplierWitheredStackCount = 10` on the target's config, so banners (gated
+  behind `Condition:BannerPlanted`) and wither (`ChaosDamageTaken … per
+  WitheredStack`, chaos-only) count at their ceiling. Wither still only affects
+  **chaos** damage taken.
+- Curses always apply (scaled by effect %, curse limit respected). `extraAura`
+  (support gear/tree) and `Overwhelming Presence` apply unconditionally.
+- **Party curses share the target's curse slots** (`output.EnemyCurseLimit`), and the
+  target's own curses are processed first. A build with only 1 curse slot (used by its
+  own Despair) gets ~0 from a support's curses — check `EnemyCurseLimit` before
+  crediting them. Wither is an `EnemyMods` multiplier (not a curse slot), so it always
+  applies.
+
 ## Tree and build versions
 
 Builds saved by older PoB versions routinely declare an older tree, and that is
@@ -236,7 +306,8 @@ The suite runs from `src/` with `HeadlessWrapper.lua` as the busted helper
 ## Where new agent skills go
 
 - Reusable scripts: `tools/pob/` (`fetch.py`, `probe.lua`, `summary.py`,
-  `fields.lua`, `boot.lua`, `pob.sh`).
+  `party.py`/`party.lua`/`party_dump.lua`, `fields.lua`, `boot.lua`, `pob.sh`).
+  Saved support builds live in `tools/pob/supports/` (see "Party support analysis").
 - Longer-form notes for agents: `docs/agents/<topic>.md`, linked from here.
 - Skills that only make sense for one task: keep them next to that task and
   reference them from this file.
