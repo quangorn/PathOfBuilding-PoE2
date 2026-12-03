@@ -294,6 +294,13 @@ Compare against a baseline before treating them as a symptom.
 - **`src/Data/ModCache.lua`** is regenerated with `Ctrl+F5` in the GUI or
   `REGENERATE_MOD_CACHE=1 luajit HeadlessWrapper.lua`; never hand-edited.
 
+## Local src/ changes (fork-only)
+
+- `src/Modules/CalcPerform.lua` (~line 1444): route the "Into the Breach" (Flames of
+  Chayula) `DamageGainAsChaos` to the minion when the build has the "Selfless Remnants"
+  support gem. PoB has no parser for `remnants_affect_allies_in_presence_instead`, so the
+  buff was player-only; this makes it affect summons ("...instead of you").
+
 ## Verifying a change
 
 ```bash

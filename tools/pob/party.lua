@@ -58,7 +58,7 @@ local EXPORT_TO_IMPORT = {
 }
 
 local function parseArgs(argv)
-	local opts = { supports = {}, metrics = {}, indent = false, maxSupport = false, fixParentStats = false, fixPartyConditions = false, replaceCurses = false, fixAllyWeaponBuffs = true, enemy = "Boss", enemyLevel = 82, enemyRes = {}, topMinions = 1 }
+	local opts = { supports = {}, metrics = {}, indent = false, maxSupport = false, fixParentStats = false, fixPartyConditions = false, replaceCurses = false, fixAllyWeaponBuffs = true, enemy = "Boss", enemyLevel = 82, enemyRes = {}, topMinions = 1, config = {} }
 	local i = 1
 	while i <= #argv do
 		local a = argv[i]
@@ -86,6 +86,10 @@ local function parseArgs(argv)
 		elseif a == "--no-fix-ally-weapon-buffs" then
 			opts.fixAllyWeaponBuffs = false
 			i = i + 1
+		elseif a == "--config" then
+			local k, v = argv[i + 1]:match("^([%w_]+)=(.*)$")
+			if k then opts.config[k] = tonumber(v) or v end
+			i = i + 2
 		elseif a == "--top-minions" then
 			opts.topMinions = tonumber(argv[i + 1]) or 1
 			i = i + 2
@@ -174,6 +178,9 @@ local function applyEnemyConfig()
 	for t, v in pairs(opts.enemyRes) do
 		local var = ENEMY_RES_VAR[t]
 		if var then build.configTab.input[var] = v end
+	end
+	for k, v in pairs(opts.config) do
+		build.configTab.input[k] = v
 	end
 	build.configTab:BuildModList()
 end

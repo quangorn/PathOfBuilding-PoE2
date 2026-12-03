@@ -140,6 +140,8 @@ def cmd_run(args: argparse.Namespace) -> int:
     cmd.append("--indent")
     if args.top_minions and args.top_minions > 1:
         cmd += ["--top-minions", str(args.top_minions)]
+    for c in (args.config or []):
+        cmd += ["--config", c]
     if not args.no_max_support:
         cmd.append("--max-support")
     if args.fix_parent_stats:
@@ -219,6 +221,8 @@ def cmd_breakdown(args: argparse.Namespace) -> int:
             enemy_res[t.strip().lower()] = v.strip()
     cmd = ["bash", str(HERE / "pob.sh"), str(HERE / "party_breakdown.lua"),
            str(target_path), str(path), "--indent"]
+    for c in (args.config or []):
+        cmd += ["--config", c]
     if not args.no_max_support:
         cmd.append("--max-support")
     if args.fix_parent_stats:
@@ -311,6 +315,7 @@ def main() -> int:
         ap.add_argument("--enemy", default=None)
         ap.add_argument("--enemy-level", type=int, default=None)
         ap.add_argument("--enemy-res", action="append", default=[], metavar="TYPE=VALUE")
+        ap.add_argument("--config", action="append", default=[], metavar="KEY=VALUE")
         ap.add_argument("--metric", action="append")
         return cmd_breakdown(ap.parse_args(argv[1:]))
 
@@ -340,6 +345,8 @@ def main() -> int:
                     help="enemy type: None/Boss/Pinnacle/Uber (default: Boss)")
     ap.add_argument("--top-minions", type=int, default=1,
                     help="for minion builds: sum the top-N minion groups by damage (default: 1)")
+    ap.add_argument("--config", action="append", default=[], metavar="KEY=VALUE",
+                    help="override a config input, e.g. purpleFlameStacks=10 (repeatable)")
     ap.add_argument("--enemy-level", type=int, default=None,
                     help="enemy level (default: 82)")
     ap.add_argument("--enemy-res", action="append", default=[], metavar="TYPE=VALUE",

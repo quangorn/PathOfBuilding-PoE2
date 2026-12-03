@@ -1443,7 +1443,23 @@ function calcs.perform(env, skipEHP)
 	end
 	local purpleFlameCount = modDB:Sum("BASE", nil, "Multiplier:PurpleFlamesCount")
 	if purpleFlameCount > 0 and maxPurpleFlameChaosGain > 0 then
-		modDB:NewMod("DamageGainAsChaos", "BASE", maxPurpleFlameChaosGain * purpleFlameCount, "Into the Breach", { type = "GlobalEffect", effectType = "Buff", effectName = "Into the Breach" })
+		local chaosGain = maxPurpleFlameChaosGain * purpleFlameCount
+		-- Selfless Remnants: "Remnants ... affect Allies in your Presence ... instead of you".
+		-- PoB has no parser for remnants_affect_allies_in_presence_instead, so detect the
+		-- support gem and route the Flames of Chayula DamageGainAsChaos to the minion.
+		local selfless = false
+		for _, grp in ipairs(env.build.skillsTab.socketGroupList) do
+			for _, gem in ipairs(grp.gemList) do
+				local nm = gem.nameSpec or (gem.gemData and gem.gemData.name)
+				if nm == "Selfless Remnants" then selfless = true; break end
+			end
+			if selfless then break end
+		end
+		if selfless and env.minion then
+			env.minion.modDB:NewMod("DamageGainAsChaos", "BASE", chaosGain, "Into the Breach (Selfless Remnants)", { type = "GlobalEffect", effectType = "Buff", effectName = "Into the Breach" })
+		else
+			modDB:NewMod("DamageGainAsChaos", "BASE", chaosGain, "Into the Breach", { type = "GlobalEffect", effectType = "Buff", effectName = "Into the Breach" })
+		end
 	end
 
 	-- Stat sorting category calcs
