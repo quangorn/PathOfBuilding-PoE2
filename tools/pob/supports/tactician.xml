@@ -887,6 +887,14 @@ Twice Corrupted
 			<Skill enabled="true" includeInFullDPS="nil" label="" mainActiveSkill="nil" mainActiveSkillCalcs="nil" slot="Weapon 2" source="Item:17:Kraken Blow, Omen Sceptre">
 				<Gem corruptLevel="nil" corrupted="nil" count="nil" enableGlobal1="true" enableGlobal2="nil" enabled="true" gemId="Metadata/Items/Gem/SkillGemMalice" level="19" nameSpec="Malice" quality="0" skillId="MalicePlayer" variantId="Malice"/>
 			</Skill>
+			<Skill enabled="true" mainActiveSkillCalcs="1" mainActiveSkill="1" includeInFullDPS="nil" label="">
+				<Gem corruptLevel="0" count="1" enabled="true" nameSpec="Despair" corrupted="false" quality="23" level="21" variantId="Despair" gemId="Metadata/Items/Gems/SkillGemDespair" enableGlobal1="true" skillId="DespairPlayer" enableGlobal2="true"/>
+				<Gem corruptLevel="0" count="1" enabled="true" nameSpec="Heightened Curse" corrupted="false" quality="0" level="1" variantId="CurseEffectSupport" gemId="Metadata/Items/Gems/SupportGemHeightenedCurse" enableGlobal1="true" skillId="SupportCurseEffectPlayer" enableGlobal2="true"/>
+				<Gem corruptLevel="0" count="1" enabled="true" nameSpec="Atziri&apos;s Allure" corrupted="false" quality="0" level="1" variantId="AtzirisAllureSupport" gemId="Metadata/Items/Gem/SupportGemAtzirisAllure" enableGlobal1="true" skillId="SupportAtzirisAllurePlayer" enableGlobal2="true"/>
+				<Gem corruptLevel="0" count="1" enabled="true" nameSpec="Cursed Ground" corrupted="false" quality="0" level="1" variantId="CursedGroundSupport" gemId="Metadata/Items/Gem/SupportGemCursedGround" enableGlobal1="true" skillId="SupportCursedGroundPlayer" enableGlobal2="true"/>
+				<Gem corruptLevel="0" count="1" enabled="true" nameSpec="Magnified Area II" corrupted="false" quality="0" level="1" variantId="MagnifiedAreaSupportTwo" gemId="Metadata/Items/Gems/SupportGemMagnifiedEffectTwo" enableGlobal1="true" skillId="SupportMagnifiedAreaPlayerTwo" enableGlobal2="true"/>
+				<Gem corruptLevel="0" count="1" enabled="true" nameSpec="Focused Curse" corrupted="false" quality="0" level="1" variantId="FocusedCurseSupport" gemId="Metadata/Items/Gem/SupportGemFocusedCurse" enableGlobal1="true" skillId="SupportFocusedCursePlayer" enableGlobal2="true"/>
+			</Skill>
 		</SkillSet>
 	</Skills>
 	<Tree activeSpec="1">

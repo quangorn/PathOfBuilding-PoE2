@@ -166,6 +166,7 @@ end
 local MAX_SUPPORT_CONFIG = {
 	bannerPlanted = true,                    -- Condition:BannerPlanted
 	multiplierWitheredStackCount = 10,       -- enemy Multiplier:WitheredStack (max)
+	enemyCriticalWeaknessStacks = 0,         -- avoid double-counting Malice's Critical Weakness
 }
 
 local opts
@@ -181,6 +182,12 @@ local function applyEnemyConfig()
 	end
 	for k, v in pairs(opts.config) do
 		build.configTab.input[k] = v
+	end
+	-- Avoid double-counting Malice: the enemyCriticalWeaknessStacks config (default 20)
+	-- adds +10 SelfCritChance by default; zero both input and placeholder.
+	if opts.maxSupport then
+		build.configTab.input["enemyCriticalWeaknessStacks"] = 0
+		build.configTab.configSets[build.configTab.activeConfigSetId].placeholder["enemyCriticalWeaknessStacks"] = 0
 	end
 	build.configTab:BuildModList()
 end

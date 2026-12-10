@@ -55,7 +55,7 @@ local PREFIX_PERCENT = {
 }
 
 local function parseArgs(argv)
-	local opts = { probe = false, all = false, minions = false, attacks = false, indent = false, gem = nil, delta = nil, dual = nil, at = nil }
+	local opts = { probe = false, all = false, minions = false, attacks = false, indent = false, gem = nil, delta = nil, dual = nil, at = nil, spectres = {} }
 	for _, a in ipairs(argv) do
 		if a == "--probe" then opts.probe = true
 		elseif a == "--all" then opts.all = true
@@ -68,9 +68,10 @@ local function parseArgs(argv)
 		elseif a:sub(1, 5) == "--at=" then opts.at = a:sub(6)
 		elseif a:sub(1, 10) == "--addflat=" then opts.addflat = tonumber(a:sub(11))
 		elseif a:sub(1, 14) == "--enemyarmour=" then opts.enemyarmour = tonumber(a:sub(15))
+		elseif a:sub(1, 10) == "--spectre=" then opts.spectres[#opts.spectres + 1] = a:sub(11)
 		end
 	end
-	if not (opts.probe or opts.all or opts.minions or opts.attacks or opts.dual or opts.gem or opts.at) then
+	if not (opts.probe or opts.all or opts.minions or opts.attacks or opts.dual or opts.gem or opts.at or #opts.spectres > 0) then
 		opts.all = true
 	end
 	return opts
@@ -384,6 +385,10 @@ local function scan(skillId, base, extraLines, levelOverride, dual)
 			damage = minionData and minionData.damage,
 			attackTime = minionData and minionData.attackTime,
 			baseDamageIgnoresAttackSpeed = minionData and minionData.baseDamageIgnoresAttackSpeed or false,
+			-- Spectres/beasts scale their monster-table base by this hidden "Damage"
+			-- MORE (CalcPerform.lua:1093, SpectreBeastDamageFixup); it is NOT part of
+			-- PhysicalMinBase, so a spectre's raw flatBase is understated without it.
+			hiddenDamageFixup = mainSkill.minion.hiddenDamageFixup,
 		}
 		local minionRow = section(out, "Minion")
 		-- A minion attack writes its pass output to the minion's own MainHand,
@@ -425,6 +430,27 @@ local function scan(skillId, base, extraLines, levelOverride, dual)
 			and ((mainSkill.minion.weaponData1.PhysicalMin or 0) + (mainSkill.minion.weaponData1.PhysicalMax or 0)) / 2
 	end
 	return entry
+end
+
+-- Resolve a `--spectre=` query (a monster metadata id containing "/", or a
+-- monster name) to the list of matching ids in data.minions.  A name can map to
+-- several ids (e.g. "Powered Zealot" has a Spear and a Daggers variant), so all
+-- matches are returned; an exact name match wins over a partial one.
+local function resolveSpectres(query)
+	local exact, partial = { }, { }
+	for id, minion in pairs(data.minions) do
+		local name = minion.name or ""
+		if id == query then
+			exact[#exact + 1] = id
+		elseif name == query then
+			exact[#exact + 1] = id
+		elseif name:lower():find(query:lower(), 1, true) then
+			partial[#partial + 1] = id
+		end
+	end
+	local ids = #exact > 0 and exact or partial
+	table.sort(ids)
+	return ids
 end
 
 local function isCandidate(skillId)
@@ -643,6 +669,32 @@ local report = {
 				withAddedAvg = (m.baseMin + m.baseMax) / 2 * eff + opts.delta * m.addedMult * eff,
 			}
 		end
+	end
+
+	if #opts.spectres > 0 then
+		-- `--spectre=<id|name>`: scan the Raise Spectre gem (SummonSpectrePlayer)
+		-- at gem level 40 (minion level 80) for each matching monster, so a spectre's
+		-- base damage can be compared with the summon gems.  The spectre is chosen
+		-- through `build.spectreList`, not the gem's (empty) minionList.
+		report.spectres = { }
+		for _, query in ipairs(opts.spectres) do
+			local ids = resolveSpectres(query)
+			if #ids == 0 then
+				report.spectres[#report.spectres + 1] = { query = query, notFound = true }
+			end
+			for _, id in ipairs(ids) do
+				build.spectreList = { id }
+				build.beastList = { }
+				local entry = scan("SummonSpectrePlayer", nil, nil, MINION_GEM_LEVEL)
+				report.spectres[#report.spectres + 1] = {
+					query = query,
+					id = id,
+					spectreList = build.spectreList,
+					entry = entry,
+				}
+			end
+		end
+		build.spectreList = { }
 	end
 
 	if opts.probe then
