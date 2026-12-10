@@ -11,6 +11,25 @@ end
 local function standard_path(path)
     return path:gsub("/", "\\")
 end
+-- Locate gimp-console-3.exe: GIMP_CONSOLE_EXE env override (portable builds),
+-- else the standard per-machine GIMP 3 install dir (the installer does not
+-- add bin/ to PATH), else plain PATH lookup.
+local function gimpConsole()
+    local fromEnv = os.getenv("GIMP_CONSOLE_EXE")
+    if fromEnv then
+        return fromEnv
+    end
+    local progFiles = os.getenv("ProgramFiles")
+    if progFiles then
+        local candidate = progFiles .. "\\GIMP 3\\bin\\gimp-console-3.exe"
+        local f = io.open(candidate, "r")
+        if f then
+            f:close()
+            return candidate
+        end
+    end
+    return "gimp-console-3.exe"
+end
 --[[
 {
 	["filename"]= "path-example/output.png",
@@ -88,7 +107,8 @@ function module.combine_images_to_sprite(sheet_name, sheet_data, from_path, to_p
 
 	-- Construct the GIMP batch command
 	local cmd = string.format(
-		'gimp-console-3.exe --batch-interpreter plug-in-script-fu-eval -i -b "(load \\\"%s\\\")" -b "(gimp-quit 0)"',
+		'"%s" --batch-interpreter plug-in-script-fu-eval -i -b "(load \\\"%s\\\")" -b "(gimp-quit 0)"',
+		gimpConsole(),
 		escape_path(new_script_path)
 	)
 	logFile:write(cmd.."\n")
@@ -144,7 +164,8 @@ function module.extract_lines_from_image(name, info, from_path, to_path, script_
 
 		-- Construct the GIMP batch command
 		local cmd = string.format(
-			'gimp-console-3.exe --batch-interpreter plug-in-script-fu-eval -i -b "(load \\\"%s\\\")" -b "(gimp-quit 0)"',
+			'"%s" --batch-interpreter plug-in-script-fu-eval -i -b "(load \\\"%s\\\")" -b "(gimp-quit 0)"',
+			gimpConsole(),
 			escape_path(new_script_path)
 		)
 		logFile:write(cmd.."\n")
