@@ -99,7 +99,7 @@ runCallback("OnFrame")
 -- `--addflat=N` equips a ring with a global, Attack-flagged "Adds N to N Physical
 -- Damage" line, i.e. the same BASE PhysicalMin/Max mods a real ring or amulet
 -- produces.  A weapon's own local `Adds ...` line is baked into its weapon data
--- instead (Item.lua:2516-2525) and only reaches a skill that uses that weapon.
+-- instead (Item.lua:2655-2664) and only reaches a skill that uses that weapon.
 if opts.addflat then
 	local ring = new("Item"):Item(table.concat({
 		"Rarity: Rare", "Agent Flat Ring", "Lazuli Ring", "--------",
@@ -137,7 +137,9 @@ local function bestBase(weaponType, mode)
 					or (mode ~= "min" and avg > best.avg)
 				if better then
 					best = {
-						name = name, type = weaponType, avg = avg,
+						-- itemBases keys are metadata ids since upstream #2652 (same-name
+						-- bases); the display name is base.name, the key is base.id.
+						name = base.name, id = base.id or name, type = weaponType, avg = avg,
 						physMin = base.weapon.PhysicalMin, physMax = base.weapon.PhysicalMax,
 						attackRate = base.weapon.AttackRateBase, sockets = base.socketLimit or 0,
 						reqLevel = reqLevel,
@@ -156,8 +158,8 @@ end
 -- Build the reference weapon as a raw item and add it to the build.
 -- PoB computes the weapon damage as
 --   min = round((baseMin + localAddedMin) * (1 + localPhysicalInc / 100) * (1 + quality / 100))
--- (Item.lua:2516-2525), so quality, the T1 prefixes and the runes are all part of
--- the flat base.  Runes need the `Sockets:` line to be applied (`Item.lua:2181`
+-- (Item.lua:2655-2664), so quality, the T1 prefixes and the runes are all part of
+-- the flat base.  Runes need the `Sockets:` line to be applied (`Item.lua:2316`
 -- applies `self.runes[i]` for `i = 1, itemSocketCount`), so a rune beyond the socket
 -- count is ignored and the count used here is `socketLimit - 2`.
 local function makeWeapon(base, extraLines)
@@ -171,7 +173,14 @@ local function makeWeapon(base, extraLines)
 	t_insert(lines, "Sockets: " .. table.concat(sockets, " "))
 	for _ = 1, m_max(base.sockets + RUNE_COUNT_OFFSET, 0) do t_insert(lines, "Rune: Perfect Iron Rune") end
 	t_insert(lines, "Item Level: " .. ITEM_LEVEL)
-	local item = new("Item"):Item(table.concat(lines, "\n"))
+	local raw = table.concat(lines, "\n")
+	local item = new("Item"):Item(raw)
+	-- Same-name bases (#2652): the display name alone can resolve to the wrong
+	-- base, so re-parse forced to this base id (upstream's own copy pattern,
+	-- Item.lua:1940). Without it item.base/weaponData can come out empty.
+	if base.id then
+		item:ParseRaw(raw, nil, nil, base.id)
+	end
 	build.itemsTab:AddItem(item, true)
 	return item
 end
@@ -497,7 +506,7 @@ local function weaponReport(mode)
 		local base = bestBase(weaponType, mode)
 		if base then
 			local item = makeWeapon(base)
-			local wd = item.weaponData[1]
+			local wd = item.weaponData and item.weaponData[1]
 			rows[#rows + 1] = {
 				mode = mode, type = weaponType, base = base.name, baseAvg = base.avg,
 				sockets = base.sockets, needRunes = m_max(base.sockets + RUNE_COUNT_OFFSET, 0), reqLevel = base.reqLevel,

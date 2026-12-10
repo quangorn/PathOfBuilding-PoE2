@@ -183,8 +183,9 @@ local function applyEnemyConfig()
 	for k, v in pairs(opts.config) do
 		build.configTab.input[k] = v
 	end
-	-- Avoid double-counting Malice: the enemyCriticalWeaknessStacks config (default 20)
-	-- adds +10 SelfCritChance by default; zero both input and placeholder.
+	-- Avoid double-counting Malice: the enemyCriticalWeaknessStacks config (default
+	-- 10 stacks at +1% SelfCritChance each since upstream #2659) would add the same
+	-- +10 on top of Malice; zero both input and placeholder.
 	if opts.maxSupport then
 		build.configTab.input["enemyCriticalWeaknessStacks"] = 0
 		build.configTab.configSets[build.configTab.activeConfigSetId].placeholder["enemyCriticalWeaknessStacks"] = 0

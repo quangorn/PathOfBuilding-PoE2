@@ -1,7 +1,7 @@
 -- Checks that PoB reproduces a real ilvl 82 weapon from its raw text, and shows which
 -- lines of the reference weapon PoB actually applies.
 --
--- PoB's weapon damage (Item.lua:2516-2525):
+-- PoB's weapon damage (Item.lua:2655-2664):
 --   min = round((baseMin + localAddedMin) * (1 + localPhysicalInc / 100) * (1 + quality / 100))
 -- so the flat base is (base + adds) * increased * quality, and the item level only
 -- gates which bases and runes are available.
@@ -14,7 +14,8 @@ runCallback("OnFrame")
 
 local data = build.data
 local BASE = "Ironwood Greathammer"
-local base = assert(data.itemBases[BASE])
+-- itemBases keys are metadata ids since upstream #2652; resolve by display name.
+local base = assert(data.getItemBase(BASE))
 
 local ITEM = [[
 Rarity: Rare
