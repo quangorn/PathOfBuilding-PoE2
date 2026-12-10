@@ -16,3 +16,15 @@ Extract a regex-based list of files from the GGPK
 If `--regex` is given, all input lines or command line list are treated as C++ <regex> regexes which are roughly ECMAScript.
 **EXAMPLE**: `.\bun_extract_file.exe extract-files --regex "C:\Program Files (x86)\Grinding Gear Games\Path of Exile 2\Content.ggpk" . "^Data/\w+\.datc64$"`
 This should dump all the English .dat files
+
+Prebuilt `bun_extract_file.exe` + `libbun.dll` + `libooz.dll` are available in the
+[zao/ooz releases](https://github.com/zao/ooz/releases) (`bun-<ver>-x64-Release.zip`);
+otherwise build from source with CMake + Visual Studio (see CONTRIBUTING.md).
+
+## texconv.exe (DDS -> PNG)
+
+`../Tree/nvtt.lua` converts extracted DDS textures to PNG for the passive-tree
+line-slicing step. It first tries a standalone `texconv.exe` placed in this
+directory (from the [microsoft/DirectXTex releases](https://github.com/microsoft/DirectXTex/releases),
+which handles BC7), and only falls back to NVIDIA Texture Tools Exporter's
+`nvtt_export.exe` on PATH if texconv fails.
