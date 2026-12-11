@@ -302,7 +302,7 @@ Compare against a baseline before treating them as a symptom.
 - `src/Modules/Data.lua` `unarmedWeaponData[3]/[4]`: Duelist/Shadow unarmed entries
   (1.0 classes absent from 0.5 game data; values from `Characters.datc64`
   MinDamage/MaxDamage). Without them an unarmed Duelist/Shadow build crashes in
-  `CalcSetup.lua` `copyTable(nil)`. Only on `1.0-preview` so far.
+  `CalcSetup.lua` `copyTable(nil)`. (Upstream added the same in #2699.)
 - Export tooling only, all in `src/Export/Tree/`: `nvtt.lua` tries a shipped
   `texconv.exe` (DirectXTex) in `src/Export/ggpk/` for DDS->PNG before falling back
   to `nvtt_export.exe`; `gimpbatch/gimp_batch.lua` resolves `gimp-console-3.exe`

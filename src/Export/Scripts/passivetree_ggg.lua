@@ -124,10 +124,10 @@ local function baseTree(idPassiveTree)
 end
 
 -- load and decode the data.json file
-local file, err = io.open(fileGGGCloneFolder .. "\\data.json", "r")
+local file, err = io.open(fileGGGCloneFolder .. "/data.json", "r")
 
 if file == nil then
-	printf("Error opening file " .. fileGGGCloneFolder .. "\\data.json")
+	printf("Error opening file " .. fileGGGCloneFolder .. "/data.json")
 	printf(err)
 	return
 end
@@ -243,85 +243,6 @@ local attributesNodesId = {26297, 14927, 57022}
 local ascendancyGroups = { }
 local classesNodeIds = { }
 
--- 1.0+ isMultipleChoiceVariant nodes carry their choices inline as
--- variantEffects {effect=<skill id>, stats={...}} instead of separate
--- option nodes (0.5 dat style). The runtime only understands the old
--- representation (isMultipleChoice parent + isMultipleChoiceOption
--- children linked by connections), so variants are converted below:
--- synthetic child nodes are created per effect id. Names for effects
--- that already existed as dat nodes in 0.5 (Lucid Dreaming) are kept.
-local variantChildNames = {
-	[664] = "Choice of Power",
-	[56331] = "Choice of Life",
-	[26283] = "Choice of Mana",
-	[32952] = "Bolstering Implants",
-	[63259] = "Motoric Implants",
-	[37397] = "Neurological Implants",
-	[12795] = "Path of the Sorceress",
-	[57253] = "Path of the Warrior",
-	[59542] = "Far Shot",
-	[41875] = "Point Blank",
-	[38004] = "Explosive Concoction",
-	[18940] = "Shattering Concoction",
-	[56618] = "Fulminating Concoction",
-	[58379] = "Acidic Concoction",
-	[9710] = "Bleeding Concoction",
-}
--- Child group position relative to the parent group, copied from the 0_5
--- tree (TreeData/0_5/tree.lua) for effects that already existed there, so
--- they render where they did in 0.5 (within-cluster offsets survive the
--- ascendancy repositioning, which is a pure translation per cluster).
--- stringIds of variant children that existed as dat nodes in 0.5
--- (from TreeData/0_5/tree.lua); others fall back to the numeric id.
-local variantChildStringIds = {
-	[664] = "AscendancyMonk3Notable6",
-	[56331] = "AscendancyMonk3Notable6_3",
-	[26283] = "AscendancyMonk3Notable6_2",
-	[32952] = "AscendancyMercenary3Notable2_1",
-	[63259] = "AscendancyMercenary3Notable2_2_",
-	[37397] = "AscendancyMercenary3Notable2_3_",
-	[12795] = "AscendancyRanger3Notable8_1",
-	[57253] = "AscendancyRanger3Notable8_3",
-	[59542] = "AscendancyRanger1Notable2_1",
-	[41875] = "AscendancyRanger1Notable2_2",
-	[38004] = "AscendancyRanger3Notable7_1",
-	[18940] = "AscendancyRanger3Notable7_2",
-	[56618] = "AscendancyRanger3Notable7_3",
-	[58379] = "AscendancyRanger3Notable7_4",
-	[9710] = "AscendancyRanger3Notable7_5",
-}
-local variantChildOffsets = {
-	[664] = { 358, 526 },
-	[26283] = { 465, 344 },
-	[56331] = { 568, 527 },
-	[32952] = { -109, 63 },
-	[63259] = { 109, 63 },
-	[37397] = { 0, -126 },
-	[12795] = { 79, -103 },
-	[57253] = { -77, -103 },
-	[59542] = { 458, 368 },
-	[41875] = { 552, 205 },
-	[38004] = { -105, -60 },
-	[18940] = { 0, -121 },
-	[56618] = { 105, -62 },
-	[58379] = { 105, 61 },
-	[9710] = { -105, 61 },
-}
-local variantEffectIds = { }
-local maxGroupId = 0
-for _, group in pairs(data.groups) do
-	maxGroupId = math.max(maxGroupId, tonumber(group.id) or 0)
-end
-for groupId in pairs(data.groups) do
-	maxGroupId = math.max(maxGroupId, tonumber(groupId) or 0)
-end
-local nextSyntheticGroupId = maxGroupId + 1
-for _, varNode in pairs(data.nodes) do
-	for _, variant in ipairs(varNode.variantEffects or { }) do
-		variantEffectIds[tostring(variant.effect)] = true
-	end
-end
-
 for id, node in pairsSortByKey(data.nodes) do
 	if node.id == nil then
 		printf("Node with id " .. id .. " has no id, skipping")
@@ -336,9 +257,6 @@ for id, node in pairsSortByKey(data.nodes) do
 		["orbitIndex"] = node.orbitIndex,
 		["icon"] = node.icon,
 		["name"] = escapeGGGString(node.name),
-		-- runtime copies stringId to node.iname (dev Alt tooltip concatenates
-		-- it unguarded); GGPK-generated trees carry it, GGG JSON's `id` is it
-		["stringId"] = node.id,
 		["isNotable"] = node.isNotable,
 		["isKeystone"] = node.isKeystone,
 		["isOnlyImage"] = node.isMastery,
@@ -346,10 +264,12 @@ for id, node in pairsSortByKey(data.nodes) do
 		["isAscendancyStart"] = node.isAscendancyStart,
 		["isMultipleChoice"] = node.isMultipleChoice,
 		["isMultipleChoiceOption"] = node.isMultipleChoiceOption,
+		["isMultipleChoiceVariant"] = node.isMultipleChoiceVariant,
 		["isFreeAllocate"] = node.isFree,
 		["ascendancyName"] = node.ascendancyId and ascendancySearchNameById[node.ascendancyId] or nil,
 		["connections"] = { }
 	}
+	nodeData["stringId"] = nodeData.name
 
 	-- Fix background for ascendancyStart
 	if node.ascendancyId then
@@ -377,6 +297,7 @@ for id, node in pairsSortByKey(data.nodes) do
 
 		-- enable support for voices_jewel_slot[n] in GrantedPassiveSkills
 		nodeData["aliasPassiveSocket"] = node.isJewelSocket and node.isBlighted and node.id or nil
+		nodeData["sinister"] = node.isJewelSocket and node.isBlighted and true or nil
 		nodeData["noRadius"] = node.isJewelSocket and node.isBlighted and true or nil
 
 		if node.isBlighted then
@@ -416,6 +337,7 @@ for id, node in pairsSortByKey(data.nodes) do
 				printf("Override node ".. overrideId .. " not found")
 				return
 			end
+
 			local optionData = {
 				["id"] = overrideId,
 				["name"] = overrideNode.name,
@@ -430,6 +352,27 @@ for id, node in pairsSortByKey(data.nodes) do
 		end
 	end
 
+	if node.isMultipleChoiceVariant then
+		nodeData.options = { }
+		for _, variant in ipairs(node.variantEffects) do
+			local override = data.skillOverrides[tostring(variant.effect)]
+			if not override then
+				printf("Variant override " .. variant.effect .. " not found for node " .. nodeId)
+				return
+			end
+			local option = {
+				effectId = variant.effect,
+				name = escapeGGGString(override.name),
+				icon = override.icon,
+				stats = { },
+			}
+			for _, stat in ipairs(override.stats) do
+				table.insert(option.stats, sanitiseText(escapeGGGString(stat)))
+			end
+			table.insert(nodeData.options, option)
+		end
+	end
+
 	-- build classes start
 	if node.classStartIndex  and #node.classStartIndex > 0 then
 		nodeData.classesStart = { }
@@ -441,82 +384,59 @@ for id, node in pairsSortByKey(data.nodes) do
 	end
 
 	-- build connections
-	-- 1.0+ JSON: node.out is the authoritative adjacency list, while
-	-- node.connections [{to, orbit, orbitX, orbitY}] only carries arc data
-	-- for a subset of the edges (2227 of 6446 in 1.0) -- driving connections
-	-- off node.connections alone leaves whole ascendancy branches unlinked
-	-- (e.g. Acolyte of Chayula Skill Speed nodes). So iterate node.out and
-	-- look up the arc data by target, synthesizing a straight line when
-	-- there is no entry.
-	-- Older JSON: node.out plus node.edges indexes into top-level data.edges.
-	local connections = { }
-	if node.edges and data.edges then
-		local lengthIn, lengthOut, lengthEdge = #node["in"], #node["out"], #node.edges
-		local nodeInCount = lengthEdge - (lengthIn + lengthOut) + lengthIn
-		for index, nodeIdOut in ipairs(node.out) do
-			local edge = data.edges[node.edges[nodeInCount + index] + 1]
-			if edge then
-				connections[#connections + 1] = { to = nodeIdOut, orbit = edge.orbit, orbitX = edge.orbitX, orbitY = edge.orbitY }
-			else
-				printf("Edge index " .. index .. " for " .. nodeIdOut .. " from " .. nodeId .. " not found")
-			end
-		end
-	else
-		local connByTo = { }
-		for _, connection in ipairs(node.connections or { }) do
-			connByTo[tostring(connection.to)] = connection
-		end
-		for _, nodeIdOut in ipairs(node.out or { }) do
-			connections[#connections + 1] = connByTo[tostring(nodeIdOut)] or { to = nodeIdOut, orbit = 0 }
-		end
+	-- Since 1.0 the export no longer has a global edges list: arc data lives in node.connections
+	-- (only for curved edges); any other out edge is a plain connection.
+	local arcByTarget = { }
+	for _, conn in ipairs(node.connections or { }) do
+		arcByTarget[tostring(conn.to)] = conn
 	end
-	for _, connection in ipairs(connections) do
-		local nodeIdOut = connection.to
+	for _, nodeIdOut in ipairs(node.out) do
 		-- skip nodes that are not active
-		if data.nodes[nodeIdOut] == nil or data.nodes[nodeIdOut].id == nil then
+		if data.nodes[nodeIdOut] and data.nodes[nodeIdOut].id == nil then
 			printf("Ignoring Out NodeId " .. nodeIdOut)
 			goto nextOrbit
 		end
 
 		local nodeOrbit = 0
-		if connection.orbit ~= nil then
-			if connection.orbitX == nil or connection.orbitY == nil then
-				-- straight-line connection, or no arc centre data: keep
-				-- the straight-line encoding for orbit 0, positive arc otherwise
-				nodeOrbit = connection.orbit == 0 and 0x7FFFFFFF or (connection.orbit + 1)
+		local orbitDataSearch = arcByTarget[tostring(nodeIdOut)]
+		if orbitDataSearch ~= nil and orbitDataSearch.orbit ~= nil then
+			if orbitDataSearch.orbit == 0 and not orbitDataSearch.orbitX and not orbitDataSearch.orbitY then
+				nodeOrbit = 0x7FFFFFFF
 			else
-				nodeOrbit = (connection.orbit + 1) * arcDirection(node, data.nodes[nodeIdOut], connection)
+				nodeOrbit = (orbitDataSearch.orbit + 1) * arcDirection(node, data.nodes[nodeIdOut], orbitDataSearch)
 			end
 		end
 
-		local connectionData = {
+		table.insert(nodeData.connections, {
 			id = tonumber(nodeIdOut),
 			orbit = nodeOrbit
-		}
-		table.insert(nodeData.connections, connectionData)
+		})
 		:: nextOrbit ::
 	end
 
 	-- build unlock constraint
 	if node.unlockConstraint ~= nil then
-		nodeData["connectionArt"] = "CharacterPlanned"
-		-- Drop refs to nodes that won't be in the tree (absent from the JSON
-		-- or skipped id-less placeholders): PassiveTreeView indexes
-		-- spec.nodes[ref] unguarded and crashes on dangling refs.
-		-- Variant effect ids are kept: they become synthetic child nodes below.
+		-- Since 1.0 constraints may reference nodes missing from the export: keep only existing ones
 		local constraintNodes = { }
-		for _, refId in ipairs(node.unlockConstraint.nodes or { }) do
-			local refNode = data.nodes[tostring(refId)]
-			if (refNode and refNode.id ~= nil) or variantEffectIds[tostring(refId)] then
-				constraintNodes[#constraintNodes + 1] = refId
+		for _, constraintId in ipairs(node.unlockConstraint.nodes) do
+			local target = data.nodes[tostring(constraintId)]
+			if target and target.id ~= nil then
+				table.insert(constraintNodes, constraintId)
 			else
-				printf("Dropping dangling unlockConstraint ref " .. refId .. " on node " .. nodeId)
+				printf("Dropping missing unlockConstraint node " .. constraintId .. " for " .. nodeId)
 			end
 		end
-		nodeData["unlockConstraint"] = {
-			["ascendancy"] = ascendancySearchNameById[node.unlockConstraint.ascendancy],
-			["nodes"] = constraintNodes,
-		}
+		if #constraintNodes > 0 then
+			nodeData["unlockConstraint"] = {
+				["ascendancy"] = ascendancySearchNameById[node.unlockConstraint.ascendancy],
+				["nodes"] = constraintNodes,
+			}
+		end
+	end
+
+	-- Oracle style art only for ascendancy-bound (Oracle) constraints
+	if nodeData["unlockConstraint"] and node.unlockConstraint.ascendancy then
+		nodeData["connectionArt"] = "CharacterPlanned"
 
 		if not node.isMastery then
 			nodeData["nodeOverlay"] = {
@@ -524,90 +444,6 @@ for id, node in pairsSortByKey(data.nodes) do
 				["path"] = "OracleFrameCanAllocate",
 				["unalloc"] = "OracleFrameUnallocated",
 			}
-		end
-	end
-
-	-- convert isMultipleChoiceVariant into parent + option children (see above)
-	if node.isMultipleChoiceVariant and node.variantEffects then
-		nodeData["isMultipleChoice"] = true
-		local parentGroup = tree.groups[node.group]
-		local variantCount = #node.variantEffects
-		for index, variant in ipairs(node.variantEffects) do
-			local childId = tonumber(variant.effect)
-			if not childId then
-				printf("Variant without effect id on node " .. nodeId)
-			elseif tree.nodes[childId] then
-				printf("Variant effect node " .. childId .. " already exists, not creating child for " .. nodeId)
-			else
-				local childName = variantChildNames[childId]
-				if not childName then
-					for _, statLine in ipairs(variant.stats or { }) do
-						childName = statLine:match("Grants Skill: <underline>{([^}]+)}") or statLine:match("Grants Item: <underline>{([^}]+)}")
-						if childName then break end
-					end
-				end
-				if not childName then
-					local first = (variant.stats and variant.stats[1]) or ""
-					childName = sanitiseText(first:gsub("%[%w+|", ""):gsub("%[", ""):gsub("%]", ""):gsub("<[^>]+>", ""))
-					if #childName > 48 then childName = childName:sub(1, 48) end
-					if childName == "" then childName = node.name end
-				end
-				local childStats = { }
-				for _, statLine in ipairs(variant.stats or { }) do
-					table.insert(childStats, sanitiseText(escapeGGGString(statLine)))
-				end
-				local groupId = nextSyntheticGroupId
-				nextSyntheticGroupId = nextSyntheticGroupId + 1
-				local groupX, groupY
-				local knownOffset = variantChildOffsets[childId]
-				if knownOffset and parentGroup then
-					groupX = parentGroup.x + knownOffset[1]
-					groupY = parentGroup.y + knownOffset[2]
-				else
-					-- fan around the parent node's position, in the direction
-					-- from its group centre through the node (outward from the
-					-- tree centre when the parent sits at the group centre)
-					local parentNodeX = node.x or (parentGroup and parentGroup.x or 0)
-					local parentNodeY = node.y or (parentGroup and parentGroup.y or 0)
-					local dirX = parentNodeX - (parentGroup and parentGroup.x or 0)
-					local dirY = parentNodeY - (parentGroup and parentGroup.y or 0)
-					if dirX == 0 and dirY == 0 then
-						dirX, dirY = parentNodeX, parentNodeY
-					end
-					local len = math.sqrt(dirX * dirX + dirY * dirY)
-					if len == 0 then
-						dirX, dirY, len = 0, -1, 1
-					end
-					dirX, dirY = dirX / len, dirY / len
-					local spread = (index - (variantCount + 1) / 2) * 0.6
-					local cosS, sinS = math.cos(spread), math.sin(spread)
-					groupX = parentNodeX + (dirX * cosS - dirY * sinS) * 220
-					groupY = parentNodeY + (dirX * sinS + dirY * cosS) * 220
-				end
-				tree.groups[groupId] = {
-					["x"] = round(groupX, 2),
-					["y"] = round(groupY, 2),
-					["orbits"] = { 0 },
-					["nodes"] = { childId },
-				}
-				if nodeData.ascendancyName and ascendancyGroups[nodeData.ascendancyName] then
-					ascendancyGroups[nodeData.ascendancyName][groupId] = true
-				end
-				tree.nodes[childId] = {
-					["group"] = groupId,
-					["orbit"] = 0,
-					["orbitIndex"] = 0,
-					["skill"] = childId,
-					["icon"] = node.icon,
-					["name"] = escapeGGGString(childName),
-					["stringId"] = variantChildStringIds[childId] or tostring(childId),
-					["isMultipleChoiceOption"] = true,
-					["ascendancyName"] = nodeData.ascendancyName,
-					["stats"] = childStats,
-					["connections"] = { },
-				}
-				table.insert(nodeData.connections, { id = childId, orbit = 0 })
-			end
 		end
 	end
 
@@ -757,14 +593,9 @@ for i, classId in ipairs(classesNodeIds) do
 
 			local groupAscendancy = tree.groups[ascendancyNode.group]
 
-			local ascendancyRow = dat("ascendancy"):GetRow("Id", ascendancy.internalId)
-			local innerRadius = ascendancyRow and ascendancyRow.distanceTree
-			if not innerRadius then
-				-- ascendancies added after the loaded .dat snapshot; every
-				-- shipped ascendancy uses 1332, so fall back to that
-				innerRadius = 1332
-				printf("No distanceTree for ascendancy " .. ascendancy.id .. ", using fallback " .. innerRadius)
-			end
+			-- Ascendancy.dat distanceTree; 1332 for every ascendancy up to 0.5. Fall back to it when GGPK data is not loaded.
+			local ascendancyRow = dat and dat("ascendancy"):GetRow("Id", ascendancy.internalId)
+			local innerRadius = ascendancyRow and ascendancyRow.distanceTree or 1332
 
 			local newInnerX = cX + math.cos(angleToCenter) * innerRadius
 			local newInnerY = cY + math.sin(angleToCenter) * innerRadius
@@ -836,7 +667,7 @@ tree.spriteCoords = { }
 
 -- Build frame coords info
 for _, strFile in ipairs(fileAssets) do
-	local fileName = assetsFolder .. "\\" .. strFile
+	local fileName = assetsFolder .. "/" .. strFile
 	local file, err = io.open(fileName, "r")
 	if file == nil then
 		printf("Error opening file " .. fileName)
@@ -854,7 +685,7 @@ for _, strFile in ipairs(fileAssets) do
 
 	-- this file contains frame & meta
 	local fileNameMeta =  dataFrame.meta.image
-	local copied, copyErr = copyFile(assetsFolder .. "\\" .. fileNameMeta, path .. fileNameMeta)
+	local copied, copyErr = copyFile(assetsFolder .. "/" .. fileNameMeta, path .. fileNameMeta)
 	if not copied then
 		printf("Error copying asset " .. fileNameMeta)
 		printf(copyErr)
