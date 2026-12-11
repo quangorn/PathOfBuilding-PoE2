@@ -296,10 +296,16 @@ Compare against a baseline before treating them as a symptom.
 
 ## Local src/ changes (fork-only)
 
-- `src/Modules/CalcPerform.lua` (~line 1444): route the "Into the Breach" (Flames of
-  Chayula) `DamageGainAsChaos` to the minion when the build has the "Selfless Remnants"
-  support gem. PoB has no parser for `remnants_affect_allies_in_presence_instead`, so the
-  buff was player-only; this makes it affect summons ("...instead of you").
+- None in calc/runtime code. (The former CalcPerform "Selfless Remnants" routing hack
+  was removed when upstream #2613 implemented remnant-to-minion buffs properly in
+  `22163e4f8`; do not re-add it.)
+- Export tooling only, all in `src/Export/Tree/`: `nvtt.lua` tries a shipped
+  `texconv.exe` (DirectXTex) in `src/Export/ggpk/` for DDS->PNG before falling back
+  to `nvtt_export.exe`; `gimpbatch/gimp_batch.lua` resolves `gimp-console-3.exe`
+  via `GIMP_CONSOLE_EXE`, then `%ProgramFiles%\GIMP 3\bin\`, then PATH. The
+  `bun_extract_file.exe`/`libbun.dll`/`libooz.dll`/`texconv.exe` binaries in
+  `src/Export/ggpk/` are gitignored — download prebuilt (zao/ooz and
+  microsoft/DirectXTex releases), see `src/Export/ggpk/README.md`.
 
 ## Verifying a change
 
