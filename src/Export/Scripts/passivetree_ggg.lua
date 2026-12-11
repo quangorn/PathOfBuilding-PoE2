@@ -254,6 +254,39 @@ local variantChildNames = {
 	[664] = "Choice of Power",
 	[56331] = "Choice of Life",
 	[26283] = "Choice of Mana",
+	[32952] = "Bolstering Implants",
+	[63259] = "Motoric Implants",
+	[37397] = "Neurological Implants",
+	[12795] = "Path of the Sorceress",
+	[57253] = "Path of the Warrior",
+	[59542] = "Far Shot",
+	[41875] = "Point Blank",
+	[38004] = "Explosive Concoction",
+	[18940] = "Shattering Concoction",
+	[56618] = "Fulminating Concoction",
+	[58379] = "Acidic Concoction",
+	[9710] = "Bleeding Concoction",
+}
+-- Child group position relative to the parent group, copied from the 0_5
+-- tree (TreeData/0_5/tree.lua) for effects that already existed there, so
+-- they render where they did in 0.5 (within-cluster offsets survive the
+-- ascendancy repositioning, which is a pure translation per cluster).
+local variantChildOffsets = {
+	[664] = { 358, 526 },
+	[26283] = { 465, 344 },
+	[56331] = { 568, 527 },
+	[32952] = { -109, 63 },
+	[63259] = { 109, 63 },
+	[37397] = { 0, -126 },
+	[12795] = { 79, -103 },
+	[57253] = { -77, -103 },
+	[59542] = { 458, 368 },
+	[41875] = { 552, 205 },
+	[38004] = { -105, -60 },
+	[18940] = { 0, -121 },
+	[56618] = { 105, -62 },
+	[58379] = { 105, 61 },
+	[9710] = { -105, 61 },
 }
 local variantEffectIds = { }
 local maxGroupId = 0
@@ -476,7 +509,6 @@ for id, node in pairsSortByKey(data.nodes) do
 	if node.isMultipleChoiceVariant and node.variantEffects then
 		nodeData["isMultipleChoice"] = true
 		local parentGroup = tree.groups[node.group]
-		local baseAngle = parentGroup and math.atan2(parentGroup.y, parentGroup.x) or 0
 		local variantCount = #node.variantEffects
 		for index, variant in ipairs(node.variantEffects) do
 			local childId = tonumber(variant.effect)
@@ -502,11 +534,34 @@ for id, node in pairsSortByKey(data.nodes) do
 				for _, statLine in ipairs(variant.stats or { }) do
 					table.insert(childStats, sanitiseText(escapeGGGString(statLine)))
 				end
-				local angle = baseAngle + (index - (variantCount + 1) / 2) * 0.5
 				local groupId = nextSyntheticGroupId
 				nextSyntheticGroupId = nextSyntheticGroupId + 1
-				local groupX = (parentGroup and parentGroup.x or 0) + math.cos(angle) * 280
-				local groupY = (parentGroup and parentGroup.y or 0) + math.sin(angle) * 280
+				local groupX, groupY
+				local knownOffset = variantChildOffsets[childId]
+				if knownOffset and parentGroup then
+					groupX = parentGroup.x + knownOffset[1]
+					groupY = parentGroup.y + knownOffset[2]
+				else
+					-- fan around the parent node's position, in the direction
+					-- from its group centre through the node (outward from the
+					-- tree centre when the parent sits at the group centre)
+					local parentNodeX = node.x or (parentGroup and parentGroup.x or 0)
+					local parentNodeY = node.y or (parentGroup and parentGroup.y or 0)
+					local dirX = parentNodeX - (parentGroup and parentGroup.x or 0)
+					local dirY = parentNodeY - (parentGroup and parentGroup.y or 0)
+					if dirX == 0 and dirY == 0 then
+						dirX, dirY = parentNodeX, parentNodeY
+					end
+					local len = math.sqrt(dirX * dirX + dirY * dirY)
+					if len == 0 then
+						dirX, dirY, len = 0, -1, 1
+					end
+					dirX, dirY = dirX / len, dirY / len
+					local spread = (index - (variantCount + 1) / 2) * 0.6
+					local cosS, sinS = math.cos(spread), math.sin(spread)
+					groupX = parentNodeX + (dirX * cosS - dirY * sinS) * 220
+					groupY = parentNodeY + (dirX * sinS + dirY * cosS) * 220
+				end
 				tree.groups[groupId] = {
 					["x"] = round(groupX, 2),
 					["y"] = round(groupY, 2),
