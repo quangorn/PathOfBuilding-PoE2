@@ -9,11 +9,11 @@ Source: Drops from unique{Atziri's Vault} in normal{Vaal Temple}
 League: Fate of the Vaal
 Implicits: 1
 Grants Skill: Level (1-20) Mirror of Refraction
-UniqueMaximumLifeIncrease8
-UniqueGlobalCorruptedSpellSkillLevel1
-UniqueIncreasedCastSpeed20
-UniqueIntelligence46
-UniqueSpellsThatCostLifeGainDamageAsExtraPhys1
+(10-20)% increased maximum Life
++(3-5) to Level of all Corrupted Spell Skill Gems
+(10-20)% increased Cast Speed
++(20-30) to Intelligence
+Spells which cost Life Gain (80-120)% of Damage as Extra Physical Damage
 ]],[[
 The Burden of Shadows
 Chiming Staff
@@ -21,9 +21,9 @@ Source: Drops from unique{The King in the Mists} in normal{Crux of Nothingness}
 Requires Level 56
 Implicits: 1
 Grants Skill: Level (1-20) Sigil of Power
-UniqueIncreasedCastSpeed11
-UniqueLifeCost1
-UniqueDamageGainedAsChaosPerCost1
+Skills Gain 1% of Damage as Chaos Damage per 3 Life Cost
+(20-30)% increased Cast Speed
+Skill Mana Costs Converted to Life Costs
 ]],[[
 Dusk Vigil
 Ashen Staff
@@ -32,11 +32,12 @@ Variant: Current
 Implicits: 2
 Grants Skill: Level (1-20) Firebolt
 Grants Skill: Level (1-20) Ember Fusillade
-{variant:2}UniqueDamageGainedAsFire3
-{variant:1}UniqueSpellDamageOnWeapon3[60,80]
-{variant:2}UniqueSpellDamageOnWeapon3
-UniqueLifeGainedFromEnemyDeath9
-UniqueManaRegeneration20
+{variant:2}Gain (30-50)% of Damage as Extra Fire Damage
+{variant:1}(60-80)% increased Spell Damage
+{variant:2}(80-120)% increased Spell Damage
+Gain (5-10) Life per enemy killed
+25% increased Mana Regeneration Rate
+Trigger Ember Fusillade Skill on casting a Spell
 ]],[[
 Earthbound
 Voltaic Staff
@@ -45,22 +46,23 @@ Variant: Current
 Implicits: 2
 Grants Skill: Level (1-20) Lightning Bolt
 Grants Skill: Level (1-20) Spark
-{variant:1}UniqueLightningDamageOnWeapon1
-{variant:2}UniqueSpellDamageOnWeapon11
-UniqueIncreasedCastSpeed10
-UniqueManaRegeneration25
-{variant:2}UniqueShockChanceIncrease4
+{variant:2}(80-120)% increased Spell Damage
+{variant:1}(80-120)% increased Lightning Damage
+(10-20)% increased Cast Speed
+(20-30)% increased Mana Regeneration Rate
+{variant:2}(20-40)% increased chance to Shock
+Trigger Spark Skill on killing a Shocked Enemy
 ]],[[
 The Raven's Flock
 Perching Staff
 League: Runes of Aldur
 Implicits: 1
 Grants Skill: Level (1-20) Spiralling Conspiracy
-UniqueIncreasedCastSpeed22
-UniqueIntelligence47
-UniqueMinionDamage3
-UniqueMinionChanceToApplyGruelingMadness1
-UniqueSpiritReservationEfficiency1
+(8-16)% increased Cast Speed
++(20-30) to Intelligence
+Minions deal (80-120)% increased Damage
+Minions have (10-20)% chance to inflict Gruelling Madness on Hit
+(30-50)% increased Spirit Reservation Efficiency
 ]],[[
 The Searing Touch
 Pyrophyte Staff
@@ -68,22 +70,24 @@ Variant: Pre 0.4.0
 Variant: Current
 Implicits: 1
 Grants Skill: Level (1-20) Solar Orb
-UniqueFireDamageOnWeapon1
-UniqueIncreasedCastSpeed4
-UniqueIgniteChanceIncrease1
-UniqueIgniteEffect2
-{variant:2}UniqueStaffIgniteProliferation1
+(80-120)% increased Fire Damage
+(10-20)% increased Cast Speed
+100% increased Flammability Magnitude
+100% increased Ignite Magnitude
+{variant:2}Ignites you inflict spread to other Enemies that
+{variant:2}stay within 1.5 metres for 0.5 seconds
 ]],[[
 Sire of Shards
 Chiming Staff
 League: Dawn of the Hunt
 Implicits: 1
 Grants Skill: Level (1-20) Sigil of Power
-UniqueSpellDamageOnWeapon7
-UniqueIncreasedCastSpeed13
-UniqueAllResistances22
-UniqueLightRadius18
-UniqueSpellAdditionalProjectilesInCircle1
+(80-120)% increased Spell Damage
+(10-20)% increased Cast Speed
++(5-10)% to all Elemental Resistances
+20% increased Light Radius
+Spells fire 4 additional Projectiles
+Spells fire Projectiles in a circle
 ]],[[
 Taryn's Shiver
 Gelid Staff
@@ -92,12 +96,12 @@ Variant: Current
 Implicits: 1
 Grants Skill: Level (1-20) Freezing Shards
 {variant:1}UniqueColdDamageOnWeapon1
-{variant:2}UniqueSpellDamageOnWeapon10
-UniqueIncreasedCastSpeed5
-{variant:1}UniqueFreezeDamageIncrease1[100,100]
-{variant:2}UniqueFreezeDamageIncrease1
-{variant:1}UniqueFrozenMonstersTakeIncreasedDamage1[50,50]
-{variant:2}UniqueFrozenMonstersTakeIncreasedDamage1
+{variant:2}(80-120)% increased Spell Damage
+(10-20)% increased Cast Speed
+{variant:1}100% increased Freeze Buildup
+{variant:2}30% increased Freeze Buildup
+{variant:1}Enemies Frozen by you take 50% increased Damage
+{variant:2}Enemies Frozen by you take 100% increased Damage
 ]],[[
 The Whispering Ice
 Permafrost Staff
@@ -107,15 +111,15 @@ Variant: Current
 Implicits: 2
 Grants Skill: Level (1-20) Heart of Ice
 Grants Skill: Level (1-20) Icestorm
-{variant:1}UniqueGlobalColdSpellGemsLevel1[2,4]
-{variant:2}UniqueGlobalColdSpellGemsLevel1
-UniqueIncreasedCastSpeed16
-{variant:1}UniquePercentageIntelligence3[5,15]
-{variant:2}UniquePercentageIntelligence3
-{variant:1}SpellDamagePerIntelligenceUniqueStaff12[4,4]
-{variant:2}SpellDamagePerIntelligenceUniqueStaff12
-{variant:1}UniqueColdExposureOnHitWithMagnitude1[20,30]
-{variant:2}UniqueColdExposureOnHitWithMagnitude1
+{variant:1}+(2-4) to Level of all Cold Spell Skills
+{variant:2}+(5-7) to Level of all Cold Spell Skills
+(10-20)% reduced Cast Speed
+{variant:1}(5-15)% increased Intelligence
+{variant:2}(5-10)% increased Intelligence
+{variant:1}4% increased Spell Damage per 10 Intelligence
+{variant:2}2% increased Spell Damage per 10 Intelligence
+{variant:1}Inflict Elemental Exposure on Hit, lowering Total Elemental Resistances by (20-30)%
+{variant:2}Inflict Elemental Exposure on Hit, lowering Total Elemental Resistances by (50-60)%
 ]],
 -- Weapon: Warstaff
 [[
@@ -123,32 +127,32 @@ The Blood Thorn
 Wrapped Quarterstaff
 Variant: Pre 0.1.1
 Variant: Current
-{variant:1}UniqueLocalAddedPhysicalDamage2[3,5][9,11]
-{variant:2}UniqueLocalAddedPhysicalDamage2
-UniqueStrength3
-UniqueCausesBleeding1
-UniqueAttackerTakesDamage1
+{variant:1}Adds (3-5) to (9-11) Physical Damage
+{variant:2}Adds (8-12) to (16-18) Physical Damage
++(10-15) to Strength
+Inflicts Bleeding on Hit
+(4-5) to (8-10) Physical Thorns damage
 ]],[[
 Collapsing Horizon
 Aeonic Quarterstaff
 Source: Drops from unique{Kosis, The Revelation}
 Implicits: 1
 You can apply an additional Curse
-UniqueWeaponElementalDamage1
-UniqueLocalCriticalStrikeChance4
-UniqueGlobalElementalGemLevel1
-UniqueTriggersRefundEnergySpent1
++(3-6)% to Critical Hit Chance
++(2-4) to Level of all Elemental Skills
+100% increased Elemental Damage
+Trigger skills refund half of Energy spent
 ]],[[
 Duality
 Warding Quarterstaff
 League: Runes of Aldur
 Implicits: 1
 +(30-50) to maximum Runic Ward
-UniqueLocalIncreasedPhysicalDamagePercent25
-UniqueLocalCriticalMultiplier3
-UniqueLocalIncreasedAttackSpeed32
-UniqueGainFinalityForXSecondsPerComboLostUsingSkills1
-UniqueGainXGuardPerComboLostUsingSkills1
+(200-300)% increased Physical Damage
++(20-30)% to Critical Damage Bonus
+(12-22)% increased Attack Speed
+Gain Finality for 0.5 seconds per Combo expended when using Skills
+Gain (500-1000) Guard for 0.5 seconds per Combo expended when using Skills
 ]],[[
 Matsya
 Crescent Quarterstaff
@@ -156,24 +160,24 @@ Variant: Pre 0.1.1
 Variant: Current
 Implicits: 1
 Freeze you inflict can be Consumed +1 times before being removed
-{variant:2}UniqueLocalAddedColdDamage5
-{variant:2}UniqueLocalAddedLightningDamage5
-UniqueLocalCriticalStrikeChance2
-UniqueLocalIncreasedAttackSpeed9
-UniqueManaRegeneration17
-UniqueHalvedSpiritReservation1
+{variant:2}Adds (6-9) to (10-15) Cold Damage
+{variant:2}Adds 1 to (19-29) Lightning Damage
++(3-5)% to Critical Hit Chance
+(15-20)% increased Attack Speed
+(25-40)% increased Mana Regeneration Rate
+Skills reserve 50% less Spirit
 ]],[[
 Nazir's Judgement
 Steelpoint Quarterstaff
 Variant: Pre 0.1.1
 Variant: Pre 0.3.0
 Variant: Current
-{variant:1}UniqueLocalIncreasedPhysicalDamagePercent4
-{variant:2,3}UniqueLocalAddedPhysicalDamage13
-UniqueLocalIncreasedAccuracy4
-UniqueStunDuration1
-UniqueLocalDazeBuildup1
-{variant:3}UniqueMeleeDamageAgainstStunnedEnemies1
+{variant:1}(80-120)% increased Physical Damage
+{variant:2,3}Adds (30-36) to (75-81) Physical Damage
++(50-100) to Accuracy Rating
+(10-20)% increased Stun Duration
+Dazes on Hit
+{variant:3}(35-50)% increased Melee Damage against Heavy Stunned enemies
 ]],[[
 Pillar of the Caged God
 Variant: Pre 0.2.0
@@ -181,23 +185,23 @@ Variant: Current
 Long Quarterstaff
 Implicits: 1
 16% increased Melee Strike Range with this weapon
-{variant:1}UniqueAttackAreaOfEffectPerIntelligence1[2,2]
-{variant:2}UniqueAttackAreaOfEffectPerIntelligence1
-{variant:1}UniqueAttackSpeedPerDexterity1[2,2]
-{variant:2}UniqueAttackSpeedPerDexterity1
-UniqueWeaponDamagePerStrength1
+{variant:1}2% increased Area of Effect for Attacks per 10 Intelligence
+{variant:2}1% increased Area of Effect for Attacks per 10 Intelligence
+{variant:1}2% increased Attack Speed per 10 Dexterity
+{variant:2}1% increased Attack Speed per 10 Dexterity
+10% increased Weapon Damage per 10 Strength
 ]],[[
 The Sentry
 Gothic Quarterstaff
 Variant: Pre 0.1.1
 Variant: Current
-{variant:2}UniqueLocalNoWeaponPhysicalDamage3
-{variant:1}UniqueLocalAddedFireDamage3[8,12][16,20]
-{variant:2}UniqueLocalAddedFireDamage3
-{variant:2}UniqueLocalIncreasedAccuracy6
-UniqueFireResist13
-UniqueIgniteChanceIncrease2
-UniqueLightRadius8
+{variant:2}No Physical Damage
+{variant:1}Adds (8-12) to (16-20) Fire Damage
+{variant:2}Adds (25-32) to (40-50) Fire Damage
+{variant:2}+(30-50) to Accuracy Rating
++(20-30)% to Fire Resistance
+100% increased Flammability Magnitude
+30% increased Light Radius
 ]],[[
 The Unborn Lich
 Ravenous Staff
@@ -230,12 +234,18 @@ Grants Skill: Level (1-20) Feast of Flesh
 {variant:4}Grants Skill: Level (1-20) His Scattering Calamity
 {variant:5}Grants Skill: Level (1-20) His Vile Intrusion
 {variant:6}Grants Skill: Level (1-20) His Winnowing Flame
-UniqueDesecratedModEffect1
-{variant:7}UniqueKulemakElementalDamageEleAilmentDuration_1
-{variant:8}UniqueKulemakSpiritAndSpiritReservationEfficiency_1
-{variant:9}UniqueKulemakChaosDamageCurseLowersChaosRes_1
-{variant:10}UniqueKulemakSpellPhysicalDamageBleedChance_1
-{variant:11}UniqueKulemakChaosDamageAndExplosion_1
-{variant:12}UniqueKulemakUnholyMightAndMagnitude_1
+(60-80)% increased Desecrated Modifier magnitudes
+{variant:9}{desecrated}(100-160)% increased Chaos Damage
+{variant:11}{desecrated}(100-160)% increased Chaos Damage
+{variant:10}{desecrated}(100-160)% increased Spell Physical Damage
+{variant:8}{desecrated}+(40-60) to Spirit
+{variant:7}{desecrated}(10-20)% increased Duration of Elemental Ailments on Enemies
+{variant:7}{desecrated}(100-160)% increased Elemental Damage
+{variant:11}{desecrated}Enemies you kill have a (5-10)% chance to explode, dealing a quarter of their maximum Life as Chaos damage
+{variant:9}{desecrated}Enemies you Curse have -(8-5)% to Chaos Resistance
+{variant:8}{desecrated}(6-10)% increased Spirit Reservation Efficiency
+{variant:12}{desecrated}(28-56)% increased Magnitude of Unholy Might buffs you grant
+{variant:12}{desecrated}You have Unholy Might
+{variant:10}{desecrated}(40-50)% increased Pin Buildup
 ]],
 }

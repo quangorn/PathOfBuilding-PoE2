@@ -1030,39 +1030,39 @@
 	<File name="Data/TimelessJewelData/LegionTradeIds.lua" part="program" sha1="a852a234591481dcd4c8ddf937fb0f75b69036bb" />
 	<File name="Data/TimelessJewelData/NodeIndexMapping.lua" part="program" sha1="0590786d62b135bf4a0afea8ec14c446baeda03f" />
 	<File name="Data/TradeSiteStats.lua" part="program" sha1="eedf695c5102796de1792abfdf485f74e05b6cf8" />
-	<File name="Data/Uniques/amulet.lua" part="program" sha1="2974a9f9bb39278f2e02f4d67dc49b6ef3170031" />
+	<File name="Data/Uniques/amulet.lua" part="program" sha1="e0e49568b1c3d30475d70447332edce9f7c12bc4" />
 	<File name="Data/Uniques/axe.lua" part="program" sha1="d6f1880693f105ccb99416fc66894972396cd8a1" />
-	<File name="Data/Uniques/belt.lua" part="program" sha1="2c1b39a0a680935c1212b2c3847bef21c07d45bd" />
-	<File name="Data/Uniques/body.lua" part="program" sha1="2a1eadd3f1c5f19c694af3f1a5ce9e0f03529c67" />
-	<File name="Data/Uniques/boots.lua" part="program" sha1="dd96142578babc2463007727016d570d0dbb7fbb" />
-	<File name="Data/Uniques/bow.lua" part="program" sha1="be942220bcde71eb7e94e200220fed5165439852" />
+	<File name="Data/Uniques/belt.lua" part="program" sha1="ac54067d302881e82d3146dd87779a61ef9854c7" />
+	<File name="Data/Uniques/body.lua" part="program" sha1="de84f10af7ac1ae6d692f74bc33c1832c34fd630" />
+	<File name="Data/Uniques/boots.lua" part="program" sha1="24424efa5e72ff6ec30834646cb7a18595186f11" />
+	<File name="Data/Uniques/bow.lua" part="program" sha1="c4e708bdbabae87f6ee3c58aa5a2bf3395c198ea" />
 	<File name="Data/Uniques/claw.lua" part="program" sha1="bb2ca99f686832ca6416de8afbdffcea22ad225d" />
-	<File name="Data/Uniques/crossbow.lua" part="program" sha1="7bc46a70519022237d7877eb57270f0ffbd8edc8" />
+	<File name="Data/Uniques/crossbow.lua" part="program" sha1="23a37beb0894dc0dd0acc4401102d82079129e71" />
 	<File name="Data/Uniques/dagger.lua" part="program" sha1="42c020324c762a295937551f3f1af53c9b114358" />
 	<File name="Data/Uniques/fishing.lua" part="program" sha1="75817432db7701b129a2399453166aa3dfbf0779" />
 	<File name="Data/Uniques/flail.lua" part="program" sha1="ea43920b747ee3ea3051a6d48ad7cb64f915f14e" />
-	<File name="Data/Uniques/flask.lua" part="program" sha1="42f9f06bd5978ff68b7b55a89075322e4dfc179b" />
-	<File name="Data/Uniques/focus.lua" part="program" sha1="2cd519ab7991dd5d5a2e508db484827ed9519903" />
-	<File name="Data/Uniques/gloves.lua" part="program" sha1="539742b3ffedc362008b624e84d3019619c4e0d8" />
-	<File name="Data/Uniques/helmet.lua" part="program" sha1="8a3cd335b52e00db1b34e23f52c74aafc91df9d1" />
+	<File name="Data/Uniques/flask.lua" part="program" sha1="9cac576ea1cb5d0f62c2e067ec9dfa146134366d" />
+	<File name="Data/Uniques/focus.lua" part="program" sha1="40576b82c205541c93a04ed660f2006a1800dff8" />
+	<File name="Data/Uniques/gloves.lua" part="program" sha1="d7d024119b37614c63145e8605a75211adf0ba36" />
+	<File name="Data/Uniques/helmet.lua" part="program" sha1="a9fa023de647b7a840e0459517622ffd171f424c" />
 	<File name="Data/Uniques/incursionlimb.lua" part="program" sha1="462349cfbe0f75729a09070a8ff7d729b3eae437" />
-	<File name="Data/Uniques/jewel.lua" part="program" sha1="9eb322e099225a9ca3d0d378165625098b08eaaa" />
-	<File name="Data/Uniques/mace.lua" part="program" sha1="11943097d56de86add5713fb26f4d09aa7f21b2e" />
-	<File name="Data/Uniques/quiver.lua" part="program" sha1="4534ff2a2624bfff8cd953b38960d4b858c45f27" />
-	<File name="Data/Uniques/ring.lua" part="program" sha1="8f2a750ce93ff5a5012408a42b2766a305de49f8" />
-	<File name="Data/Uniques/sceptre.lua" part="program" sha1="3387030ee103d7555f12e9f2b302a7215c14c43b" />
-	<File name="Data/Uniques/shield.lua" part="program" sha1="1d3f3cde2615ae3d7783d08426d8054133bb143c" />
+	<File name="Data/Uniques/jewel.lua" part="program" sha1="03a877377c240be11c64e2745fdae7a6911d2fa2" />
+	<File name="Data/Uniques/mace.lua" part="program" sha1="933a9a3643beda94a23807d0735f388c52039439" />
+	<File name="Data/Uniques/quiver.lua" part="program" sha1="5e9125c4a7ad0476ad3c1e3b195ba2dcc796bdda" />
+	<File name="Data/Uniques/ring.lua" part="program" sha1="8f9b1b5ed09ba311030334e35f734781397ee900" />
+	<File name="Data/Uniques/sceptre.lua" part="program" sha1="2dd18920c78905ee95777c2c1ed1fb1bda3843c6" />
+	<File name="Data/Uniques/shield.lua" part="program" sha1="19efdf27e4ca99f37c8cb19b0f397451b1579696" />
 	<File name="Data/Uniques/soulcore.lua" part="program" sha1="eb6f53c18be92f26189632dc6602f25a73f85fe1" />
-	<File name="Data/Uniques/spear.lua" part="program" sha1="24fdee6aeb2f5b937a850ec65d3a45ccd4e0be3a" />
+	<File name="Data/Uniques/spear.lua" part="program" sha1="b8b4666b8611e7fbfb14e018796a220e1585d28b" />
 	<File name="Data/Uniques/Special/Generated.lua" part="program" sha1="50490e3a425bd458536ee2d255f3c80d1979ebfd" />
 	<File name="Data/Uniques/Special/New.lua" part="program" sha1="6f179d1e96131b07c33d46d979216fba6d3b4e6c" />
 	<File name="Data/Uniques/Special/race.lua" part="program" sha1="74cd16a8a7ed4464ed65c027c50f4dbafe879339" />
-	<File name="Data/Uniques/staff.lua" part="program" sha1="80be505a6b41566ad0c48d4dc455eb43072be5f4" />
+	<File name="Data/Uniques/staff.lua" part="program" sha1="47e4dcb7e3d59816542c8d187a8b2b86aee57b9a" />
 	<File name="Data/Uniques/sword.lua" part="program" sha1="74a524e9989378bee3f973a0d658911bbd76f8db" />
-	<File name="Data/Uniques/talisman.lua" part="program" sha1="4f3bd898e989f150b42fdcad720f632d0fc9b324" />
+	<File name="Data/Uniques/talisman.lua" part="program" sha1="68b1078eeb3c027327b7704f73a098b8c4daec39" />
 	<File name="Data/Uniques/tincture.lua" part="program" sha1="23d7934df6cfd42218d9104410e3c7aeebe24cac" />
 	<File name="Data/Uniques/traptool.lua" part="program" sha1="270d509148ff296706be7790d3e5f56d70202afa" />
-	<File name="Data/Uniques/wand.lua" part="program" sha1="87128b984ae530e43f3205e32fbdf5af034d12b9" />
+	<File name="Data/Uniques/wand.lua" part="program" sha1="3e9e0ca2edaae759a52400124b9775c1284c3ebf" />
 	<File name="Data/VerisiumCrafts.lua" part="program" sha1="f6e3ca02038fed78b00a383888f99c10f0fdd7a1" />
 	<File name="Data/WorldAreas.lua" part="program" sha1="bea83747510bec51c8158a02d64e66d87bd9dd5d" />
 	<File name="GameVersions.lua" part="program" sha1="6f118426c5bd99f76b79ea8a7ac46d4a5f786fcc" />

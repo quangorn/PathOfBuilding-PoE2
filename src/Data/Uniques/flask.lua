@@ -6,10 +6,12 @@ return {
 Blood of the Warrior
 Gargantuan Life Flask
 League: Rise of the Abyssal
-UniqueFlaskMoreLife__1
-UniqueFlaskEffectNotRemovedOnFullLife__1
-UniqueDuringRageFlaskEffects__1
-UniqueFlaskDuration__1
+90% less Life Recovered
+Effect is not removed when Unreserved Life is Filled
+(15-30)% of Damage taken during effect Recouped as Life
+Gain (3-5) Rage when Hit by an Enemy during effect
+No Inherent loss of Rage during effect
+(25-50)% increased Duration
 ]],[[
 Olroth's Resolve
 Ultimate Life Flask
@@ -17,22 +19,23 @@ Source: Drops from unique{Olroth, Origin of the Fall}
 Version: Pre 0.4.0
 Version: Pre 0.5.0
 Version: Current
-{version:1,2}UniqueFlaskFullInstantRecovery1
-UniqueFlaskChargesUsed1
-{version:1}UniqueFlaskOverhealToGuard1[10,10]
-{version:2}UniqueFlaskOverhealToGuard1
-{version:3}UniqueFlaskWardGainedAsGuard1
+{version:1,2}Instant Recovery
+(100-150)% increased Charges per use
+{version:3}Regenerate (2.5-5)% of maximum Runic Ward per second during Effect
+{version:3}Gain Guard equal to Current Runic Ward for 10 seconds when Effect ends
+{version:1}Excess Life Recovery added as Guard for 10 seconds
+{version:2}Excess Life Recovery added as Guard for 20 seconds
 ]],[[
 Opportunity
 Ultimate Life Flask
 League: Runes of Aldur
-UniqueFlaskEffectNotRemovedOnFullLife__2
-UniqueCannotDrinkFlaskManually1
-UniqueFlaskUsedOnPerfectTiming1
-UniquePerfectTimingWindowDuringFlaskEffect1
-UniqueFlaskRecoveryAmount2
-UniqueFlaskIncreasedRecoverySpeed2
-UniqueFlaskChargesUsed3
+Effect is not removed when Unreserved Life is Filled
+Cannot be Used manually
+Used when you release a skill with Perfect Timing
+Skills have (80-120)% longer Perfect Timing window during effect
+(100-150)% increased Amount Recovered
+(25-50)% reduced Recovery rate
+(50-75)% reduced Charges per use
 ]],
 -- Flask: Mana
 [[
@@ -40,8 +43,8 @@ Lavianga's Spirits
 Gargantuan Mana Flask
 League: Fate of the Vaal
 Requires Level 49
-UniqueAlwaysDrinkingFlask1
-UniqueFlaskRecoveryAmount1
+This Flask cannot be Used but applies its Effect constantly
+(70-80)% reduced Amount Recovered
 ]],[[
 Melting Maelstrom
 Ultimate Mana Flask
@@ -49,20 +52,21 @@ Source: Drops from unique{Kosis, The Revelation}
 Variant: Pre 0.2.0
 Variant: Pre 0.4.0
 Variant: Current
-UniqueFlaskEffectNotRemovedOnFullMana1
-{variant:1,2}UniqueFlaskDealChaosDamageNova1[50,50]
-{variant:3}UniqueFlaskDealChaosDamageNova1
-{variant:1}UniqueFlaskRecoverAllMana1
-UniqueFlaskTakeDamageWhenEnds1
+Effect is not removed when Unreserved Mana is Filled
+(200-250)% increased Duration
+{variant:1,2}Every 3 seconds during Effect, deal 50% of Mana spent in those seconds as Chaos Damage to Enemies within 3 metres
+{variant:3}Every 3 seconds during Effect, deal 100% of Mana spent in those seconds as Chaos Damage to Enemies within 3 metres
+{variant:1}Recover all Mana when Used
+Deals 25% of current Mana as Chaos Damage to you when Effect ends
 ]],[[
 Uhtred's Chalice
 Transcendent Mana Flask
 League: Runes of Aldur
-UniqueFlaskRecoveryAmount3
-UniqueFlaskIncreasedRecoverySpeed3
-UniqueFlaskExtraCharges2
-UniqueLosePercentLifeWhileNoRunicWardDuringEffect1
-UniqueManaFlaskRecoveryCanOverflowManaDuringEffect1
+(200-300)% increased Amount Recovered
+70% reduced Recovery rate
+(50-60)% reduced maximum Charges
+Lose 5% Life per second while you have no Runic Ward during Effect
+Mana Recovery from Flasks can Overflow maximum Mana during Effect
 ]],
 -- Charm
 [[
@@ -71,69 +75,69 @@ Antidote Charm
 League: Dawn of the Hunt
 Implicits: 1
 Used when you become Poisoned
-UniqueCharmRecoverLifeBasedOnManaFlask1
-UniqueCharmRecoverManaBasedOnLifeFlask1
+Recover Life equal to (40-60)% of Mana Flask's Recovery Amount when used
+Recover Mana equal to (15-20)% of Life Flask's Recovery Amount when used
 ]],[[
 Beira's Anguish
 Dousing Charm
 League: Dawn of the Hunt
 Implicits: 1
 Used when you become Ignited
-UniqueFlaskChanceRechargeOnKill1
-UniqueCharmIgniteEnemiesInPresence1
+(20-25)% Chance to gain a charge when you kill an enemy
+Creates Ignited Ground for 4 seconds when used, Igniting enemies as though dealing Fire damage equal to 500% of your maximum Life
 ]],[[
 The Black Cat
 Grounding Charm
 League: Dawn of the Hunt
 Implicits: 1
 Used when you become Shocked
-UniqueCharmIncreasedDuration2
-UniqueCharmEnemyExtraLightningDamageRoll1
+(10-20)% increased Duration
+Lightning Damage of Enemies Hitting you is Unlucky during effect
 ]],[[
 Breath of the Mountains
 Sapphire Charm
 League: Dawn of the Hunt
 Implicits: 1
 Used when you take Cold damage from a Hit
-UniqueFlaskChargesUsed2
-UniqueCharmGrantsPowerCharge1
+(10-15)% reduced Charges per use
+Grants a Power Charge on use
 ]],[[
 The Fall of the Axe
 Silver Charm
 League: Dawn of the Hunt
 Implicits: 1
 Used when you are affected by a Slow
-UniqueCharmOnslaughtDuringEffect1
+Grants Onslaught during effect
 ]],[[
 For Utopia
 Stone Charm
 Implicits: 1
 Used when you become Stunned
-UniqueCharmDoubleArmourEffect1
+Defend with 200% of Armour during effect
 ]],[[
 Forsaken Bangle
 Amethyst Charm
 League: Dawn of the Hunt
 Implicits: 1
 Used when you take Chaos damage from a Hit
-UniqueCharmIncreasedDuration1
-UniqueCharmRecoupChaosDamagePrevented1
+(15-25)% increased Duration
+50% of Chaos damage you prevent when Hit Recouped as Life and Mana during effect
 ]],[[
 Nascent Hope
 Thawing Charm
 League: Dawn of the Hunt
 Implicits: 1
 Used when you become Frozen
-UniqueFlaskChanceRechargeOnKill2
-UniqueCharmStartEnergyShieldRecharge1
+(20-25)% Chance to gain a charge when you kill an enemy
+Energy Shield Recharge starts on use
 ]],[[
 Ngamahu's Chosen
 Ruby Charm
 League: Dawn of the Hunt
 Implicits: 1
 Used when you take Fire damage from a Hit
-UniqueFlaskExtraCharges1
-UniqueCharmGrantsMaximumRage1
+(30-40)% increased maximum Charges
+Grants up to your maximum Rage on use
 ]],[[
 Rite of Passage
 Golden Charm
@@ -149,30 +153,30 @@ Variant: Stag
 Variant: Cat
 Implicits: 1
 Used when you kill a Rare or Unique enemy
-{variant:1}UniqueCharmOwlPossess1
-{variant:2}UniqueCharmSerpentPossess1
-{variant:3}UniqueCharmPrimatePossess1
-{variant:4}UniqueCharmBearPossess1
-{variant:5}UniqueCharmBoarPossess1
-{variant:6}UniqueCharmOxPossess1
-{variant:7}UniqueCharmWolfPossess1
-{variant:8}UniqueCharmStagPossess1
-{variant:9}UniqueCharmCatPossess1
+{variant:4}Possessed by Spirit Of The Bear for (10-20) seconds on use
+{variant:5}Possessed by Spirit Of The Boar for (10-20) seconds on use
+{variant:9}Possessed by Spirit Of The Cat for (10-20) seconds on use
+{variant:1}Possessed by Spirit Of The Owl for (10-20) seconds on use
+{variant:6}Possessed by Spirit Of The Ox for (10-20) seconds on use
+{variant:3}Possessed by Spirit Of The Primate for (10-20) seconds on use
+{variant:2}Possessed by Spirit Of The Serpent for (10-20) seconds on use
+{variant:8}Possessed by Spirit Of The Stag for (10-20) seconds on use
+{variant:7}Possessed by Spirit Of The Wolf for (10-20) seconds on use
 ]],[[
 Sanguis Heroum
 Staunching Charm
 League: Dawn of the Hunt
 Implicits: 1
 Used when you start Bleeding
-UniqueCharmCreateConsecratedGround1
-UniqueFlaskFillChargesPerMinute1
+Gains (0.15-0.2) Charges per Second
+Creates Consecrated Ground on use
 ]],[[
 Valako's Roar
 Topaz Charm
 League: Dawn of the Hunt
 Implicits: 1
 Used when you take Lightning damage from a Hit
-UniqueFlaskChargesAddedPercent1
-UniqueCharmGrantsFrenzyCharge1
+(30-40)% increased Charges gained
+Grants a Frenzy Charge on use
 ]],
 }

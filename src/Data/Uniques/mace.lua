@@ -9,47 +9,48 @@ League: Runes of Aldur
 Implicits: 2
 Grants Skill: Level (1-20) Molten Shower
 (15-20)% chance to Sunder Fully Broken Armour on hit
-UniqueLocalIncreasedPhysicalDamagePercent26
-UniqueLocalIncreasedAttackSpeed33
-UniqueStrength49
-UniqueAddedFireDamageToAttacksPer25Strength
+Hits with this Weapon have 5% chance to Trigger Molten Shower per 25 Strength
+(80-120)% increased Physical Damage
+(5-10)% increased Attack Speed
++(15-25) to Strength
+5 to 10 Added Attack Fire Damage per 25 Strength
 ]],[[
 Brynhand's Mark
 Wooden Club
 Variant: Pre 0.1.1
 Variant: Current
-{variant:1}UniqueLocalAddedPhysicalDamage5[3,4][6,8]
-{variant:2}UniqueLocalAddedPhysicalDamage5
-UniqueLocalIncreasedAccuracy2
-{variant:2}UniqueLocalIncreasedAttackSpeed12
-{variant:1}UniqueStrength15[5,10]
-{variant:2}UniqueStrength15
-UniqueLocalDoubleStunDamage1
+{variant:1}Adds (3-4) to (6-8) Physical Damage
+{variant:2}Adds (10-14) to (16-20) Physical Damage
++(30-50) to Accuracy Rating
+{variant:2}20% reduced Attack Speed
+{variant:1}+(5-10) to Strength
+{variant:2}+(10-20) to Strength
+Causes Double Stun Buildup
 ]],[[
 Frostbreath
 Slim Mace
 Variant: Pre 0.1.1
 Variant: Current
-{variant:1}UniqueLocalAddedPhysicalDamage4[4,6][8,12]
-{variant:2}UniqueLocalAddedPhysicalDamage4
-{variant:1}UniqueLocalAddedColdDamage2[4,6][8,12]
-{variant:2}UniqueLocalAddedColdDamage2
-{variant:2}UniqueLocalCriticalStrikeChance5
-UniqueLocalAllDamageCanFreeze1
-UniqueLocalCullingStrikeFrozenEnemies1
+{variant:1}Adds (4-6) to (8-12) Physical Damage
+{variant:2}Adds (8-12) to (16-20) Physical Damage
+{variant:1}Adds (4-6) to (8-12) Cold Damage
+{variant:2}Adds (8-12) to (16-20) Cold Damage
+{variant:2}+5% to Critical Hit Chance
+All Damage from Hits with this Weapon Contributes to Freeze Buildup
+Culling Strike against Frozen Enemies
 ]],[[
 Marohi Erqi
 Totemic Greatclub
 League: Rise of the Abyssal
 Requires Level 60
 Implicits: 1
-MaceImplicitLocalCrushOnHit1
-UniqueStrengthRequirements3
-UniqueLocalIncreasedPhysicalDamagePercent16
-UniqueIncreasedAccuracy14
-UniqueIncreasedAttackSpeed14
-UniqueLocalStunDamageIncrease3
-LocalAlwaysHeavyStunOnFullLifeUnique__1
+Crushes Enemies on Hit
++150 Strength Requirement
+(600-700)% increased Physical Damage
+-(300-200) to Accuracy Rating
+35% reduced Attack Speed
+Causes (40-60)% increased Stun Buildup
+Heavy Stuns targets with Opening Blows
 ]],[[
 Mjölner
 Torment Club
@@ -58,60 +59,60 @@ Variant: Pre 0.2.1
 Variant: Current
 Implicits: 1
 Grants Skill: Level (1-20) Thundergod's Wrath
-UniqueIntelligenceRequirements2
-UniqueStrengthRequirements2
-{variant:1}UniqueLocalIncreasedPhysicalDamagePercent11[150,200]
-{variant:2}UniqueLocalIncreasedPhysicalDamagePercent11
-UniqueLocalIncreasedAttackSpeed19
-{variant:1}UniqueGlobalLightningGemLevel1
-{variant:2}UniqueGlobalLightningGemLevel2
++200 Intelligence Requirement
++100 Strength Requirement
+{variant:1}(150-200)% increased Physical Damage
+{variant:2}(250-350)% increased Physical Damage
+(10-20)% increased Attack Speed
+{variant:1}+1 to Level of all Lightning Skills
+{variant:2}+(2-4) to Level of all Lightning Skills
 ]],[[
 Nebuloch
 Brigand Mace
 League: Dawn of the Hunt
 Implicits: 1
 Breaks (15-25) Armour on Hit
-UniqueLocalAddedPhysicalDamage17
-UniqueLocalCriticalMultiplier2
-UniqueLocalChaosDamage1
-UniqueConsumeEnduranceChargeAlwaysCrit1
-UniqueChaosDamagePerEnduranceCharge1
+Adds (39-48) to (69-79) Physical Damage
++(20-30)% to Critical Damage Bonus
+Adds (25-36) to (44-55) Chaos damage
+Damaging Attacks which do not already consume Endurance Charges consume an Endurance Charges if able to Critically Hit
+Take 100 Chaos damage per second per Endurance Charge
 ]],[[
 Olrovasara
 Torment Club
 Source: Drops from unique{Olroth, Origin of the Fall}
 Variant: Pre 0.2.0
 Variant: Current
-{variant:1}UniqueLocalAddedLightningDamage4[1,1][60,80]
-{variant:2}UniqueLocalAddedLightningDamage4
-UniqueLocalIncreasedAccuracy5
-UniqueLocalIncreasedAttackSpeed10
-UniqueMaximumLightningDamagePerPower1
+{variant:1}Adds 1 to (60-80) Lightning Damage
+{variant:2}Adds 1 to (60-80) Lightning Damage
++(300-400) to Accuracy Rating
+(5-30)% increased Attack Speed
+On Hitting an enemy, gains maximum added Lightning damage equal to
+the enemy's Power for 20 seconds, up to a total of 500
 ]],[[
 Sadist's Mercy
 Flanged Mace
 League: Runes of Aldur
 Implicits: 1
 Grants Skill: Level (1-20) Harbinger of Madness
-UniqueLocalIncreasedPhysicalDamagePercent27
-UniqueLocalCriticalStrikeChance11
-UniqueLocalIncreasedAttackSpeed28
-UniqueInflictGruelingMadnessOnHit1
-UniqueEnemiesInPresenceGainPowerPerGruelingMadness1
+(240-300)% increased Physical Damage
++(5-8)% to Critical Hit Chance
+(14-22)% increased Attack Speed
+Hits with this Weapon inflict (2-5) Gruelling Madness
+Enemies in your Presence have additional Power equal to their Gruelling Madness
 ]],[[
 Sculpted Suffering
 Warpick
 Variant: Pre 0.3.0
 Variant: Current
 League: Dawn of the Hunt
-Implicits: 3
-+(5-10)% to Critical Damage Bonus
-{variant:1}MaceImplicitCriticalMultiplier1[10,15]
-{variant:2}MaceImplicitCriticalMultiplier1
-UniqueLocalAddedPhysicalDamage18
-UniqueLocalIncreasedAttackSpeed17
-UniqueLocalArmourBreakOnDamage1
-UniqueFullyArmourBrokenShatterOnKill1
+Implicits: 2
+{variant:2}+(5-10)% to Critical Damage Bonus
+{variant:1}+(10-15)% to Critical Damage Bonus
+Adds (21-26) to (25-31) Physical Damage
+(10-15)% increased Attack Speed
+Breaks Armour equal to 40% of damage from Hits with this weapon
+Fully Armour Broken enemies you kill with Hits Shatter
 ]],[[
 Seeing Stars
 {variant:1,2}Plated Mace
@@ -121,14 +122,14 @@ Variant: Pre 0.4.0
 Variant: Current
 Implicits: 1
 (20-25)% Surpassing chance for Empowered Slams to cause an Aftershock
-{variant:1}UniqueLocalAddedColdDamage7[9,12][18,22]
-{variant:2}UniqueLocalAddedColdDamage7[12,16][22,25]
-{variant:3}UniqueLocalAddedColdDamage7
-{variant:1}UniqueLocalAddedLightningDamage9[1,1][30,35]
-{variant:2}UniqueLocalAddedLightningDamage9[1,1][40,45]
-{variant:3}UniqueLocalAddedLightningDamage9
-UniqueLocalIncreasedAttackSpeed6
-UniqueDoubleEnergyGain1
+{variant:1}Adds (9-12) to (18-22) Cold Damage
+{variant:2}Adds (12-16) to (22-25) Cold Damage
+{variant:3}Adds (24-31) to (36-46) Cold Damage
+{variant:1}Adds 1 to (30-35) Lightning Damage
+{variant:2}Adds 1 to (40-45) Lightning Damage
+{variant:3}Adds (1-5) to (66-90) Lightning Damage
+(10-20)% increased Attack Speed
+Energy Generation is doubled
 ]],[[
 Trenchtimbre
 Spiked Club
@@ -137,26 +138,26 @@ Variant: Pre 0.2.0
 Variant: Current
 Implicits: 1
 25% increased Melee Strike Range with this weapon
-{variant:1}UniqueLocalAddedPhysicalDamage10[10,12][18,35]
-{variant:2,3}UniqueLocalAddedPhysicalDamage10
-UniqueLocalIncreasedAttackSpeed11
-{variant:2}UniqueGlobalMinionSpellSkillGemLevel1[1,3]
-{variant:3}UniqueGlobalMinionSpellSkillGemLevel1
-UniqueMinionAttackSpeedAffectsYou1
+{variant:1}Adds (10-12) to (18-35) Physical Damage
+{variant:2,3}Adds (13-15) to (22-25) Physical Damage
+(20-30)% increased Attack Speed
+{variant:2}+(1-3) to Level of all Minion Skills
+{variant:3}+(1-2) to Level of all Minion Skills
+Increases and Reductions to Minion Attack Speed also affect you
 ]],[[
 Wylund's Stake
 Smithing Hammer
 Source: No longer obtainable
 Variant: Pre 0.1.1
 Variant: Current
-{variant:1}UniqueLocalAddedPhysicalDamage6[2,3][4,5]
-{variant:2}UniqueLocalAddedPhysicalDamage6
-{variant:1}UniqueLocalAddedFireDamage2[2,3][4,5]
-{variant:2}UniqueLocalAddedFireDamage2
-{variant:2}UniqueFireResist27
-{variant:2}UniqueStrength30
-UniqueLocalBreakArmourOnHit1
-UniqueLocalFireExposureOnArmourBreak1
+{variant:1}Adds (2-3) to (4-5) Physical Damage
+{variant:2}Adds (4-6) to (8-10) Physical Damage
+{variant:1}Adds (2-3) to (4-5) Fire Damage
+{variant:2}Adds (4-6) to (8-10) Fire Damage
+{variant:2}+(10-20) to Strength
+{variant:2}+(20-30)% to Fire Resistance
+Breaks (30-50) Armour on Hit
+Inflicts Elemental Exposure when this Weapon Fully Breaks Armour
 ]],
 -- Weapon: Two Handed Mace
 [[
@@ -164,36 +165,36 @@ Brain Rattler
 Studded Greatclub
 Variant: Pre 0.1.1
 Variant: Current
-{variant:1}UniqueLocalAddedPhysicalDamage9[10,12][18,22]
-{variant:1}UniqueLocalAddedLightningDamage10[1,1][36,42]
-{variant:2}UniqueLocalAddedLightningDamage10
-UniqueLocalIncreasedAttackSpeed7
-UniqueLocalAllDamageCanElectrocute1
+{variant:1}Adds (10-12) to (18-22) Physical Damage
+{variant:1}Adds 1 to (36-42) Lightning Damage
+{variant:2}Adds 1 to (110-115) Lightning Damage
+(10-15)% increased Attack Speed
+All damage with this Weapon causes Electrocution buildup
 ]],[[
 Chober Chaber
 Leaden Greathammer
 Variant: Pre 0.1.1
 Variant: Pre 0.5.0
 Variant: Current
-UniqueIntelligenceRequirements1
-{variant:1}UniqueLocalIncreasedPhysicalDamagePercent4
-{variant:2,3}UniqueLocalAddedPhysicalDamage12
-UniqueIncreasedMana28
-{variant:2,3}UniqueIncreasedSpirit8
-{variant:1}UniqueLocalCriticalStrikeChance3
-UniqueMinionDamageAffectsYou1
-{variant:3}UniqueGlobalMinionSpellSkillGemLevel3
++100 Intelligence Requirement
+{variant:1}(80-120)% increased Physical Damage
+{variant:2,3}Adds (58-65) to (102-110) Physical Damage
++(80-100) to maximum Mana
+{variant:2,3}+50 to Spirit
+{variant:1}+5% to Critical Hit Chance
+{variant:3}+(2-3) to Level of all Minion Skills
+Increases and Reductions to Minion Damage also affect you
 ]],[[
 The Empty Roar
 Cultist Greathammer
 League: Dawn of the Hunt
 Implicits: 1
 Strikes deal Splash Damage
-UniqueLocalAddedPhysicalDamage15
-UniqueLifeLeechLocal2
-UniqueLocalChanceToBleed1
-UniqueAttacksCountAsExerted1
-UniqueCannotUseWarcries1
+Adds (25-35) to (40-50) Physical Damage
+Leeches 10% of Physical Damage as Life
+(10-20)% chance to inflict Bleeding on Hit
+All Attacks count as Empowered Attacks
+Cannot use Warcries
 ]],[[
 The Hammer of Faith
 Giant Maul
@@ -201,24 +202,24 @@ League: Dawn of the Hunt
 Variant: Pre 0.2.1
 Variant: Pre 0.4.0
 Variant: Current
-{variant:1}UniqueLocalIncreasedPhysicalDamagePercent9[200,250]
-{variant:2}UniqueLocalIncreasedPhysicalDamagePercent9[250,300]
-{variant:3}UniqueLocalIncreasedPhysicalDamagePercent9
-UniqueLocalIncreasedAttackSpeed14
-UniqueAllResistances21
-UniqueManaRegeneration29
-{variant:1,2,3}UniqueShrineBuffAlternating1
+{variant:1}(200-250)% increased Physical Damage
+{variant:2}(250-300)% increased Physical Damage
+{variant:3}(300-350)% increased Physical Damage
+10% reduced Attack Speed
++10% to all Elemental Resistances
+50% increased Mana Regeneration Rate
+{variant:1,2,3}Every 10 seconds, gain a random non-damaging Shrine buff for 20 seconds
 ]],[[
 Hoghunt
 Felled Greatclub
 Variant: Pre 0.1.1
 Variant: Current
-{variant:1}UniqueLocalIncreasedPhysicalDamagePercent2
-{variant:2}UniqueLocalAddedPhysicalDamage11
-UniqueLocalCriticalStrikeChance1
-UniqueLocalIncreasedAttackSpeed4
-UniqueStrength19
-UniqueLocalMaimOnCrit1
+{variant:1}(100-150)% increased Physical Damage
+{variant:2}Adds (16-20) to (23-27) Physical Damage
++15% to Critical Hit Chance
+10% reduced Attack Speed
++10 to Strength
+Maim on Critical Hit
 ]],[[
 Hrimnor's Hymn
 Oak Greathammer
@@ -226,21 +227,21 @@ Variant: Pre 0.1.1
 Variant: Current
 Implicits: 1
 Causes (20-40)% increased Stun Buildup
-{variant:1}UniqueLocalIncreasedPhysicalDamagePercent6[60,80]
-{variant:2}UniqueLocalIncreasedPhysicalDamagePercent6
-UniqueStrength26
-UniqueLifeGainedFromEnemyDeath6
-UniqueAftershockChance1
+{variant:1}(60-80)% increased Physical Damage
+{variant:2}(80-120)% increased Physical Damage
++(10-15) to Strength
+Gain (10-20) Life per enemy killed
+Slam Skills you use yourself cause an additional Aftershock
 ]],[[
 Quecholli
 Crumbling Maul
 Implicits: 1
 Causes Enemies to Explode on Critical kill, for 10% of their Life as Physical Damage
-UniqueLocalIncreasedPhysicalDamagePercent8
-UniqueAllAttributes8
-UniqueLifeGainedFromEnemyDeath8
-UniqueLocalCritChanceOverride1
-UniqueLocalNoCriticalStrikeMultiplier1
+(100-150)% increased Physical Damage
++(10-15) to all Attributes
+Gain 30 Life per enemy killed
+Hits with this Weapon have no Critical Damage Bonus
+This Weapon's Critical Hit Chance is 100%
 ]],[[
 Serle's Grit
 Kalguuran Forgehammer
@@ -249,33 +250,33 @@ Sockets: S S S
 Implicits: 2
 Grants Skill: Level (1-20) Runic Tempering
 Has 3 Sockets
-UniqueMaximumQualityOverride2
-UniqueLocalAddedPhysicalDamage25
-UniqueStrength44
-UniqueChanceForExertedAttackToNoteReduceCount1
-UniqueAddedThornsPerRune
+Maximum Quality is 40%
+Adds (23-30) to (35-55) Physical Damage
++(20-30) to Strength
+Skills which Empower an Attack have (10-20)% chance to not count that Attack
+(40-50) to (80-100) added Physical Thorns damage per Runic Plate
 ]],[[
 Tidebreaker
 Pointed Maul
 League: Dawn of the Hunt
-UniqueLocalIncreasedPhysicalDamagePercent13
-UniqueGlobalIncreaseMeleeSkillGemLevel1
-UniqueIntelligence39
-UniqueLocalStunDamageIncrease2
-UniqueLocalAllDamageCanChill1
+(140-180)% increased Physical Damage
++(2-3) to Level of all Melee Skills
++(20-30) to Intelligence
+Causes (150-200)% increased Stun Buildup
+All Damage from Hits with this Weapon Contributes to Chill Magnitude
 ]],[[
 Twisted Empyrean
 Aberrant Sledge
 League: Runes of Aldur
 Implicits: 1
 Grants Skill: Level (1-20) Starborn Onslaught
-UniqueLocalIncreasedPhysicalDamagePercent22
-UniqueLocalAddedColdDamage9
-UniqueIncreasedMana53
-UniqueLocalCriticalStrikeChance12
-UniqueDamageRemovedFromManaBeforeLife2
-UniqueLocalAttacksHaveAddedColdDamageFromPercentMaxMana1
-UniqueMaceSkillFireDamageConvertedToCold1
+(80-100)% increased Physical Damage
+Adds (150-200) to (350-400) Cold Damage
++(300-400) to maximum Mana
++(4-6)% to Critical Hit Chance
+(10-20)% of Damage is taken from Mana before Life
+Attacks with this Weapon have Added Cold Damage equal to (6-8)% to (10-12)% of maximum Mana
+Convert 100% of Fire Damage with Mace Skills to Cold Damage
 ]],[[
 Trephina
 Forge Maul
@@ -283,20 +284,20 @@ Variant: Pre 0.1.1
 Variant: Current
 Implicits: 1
 Crushes Enemies on Hit
-{variant:1}UniqueLocalAddedPhysicalDamage8[7,10][12,18]
-{variant:2}UniqueLocalAddedPhysicalDamage8
-UniqueLocalIncreasedAttackSpeed5
-UniqueLocalStunDamageIncrease1
-UniqueAlwaysCritHeavyStun1
+{variant:1}Adds (7-10) to (12-18) Physical Damage
+{variant:2}Adds (12-15) to (22-25) Physical Damage
+(10-15)% increased Attack Speed
+Causes (30-50)% increased Stun Buildup
+Always deals Critical Hits against Heavy Stunned Enemies
 ]],[[
 Shyaba
 Temple Maul
 League: Dawn of the Hunt
-UniqueDexterityRequirements1
-UniqueStrengthRequirements1
-UniqueLocalIncreasedPhysicalDamagePercent10
-UniqueLocalIncreasedAttackSpeed15
-UniqueLightRadius17
-UniqueAlwaysHits1
++50 Dexterity Requirement
+-15 Strength Requirement
+(80-120)% increased Physical Damage
+50% increased Attack Speed
+(15-25)% increased Light Radius
+Always Hits
 ]],
 }
