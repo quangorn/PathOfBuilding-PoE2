@@ -8,29 +8,29 @@ Voodoo Focus
 Variant: Pre 0.5.0
 Variant: Current
 League: Dawn of the Hunt
-(100-200)% increased Energy Shield
-(30-50)% increased Energy Shield Recharge Rate
-{variant:1}(30-50)% faster start of Energy Shield Recharge
-20% of Elemental damage from Hits taken as Chaos damage
-+25% chance to be Poisoned
-{variant:2}100% chance to Poison on Hit with Spell Damage
+UniqueLocalIncreasedEnergyShieldPercent13
+UniqueEnergyShieldRechargeRate4
+{variant:1}UniqueEnergyShieldDelay5
+UniqueElementalDamageTakenAsChaos1
+UniqueChanceToBePoisoned1
+{variant:2}UniqueChanceToPoisonOnSpellHit1
 ]],[[
 Carrion Call
 Engraved Focus
 Variant: Pre 0.1.1
 Variant: Current
-+(30-40) to maximum Energy Shield
-Minions have (20-30)% increased maximum Life
-(20-30)% increased Mana Regeneration Rate
-{variant:2}Minions deal (20-30)% increased Damage
-Minions' Resistances are equal to yours
+UniqueLocalIncreasedEnergyShield7
+UniqueMinionLife4
+UniqueManaRegeneration15
+{variant:2}UniqueMinionDamage1
+UniqueMinionResistanceEqualYours1
 ]],[[
 Deathrattle
 Twig Focus
-+(10-20) to maximum Energy Shield
-(20-40)% increased Spell Damage
-+(5-10) to Intelligence
-20% chance for Energy Shield Recharge to start when you Kill an Enemy
+UniqueLocalIncreasedEnergyShield1
+UniqueSpellDamageOnWeapon1
+UniqueIntelligence3
+UniqueEnergyShieldRechargeOnKill1
 ]],[[
 Effigy of Cruelty
 Antler Focus
@@ -38,50 +38,50 @@ Variant: Pre 0.3.0
 Variant: Pre 0.4.0
 Variant: Current
 League: Dawn of the Hunt
-+(20-30) to maximum Energy Shield
-{variant:1,2}(60-80)% increased Spell Damage
-{variant:3}(40-50)% increased Spell Damage
-+10 to Intelligence
-+(7-13)% to Chaos Resistance
-{variant:1}Critical Hits with Spells apply (3-5) Stacks of Critical Weakness
-{variant:2,3}Critical Hits with Spells apply (1-3) Stack of Critical Weakness
+UniqueLocalIncreasedEnergyShield14
+{variant:1,2}UniqueSpellDamageOnWeapon5[60,80]
+{variant:3}UniqueSpellDamageOnWeapon5
+UniqueIntelligence41
+UniqueChaosResist27
+{variant:1}UniqueCriticalWeaknessOnSpellCrit1[3,5]
+{variant:2,3}UniqueCriticalWeaknessOnSpellCrit1
 ]],[[
 The Eternal Spark
 Crystal Focus
 Variant: Pre 0.1.1
 Variant: Current
-(50-70)% increased Energy Shield
-+5% to Maximum Lightning Resistance
-+(20-30)% to Lightning Resistance
-{variant:2}40% increased Mana Regeneration Rate
-{variant:1}50% increased Mana Regeneration Rate while stationary
-{variant:2}40% increased Mana Regeneration Rate while stationary
+UniqueLocalIncreasedEnergyShieldPercent19
+UniqueMaximumLightningResist2
+UniqueLightningResist16
+{variant:2}UniqueManaRegeneration28
+{variant:1}UniqueManaRegenerationWhileStationary1[50,50]
+{variant:2}UniqueManaRegenerationWhileStationary1
 ]],[[
 Rathpith Globe
 Sacred Focus
 League: Dawn of the Hunt
 Variant: Pre 0.4.0
 Variant: Current
-(60-100)% increased Energy Shield
-+(60-100) to maximum Life
-Non-Channelling Spells cost an additional 6% of your maximum Life
-{variant:1}Non-Channelling Spells have 5% increased Critical Hit Chance per 100 maximum Life
-{variant:2}Non-Channelling Spells have 3% increased Critical Hit Chance per 100 maximum Life
-{variant:1}Non-Channelling Spells deal 10% increased Damage per 100 maximum Life
-{variant:2}Non-Channelling Spells deal 6% increased Damage per 100 maximum Life
+UniqueLocalIncreasedEnergyShieldPercent21
+UniqueIncreasedLife50
+UniqueNonChannellingSpellLifeCost1
+{variant:1}UniqueNonChannellingSpellCriticalChance1[5,5]
+{variant:2}UniqueNonChannellingSpellCriticalChance1
+{variant:1}UniqueNonChannellingSpellDamage1[10,10]
+{variant:2}UniqueNonChannellingSpellDamage1
 ]],[[
 Serpent's Lesson
 Tonal Focus
-+(60-100) to maximum Life
-+(60-100) to maximum Mana
-You count as on Low Life while at 35% of maximum Mana or below
-You count as on Low Mana while at 35% of maximum Life or below
+UniqueIncreasedLife22
+UniqueIncreasedMana12
+UniqueLowLifeOnManaThreshold1
+UniqueLowManaOnLifeThreshold1
 ]],[[
 Threaded Light
 Woven Focus
-(50-70)% increased Energy Shield
-(30-40)% increased Mana Regeneration Rate
-20% increased Light Radius
-(8-12)% increased Spell Damage per 10 Spirit
+UniqueLocalIncreasedEnergyShieldPercent3
+UniqueManaRegeneration7
+UniqueLightRadius12
+UniqueSpellDamagePerSpirit1
 ]],
 }

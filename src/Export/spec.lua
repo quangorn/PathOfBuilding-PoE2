@@ -24741,130 +24741,130 @@ return {
 			width=100
 		},
 		[5]={
+			list=false,
+			name="",
+			refTo="",
+			type="Bool",
+			width=150
+		},
+		[6]={
 			list=true,
 			name="AddTypes",
 			refTo="ActiveSkillType",
 			type="Key",
 			width=90
 		},
-		[6]={
+		[7]={
 			list=true,
 			name="ExcludeTypes",
 			refTo="ActiveSkillType",
 			type="Key",
 			width=150
 		},
-		[7]={
+		[8]={
 			list=false,
 			name="SupportGemsOnly",
 			refTo="",
 			type="Bool",
 			width=100
 		},
-		[8]={
+		[9]={
 			list=false,
 			name="Hash32",
 			refTo="",
 			type="UInt",
 			width=80
 		},
-		[9]={
+		[10]={
 			list=false,
 			name="CannotBeSupported",
 			refTo="",
 			type="Bool",
 			width=110
 		},
-		[10]={
+		[11]={
 			list=false,
 			name="LifeLeech?",
 			refTo="",
 			type="Int",
 			width=70
 		},
-		[11]={
+		[12]={
 			list=false,
 			name="CastTime",
 			refTo="",
 			type="Int",
 			width=70
 		},
-		[12]={
+		[13]={
 			list=false,
 			name="ActiveSkill",
 			refTo="ActiveSkills",
 			type="Key",
 			width=250
 		},
-		[13]={
+		[14]={
 			list=false,
 			name="IgnoreMinionTypes",
 			refTo="",
 			type="Bool",
 			width=100
 		},
-		[14]={
+		[15]={
 			list=false,
 			name="CooldownNotRecoverDuringActive",
 			refTo="",
 			type="Bool",
 			width=180
 		},
-		[15]={
+		[16]={
 			list=true,
 			name="AddMinionTypes",
 			refTo="ActiveSkillType",
 			type="Key",
 			width=150
 		},
-		[16]={
+		[17]={
 			list=false,
 			name="Animation",
 			refTo="Animation",
 			type="Key",
 			width=100
 		},
-		[17]={
+		[18]={
 			list=false,
 			name="MultiPartAchievement",
 			refTo="MultiPartAchievements",
 			type="Key",
 			width=150
 		},
-		[18]={
+		[19]={
 			list=false,
 			name="",
 			refTo="",
 			type="Bool",
 			width=40
 		},
-		[19]={
+		[20]={
 			list=false,
 			name="RegularVariant",
 			refTo="GrantedEffects",
 			type="ShortKey",
 			width=120
 		},
-		[20]={
+		[21]={
 			list=false,
 			name="",
 			refTo="",
 			type="Bool",
 			width=50
 		},
-		[21]={
+		[22]={
 			list=false,
 			name="SkillId",
 			refTo="",
 			type="Int",
 			width=60
-		},
-		[22]={
-			list=false,
-			name="",
-			refTo="",
-			type="Int",
-			width=50
 		},
 		[23]={
 			list=false,
@@ -24877,94 +24877,101 @@ return {
 			list=false,
 			name="",
 			refTo="",
-			type="Bool",
+			type="Int",
 			width=50
 		},
 		[25]={
+			list=false,
+			name="",
+			refTo="",
+			type="Bool",
+			width=50
+		},
+		[26]={
 			list=false,
 			name="GrantedEffectStatSets",
 			refTo="GrantedEffectStatSets",
 			type="Key",
 			width=250
 		},
-		[26]={
+		[27]={
 			list=true,
 			name="AdditionalStatSets",
 			refTo="GrantedEffectStatSets",
 			type="Key",
 			width=500
 		},
-		[27]={
+		[28]={
 			list=false,
 			name="Audio",
 			refTo="",
 			type="String",
 			width=100
 		},
-		[28]={
+		[29]={
 			list=true,
 			name="CostType",
 			refTo="CostTypes",
 			type="Key",
 			width=150
 		},
-		[29]={
+		[30]={
 			list=false,
 			name="",
 			refTo="",
 			type="Bool",
 			width=150
 		},
-		[30]={
-			list=true,
-			name="",
-			refTo="",
-			type="Int",
-			width=150
-		},
 		[31]={
-			list=false,
+			list=true,
 			name="",
 			refTo="",
 			type="Int",
 			width=150
 		},
 		[32]={
+			list=false,
+			name="",
+			refTo="",
+			type="Int",
+			width=150
+		},
+		[33]={
 			list=true,
 			name="WeaponRestrictions",
 			refTo="ItemClasses",
 			type="Key",
 			width=290
 		},
-		[33]={
+		[34]={
 			list=false,
 			name="HitAudio",
 			refTo="",
 			type="String",
 			width=360
 		},
-		[34]={
+		[35]={
 			list=false,
 			name="MinionType",
 			refTo="MinionType",
 			type="Key",
 			width=150
 		},
-		[35]={
+		[36]={
 			list=false,
 			name="CostBaseEffectiveness",
 			refTo="",
 			type="Float",
 			width=150
 		},
-		[36]={
+		[37]={
 			list=false,
 			name="CostIncrementalEffectiveness",
 			refTo="",
 			type="Float",
 			width=150
 		},
-		[37]={
+		[38]={
 			list=false,
 			name="MaxInheritedLevel",
 			refTo="",
@@ -25257,69 +25264,55 @@ return {
 			width=190
 		},
 		[8]={
-			list=false,
-			name="",
-			refTo="",
-			type="Bool",
-			width=70
-		},
-		[9]={
-			list=false,
-			name="",
-			refTo="",
-			type="Int",
-			width=150
-		},
-		[10]={
 			list=true,
 			name="AdditionalBooleanStats",
 			refTo="Stats",
 			type="Key",
 			width=200
 		},
-		[11]={
+		[9]={
 			list=true,
 			name="FloatStats",
 			refTo="Stats",
 			type="Key",
 			width=400
 		},
-		[12]={
+		[10]={
 			list=true,
 			name="InterpolationBases",
 			refTo="EffectivenessCostConstants",
 			type="Key",
 			width=150
 		},
-		[13]={
+		[11]={
 			list=true,
 			name="AdditionalStats",
 			refTo="Stats",
 			type="Key",
 			width=400
 		},
-		[14]={
+		[12]={
 			list=true,
 			name="StatInterpolations",
 			refTo="",
 			type="Int",
 			width=150
 		},
-		[15]={
+		[13]={
 			list=true,
 			name="FloatStatsValues",
 			refTo="",
 			type="Float",
 			width=270
 		},
-		[16]={
+		[14]={
 			list=false,
 			name="ActorLevel",
 			refTo="",
 			type="Float",
 			width=150
 		},
-		[17]={
+		[15]={
 			list=false,
 			name="BaseMultiplier",
 			refTo="",

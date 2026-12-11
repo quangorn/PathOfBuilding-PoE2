@@ -130,12 +130,19 @@ directiveTable.skill = function(state, args, out)
 		displayName = args
 	end
 	state.infoGrantedId = grantedId
-	out:write('skills["', grantedId, '"] = {\n')
 	local granted = dat("GrantedEffects"):GetRow("Id", grantedId)
 	if not granted then
-		ConPrintf('Unknown GE: "'..grantedId..'"')
+		-- stale template entry (skill removed/renamed in this game version):
+		-- skip the whole block instead of emitting a dangling header and
+		-- crashing downstream handlers on nil state
+		ConPrintf('Unknown GE: "'..grantedId..'" (skipping)')
+		state.skill = nil
+		state.set = nil
+		state.skipSkill = true
 		return
 	end
+	state.skipSkill = nil
+	out:write('skills["', grantedId, '"] = {\n')
 	local gemEffect = dat("GemEffects"):GetRow("GrantedEffect", granted)
 	local secondaryEffect
 	if not gemEffect then
@@ -473,6 +480,12 @@ directiveTable.skill = function(state, args, out)
 end
 
 directiveTable.skillEnd = function(state, args, out)
+	if state.skipSkill then
+		state.skipSkill = nil
+		state.skill = nil
+		state.set = nil
+		return
+	end
 	if next(state.skill.sets) ~= nil then
 		out:write('\t}\n')
 	end
@@ -485,10 +498,17 @@ end
 -- #set <GrantedEffectStatSetsId>
 -- Initialises the statSet data and emits information pertaining to statSet
 directiveTable.set = function(state, args, out)
+	if state.skipSkill then
+		return
+	end
 	local statSetId = args
 	local originalGrantedEffectStatSet = dat("GrantedEffectStatSets"):GetRow("Id", statSetId)
-	if dat("GrantedEffectStatSetsPerLevel"):GetRowList("GrantedEffectStatSets", originalGrantedEffectStatSet) == nil or originalGrantedEffectStatSet == nil then
+	if originalGrantedEffectStatSet == nil or dat("GrantedEffectStatSetsPerLevel"):GetRowList("GrantedEffectStatSets", originalGrantedEffectStatSet) == nil then
+		-- stale template entry (skill/stat set removed in this game version):
+		-- warn and skip instead of crashing the whole export on copyTable(nil)
 		ConPrintf(args.." is not a valid Granted Effect")
+		state.set = nil
+		return
 	end
 	local grantedEffectStatSet = copyTableSafe(originalGrantedEffectStatSet, false, true)
 	local statsPerLevel = copyTableSafe(dat("GrantedEffectStatSetsPerLevel"):GetRowList("GrantedEffectStatSets", originalGrantedEffectStatSet), false, true)
@@ -798,6 +818,9 @@ end
 -- Sets the base flags for this active set
 directiveTable.flags = function(state, args, out)
 	local set = state.set
+	if state.skipSkill or not set then
+		return
+	end
 	for flag in args:gmatch("%a+") do
 		table.insert(set.baseFlags, flag)
 	end
@@ -807,6 +830,9 @@ end
 -- Adds a base modifier to the set
 directiveTable.baseMod = function(state, args, out)
 	local set = state.set
+	if state.skipSkill or not set then
+		return
+	end
 	table.insert(set.mods, args)
 end
 
@@ -814,6 +840,9 @@ end
 -- Emits the set modifiers
 directiveTable.mods = function(state, args, out)
 	local set = state.set
+	if state.skipSkill then
+		return
+	end
 	if not set then
 		print("No statSet set, you're likely missing a #set directive in the .txt file")
 		return

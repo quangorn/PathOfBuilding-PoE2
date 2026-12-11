@@ -6,22 +6,20 @@ return {
 Amor Mandragora
 Changeling Talisman
 League: Fate of the Vaal
-Adds (16-20) to (23-27) Physical Damage
-+(8-15) to Intelligence
-(10-15)% increased Skill Effect Duration
-Enemies in your Presence are Hindered
-Gain 1 Druidic Prowess for every 20 total Rage spent
+UniqueLocalAddedPhysicalDamage27
+UniqueIntelligence45
+UniqueSkillEffectDuration2
+UniqueHinderEnemiesInPresence1
+UniqueGainDruidicProwessOnSpendingXRage1
 ]],[[
 The Flesh Poppet
 Vicious Talisman
 League: Fate of the Vaal
-(90-120)% increased Physical Damage
-(7-13)% increased Attack Speed
-+(7-13) to all Attributes
-(30-40)% reduced Presence Area of Effect
-Copy a random Modifier from each enemy in your Presence when
-you Shapeshift to an Animal form
-Modifiers gained this way are lost after 30 seconds or when you next Shapeshift
+UniqueLocalIncreasedPhysicalDamagePercent18
+UniqueLocalIncreasedAttackSpeed24
+UniqueAllAttributes18
+UniquePresenceRadius4
+UniqueGainAModifierFromEachEnemyInPresenceOnShapeshift1
 ]],[[
 Fury of the King
 Ashbark Talisman
@@ -29,12 +27,12 @@ League: Fate of the Vaal
 Implicits: 2
 Grants Skill: Level (1-20) Molten Crash
 (50-80)% increased Flammability Magnitude
-Adds (503-589) to (647-713) Fire Damage
-(15-20)% reduced Attack Speed
-+(30-40) to Strength
-Bear Skills Convert 80% of Physical Damage to Fire Damage
-Skills which require Glory generate (2-5) Glory every 2 seconds
-Enemies in your Presence have Exposure
+UniqueLocalAddedFireDamage7
+UniqueLocalIncreasedAttackSpeed26
+UniqueStrength46
+UniqueBearSkillDamageConvertedToFire1
+UniqueSkillsGainXGloryEvery2Seconds1
+UniqueEnemiesInPresenceHaveFireExposure1
 ]],[[
 Hysseg's Claw
 Familial Talisman
@@ -42,31 +40,30 @@ League: Fate of the Vaal
 Implicits: 2
 Grants Skill: Level (1-20) Cackling Companions
 Minions deal (30-50)% increased Damage
-(70-100)% increased Physical Damage
-5% increased Movement Speed
-+(8-15) to Strength
-+(8-15) to Intelligence
-(5-8)% increased Damage per Minion
+UniqueLocalIncreasedPhysicalDamagePercent17
+UniqueMovementVelocity26
+UniqueStrength40
+UniqueIntelligence44
+UniqueDamagePerMinion1
 ]],[[
 Spiteful Floret
 Nettle Talisman
 League: Runes of Aldur
 Implicits: 1
 Grants Skill: Level (1-20) Sanguine Revelry
-(60-90)% increased Physical Damage
-(6-10)% increased Attack Speed
-+(7-14) to Strength
-(20-30)% chance to cause Bleeding on Hit
-Every 5 Rage also grants 5% of Damage taken Recouped as Life
+UniqueLocalIncreasedPhysicalDamagePercent23
+UniqueLocalIncreasedAttackSpeed29
+UniqueStrength48
+UniqueLocalChanceToBleed3
+UniqueLifeRecoupPerRage1
 ]],[[
 Surge of the Tide
 Lumbering Talisman
 League: Runes of Aldur
-(250-300)% increased Physical Damage
-(30-50)% increased Armour
-(10-15)% reduced Attack Speed
-+(20-30) to Strength
-Every second Slam Skill you use while Shapeshifted is Ancestrally Boosted
-Every second Strike Skill you use while Shapeshifted is Ancestrally Boosted
+UniqueLocalIncreasedPhysicalDamagePercent19
+UniqueIncreasedPhysicalDamageReductionRatingPercent2
+UniqueLocalIncreasedAttackSpeed25
+UniqueStrength45
+UniqueAncestralBoostEveryXAttacksWhileShapeshifted1
 ]],
 }

@@ -7,45 +7,42 @@ Andvarius
 Gold Ring
 Implicits: 1
 (6-15)% increased Rarity of Items found
-(50-70)% increased Rarity of Items found
-{tags:attribute}+10 to Dexterity
-{tags:fire,cold,lightning}-20% to all Elemental Resistances
+UniqueItemFoundRarityIncrease5
+UniqueDexterity4
+UniqueAllResistances3
 ]],[[
 Berek's Grip
 Two-Stone Ring
 League: Runes of Aldur
 Requires Level 42
 Implicits: 1
-{tags:cold,lightning}+(12-16)% to Cold and Lightning Resistances
-{tags:attribute}+(10-20) to Dexterity and Intelligence
-{tags:cold,lightning}+(10-20)% to Cold and Lightning Resistances
-Hits against you have (35-50)% reduced Critical Hit Chance while you are Chilled
-{tags:lightning}Wind Skills which can be boosted by Elemental Ground Surfaces count
-{tags:lightning}as being boosted by Shocked Ground
+RingImplicitColdLightningResistance
+UniqueDexterityAndIntelligence1
+UniqueColdLightningResistance1
+UniqueReducedCriticalDamageTakenWhileChilled1
+UniqueWindSkillsBoostedByShockedGround1
 ]],[[
 Berek's Pass
 Two-Stone Ring
 League: Runes of Aldur
 Requires Level 42
 Implicits: 1
-{tags:fire,cold}+(12-16)% to Fire and Cold Resistances
-{tags:attribute}+(10-20) to Strength and Intelligence
-{tags:fire,cold}+(10-20)% to Fire and Cold Resistances
-{tags:life}Regenerate (1-2)% of maximum Life per second while Ignited
-{tags:cold}Wind Skills which can be boosted by Elemental Ground Surfaces count
-{tags:cold}as being boosted by Chilled Ground
+RingImplicitFireColdResistance
+UniqueStrengthAndIntelligence4
+UniqueFireColdResistance1
+UniqueLifeRegenerationWhileIgnited1
+UniqueWindSkillsBoostedByChilledGround1
 ]],[[
 Berek's Respite
 Two-Stone Ring
 League: Runes of Aldur
 Requires Level 42
 Implicits: 1
-{tags:fire,lightning}+(12-16)% to Fire and Lightning Resistances
-{tags:attribute}+(10-20) to Strength and Dexterity
-{tags:fire,lightning}+(10-20)% to Fire and Lightning Resistances
-(15-25)% increased Critical Damage Bonus while Shocked
-{tags:fire}Wind Skills which can be boosted by Elemental Ground Surfaces count
-{tags:fire}as being boosted by Ignited Ground
+RingImplicitFireLightningResistance
+UniqueStrengthAndDexterity1
+UniqueFireLightningResistance1
+UniqueCriticalDamageBonusWhileShocked1
+UniqueWindSkillsBoostedByIgnitedGround1
 ]],[[
 Blackflame
 Amethyst Ring
@@ -53,14 +50,14 @@ Variant: Pre 0.5.0
 Variant: Current
 Implicits: 1
 {tags:chaos}+(7-13)% to Chaos Resistance
-{tags:mana}(15-30)% increased Mana Regeneration Rate
-{tags:fire}Ignite you inflict deals Chaos Damage instead of Fire Damage
-{variant:1}{tags:fire}50% increased Ignite Magnitude
-{variant:2}{tags:fire}(80-100)% increased Ignite Magnitude
-{variant:1}{tags:fire}50% increased Ignite Duration on Enemies
-{variant:2}{tags:fire}(60-75)% reduced Ignite Duration on Enemies
-{variant:2}{tags:fire,chaos}Withered you inflict also increases Fire Damage taken
-{variant:2}{tags:fire}Withered does not expire on Enemies Ignited by you
+UniqueManaRegeneration2
+{variant:1}UniqueIgniteEffect1[50,50]
+{variant:2}UniqueIgniteEffect1
+{variant:1}UniqueIgniteDuration1[50,50]
+{variant:2}UniqueIgniteDuration1
+UniqueEnemiesIgniteChaosDamage1
+{variant:2}UniqueWitherNeverExpiresOnIgnitedEnemies1
+{variant:2}UniqueWitherInflictedAlsoIncreasesFireDamageTaken1
 ]],[[
 Blackheart
 Iron Ring
@@ -68,11 +65,11 @@ Variant: Pre 0.1.1
 Variant: Current
 Implicits: 1
 {tags:physical,attack}Adds 1 to 4 Physical Damage to Attacks
-{tags:life}(3-6) Life Regeneration per second
-{variant:1}{tags:chaos,attack}Adds (2-3) to (4-5) Chaos Damage to Attacks
-{variant:2}{tags:chaos,attack}Adds (4-6) to (8-10) Chaos Damage to Attacks
-{variant:2}+(10-20)% of Armour also applies to Chaos Damage
-25% chance to Intimidate Enemies for 4 seconds on Hit
+UniqueLifeRegeneration4
+{variant:1}UniqueAddedChaosDamage1[2,3][4,5]
+{variant:2}UniqueAddedChaosDamage1
+UniqueChanceToIntimidateOnHit1
+{variant:2}UniqueArmourAppliesToChaosDamage1
 ]],[[
 Blistering Bond
 Ruby Ring
@@ -80,12 +77,12 @@ Variant: Pre 0.5.0
 Variant: Current
 Implicits: 1
 {tags:fire}+(20-30)% to Fire Resistance
-{tags:life}+(40-60) to maximum Life
-{tags:fire}+(20-30)% to Fire Resistance
-{tags:cold}-(15-10)% to Cold Resistance
-{tags:fire}You take Fire Damage instead of Physical Damage from Bleeding
-{variant:2}{tags:fire}Fire Damage also Contributes to Bleeding Magnitude
-{variant:2}{tags:fire}Bleeding you inflict deals Fire Damage instead of Physical Damage
+UniqueIncreasedLife40
+UniqueFireResist26
+UniqueColdResist22
+UniqueSelfBleedFireDamage1
+{variant:2}UniqueFireDamageAlsoContributesToBleed1
+{variant:2}UniqueInflictBleedFireDamage1
 ]],[[
 The Burrower
 Topaz Ring
@@ -93,12 +90,12 @@ Variant: Pre 0.1.1
 Variant: Current
 Implicits: 1
 {tags:lightning}+(20-30)% to Lightning Resistance
-{variant:1}{tags:cold}-(15-10)% to Cold Resistance
-{variant:2}{tags:cold}-10% to Cold Resistance
-{tags:lightning}+(20-30)% to Lightning Resistance
-{variant:1}{tags:mana}(25-35)% increased Mana Regeneration Rate
-{variant:2}{tags:mana}(30-50)% increased Mana Regeneration Rate
-{tags:lightning}Lightning Damage of Enemies Hitting you is Unlucky
+{variant:1}UniqueColdResist23[-15,-10]
+{variant:2}UniqueColdResist23
+UniqueLightningResist20
+{variant:1}UniqueManaRegeneration27[25,35]
+{variant:2}UniqueManaRegeneration27
+UniqueEnemyExtraDamageRollsWithLightningDamage1
 ]],[[
 Bursting Decay
 Unset Ring
@@ -106,46 +103,46 @@ League: Dawn of the Hunt
 Requires Level 60
 Implicits: 1
 Grants 1 additional Skill Slot
-(15-25)% increased Rarity of Items found
-{tags:chaos}+(17-23)% to Chaos Resistance
-Lose 5% of maximum Life per second
-{tags:physical}Attacks have added Physical damage equal to 3% of maximum Life
+UniqueItemFoundRarityIncrease22
+UniqueChaosResist34
+UniqueLifeDegenerationPercentGracePeriod2
+UniquePhysicalDamageMaximumLife1
 ]],[[
 Call of the Brotherhood
 Topaz Ring
 Requires Level 32
 Implicits: 1
 {tags:lightning}+(20-30)% to Lightning Resistance
-{tags:attribute}+(10-20) to Intelligence
-{tags:mana}(25-35)% increased Mana Regeneration Rate
-{tags:cold}(20-30)% increased Freeze Buildup
-100% of Lightning Damage Converted to Cold Damage
+UniqueIntelligence29
+UniqueManaRegeneration19
+UniqueFreezeDamageIncrease4
+UniqueLightningDamageConvertToCold1
 ]],[[
 Cracklecreep
 Ruby Ring
 Implicits: 1
 {tags:fire}+(20-30)% to Fire Resistance
-{tags:fire}(20-30)% increased Fire Damage
-{tags:life}(3.1-6) Life Regeneration per second
-{tags:mana}(20-30)% increased Mana Regeneration Rate
-Ignites you inflict spread to other Enemies that stay within 1.5 metres for 1 second
+UniqueFireDamagePercent1
+UniqueLifeRegeneration9
+UniqueManaRegeneration16
+UniqueRingIgniteProliferation1
 ]],[[
 Death Rush
 Emerald Ring
 Implicits: 1
 {tags:attack}+(120-160) to Accuracy Rating
-{tags:attack}+(75-125) to Accuracy Rating
-{tags:defences}+(75-125) to Evasion Rating
-{tags:life,physical,attack}Leech 5% of Physical Attack Damage as Life
-You gain Onslaught for 4 seconds on Kill
+UniqueIncreasedAccuracy7
+UniqueIncreasedEvasionRating1
+UniqueLifeLeech1
+UniqueOnslaughtBuffOnKill1
 ]],[[
 Doedre's Damning
 Lazuli Ring
 Implicits: 1
 {tags:mana}+(20-30) to maximum Mana
-{tags:fire,cold,lightning}+(5-15)% to all Elemental Resistances
-{tags:mana}Gain (1-10) Mana per enemy killed
-{tags:caster}You can apply an additional Curse
+UniqueAllResistances2
+UniqueManaGainedFromEnemyDeath2
+UniqueAdditionalCurseOnEnemies1
 ]],[[
 Dream Fragments
 Sapphire Ring
@@ -154,11 +151,11 @@ Variant: Pre 0.4.0
 Variant: Current
 Implicits: 1
 {tags:cold}+(20-30)% to Cold Resistance
-{variant:1}{tags:mana}20% increased maximum Mana
-{variant:2}{tags:mana}10% increased maximum Mana
-{variant:3}{tags:mana}(10-15)% increased maximum Mana
-{tags:mana}(30-50)% increased Mana Regeneration Rate
-You cannot be Chilled or Frozen
+{variant:1}UniqueMaximumManaIncrease1[20,20]
+{variant:2}UniqueMaximumManaIncrease1[10,10]
+{variant:3}UniqueMaximumManaIncrease1
+UniqueManaRegeneration3
+UniqueCannotBeChilledOrFrozen1
 ]],[[
 Eshtera's Path
 Ring
@@ -167,30 +164,30 @@ Source: Drops from unique{Zarokh, the Temporal}
 Variant: Pre 0.5.0
 Variant: Current
 Requires Level 40
-You can only Socket Sapphire Jewels in this item
-(10-20)% increased Rarity of Items found
-{tags:attribute}+(10-20) to all Attributes
-{variant:2}+(5-10)% to Fire and Cold Resistances per Equipped Item with a Lightning Resistance Modifier
-{variant:1}Cold Resistance is unaffected by Area Penalties
+UniqueOnlySocketSapphireJewel1
+UniqueItemFoundRarityIncrease15
+UniqueAllAttributes9
+{variant:1}UniqueColdResistanceNoPenalty1
+{variant:2}UniqueFireAndColdResPerLightningResItem1
 ]],[[
 Evergrasping Ring
 Pearl Ring
 League: Dawn of the Hunt
 Implicits: 1
 {tags:caster,speed}(7-10)% increased Cast Speed
-{tags:mana}+(60-100) to maximum Mana
-{tags:chaos}Allies in your Presence Gain (15-25)% of Damage as Extra Chaos Damage
-{tags:chaos}Enemies in your Presence Gain (6-12)% of Damage as Extra Chaos Damage
+UniqueIncreasedMana39
+UniqueAlliesInPresenceGainedAsChaos1
+UniqueEnemiesInPresenceGainedAsChaos1
 ]],[[
 Gifts from Above
 Prismatic Ring
 League: Dawn of the Hunt
 Implicits: 1
 {tags:fire,cold,lightning}+(7-10)% to all Elemental Resistances
-(20-30)% increased Critical Hit Chance
-(20-30)% increased Light Radius
-(20-30)% increased Rarity of Items Dropped by Enemies killed with a Critical Hit
-You have Consecrated Ground around you while stationary
+UniqueCriticalStrikeChance12
+UniqueLightRadius16
+UniqueKilledMonsterItemRarityOnCrit1
+UniqueConsecratedGroundStationaryRing1
 ]],[[
 Glowswarm
 Lazuli Ring
@@ -198,20 +195,20 @@ Variant: Pre 0.5.0
 Variant: Current
 Implicits: 1
 {tags:mana}+(20-30) to maximum Mana
-{tags:mana}+(40-60) to maximum Mana
-{tags:mana}(20-30)% increased Flask Mana Recovery rate
-Mana Flasks gain (0.17-0.25) charges per Second
-{variant:2}Using a Mana Flask grants Guard equal to 100% of Flask's recovery amount for 4 seconds
+UniqueIncreasedMana35
+UniqueFlaskManaRecoveryRate3
+UniqueManaFlaskChargeGeneration2
+{variant:2}UniqueGuardFromManaFlask1
 ]],[[
 Heartbound Loop
 Pearl Ring
 Implicits: 1
 {tags:caster,speed}(7-10)% increased Cast Speed
-{tags:life,minion}Minions have (10-15)% increased maximum Life
-{tags:life}(10-15) Life Regeneration per second
-{tags:mana}(20-40)% increased Mana Regeneration Rate
-{tags:physical}300 Physical Damage taken on Minion Death
-{tags:minion}Minions Revive (10-15)% faster
+UniqueMinionLife3
+UniqueLifeRegeneration6
+UniqueManaRegeneration11
+UniqueSelfPhysicalDamageOnMinionDeath1
+UniqueMinionReviveSpeed2
 ]],[[
 Icefang Orbit
 Iron Ring
@@ -219,16 +216,16 @@ League: Dawn of the Hunt
 Requires Level 36
 Implicits: 1
 {tags:physical,attack}Adds 1 to 4 Physical Damage to Attacks
-{tags:physical,attack}Adds (5-7) to (9-13) Physical Damage to Attacks
-{tags:attribute}+(20-30) to Dexterity
-(10-20)% chance to Poison on Hit
-{tags:cold}All Damage taken from Hits while Poisoned Contributes to Magnitude of Chill on you
-{tags:cold}All Damage from Hits against Poisoned targets Contributes to Chill Magnitude
-(15-25)% increased Magnitude of Poison you inflict
+UniqueAddedPhysicalDamage8
+UniqueDexterity23
+UniqueBaseChanceToPoison3
+UniqueChilledWhilePoisoned1
+UniqueNonChilledEnemiesPoisonAndChill1
+UniquePoisonEffect1
 ]],[[
 Kalandra's Touch
 Ring
-Reflects opposite Ring
+UniqueDuplicatesRingStats1
 Mirrored
 ]],[[
 Levinstone
@@ -237,19 +234,19 @@ Variant: Pre 0.5.0
 Variant: Current
 Implicits: 1
 {tags:lightning}+(20-30)% to Lightning Resistance
-{tags:mana}+(40-60) to maximum Mana
-{variant:1}{tags:lightning}+1 to Level of all Lightning Skills
-{tags:lightning}(10-20)% increased chance to Shock
-{variant:2}{tags:lightning}Lightning Skills Chain +1 times
-{variant:2}{tags:lightning}(10-20)% increased Magnitude of Shock you inflict
+UniqueIncreasedMana30
+UniqueShockChanceIncrease2
+{variant:1}UniqueGlobalLightningGemLevel1
+{variant:2}UniqueLightningSpellsChain1
+{variant:2}UniqueShockEffect1
 ]],[[
 Ming's Heart
 Amethyst Ring
 Implicits: 1
 {tags:chaos}+(7-13)% to Chaos Resistance
-{tags:life}20% reduced maximum Life
-{tags:chaos}Gain (30-40)% of Damage as Extra Chaos Damage
-{tags:defences}30% reduced Global Armour, Evasion and Energy Shield
+UniqueMaximumLifeIncrease5
+UniqueDamageAddedAsChaos1
+UniqueAllDefences1
 ]],[[
 Original Sin
 Amethyst Ring
@@ -257,26 +254,26 @@ Variant: Pre 0.1.1
 Variant: Current
 Implicits: 1
 {tags:chaos}+(7-13)% to Chaos Resistance
-{variant:2}{tags:chaos}+(17-23)% to Chaos Resistance
-100% of Elemental Damage Converted to Chaos Damage
-{variant:1}{tags:chaos}Chaos Resistance is zero
+{variant:2}UniqueChaosResist21
+UniqueElementalDamageConvertToChaos1
+{variant:1}UniqueChaosResistanceIsZero1
 ]],[[
 Perandus Seal
 Gold Ring
 Implicits: 1
 (6-15)% increased Rarity of Items found
-{tags:mana}+(30-50) to maximum Mana
-{tags:attribute}+(5-10) to all Attributes
-(10-15)% increased Quantity of Gold Dropped by Slain Enemies
+UniqueIncreasedMana24
+UniqueAllAttributes6
+UniqueGoldFoundIncrease1
 ]],[[
 Polcirkeln
 Sapphire Ring
 Implicits: 1
 {tags:cold}+(20-30)% to Cold Resistance
-{tags:cold}(20-30)% increased Cold Damage
-{tags:mana}+(40-60) to maximum Mana
-{tags:attribute}+(10-15) to Strength
-Enemies Chilled by your Hits can be Shattered as though Frozen
+UniqueColdDamagePercent1
+UniqueIncreasedMana29
+UniqueStrength27
+UniqueChillHitsCauseShattering1
 ]],[[
 Prized Pain
 Iron Ring
@@ -286,11 +283,11 @@ League: Dawn of the Hunt
 Requires Level 48
 Implicits: 1
 {tags:physical,attack}Adds 1 to 4 Physical Damage to Attacks
-{tags:attribute}+(20-30) to Strength
-Skills Gain 10% of Mana Cost as Extra Life Cost
-{variant:1}Deal your Thorns Damage to Enemies you Stun with Melee Attacks
-{tags:physical}(24-35) to (36-53) Physical Thorns damage
-{variant:2}(15-25)% chance to deal your Thorns Damage to Enemies you Hit with Melee Attacks
+UniqueStrength36
+UniqueLifeCostAsManaCost2
+{variant:1}UniqueThornsDamageOnStun1
+UniqueAttackerTakesDamage7
+{variant:2}UniqueChanceToDealThornsDamageOnHit1
 ]],[[
 Safrin's Resolve
 Ring
@@ -299,11 +296,11 @@ Source: Drops from unique{Zarokh, the Temporal}
 Variant: Pre 0.5.0
 Variant: Current
 Requires Level 40
-You can only Socket Ruby Jewels in this item
-(10-20)% increased Rarity of Items found
-{tags:attribute}+(10-20) to all Attributes
-{variant:2}+(5-10)% to Cold and Lightning Resistances per Equipped Item with a Fire Resistance Modifier
-{variant:1}Fire Resistance is unaffected by Area Penalties
+UniqueOnlySocketRubyJewel1
+UniqueItemFoundRarityIncrease15
+UniqueAllAttributes9
+{variant:1}UniqueFireResistanceNoPenalty1
+{variant:2}UniqueColdAndLightningResPerFireResItem1
 ]],[[
 Seed of Cataclysm
 Lazuli Ring
@@ -311,24 +308,24 @@ Variant: Pre 0.5.0
 Variant: Current
 Implicits: 1
 {tags:mana}+(20-30) to maximum Mana
-{tags:caster}(30-50)% increased Critical Hit Chance for Spells
-{variant:1}{tags:caster}(30-50)% increased Critical Spell Damage Bonus
-{variant:2}{tags:caster}5% reduced Critical Spell Damage Bonus per Critical Hit you've dealt with Spells Recently
-{tags:chaos}+(13-17)% to Chaos Resistance
-{tags:mana}10% increased Mana Cost of Skills
-{variant:2}{tags:caster}(15-30)% chance for Spell Damage with Critical Hits to be Lucky
+UniqueSpellCriticalStrikeChance3
+{variant:1}UniqueSpellCriticalStrikeMultiplier1
+UniqueChaosResist20
+UniqueManaCostReduction2
+{variant:2}UniqueSpellCriticalStrikeMultiplierPerSpellCritRecently1
+{variant:2}UniqueChanceForSpellCriticalHitsToBeLucky1
 ]],[[
 Snakepit
 Pearl Ring
 Implicits: 1
 {tags:caster,speed}(7-10)% increased Cast Speed
-{tags:caster}(20-30)% increased Spell Damage
-{tags:caster,speed}(10-15)% increased Cast Speed
-Left ring slot: Projectiles from Spells cannot Chain
-Left ring slot: Projectiles from Spells Fork
-Right ring slot: Projectiles from Spells Chain +1 times
-Right ring slot: Projectiles from Spells cannot Fork
-Projectiles from Spells cannot Pierce
+UniqueSpellDamage2
+UniqueIncreasedCastSpeed9
+UniqueLeftRingSpellProjectilesCannotChain1
+UniqueLeftRingSpellProjectilesFork1
+UniqueRightRingSpellProjectilesChain1
+UniqueRightRingSpellProjectilesCannotFork1
+UniqueSpellsCannotPierce1
 ]],[[
 The Taming
 Prismatic Ring
@@ -336,34 +333,32 @@ League: Runes of Aldur
 Requires Level 42
 Implicits: 1
 {tags:fire,cold,lightning}+(7-10)% to all Elemental Resistances
-{tags:fire,cold,lightning}+(10-20)% to all Elemental Resistances
-{tags:fire,cold,lightning}(10-20)% increased Damage for each type of Elemental Ailment on Enemy
-Wind Skills which can be boosted by Elemental Ground Surfaces can be boosted by multiple Elemental Ground Surfaces
-Wind Skills which can be boosted by Elemental Ground Surfaces count
-as being boosted by Ignited, Shocked, and Chilled Ground
+UniqueAllResistances29
+UniqueDamagePerElementalAilment1
+UniqueWindSkillsBoostedByAllElementalGrounds1
 ]],[[
 Thief's Torment
 Emerald Ring
 Implicits: 1
 {tags:attack}+(120-160) to Accuracy Rating
-(30-40)% increased Rarity of Items found
-{tags:fire,cold,lightning}+(10-15)% to all Elemental Resistances
-{tags:life,attack}Gain 25 Life per Enemy Hit with Attacks
-Can't use other Rings
-{tags:mana,attack}Gain 15 Mana per Enemy Hit with Attacks
-{tags:caster}50% reduced Duration of Curses on you
+UniqueItemFoundRarityIncrease16
+UniqueAllResistances14
+UniqueLifeGainPerTarget1
+UniqueDisablesOtherRingSlot1
+UniqueManaGainPerTarget1
+UniqueSelfCurseDuration1
 ]],[[
 Veilpiercer
 Amethyst Ring
 League: Runes of Aldur
 Implicits: 1
 {tags:chaos}+(7-13)% to Chaos Resistance
-{tags:mana}+(60-100) to maximum Mana
-{tags:attribute}+(15-25) to Intelligence
-Curses you inflict can affect Hexproof Enemies
-{tags:caster}Curses you inflict spread to enemies within 3 metres when Cursed enemy dies
-Gain 1 Dark Whisper every second there is a Cursed Enemy in your Presence
-(20-40)% increased Damage with Hits against targets in your Presence
+UniqueIncreasedMana54
+UniqueIntelligence48
+UniqueIgnoreHexproof2
+UniqueCursesSpreadOnKill1
+UniqueGainDarkWhispers1
+UniqueHitDamageAgainstEnemiesInPresence1
 ]],[[
 Venopuncture
 Iron Ring
@@ -371,12 +366,12 @@ League: Dawn of the Hunt
 Requires Level 36
 Implicits: 1
 {tags:physical,attack}Adds 1 to 4 Physical Damage to Attacks
-{tags:physical,attack}Adds (5-7) to (9-13) Physical Damage to Attacks
-{tags:attribute}+(20-30) to Strength
-{tags:cold}All Damage taken from Hits while Bleeding Contributes to Magnitude of Chill on you
-{tags:cold}All Damage from Hits against Bleeding targets Contributes to Chill Magnitude
-(10-20)% chance to inflict Bleeding on Hit
-{tags:physical,attack}(15-25)% increased Magnitude of Bleeding you inflict
+UniqueAddedPhysicalDamage7
+UniqueStrength20
+UniqueChilledWhileBleeding1
+UniqueNonChilledEnemiesBleedAndChill1
+UniqueGlobalChanceToBleed2
+UniqueBleedEffect1
 ]],[[
 Ventor's Gamble
 Gold Ring
@@ -385,35 +380,35 @@ Variant: Current
 Requires Level 64
 Implicits: 1
 (6-15)% increased Rarity of Items found
-{tags:life}+(0-80) to maximum Life
-+(0-20) to Spirit
-{variant:1}(-40-40)% reduced Rarity of Items found
-{variant:2}(-25-25)% reduced Rarity of Items found
-{tags:fire}+(-40-40)% to Fire Resistance
-{tags:cold}+(-40-40)% to Cold Resistance
-{tags:lightning}+(-40-40)% to Lightning Resistance
+UniqueIncreasedLife39
+UniqueIncreasedSpirit7
+{variant:1}UniqueItemFoundRarityIncrease17[-40,40]
+{variant:2}UniqueItemFoundRarityIncrease17
+UniqueFireResist24
+UniqueColdResist20
+UniqueLightningResist18
 ]],[[
 Vigilant View
 Emerald Ring
 League: Dawn of the Hunt
 Implicits: 1
 {tags:attack}+(120-160) to Accuracy Rating
-{tags:attack}+(100-150) to Accuracy Rating
-{tags:defences}+(100-150) to Evasion Rating
-(10-20)% increased Rarity of Items found
-{tags:attribute}+(20-30) to Dexterity
-Enemies have an Accuracy Penalty against you based on Distance
-Maximum Chance to Evade is 50%
+UniqueIncreasedAccuracy12
+UniqueIncreasedEvasionRating3
+UniqueItemFoundRarityIncrease19
+UniqueDexterity33
+UniqueEnemyAccuracyDistanceFalloff1
+UniqueMaximumEvadeChanceOverride1
 ]],[[
 Whisper of the Brotherhood
 Sapphire Ring
 Requires Level 32
 Implicits: 1
 {tags:cold}+(20-30)% to Cold Resistance
-{tags:speed}(5-10)% increased Skill Speed
-{tags:attribute}+(10-20) to Dexterity
-{tags:mana}(25-35)% increased Mana Regeneration Rate
-100% of Cold Damage Converted to Lightning Damage
+UniqueIncreasedSkillSpeed3
+UniqueDexterity27
+UniqueManaRegeneration18
+UniqueColdDamageConvertToLightning1
 ]],[[
 Zaida's Longevity
 Ring
@@ -422,10 +417,10 @@ Source: Drops from unique{Zarokh, the Temporal}
 Variant: Pre 0.5.0
 Variant: Current
 Requires Level 40
-You can only Socket Emerald Jewels in this item
-(10-20)% increased Rarity of Items found
-{tags:attribute}+(10-20) to all Attributes
-{variant:2}+(5-10)% to Fire and Lightning Resistances per Equipped Item with a Cold Resistance Modifier
-{variant:1}Lightning Resistance is unaffected by Area Penalties
+UniqueOnlySocketEmeraldJewel1
+UniqueItemFoundRarityIncrease15
+UniqueAllAttributes9
+{variant:1}UniqueLightningResistanceNoPenalty1
+{variant:2}UniqueFireAndLightningRestPerColdResItem1
 ]],
 }

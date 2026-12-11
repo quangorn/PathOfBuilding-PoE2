@@ -9,10 +9,8 @@ Source: Drops from unique{Trialmaster} in normal{The Trial of Chaos}
 Variant: Pre 0.4.0
 Variant: Current
 Limited to: 1
-{variant:1}(0-100)% increased Effect of Jewel Socket Passive Skills
-{variant:1}containing Corrupted Magic Jewels
-{variant:2}(0-150)% increased Effect of Jewel Socket Passive Skills
-{variant:2}containing Corrupted Magic Jewels
+{variant:1}CorruptedMagicJewelModEffectUnique__1[0,100]
+{variant:2}CorruptedMagicJewelModEffectUnique__1
 ]],[[
 Controlled Metamorphosis
 Diamond
@@ -38,28 +36,28 @@ Radius: Variable
 {variant:6}Only affects Passives in Large Ring
 {variant:7}Only affects Passives in Very Large Ring
 {variant:8}Only affects Passives in Massive Ring
-Passives in Radius can be Allocated without being connected to your tree
-{tags:fire,cold,lightning}-(20-5)% to all Elemental Resistances
-{version:1}{tags:chaos}-(23-3)% to Chaos Resistance
+AllocateDisconnectedPassivesDonutUnique__1
+UniqueAllResistances12
+{version:1}UniqueChaosResist18
 ]],[[
 Grand Spectrum
 Ruby
 Limited to: 3
-{tags:life}2% increased Maximum Life per socketed Grand Spectrum
+UniqueMaximumLifePerStackableJewel1
 ]],
 [[
 Grand Spectrum
 Emerald
 Limited to: 3
-2% increased Spirit per socketed Grand Spectrum
+UniqueMaximumSpiritPerStackableJewel1
 ]],[[
 Grand Spectrum
 Sapphire
 Variant: Pre 0.4.0
 Variant: Current
 Limited to: 3
-{variant:1}{tags:fire,cold,lightning}+4% to all Elemental Resistances per socketed Grand Spectrum
-{variant:2}{tags:fire,cold,lightning}+6% to all Elemental Resistances per socketed Grand Spectrum
+{variant:1}UniqueAllResistancePerStackableJewel1[4,4]
+{variant:2}UniqueAllResistancePerStackableJewel1
 ]],[[
 Split Personality
 Ruby
@@ -71,12 +69,12 @@ Variant: Templar
 Variant: Warrior
 League: Runes of Aldur
 Limited to: 1
-{variant:2}Can Allocate Passive Skills from the Ranger's starting point
-{variant:3}Can Allocate Passive Skills from the Shadow's starting point
-{variant:4}Can Allocate Passive Skills from the Sorceress's starting point
-{variant:6}Can Allocate Passive Skills from the Warrior's starting point
-{variant:1}Can Allocate Passive Skills from the Mercenary's starting point
-{variant:5}Can Allocate Passive Skills from the Templar's starting point
+{variant:1}UniqueJewelSplitPersonalityClassStart4
+{variant:2}UniqueJewelSplitPersonalityClassStart2
+{variant:3}UniqueJewelSplitPersonalityClassStart6
+{variant:4}UniqueJewelSplitPersonalityClassStart3
+{variant:5}UniqueJewelSplitPersonalityClassStart5
+{variant:6}UniqueJewelSplitPersonalityClassStart1
 Corrupted
 ]],[[
 Voices
@@ -86,9 +84,9 @@ Variant: 3 Sinister Sockets
 Variant: 4 Sinister Sockets
 League: Runes of Aldur
 Limited to: 1
-{variant:1}Allocates 2 Sinister Jewel sockets
-{variant:2}Allocates 3 Sinister Jewel sockets
-{variant:3}Allocates 4 Sinister Jewel sockets
+{variant:1}UniqueJewelGrantsVoicesJewelSockets1
+{variant:2}UniqueJewelGrantsVoicesJewelSockets2
+{variant:3}UniqueJewelGrantsVoicesJewelSockets3
 Corrupted
 ]],
 -- Jewel: Timeless

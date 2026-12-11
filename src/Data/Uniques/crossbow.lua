@@ -8,56 +8,55 @@ Dyad Crossbow
 League: Rise of the Abyssal
 Implicits: 2
 Grants Skill: Level (1-20) Gemini Surge
-Loads an additional bolt
-Adds (14-21) to (25-37) Physical Damage
-+5% to Critical Hit Chance
-(15-25)% increased Reload Speed
-When you reload, triggers Gemini Surge to alternately
-gain (2-6) Cold Surges or (2-6) Fire Surges
+Rain Skills fire an additional Projectile
+UniqueLocalAddedPhysicalDamage24
+UniqueLocalCriticalStrikeChance7
+UniqueColdFireSurgeOnReload
+UniqueReloadSpeed2
 ]],[[
 The Last Lament
 Desolate Crossbow
 League: Dawn of the Hunt
-Implicits: 1
+Implicits: 2
 Grants Skill: Level (1-20) Compose Requiem
-(250-300)% increased Physical Damage
-(10-20)% increased Attack Speed
-(40-60)% reduced Reload Speed
-Leeches (5-10)% of Physical Damage as Life
-(10-20)% chance to load a bolt into all Crossbow skills on Kill
-Sacrifice 300 Life to not consume the last bolt when firing
+(15-25)% increased Cooldown Recovery Rate
+UniqueLocalIncreasedPhysicalDamagePercent15
+UniqueIncreasedAttackSpeed12
+UniqueLifeLeechLocal4
+UniqueLoadCrossbowBoltOnKillPercent1
+UniqueSacrificeLifeForBolts1
+UniqueReloadSpeed1
 ]],[[
 Mist Whisper
 Makeshift Crossbow
 Variant: Pre 0.1.1
 Variant: Current
-{variant:1}Adds (4-6) to (9-12) Cold Damage
-{variant:2}Adds (8-10) to (13-15) Cold Damage
-Gain 5 Mana per enemy killed
-(30-50)% increased Freeze Buildup
-{variant:2}30% increased Chill Duration on Enemies
-{variant:1}Attacks Chain an additional time
-{variant:2}Attacks Chain 2 additional times
+{variant:1}UniqueLocalAddedColdDamage4[4,6][9,12]
+{variant:2}UniqueLocalAddedColdDamage4
+UniqueManaGainedFromEnemyDeath7
+UniqueFreezeDamageIncrease3
+{variant:2}UniqueChillDuration1
+{variant:1}UniqueAdditionalAttackChain1[1,1]
+{variant:2}UniqueAdditionalAttackChain1
 ]],[[
 Rampart Raptor
 Tense Crossbow
 Implicits: 1
 (20-30)% increased Bolt Speed
-(40-60)% increased Physical Damage
-(30-40)% increased Attack Speed
-30% reduced Reload Speed
-Bolts fired by Crossbow Attacks have 100% chance to not
-expend Ammunition if you've Reloaded Recently
+UniqueLocalIncreasedPhysicalDamagePercent7
+UniqueLocalIncreasedAttackSpeed8
+UniqueChanceForNoBoltReload1
+UniqueLocalReloadSpeed1
 ]],[[
 Redemption
 Trarthan Cannon
 League: Runes of Aldur
-Implicits: 1
+Implicits: 2
+(25-35)% increased Cooldown Recovery Rate for Grenade Skills
 Cannot load or fire Ammunition
-(300-400)% increased Physical Damage
-Hits with this Weapon have no Critical Damage Bonus
-(20-40)% reduced Cooldown Recovery Rate
-Gain 1 Explosive Rhythm every (2-3) times you use a Grenade Skill
- Remove all Explosive Rhythm on reaching 10 to gain Explosive Fervour for 10 Seconds
+UniqueLocalIncreasedPhysicalDamagePercent24
+UniqueLocalNoCriticalStrikeMultiplier2
+UniqueGlobalCooldownRecovery2
+UniqueGainDisorderlyConductEveryXGrenadeSkills
 ]],
 }

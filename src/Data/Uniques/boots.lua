@@ -7,64 +7,63 @@ Atziri's Step
 Cinched Boots
 Source: Drops from unique{Atziri's Vault} in normal{Vaal Temple}
 League: Fate of the Vaal
-30% increased Movement Speed
-(80-120)% increased Evasion Rating
-+(70-100) to maximum Life
-Gain Deflection Rating equal to (40-60)% of Evasion Rating
--(12-6)% to amount of Damage Prevented by Deflection
-Cannot be Light Stunned by Deflected Hits
+UniqueMovementVelocity27
+UniqueLocalIncreasedEvasionRatingPercent34
+UniqueIncreasedLife55
+UniqueEvasionAppliesToDeflection4
+UniqueDeflectDamagePrevented1
+UniqueCannotBeLightStunnedByDeflectedHits1
 ]],[[
 Birth of Fury
 Stone Greaves
 Variant: Pre 0.1.1
 Variant: Current
-{variant:1}15% increased Movement Speed
-{variant:2}20% increased Movement Speed
-+(40-60) to maximum Life
-{variant:1}+(10-20)% to Fire Resistance
-{variant:2}+(20-30)% to Fire Resistance
-Drop Ignited Ground while moving, which lasts 8 seconds and Ignites as though dealing Fire Damage equal to 10% of your maximum Life
+{variant:1}UniqueMovementVelocity20[15,15]
+{variant:2}UniqueMovementVelocity20
+UniqueIncreasedLife34
+{variant:1}UniqueFireResist21[10,20]
+{variant:2}UniqueFireResist21
+UniqueBurningGroundWhileMovingMaximumLife1
 ]],[[
 Corpsewade
 Iron Greaves
 Implicits: 1
 Grants Skill: Level (1-20) Decompose
-10% increased Movement Speed
-(30-50)% increased Armour
-+(5-10) to Strength
-Trigger Decompose every 1.2 metres travelled
+UniqueMovementVelocity4
+UniqueLocalIncreasedPhysicalDamageReductionRatingPercent9
+UniqueStrength11
 ]],[[
 The Infinite Pursuit
 Bronze Greaves
 Variant: Pre 0.1.1
 Variant: Current
-10% increased Movement Speed
-(100-150)% increased Armour
-+(80-100) to maximum Life
-(80-100)% increased Chance to be afflicted by Ailments when Hit
-{variant:1}20% increased Movement Speed while affected by an Ailment
-{variant:2}25% increased Movement Speed while affected by an Ailment
+UniqueMovementVelocity9
+UniqueLocalIncreasedPhysicalDamageReductionRatingPercent16
+UniqueIncreasedLife23
+UniqueAilmentChanceRecieved1
+{variant:1}UniqueMovementVelocityWithAilment1[20,20]
+{variant:2}UniqueMovementVelocityWithAilment1
 ]],[[
 Legionstride
 Rough Greaves
 Variant: Pre 0.1.1
 Variant: Current
-{variant:2}+(50-70) to Armour
-{variant:1}(50-80)% increased Armour
-{variant:1}+(30-50) to Stun Threshold
-{variant:2}+(50-70) to Stun Threshold
-+10% to Block chance
--10 Physical damage taken from Projectile Attacks
+{variant:1}UniqueLocalIncreasedPhysicalDamageReductionRatingPercent4
+{variant:2}UniqueLocalIncreasedPhysicalDamageReductionRating4
+{variant:1}UniqueStunThreshold5[30,50]
+{variant:2}UniqueStunThreshold5
+UniqueRangedAttackDamageTaken1
+UniqueBlockPercent1
 ]],[[
 Trampletoe
 Trimmed Greaves
 Variant: Pre 0.1.1
 Variant: Current
-{variant:1}10% increased Movement Speed
-{variant:2}15% increased Movement Speed
-(50-100)% increased Armour
-50% increased Attribute Requirements
-Deal 30% of Overkill damage to enemies within 2 metres of the enemy killed
+{variant:1}UniqueMovementVelocity5[10,10]
+{variant:2}UniqueMovementVelocity5
+UniqueLocalIncreasedPhysicalDamageReductionRatingPercent10
+UniqueReducedLocalAttributeRequirements4
+UniqueOverkillDamagePhysical1
 ]],
 -- Boots: Evasion
 [[
@@ -72,42 +71,42 @@ Briarpatch
 Laced Boots
 Variant: Pre 0.1.1
 Variant: Current
-(10-20)% increased Movement Speed
-+(40-60) to maximum Life
-+(60-80) to Stun Threshold
-{variant:1}+0.15% to Thorns Critical Hit Chance
-{variant:2}+25% to Thorns Critical Hit Chance
-{variant:2}(10-15) to (20-25) Physical Thorns damage
+UniqueMovementVelocity19
+UniqueIncreasedLife33
+UniqueStunThreshold15
+{variant:1}UniqueThornsCriticalStrikeChance1[15,15]
+{variant:2}UniqueThornsCriticalStrikeChance1
+{variant:2}UniqueAttackerTakesDamage4
 ]],[[
 Bushwhack
 Lizardscale Boots
-(15-25)% increased Movement Speed
-(50-80)% increased Evasion Rating
-+(10-20) to Dexterity
-Physical Damage is Pinning
+UniqueMovementVelocity10
+UniqueLocalIncreasedEvasionRatingPercent10
+UniqueDexterity16
+UniquePhysicalDamagePin1
 ]],[[
 Gamblesprint
 Embossed Boots
 Variant: Pre 0.1.1
 Variant: Current
-(100-140)% increased Evasion Rating
-{variant:2}(10-15)% increased Rarity of Items found
-+(10-15) to Dexterity
-{variant:1}+(5-15)% to Lightning Resistance
-{variant:2}+(15-25)% to Lightning Resistance
-Gain 0% to 40% increased Movement Speed at random when Hit, until Hit again
+UniqueLocalIncreasedEvasionRatingPercent13
+{variant:2}UniqueItemFoundRarityIncrease18
+UniqueDexterity20
+{variant:1}UniqueLightningResist11[5,15]
+{variant:2}UniqueLightningResist11
+UniqueRandomMovementVelocityOnHit1
 ]],[[
 Thunderstep
-Steeltoe Boots
+Studded Boots
 Source: No longer obtainable
 Variant: Pre 0.1.1
 Variant: Current
-{variant:1}(10-15)% increased Movement Speed
-{variant:2}(10-20)% increased Movement Speed
-(40-60)% increased Evasion Rating
-+(3-5)% to Maximum Lightning Resistance
-{variant:1}+(25-35)% to Lightning Resistance
-{variant:2}+(30-50)% to Lightning Resistance
+{variant:1}UniqueMovementVelocity2[10,15]
+{variant:2}UniqueMovementVelocity2
+UniqueLocalIncreasedEvasionRatingPercent3
+UniqueMaximumLightningResist1
+{variant:1}UniqueLightningResist6[25,35]
+{variant:2}UniqueLightningResist6
 ]],
 -- Boots: Energy Shield
 [[
@@ -116,152 +115,152 @@ Lattice Sandals
 Variant: Pre 0.1.1
 Variant: Pre 0.3.0
 Variant: Current
-{variant:3}(5-15)% increased Movement Speed
-(40-60)% increased Energy Shield
-{variant:1}+25 to maximum Life
-{variant:2,3}+(20-40) to maximum Life
-{variant:1}+25 to maximum Mana
-{variant:2}+(20-40) to maximum Mana
-{variant:1,2}20% reduced Reservation Efficiency of Skills which create Undead Minions
-{variant:3}(20-30)% increased Reservation Efficiency of Skills which create Undead Minions
+{variant:3}UniqueMovementVelocity25
+UniqueLocalIncreasedEnergyShieldPercent5
+{variant:1}UniqueIncreasedLife8[25,25]
+{variant:2,3}UniqueIncreasedLife8
+{variant:1}UniqueIncreasedMana6[25,25]
+{variant:2}UniqueIncreasedMana6
+{variant:1,2}UniqueUndeadMinionReservation1[-20,-20]
+{variant:3}UniqueUndeadMinionReservation1
 ]],[[
 Luminous Pace
 Straw Sandals
 Variant: Pre 0.1.1
 Variant: Current
-10% increased Movement Speed
-{variant:2}+(20-30) to maximum Energy Shield
-+(5-10) to Intelligence
-(20-30)% reduced Energy Shield Recharge Rate
-100% faster start of Energy Shield Recharge
+UniqueMovementVelocity7
+{variant:2}UniqueLocalIncreasedEnergyShield12
+UniqueIntelligence15
+UniqueEnergyShieldRechargeRate1
+UniqueEnergyShieldDelay3
 ]],[[
 Wanderlust
 Wrapped Sandals
-20% increased Movement Speed
-+(10-20) to maximum Energy Shield
-+5 to Dexterity
-Your speed is unaffected by Slows
+UniqueMovementVelocity11
+UniqueLocalIncreasedEnergyShield6
+UniqueDexterity21
+UniqueNoSlowPotency1
 ]],[[
 Windscream
 Feathered Sandals
 Variant: Pre 0.1.1
 Variant: Current
-{variant:1}(10-15)% increased Movement Speed
-{variant:2}(10-20)% increased Movement Speed
-(50-100)% increased Energy Shield
-+(10-20) to Intelligence
-{variant:2}Curse Skills have (10-20)% increased Cast Speed
-Curses have no Activation Delay
+{variant:1}UniqueMovementVelocity14[10,15]
+{variant:2}UniqueMovementVelocity14
+UniqueLocalIncreasedEnergyShieldPercent15
+UniqueIntelligence23
+{variant:2}UniqueCurseCastSpeed1
+UniqueCurseNoActivationDelay1
 ]],[[
 Wondertrap
 Silk Slippers
 Variant: Pre 0.1.1
 Variant: Current
-{variant:1}(5-15)% increased Movement Speed
-{variant:2}(10-20)% increased Movement Speed
-{variant:2}+(30-50) to maximum Energy Shield
-{variant:1}+(5-15) to Strength
-{variant:2}+(10-20) to Strength
-{variant:1}+(5-15) to Dexterity
-{variant:2}+(10-20) to Dexterity
-{variant:1}+(5-15) to Intelligence
-{variant:2}+(10-20) to Intelligence
-50% increased Rarity of Items found when on Low Life
+{variant:1}UniqueMovementVelocity3[5,15]
+{variant:2}UniqueMovementVelocity3
+{variant:2}UniqueLocalIncreasedEnergyShield13
+{variant:1}UniqueStrength9[5,15]
+{variant:2}UniqueStrength9
+{variant:1}UniqueDexterity9[5,15]
+{variant:2}UniqueDexterity9
+{variant:1}UniqueIntelligence8[5,15]
+{variant:2}UniqueIntelligence8
+UniqueItemRarityOnLowLife1
 ]],
 -- Boots: Armour/Evasion
 [[
 Darkray Vectors
 Braced Sabatons
-(50-100)% increased Armour and Evasion
-+(20-30)% to Lightning Resistance
-25% reduced Light Radius
-5% increased Movement Speed per Frenzy Charge
-+1 to Maximum Frenzy Charges
+UniqueLocalIncreasedArmourAndEvasion6
+UniqueLightningResist4
+UniqueLightRadius6
+UniqueMovementVelocityPerFrenzyCharge1
+UniqueMaximumFrenzyCharges1
 ]],[[
 The Knight-errant
 Mail Sabatons
 Variant: Pre 0.1.1
 Variant: Current
-10% increased Movement Speed
-(30-50)% increased Armour and Evasion
-+(30-50) to Stun Threshold
-{variant:2}+(30-50) to Ailment Threshold
-Iron Reflexes
+UniqueMovementVelocity1
+UniqueLocalIncreasedArmourAndEvasion3
+UniqueStunThreshold2
+{variant:2}UniqueAilmentThreshold1
+UniqueIronReflexes1
 ]],[[
 Obern's Bastion
 Stacked Sabatons
-(150-200)% increased Armour and Evasion
-(20-25) Life Regeneration per second
-200% increased Stun Recovery
-(30-50)% reduced Chill Duration on you
-(30-50)% reduced Freeze Duration on you
-(30-50)% reduced Shock duration on you
+UniqueLocalIncreasedArmourAndEvasion18
+UniqueLifeRegeneration8
+UniqueStunRecovery1
+UniqueReducedChillDuration1
+UniqueReducedFreezeDuration1
+UniqueReducedShockDuration1
 ]],[[
 Shankgonne
 Covered Sabatons
 League: Rise of the Abyssal
 Implicits: 1
 Grants Skill: Level (1-20) Black Powder Blitz
-(80-100)% increased Armour and Evasion
-(10-20)% increased Rarity of Items found
-+(15-25)% to Fire Resistance
-Gain Deflection Rating equal to 20% of Armour
-+(200-300) to Stun Threshold
-You cannot Sprint
+UniqueLocalIncreasedArmourAndEvasion31
+UniqueItemFoundRarityIncrease23
+UniqueFireResist35
+UniqueArmourAppliesToDeflection1
+UniqueStunThreshold20
+UniqueCannotSprint1
 ]],
 -- Boots: Armour/Energy Shield
 [[
 Decree of Flight
 Ancient Leggings
 League: Runes of Aldur
-30% increased Movement Speed
-(150-200)% increased Armour and Energy Shield
-(20-30)% faster Dodge Roll
-Gain Guard equal to (10-20)% of missing Energy Shield for 4 seconds when you Dodge Roll
-Maximum amount of Guard is based on maximum Energy Shield instead
-Divine Flight
+UniqueMovementVelocity29
+UniqueLocalIncreasedArmourAndEnergyShield27
+UniqueDodgeRollSpeed1
+UniqueGuardFromMissingEnergyShieldOnDodge1
+UniqueMaximumGuardBasedOnEnergyShield1
+UniqueDivineFlight1
 ]],[[
 Wake of Destruction
 Secured Leggings
 Variant: Pre 0.1.1
 Variant: Current
-{variant:2}10% increased Movement Speed
-(30-60)% increased Armour and Energy Shield
-Adds 1 to (30-50) Lightning damage to Attacks
-Drop Shocked Ground while moving, lasting 8 seconds
+{variant:2}UniqueMovementVelocity24
+UniqueLocalIncreasedArmourAndEnergyShield1
+UniqueAddedLightningDamage1
+UniqueShockedGroundWhileMoving1
 ]],
 -- Boots: Evasion/Energy Shield
 [[
 Beetlebite
 Velour Shoes
 Source: Drops from unique{The King in the Mists} in normal{Crux of Nothingness}
-(20-30)% increased Movement Speed
-(60-120)% increased Evasion and Energy Shield
-Aggravate Bleeding on Enemies when they Enter your Presence
-100% increased Thorns damage
+UniqueMovementVelocity21
+UniqueLocalIncreasedEvasionAndEnergyShield13
+UniqueAggravateBleedOnPresence1
+UniqueThornsDamageIncrease1
 ]],[[
 Ghostmarch
 Threaded Shoes
 Variant: Pre 0.4.0.
 Variant: Current
-{variant:2}15% increased Movement Speed
-(100-150)% increased Evasion and Energy Shield
-+(30-50) to maximum Mana
-+(17-23)% to Chaos Resistance
-Dodge Roll passes through Enemies
+{variant:2}UniqueMovementVelocity28
+UniqueLocalIncreasedEvasionAndEnergyShield7
+UniqueIncreasedMana10
+UniqueChaosResist1
+UniqueDodgeRollPhasing1
 ]],[[
 Powertread
 Hunting Shoes
 Variant: Pre 0.1.1
 Variant: Pre 0.4.0
 Variant: Current
-{variant:1,2}(10-15)% increased Movement Speed
-{variant:3}(15-20)% increased Movement Speed
-(60-80)% increased Evasion and Energy Shield
-+(10-20) to Intelligence
-+1 to Maximum Power Charges
-{variant:1}8% increased Critical Damage Bonus per Power Charge
-{variant:2,3}12% increased Critical Damage Bonus per Power Charge
+{variant:1,2}UniqueMovementVelocity17[10,15]
+{variant:3}UniqueMovementVelocity17
+UniqueLocalIncreasedEvasionAndEnergyShield11
+UniqueIntelligence26
+UniqueMaximumPowerCharges1
+{variant:1}UniqueCriticalMultiplierPerPowerCharge1[8,8]
+{variant:2,3}UniqueCriticalMultiplierPerPowerCharge1
 ]],
 -- Boots: Armour/Evasion/Energy Shield
 [[
@@ -271,13 +270,13 @@ Source: Drops from unique{Arbiter of Ash} in normal{The Burning Monolith}
 Variant: Pre 0.4.0
 Variant: Pre 0.5.0
 Variant: Current
-(15-30)% increased Movement Speed
-{variant:1}(60-80)% increased Armour, Evasion and Energy Shield
-{variant:2}(100-150)% increased Armour, Evasion and Energy Shield
-{variant:3}(200-250)% increased Armour, Evasion and Energy Shield
-Dodge Roll avoids all Hits
-{variant:3}Gain Overencumbrance for 4 seconds when you Dodge Roll
-{variant:3}Your speed is Unaffected by Slows while Sprinting
-{variant:1,2}10% less Movement and Skill Speed per Dodge Roll in the past 20 seconds
+UniqueMovementVelocity22
+{variant:1}UniqueLocalArmourAndEvasionAndEnergyShield4[60,80]
+{variant:2}UniqueLocalArmourAndEvasionAndEnergyShield4[100,150]
+{variant:3}UniqueLocalArmourAndEvasionAndEnergyShield4
+UniqueDodgeRollAvoidAllDamage1
+{variant:1,2}UniqueSpeedPerDodgeRoll20Seconds1
+{variant:3}UniqueOverencumbranceOnDodge1
+{variant:3}UniqueUnaffectedBySlowsWhileSprinting1
 ]],
 }

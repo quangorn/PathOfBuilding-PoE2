@@ -584,17 +584,17 @@ statMap = {
 #mods
 #skillEnd
 
-#skill GalvanicShardsAmmoPlayer
-#set GalvanicShardsAmmoPlayer
+#skill ShockburstShardsAmmoPlayer
+#set ShockburstShardsAmmoPlayer
 #flags
 #mods
 #skillEnd
 
-#skill GalvanicShardsPlayer
-#set GalvanicShardsPlayer
+#skill ShockburstShardsPlayer
+#set ShockburstShardsPlayer
 #flags attack projectile
 #mods
-#set GalvanicShardsBeamPlayer
+#set ShockburstShardsExplosionPlayer
 #flags attack projectile
 #mods
 #skillEnd
@@ -711,17 +711,17 @@ end,
 #mods
 #skillEnd
 
-#skill ShockburstRoundsAmmoPlayer
-#set ShockburstRoundsAmmoPlayer
+#skill GalvanicRoundsAmmoPlayer
+#set GalvanicRoundsAmmoPlayer
 #flags
 #mods
 #skillEnd
 
-#skill ShockburstRoundsPlayer
-#set ShockburstRoundsPlayer
+#skill GalvanicRoundsPlayer
+#set GalvanicRoundsPlayer
 #flags attack projectile
 #mods
-#set ShockburstRoundsExplosionPlayer
+#set GalvanicRoundsBeamPlayer
 #flags attack projectile area
 #mods
 #skillEnd

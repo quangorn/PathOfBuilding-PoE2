@@ -17,7 +17,7 @@ return function(skills, mod, flag, skill)
 #set AcidicConcoctionPlayer
 #flags attack projectile area
 #mods
-#set AcidicConcoctionPoisonBurstPlayer
+#set AcidicConcoctionCloudExplosionPlayer
 #flags attack area
 statMap = {
 	["poisonous_concoction_area_of_effect_+%_final_per_active_poison_consumed"] = {

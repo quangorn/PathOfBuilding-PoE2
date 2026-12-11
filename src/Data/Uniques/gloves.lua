@@ -10,79 +10,78 @@ Variant: Pre 0.5.0
 Variant: Current
 Implicits: 1
 {variant:3}Grants Skill: Level (1-20) Herald of the Royal Queen
-{variant:1,2}(80-100)% increased Armour
-{variant:3}(150-200)% increased Armour
-{variant:3}+(100-150) to maximum Life
-{variant:1}(20-30)% increased Critical Hit Chance
-{variant:2}(30-50)% increased Critical Hit Chance
-{variant:1,2}+(20-30) to Intelligence
-{variant:3}Leech 10% of Physical Attack Damage as Life
-{variant:1,2}Leech from Critical Hits is instant
-{variant:3}10% of Physical damage dealt by your Hits causes Blood Loss
-{variant:3}Vaal Pact
+{variant:1,2}UniqueLocalIncreasedPhysicalDamageReductionRatingPercent11[80,100]
+{variant:3}UniqueLocalIncreasedPhysicalDamageReductionRatingPercent11
+{variant:3}UniqueIncreasedLife58
+{variant:1}UniqueCriticalStrikeChance2[20,30]
+{variant:2}UniqueCriticalStrikeChance2
+{variant:1,2}UniqueIntelligence9
+{variant:1,2}UniqueCriticalStrikesLeechIsInstant1
+{variant:3}UniqueLifeLeech2
+{variant:3}PercentOfPhysicalHitDamageAsAdditionalBloodLoss
+{variant:3}UniqueVaalPact1
 ]],[[
 Dreadfist
 Bolstered Mitts
 League: Dawn of the Hunt
-(60-100)% increased Armour
-(20-30)% increased Critical Damage Bonus
-Critical Hits inflict Impale
-Critical Hits cannot Extract Impale
-(20-31) to (32-49) Physical Thorns damage
+UniqueLocalIncreasedPhysicalDamageReductionRatingPercent6
+UniqueCriticalMultiplier2
+UniqueImpaleOnCriticalHit1
+UniqueCriticalsCannotConsumeImpale1
+UniqueAttackerTakesDamage8
 ]],[[
 Facebreaker
 Stocky Mitts
 League: Runes of Aldur
-Has 8 to 12 Physical damage, +3 to +4 per Boss's Face Broken
-(30-50)% increased Stun Buildup
-1% more Unarmed Damage per 5 Strength
-+0.3 metres to Melee Strike Range while Unarmed
-+1 to Armour per Strength
-Can Attack as though using a One Handed Mace while both of your hand slots are empty
-Unarmed Attacks that would use an Equipped One Hand Mace's damage use this Item's damage
+UniqueBaseDamageOverrideForMaceAttacks1
+UniqueStunDamageIncrease1
+UniqueUnarmedAttackDamagePerXStrength1
+UnarmedStrikeRangeUnique1
+UniqueGainArmourEqualToStrength1
+UniqueOneHandMaceSkillsUsableUnarmed1
 ]],[[
 Hateforge
 Moulded Mitts
 Source: Drops from unique{Trialmaster} in normal{The Trial of Chaos}
 Variant: Pre 0.4.0
 Variant: Current
-{variant:1}(50-80)% increased Armour
-{variant:2}(300-400)% increased Armour
-{variant:2}Gain (3-6) Rage on Hit
-Gain a random Charge on reaching Maximum Rage, no more than once every (3-6) seconds
-Lose all Rage on reaching Maximum Rage
+{variant:1}UniqueLocalIncreasedPhysicalDamageReductionRatingPercent23[50,80]
+{variant:2}UniqueLocalIncreasedPhysicalDamageReductionRatingPercent23
+{variant:2}UniqueRageOnAnyHit1
+UniqueGainChargesOnMaximumRage1
+UniqueLoseRageOnMaximumRage1
 ]],[[
 Lochtonial Caress
 Tempered Mitts
 Variant: Pre 0.1.1
 Variant: Current
-(10-15)% increased Skill Speed
-{variant:2}+(15-25) to Armour
-+(40-60) to maximum Life
-(10-15)% reduced maximum Mana
-Share Charges with Allies in your Presence
+UniqueIncreasedSkillSpeed1
+{variant:2}UniqueLocalIncreasedPhysicalDamageReductionRating3
+UniqueIncreasedLife9
+UniqueMaximumManaIncrease3
+UniqueShareChargesWithAllies1
 ]],[[
 Empire's Grasp
 Titan Mitts
 League: Dawn of the Hunt
-(150-200)% increased Armour
-+(20-30) to Strength
-Gain (30-50) Life per enemy killed
-(10-20)% increased Global Physical Damage
-Knockback direction is reversed
+UniqueLocalIncreasedPhysicalDamageReductionRatingPercent30
+UniqueStrength41
+UniqueLifeGainedFromEnemyDeath11
+UniqueIncreasedPhysicalDamagePercent1
+UniqueEnemyKnockbackDirectionReversed1
 ]],[[
 Treefingers
 Riveted Mitts
 Variant: Pre 0.1.1
 Variant: Pre 0.4.0
 Variant: Current
-(30-60)% increased Armour
-{variant:1}Adds (3-5) to (6-8) Physical Damage to Attacks
-{variant:2,3}Adds (6-10) to (12-16) Physical Damage to Attacks
-{variant:2,3}5% reduced Attack Speed
-{variant:3}+(15-20) to Strength
-{variant:2,3}(20-30)% increased Stun Buildup
-Giant's Blood
+UniqueLocalIncreasedPhysicalDamageReductionRatingPercent5
+{variant:1}UniqueAddedPhysicalDamage4[3,5][6,8]
+{variant:2,3}UniqueAddedPhysicalDamage4
+{variant:2,3}UniqueIncreasedAttackSpeed7
+{variant:3}UniqueStrength47
+{variant:2,3}UniqueStunDamageIncrease2
+UniqueGiantsBlood1
 ]],
 -- Gloves: Evasion
 [[
@@ -90,66 +89,67 @@ Grip of Winter
 Firm Bracers
 Variant: Pre 0.1.1
 Variant: Current
-(30-50)% increased Evasion Rating
-Adds (3-5) to (6-8) Cold damage to Attacks
-{variant:2}+(20-30)% to Cold Resistance
-(40-50)% increased Freeze Buildup
-(20-30)% increased Magnitude of Chill you inflict
+UniqueLocalIncreasedEvasionRatingPercent6
+UniqueAddedColdDamage1
+{variant:2}UniqueColdResist24
+UniqueFreezeDamageIncrease2
+UniqueChillEffect1
 ]],[[
 Horror's Flight
 Engraved Bracers
 League: Runes of Aldur
+Requires Level 65
 Implicits: 1
 Grants Skill: Level (1-20) Crushing Fear
-(200-300)% increased Evasion Rating
-(7-17)% increased Attack Speed
-+(13-23) to Dexterity
-Adds (19-23) to (31-37) Chaos Damage to Attacks
-Gain 1 Fear Incarnate when you Cull a target
-Raven-Touched
+UniqueLocalIncreasedEvasionRatingPercent36
+UniqueIncreasedAttackSpeed16
+UniqueDexterity45
+UniqueAddedChaosDamage5
+UniqueGainFearIncarnateOnCulling1
+UniqueCanBeInstilled
 ]],[[
 Idle Hands
 Sectioned Bracers
-(40-60)% increased Evasion Rating
-+(60-100) to Accuracy Rating
-+(5-10) to Intelligence
-25% increased Attack Speed while on Full Mana
-You count as on Full Mana while at 90% of maximum Mana or above
+UniqueLocalIncreasedEvasionRatingPercent7
+UniqueIncreasedAccuracy4
+UniqueIntelligence19
+UniqueIncreasedAttackSpeedFullMana1
+UniqueFullManaThreshold1
 ]],[[
 Maligaro's Virtuosity
 Fine Bracers
 Variant: Pre 0.4.0
 Variant: Current
-(60-80)% increased Evasion Rating
-(20-30)% increased Critical Hit Chance
-5% increased Attack Speed
-+(10-20) to Dexterity
-{variant:2}Your Critical Hit Chance cannot be Rerolled
-Your Critical Damage Bonus is 250%
+UniqueLocalIncreasedEvasionRatingPercent12
+UniqueCriticalStrikeChance5
+UniqueIncreasedAttackSpeed3
+UniqueDexterity19
+{variant:2}UniqueCriticalStrikesCannotBeRerolled1
+UniqueCriticalStrikeMultiplierOverride1
 ]],[[
 Northpaw
 Suede Bracers
 Variant: Pre 0.1.1
 Variant: Pre 0.2.0
 Variant: Current
-{variant:2,3}+(15-25) to Evasion Rating
-{variant:1}Adds (2-3) to (5-6) Physical Damage to Attacks
-{variant:2,3}Adds (3-5) to (8-10) Physical Damage to Attacks
-{variant:2}(20-30)% increased Critical Damage Bonus
-{variant:3}(10-15)% increased Critical Damage Bonus
-{variant:2}Base Critical Hit Chance for Attacks with Weapons is 8%
-{variant:3}Base Critical Hit Chance for Attacks with Weapons is 7%
+{variant:2,3}UniqueLocalIncreasedEvasionRating4
+{variant:1}UniqueAddedPhysicalDamage2[2,3][5,6]
+{variant:2,3}UniqueAddedPhysicalDamage2
+{variant:2}UniqueCriticalMultiplier1[20,30]
+{variant:3}UniqueCriticalMultiplier1
+{variant:2}UniqueOverrideWeaponBaseCritical1[800,800]
+{variant:3}UniqueOverrideWeaponBaseCritical1
 ]],[[
 Snakebite
 Spined Bracers
 Variant: Pre 0.1.1
 Variant: Current
-(40-60)% increased Evasion Rating
-+(7-17)% to Chaos Resistance
-{variant:2}(6-10) Life Regeneration per second
-{variant:1}20% chance to Poison on Hit
-{variant:2}(20-30)% chance to Poison on Hit
-Targets can be affected by +1 of your Poisons at the same time
+UniqueLocalIncreasedEvasionRatingPercent8
+UniqueChaosResist6
+{variant:2}UniqueLifeRegeneration12
+{variant:1}UniqueBaseChanceToPoison1[20,20]
+{variant:2}UniqueBaseChanceToPoison1
+UniquePoisonStackCount1
 ]],
 -- Gloves: Energy Shield
 [[
@@ -157,134 +157,134 @@ Candlemaker
 Sombre Gloves
 Variant: Pre 0.1.1
 Variant: Current
-(50-80)% increased Energy Shield
-{variant:2}(20-40)% increased Fire Damage
-{variant:2}(10-20)% reduced Cold Damage
-{variant:1}+(15-30)% to Fire Resistance
-{variant:2}+(20-40)% to Fire Resistance
-{variant:1}-(30-15)% to Cold Resistance
-{variant:2}-(20-10)% to Cold Resistance
-Flammability Magnitude is doubled
+UniqueLocalIncreasedEnergyShieldPercent2
+{variant:2}UniqueFireDamagePercent2
+{variant:2}UniqueColdDamagePercent2
+{variant:1}UniqueFireResist2[15,30]
+{variant:2}UniqueFireResist2
+{variant:1}UniqueColdResist1[-30,-15]
+{variant:2}UniqueColdResist1
+UniqueDoubleIgniteChance1
 ]],[[
 Demon Stitcher
 Intricate Gloves
-+(40-60) to maximum Energy Shield
-+(80-120) to maximum Life
-(6-12)% increased Cast Speed
-Sacrifice (5-15)% of maximum Life to gain that much Energy Shield when you Cast a Spell
+UniqueLocalIncreasedEnergyShield4
+UniqueIncreasedLife15
+UniqueIncreasedCastSpeed7
+UniqueSacrificeLifeToGainEnergyShield1
 ]],[[
 Doedre's Tenure
 Stitched Gloves
 Variant: Pre 0.1.1
 Variant: Current
-{variant:2}+(20-30) to maximum Energy Shield
-100% increased Spell Damage
-(15-25)% reduced Cast Speed
-+(10-15) to Intelligence
+{variant:2}UniqueLocalIncreasedEnergyShield10
+UniqueSpellDamage1
+UniqueIncreasedCastSpeed6
+UniqueIntelligence18
 ]],[[
 Essentia Sanguis
 Furtive Wraps
 League: Dawn of the Hunt
-(50-70)% increased Evasion and Energy Shield
-Adds 1 to (30-50) Lightning damage to Attacks
-+(15-25) to Intelligence
-+(25-35)% to Lightning Resistance
-Life Leech is Converted to Energy Shield Leech
+UniqueLocalIncreasedEvasionAndEnergyShield17
+UniqueAddedLightningDamage3
+UniqueIntelligence34
+UniqueLightningResist26
+UniqueLeechEnergyShieldInsteadofLife1
 ]],[[
 Kitoko's Current
 Jewelled Gloves
-(30-50)% increased Energy Shield
-+(10-20) to Dexterity
-(10-15)% reduced Attack and Cast Speed
-Lightning damage from Hits Contributes to Electrocution Buildup
+UniqueLocalIncreasedEnergyShieldPercent7
+UniqueDexterity10
+UniqueAttackAndCastSpeed1
+UniqueLightningDamageCanElectrocute1
 ]],[[
 Leopold's Applause
 Embroidered Gloves
 League: Dawn of the Hunt
-(60-100)% increased Energy Shield
-+(60-100) to maximum Mana
-(10-15)% increased Rarity of Items found
-Damage Penetrates 10% Elemental Resistances
-Your Hits can Penetrate Elemental Resistances down to a minimum of -50%
+UniqueLocalIncreasedEnergyShieldPercent25
+UniqueIncreasedMana48
+UniqueItemFoundRarityIncrease21
+UniqueElementalPenetration1
+UniqueElementalPenetrationBelowZero1
 ]],[[
 Nightscale
 Pauascale Gloves
 League: Dawn of the Hunt
-(60-100)% increased Energy Shield
-(30-50)% increased Critical Hit Chance
-+(10-20) to Intelligence
-+(20-30)% to Cold Resistance
-150% increased Mana Regeneration Rate if you've dealt a Critical Hit Recently
-Cannot Regenerate Mana if you haven't dealt a Critical Hit Recently
+UniqueLocalIncreasedEnergyShieldPercent20
+UniqueCriticalStrikeChance14
+UniqueIntelligence10
+UniqueColdResist30
+UniqueManaRegenerationRateIfCritRecently1
+UniqueNoManaRegenIfNotCritRecently1
 ]],[[
 Painter's Servant
 Torn Gloves
 Variant: Pre 0.1.1
 Variant: Current
-{variant:1}+(5-10)% to Fire Resistance
-{variant:1}+(5-10)% to Cold Resistance
-{variant:1}+(5-10)% to Lightning Resistance
-{variant:2}Gain (5-10)% of Elemental Damage as Extra Cold Damage
-{variant:2}Gain (5-10)% of Elemental Damage as Extra Fire Damage
-{variant:2}Gain (5-10)% of Elemental Damage as Extra Lightning Damage
-33% of Elemental Damage Converted to Cold Damage
-33% of Elemental Damage Converted to Fire Damage
-33% of Elemental Damage Converted to Lightning Damage
+{variant:1}UniqueFireResist5
+{variant:1}UniqueColdResist4
+{variant:1}UniqueLightningResist1
+{variant:2}UniqueElementalDamageGainedAsCold1
+{variant:2}UniqueElementalDamageGainedAsFire1
+{variant:2}UniqueElementalDamageGainedAsLightning1
+UniqueElementalDamageConvertToCold1
+UniqueElementalDamageConvertToFire1
+UniqueElementalDamageConvertToLightning1
 ]],
 -- Gloves: Armour/Evasion
 [[
 Aerisvane's Wings
 Burnished Gauntlets
-(50-70)% increased Armour and Evasion
-(5-10)% increased Attack Speed
-+(20-30) to Intelligence
-Decimating Strike
+UniqueLocalIncreasedArmourAndEvasion15
+UniqueIncreasedAttackSpeed4
+UniqueIntelligence22
+UniqueDecimatingStrike1
 ]],[[
 Aurseize
 Layered Gauntlets
-(40-60)% increased Armour and Evasion
-(40-50)% increased Rarity of Items found
-Lose 2% of maximum Life on Kill
+UniqueLocalIncreasedArmourAndEvasion1
+UniqueItemFoundRarityIncrease1
+UniqueMaximumLifeOnKillPercent1
 ]],[[
 Death Articulated
 Ornate Gauntlets
 League: Dawn of the Hunt
-(100-150)% increased Armour and Evasion
-(5-10)% increased Attack Speed
-+(17-23)% to Chaos Resistance
-Lose 5% of maximum Life per second
-Regenerate 5 Rage per second
-No Inherent loss of Rage
+UniqueLocalIncreasedArmourAndEvasion30
+UniqueIncreasedAttackSpeed9
+UniqueChaosResist35
+UniqueLifeDegenerationPercentGracePeriod3
+UniqueRageRegeneration1
+UniqueNonherentRageLoss1
 ]],[[
 Deathblow
 Doubled Gauntlets
 Variant: Pre 0.1.1
 Variant: Current
-(100-150)% increased Armour and Evasion
-{variant:2}(5-10)% increased Attack Speed
-Gain (20-30) Life per enemy killed
-Gain (20-30) Mana per enemy killed
-Culling Strike
+UniqueLocalIncreasedArmourAndEvasion7
+{variant:2}UniqueIncreasedAttackSpeed8
+UniqueLifeGainedFromEnemyDeath4
+UniqueManaGainedFromEnemyDeath5
+UniqueCullingStrike1
 ]],[[
 Jarngreipr
 Ringmail Gauntlets
 Variant: Pre 0.1.1
 Variant: Current
-{variant:2}50% increased Armour and Evasion
-Adds (2-3) to (5-6) Physical Damage to Attacks
-+(30-50) to maximum Life
-(4-8)% increased Attack Speed
-Strength can satisfy other Attribute Requirements of Melee Weapons and Melee Skills
+{variant:2}UniqueLocalIncreasedArmourAndEvasion25
+UniqueAddedPhysicalDamage3
+UniqueIncreasedLife10
+UniqueIncreasedAttackSpeed2
+UniqueStrengthSatisfiesAllWeaponRequirements1
 ]],[[
 Valako's Vice
 Plate Gauntlets
 League: Dawn of the Hunt
-(50-100)% increased Armour and Evasion
-(5-10)% increased Attack Speed
-+(20-30) to Strength
-+(20-30) to Dexterity
-+(30-50)% to Lightning Resistance
-100% of Fire damage Converted to Lightning damage
+UniqueLocalIncreasedArmourAndEvasion19
+UniqueIncreasedAttackSpeed11
+UniqueStrength23
+UniqueDexterity24
+UniqueLightningResist23
+UniqueFireDamageConvertToLightning1
 ]],
 -- Gloves: Armour/Energy Shield
 [[
@@ -292,43 +292,41 @@ Blueflame Bracers
 Goldcast Cuffs
 Variant: Pre 0.1.1
 Variant: Current
-{variant:2}+20 to maximum Energy Shield
-+(10-20) to Intelligence
-+(5-15)% to Fire Resistance
-+(5-15)% to Cold Resistance
-100% of Fire Damage Converted to Cold Damage
+{variant:2}UniqueLocalIncreasedEnergyShield11
+UniqueIntelligence12
+UniqueFireResist7
+UniqueColdResist9
+UniqueFireDamageConvertToCold1
 ]],[[
 Gravebind
 Rope Cuffs
 Variant: Pre 0.1.1
 Variant: Current
-(40-60)% increased Armour and Energy Shield
-20% increased Rarity of Items found
-Your other Modifiers to Rarity of Items found do not apply
-{variant:2}+(10-15)% to Cold Resistance
-Gain (7-10) Life per enemy killed
-Gain (4-6) Mana per enemy killed
-Enemies in your Presence killed by anyone count as being killed by you instead
+UniqueLocalIncreasedArmourAndEnergyShield4
+{variant:2}UniqueColdResist25
+UniqueLifeGainedFromEnemyDeath3
+UniqueManaGainedFromEnemyDeath4
+UniqueEnemiesKilledCountAsYours1
 ]],[[
 The Prisoner's Manacles
 Kalguuran Cuffs
 League: Dawn of the Hunt
-(200-300)% increased Armour and Energy Shield
-+100 to maximum Life
-100% increased Attribute Requirements
-+(20-40)% to Lightning Resistance
-(15-30) Life Regeneration per second
-Debuffs you inflict have (20-30)% increased Slow Magnitude
-Cannot Immobilise enemies
+UniqueLocalIncreasedArmourAndEnergyShield21
+UniqueIncreasedLife54
+UniqueReducedLocalAttributeRequirements5
+UniqueLightningResist28
+UniqueLifeRegeneration23
+UniqueSlowEffect1
+UniqueCannotImmobilise1
 ]],[[
 Shackles of the Wretched
 Aged Cuffs
-(30-50)% increased Armour and Energy Shield
-You cannot be Chilled for 6 seconds after being Chilled
-You cannot be Frozen for 6 seconds after being Frozen
-You cannot be Ignited for 6 seconds after being Ignited
-You cannot be Shocked for 6 seconds after being Shocked
-Curses you inflict are reflected back to you
+UniqueLocalIncreasedArmourAndEnergyShield3
+UniqueChillImmunityWhenChilled1
+UniqueFreezeImmunityWhenFrozen1
+UniqueIgniteImmunityWhenIgnited1
+UniqueShockImmunityWhenShocked1
+UniqueReflectCurseToSelf1
 ]],
 -- Gloves: Evasion/Energy Shield
 [[
@@ -336,12 +334,11 @@ Blessed Bonds
 Linen Wraps
 Source: No longer obtainable
 Requires Level 56
-+(60-100) to Evasion Rating
-+(30-50) to maximum Energy Shield
-Gain (25-35) Mana per enemy killed
-Inflict Cold Exposure on Igniting an Enemy
-Inflict Fire Exposure on Shocking an Enemy
-Inflict Lightning Exposure on Critical Hit
+UniqueLocalBaseEvasionRatingAndEnergyShield1
+UniqueManaGainedFromEnemyDeath8
+UniqueColdExposureOnIgnite1
+UniqueFireExposureOnShock1
+UniqueLightningExposureOnCrit1
 ]],[[
 Hand of Wisdom and Action
 Variant: Pre 0.2.0
@@ -349,44 +346,44 @@ Variant: Current
 Source: Drops from unique{Xesht, We That Are One} in normal{Twisted Domain}
 {variant:1}Furtive Wraps
 {variant:2}Spiral Wraps
-+(15-25) to Dexterity
-+(15-25) to Intelligence
-{variant:1}3% increased Attack Speed per 20 Dexterity
-{variant:2}1% increased Attack Speed per 20 Dexterity
-Adds 1 to 10 Lightning Damage to Attacks per 20 Intelligence
+UniqueDexterity31
+UniqueIntelligence31
+{variant:1}UniqueIncreasedAttackSpeedPerDexterity1[3,3]
+{variant:2}UniqueIncreasedAttackSpeedPerDexterity1
+UniqueLightningDamageToAttacksPerIntelligence1
 ]],[[
 Killjoy
 Linen Wraps
 Variant: Pre 0.1.1
 Variant: Current
-(30-60)% increased Evasion and Energy Shield
-+(30-50) to maximum Life
-{variant:2}(20-30)% increased Critical Damage Bonus
-Flasks do not recover Life
-On-Kill Effects happen twice
+UniqueLocalIncreasedEvasionAndEnergyShield2
+UniqueIncreasedLife6
+{variant:2}UniqueCriticalMultiplier3
+UniqueLifeFlaskNoRecovery1
+UniqueDoubleOnKillEffects1
 ]],[[
 Plaguefinger
 Gauze Wraps
 Variant: Pre 0.1.1
 Variant: Pre 0.5.0
 Variant: Current
-(30-50)% increased Evasion and Energy Shield
-(4-6)% increased Attack Speed
-{variant:3}Cannot inflict Elemental Ailments
-{variant:1}(5-10)% chance to Poison on Hit
-{variant:2,3}(20-30)% chance to Poison on Hit
-All Damage from Hits Contributes to Poison Magnitude
+UniqueLocalIncreasedEvasionAndEnergyShield4
+UniqueIncreasedAttackSpeed1
+{variant:3}UniqueCannotInflictElementalAilments1
+{variant:1}UniqueBaseChanceToPoison2[5,10]
+{variant:2,3}UniqueBaseChanceToPoison2
+UniqueAllDamageCanPoison1
 ]],[[
 Thunderfist
 Utility Wraps
 League: Rise of the Abyssal
 Implicits: 1
 Grants Skill: Level (1-20) Crackling Palm
-(1-111)% increased Evasion and Energy Shield
-(1-11)% increased Attack Speed
-+(1-33)% to Lightning Resistance
-Adds 1 to (77-111) Lightning Damage to Unarmed Melee Hits
-+(0.1-1.1)% to Unarmed Melee Attack Critical Hit Chance
+UniqueLocalIncreasedEvasionAndEnergyShield19
+UniqueIncreasedAttackSpeed13
+UniqueLightningResist29
+AddedLightningDamageWhileUnarmedUniqueGloves_1
+BaseUnarmedCriticalStrikeChanceUnique__2
 ]],
 -- Gloves: Armour/Evasion/Energy Shield
 [[
@@ -396,13 +393,13 @@ Source: Drops from unique{Arbiter of Ash} in normal{The Burning Monolith}
 Variant: Pre 0.4.0
 Variant: Pre 0.5.0
 Variant: Current
-(10-15)% increased Skill Speed
-{variant:1}(40-60)% increased Armour, Evasion and Energy Shield
-{variant:2}(100-150)% increased Armour, Evasion and Energy Shield
-{variant:3}(150-200)% increased Armour, Evasion and Energy Shield
-Immobilise enemies at 50% buildup instead of 100%
-{variant:3}(30-50)% increased Damage against Immobilised Enemies
-{variant:1}Enemies Immobilised by you take 25% less Damage
-{variant:2}Enemies Immobilised by you take 20% more Damage
+UniqueIncreasedSkillSpeed5
+{variant:1}UniqueLocalArmourAndEvasionAndEnergyShield3[40,60]
+{variant:2}UniqueLocalArmourAndEvasionAndEnergyShield3[100,150]
+{variant:3}UniqueLocalArmourAndEvasionAndEnergyShield3
+UniqueImmobiliseThreshold1
+{variant:1}UniqueImmobiliseDamageTaken1[25,25]
+{variant:2}UniqueImmobiliseDamageTaken1
+{variant:3}UniqueImmobiliseIncreasedDamageTaken1
 ]],
 }
