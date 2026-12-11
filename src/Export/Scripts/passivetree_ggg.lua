@@ -359,27 +359,33 @@ for id, node in pairsSortByKey(data.nodes) do
 	end
 
 	-- build connections
-	-- 1.0+ JSON: inline node.connections [{to, orbit, orbitX, orbitY}].
+	-- 1.0+ JSON: node.out is the authoritative adjacency list, while
+	-- node.connections [{to, orbit, orbitX, orbitY}] only carries arc data
+	-- for a subset of the edges (2227 of 6446 in 1.0) -- driving connections
+	-- off node.connections alone leaves whole ascendancy branches unlinked
+	-- (e.g. Acolyte of Chayula Skill Speed nodes). So iterate node.out and
+	-- look up the arc data by target, synthesizing a straight line when
+	-- there is no entry.
 	-- Older JSON: node.out plus node.edges indexes into top-level data.edges.
-	local connections = node.connections
-	if not connections then
-		connections = { }
-		if node.edges and data.edges then
-			local lengthIn, lengthOut, lengthEdge = #node["in"], #node["out"], #node.edges
-			local nodeInCount = lengthEdge - (lengthIn + lengthOut) + lengthIn
-			for index, nodeIdOut in ipairs(node.out) do
-				local edge = data.edges[node.edges[nodeInCount + index] + 1]
-				if edge then
-					connections[#connections + 1] = { to = nodeIdOut, orbit = edge.orbit, orbitX = edge.orbitX, orbitY = edge.orbitY }
-				else
-					printf("Edge index " .. index .. " for " .. nodeIdOut .. " from " .. nodeId .. " not found")
-				end
+	local connections = { }
+	if node.edges and data.edges then
+		local lengthIn, lengthOut, lengthEdge = #node["in"], #node["out"], #node.edges
+		local nodeInCount = lengthEdge - (lengthIn + lengthOut) + lengthIn
+		for index, nodeIdOut in ipairs(node.out) do
+			local edge = data.edges[node.edges[nodeInCount + index] + 1]
+			if edge then
+				connections[#connections + 1] = { to = nodeIdOut, orbit = edge.orbit, orbitX = edge.orbitX, orbitY = edge.orbitY }
+			else
+				printf("Edge index " .. index .. " for " .. nodeIdOut .. " from " .. nodeId .. " not found")
 			end
-		else
-			-- e.g. the root node: no connection art data, straight lines out
-			for _, nodeIdOut in ipairs(node.out) do
-				connections[#connections + 1] = { to = nodeIdOut, orbit = 0 }
-			end
+		end
+	else
+		local connByTo = { }
+		for _, connection in ipairs(node.connections or { }) do
+			connByTo[tostring(connection.to)] = connection
+		end
+		for _, nodeIdOut in ipairs(node.out or { }) do
+			connections[#connections + 1] = connByTo[tostring(nodeIdOut)] or { to = nodeIdOut, orbit = 0 }
 		end
 	end
 	for _, connection in ipairs(connections) do

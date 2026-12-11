@@ -1807,7 +1807,7 @@
 	<File name="TreeData/1_0/group-background.webp" part="tree" sha1="4cb2c8b8c3de64ba999dbf8f4c1ba2fae35c7a50" />
 	<File name="TreeData/1_0/mastery-effect-active.webp" part="tree" sha1="9a4620af494b14c6fbc240e186f693458a8fde97" />
 	<File name="TreeData/1_0/skills.webp" part="tree" sha1="de2c386b9200c6122f55b4aba97160fa47b04916" />
-	<File name="TreeData/1_0/tree.lua" part="tree" sha1="35511a9ba38125cc94777047cb3818b7678ac673" />
+	<File name="TreeData/1_0/tree.lua" part="tree" sha1="69ae65bcd3927f553aecdd3c04fd8d353edffd64" />
 	<File name="TreeData/legion/skills-additional-3.jpg" part="tree" sha1="b98c0a2b9ac6dd585450789e2b53437e246592bf" />
 	<File name="TreeData/legion/skills-additional-disabled-3.jpg" part="tree" sha1="988e3d5a1b489fb8ae4eb3647f32fec689c6eddb" />
 	<File name="TreeData/legion/tree-legion.lua" part="tree" sha1="3b57c9eae4553c66407b8ce4981aca5c06c7ad92" />
