@@ -867,7 +867,7 @@ skills["EDSGolemancerReapLeft"] = {
 	}
 }
 skills["EDSPyramidHandLightningLance"] = {
-	name = "",
+	name = "EDSPyramidHandLightningLance",
 	hidden = true,
 	icon = "",
 	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
@@ -881,7 +881,7 @@ skills["EDSPyramidHandLightningLance"] = {
 	},
 	statSets = {
 		[1] = {
-			label = "",
+			label = "EDSPyramidHandLightningLance",
 			baseEffectiveness = 2,
 			incrementalEffectiveness = 0.10000000149012,
 			damageIncrementalEffectiveness = 0.017500000074506,
@@ -1543,7 +1543,7 @@ skills["GAKaruiSpiritTurtleSlam"] = {
 	}
 }
 skills["GASaltGolemMelee"] = {
-	name = "",
+	name = "GASaltGolemMelee",
 	hidden = true,
 	icon = "",
 	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
@@ -1557,7 +1557,7 @@ skills["GASaltGolemMelee"] = {
 	},
 	statSets = {
 		[1] = {
-			label = "",
+			label = "GASaltGolemMelee",
 			incrementalEffectiveness = 0.054999999701977,
 			statDescriptionScope = "skill_stat_descriptions",
 			baseFlags = {
@@ -6664,7 +6664,7 @@ skills["ShellMonsterSprayMortarPoison"] = {
 	}
 }
 skills["SkelemancerSkelenado"] = {
-	name = "",
+	name = "SkelemancerSkelenado",
 	hidden = true,
 	icon = "",
 	skillTypes = { [SkillType.Spell] = true, [SkillType.Projectile] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.Hit] = true, [SkillType.Duration] = true, [SkillType.Totemable] = true, [SkillType.Multicastable] = true, [SkillType.Triggerable] = true, [SkillType.Lightning] = true, [SkillType.Unleashable] = true, [SkillType.Invokable] = true, [SkillType.AttackInPlace] = true, },
@@ -6678,7 +6678,7 @@ skills["SkelemancerSkelenado"] = {
 	},
 	statSets = {
 		[1] = {
-			label = "",
+			label = "SkelemancerSkelenado",
 			baseEffectiveness = 3,
 			incrementalEffectiveness = 0.10000000149012,
 			damageIncrementalEffectiveness = 0.017500000074506,
@@ -11054,4 +11054,26108 @@ skills["BlackStriderWebProjectile"] = {
 			},
 		},
 	}
-}			end
+}
+-- Imported from game data by spectreSkills.lua
+
+skills["SpookyWraithProjectileColdTime"] = {
+	name = "SpookyWraithProjectileColdTime",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/passives/MaceNotable2.dds",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Projectile] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.Triggerable] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1.5,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { critChance = 7, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "SpookyWraithProjectileColdTime",
+			baseEffectiveness = 3,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				projectile = true,
+				spell = true,
+				triggerable = true,
+			},
+			stats = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+				"base_is_projectile",
+				"projectile_uses_contact_position",
+				"projectile_uses_contact_direction",
+				"use_scaled_contact_offset",
+			},
+			notMinionStat = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GraveyardSpookyGhostExplodeTime"] = {
+	name = "GraveyardSpookyGhostExplodeTime",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 2.5,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 7, critChance = 7, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "GraveyardSpookyGhostExplodeTime",
+			baseEffectiveness = 7,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "geometry_spell",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "hit_damage_freeze_multiplier_+%", 100 },
+			},
+			stats = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+				"is_area_damage",
+			},
+			notMinionStat = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GraveyardGhostDashToTargetFar"] = {
+	name = "GraveyardGhostDashToTargetFar",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Movement] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 0.93,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 3, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "GraveyardGhostDashToTargetFar",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+			},
+			constantStats = {
+				{ "walk_emerge_extra_distance", -15 },
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MPSSpookyWraithPortalNova"] = {
+	name = "MPSSpookyWraithPortalNova",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/passives/MaceNotable2.dds",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Projectile] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.Triggerable] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 10, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "MPSSpookyWraithPortalNova",
+			baseEffectiveness = 3,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				projectile = true,
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "number_of_additional_projectiles", 9 },
+				{ "projectile_spread_radius", 30 },
+				{ "projectile_speed_variation_+%", 25 },
+			},
+			stats = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+				"base_is_projectile",
+				"action_attack_or_cast_time_uses_animation_length",
+				"check_for_targets_between_initiator_and_projectile_source",
+				"projectile_uses_contact_position",
+				"maintain_projectile_direction_when_using_contact_position",
+				"use_scaled_contact_offset",
+				"projectile_uses_contact_direction",
+				"projectile_ballistic_angle_from_reference_event",
+				"projectile_ballistic_angle_from_target_distance",
+				"projectile_ballistic_ignore_force_while_exploding",
+				"ballistic_projectiles_always_bounce",
+				"projectiles_not_offset",
+				"distribute_projectiles_over_contact_points",
+				"projectile_uses_bearing_as_firing_orientation",
+				"projectiles_travel_at_fixed_height",
+			},
+			notMinionStat = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["CGEFireWraithDashGround"] = {
+	name = "CGEFireWraithDashGround",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Area] = true, [SkillType.Hit] = true, [SkillType.Triggerable] = true, [SkillType.Duration] = true, [SkillType.AreaSpell] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "CGEFireWraithDashGround",
+			baseEffectiveness = 9.25,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				area = true,
+				duration = true,
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "ground_fire_art_variation", 1047 },
+				{ "active_skill_area_of_effect_radius_+%_final", -35 },
+				{ "base_skill_effect_duration", 4000 },
+				{ "active_skill_ignite_chance_+%_final", 33 },
+			},
+			stats = {
+				"base_fire_damage_to_deal_per_minute",
+				"is_area_damage",
+			},
+			notMinionStat = {
+				"base_fire_damage_to_deal_per_minute",
+			},
+			levels = {
+				[1] = { 16.666667039196, statInterpolation = { 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["CGEFireWraithGeyser"] = {
+	name = "CGEFireWraithGeyser",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Area] = true, [SkillType.Hit] = true, [SkillType.Triggerable] = true, [SkillType.Duration] = true, [SkillType.AreaSpell] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "CGEFireWraithGeyser",
+			baseEffectiveness = 12,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				area = true,
+				duration = true,
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "ground_fire_art_variation", 1048 },
+				{ "active_skill_area_of_effect_radius_+%_final", -60 },
+				{ "base_skill_effect_duration", 9000 },
+				{ "active_skill_ignite_chance_+%_final", 33 },
+				{ "generic_skill_trigger_id", 1 },
+			},
+			stats = {
+				"base_fire_damage_to_deal_per_minute",
+				"is_area_damage",
+			},
+			notMinionStat = {
+				"base_fire_damage_to_deal_per_minute",
+			},
+			levels = {
+				[1] = { 16.666667039196, statInterpolation = { 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GTFireWraithGeyser"] = {
+	name = "GTFireWraithGeyser",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 10, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "GTFireWraithGeyser",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "spell_maximum_action_distance_+%", -55 },
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["TBFireWraithGeyser"] = {
+	name = "TBFireWraithGeyser",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "TBFireWraithGeyser",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "generic_skill_trigger_skills_with_id", 1 },
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MPSSpookyGhostFireProj"] = {
+	name = "MPSSpookyGhostFireProj",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/passives/MaceNotable2.dds",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Projectile] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.Triggerable] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { critChance = 5, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "MPSSpookyGhostFireProj",
+			baseEffectiveness = 10,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				projectile = true,
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "projectile_ballistic_gravity_override", 0 },
+			},
+			stats = {
+				"spell_minimum_base_fire_damage",
+				"spell_maximum_base_fire_damage",
+				"base_is_projectile",
+				"check_for_targets_between_initiator_and_projectile_source",
+				"projectile_uses_contact_position",
+				"maintain_projectile_direction_when_using_contact_position",
+				"use_scaled_contact_offset",
+				"base_deal_no_damage",
+				"projectile_ballistic_angle_from_reference_event",
+			},
+			notMinionStat = {
+				"spell_minimum_base_fire_damage",
+				"spell_maximum_base_fire_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GSSpookyGhostFireProj"] = {
+	name = "GSSpookyGhostFireProj",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { critChance = 5, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GSSpookyGhostFireProj",
+			baseEffectiveness = 5,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "geometry_spell",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			stats = {
+				"spell_minimum_base_fire_damage",
+				"spell_maximum_base_fire_damage",
+				"is_area_damage",
+			},
+			notMinionStat = {
+				"spell_minimum_base_fire_damage",
+				"spell_maximum_base_fire_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MudBurrowerTrapAcidMortarSpraySpam"] = {
+	name = "MudBurrowerTrapAcidMortarSpraySpam",
+	hidden = true,
+	icon = "",
+	description = "Generic monster mortar skill. Like Monster Projectile but has an impact effect.",
+	skillTypes = { [SkillType.Projectile] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.Area] = true, [SkillType.Totemable] = true, [SkillType.Multicastable] = true, [SkillType.Triggerable] = true, [SkillType.AreaSpell] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 3.5,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "MudBurrowerTrapAcidMortarSpraySpam",
+			baseEffectiveness = 1.2000000476837,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				area = true,
+				projectile = true,
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "active_skill_base_physical_damage_%_to_convert_to_chaos", 50 },
+				{ "projectile_spread_radius", 20 },
+				{ "number_of_additional_projectiles", 1 },
+				{ "active_skill_area_of_effect_radius_+%_final", 15 },
+			},
+			stats = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+				"is_area_damage",
+				"base_is_projectile",
+				"projectile_uses_contact_position",
+				"projectile_uses_contact_direction",
+			},
+			notMinionStat = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["FungusZombieCausticOnDeathLarge"] = {
+	name = "FungusZombieCausticOnDeathLarge",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Area] = true, [SkillType.Hit] = true, [SkillType.Triggerable] = true, [SkillType.Duration] = true, [SkillType.AreaSpell] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "FungusZombieCausticOnDeathLarge",
+			baseEffectiveness = 9,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				area = true,
+				duration = true,
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "base_skill_effect_duration", 4000 },
+				{ "base_movement_velocity_+%", -15 },
+				{ "active_skill_area_of_effect_radius_+%_final", -30 },
+			},
+			stats = {
+				"base_chaos_damage_to_deal_per_minute",
+				"is_area_damage",
+			},
+			levels = {
+				[1] = { 16.666667039196, statInterpolation = { 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["FungusZombieExplodeOnDeathLarge"] = {
+	name = "FungusZombieExplodeOnDeathLarge",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { critChance = 5, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "FungusZombieExplodeOnDeathLarge",
+			baseEffectiveness = 5.5,
+			incrementalEffectiveness = 0.21999999880791,
+			damageIncrementalEffectiveness = 0.013000000268221,
+			statDescriptionScope = "geometry_spell",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "active_skill_area_of_effect_radius_+%_final", -35 },
+			},
+			stats = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+				"is_area_damage",
+			},
+			notMinionStat = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GASandGolemSpikeSlam"] = {
+	name = "GASandGolemSpikeSlam",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 2.33,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 1.3, cooldown = 7.5, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "Slam",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "melee_range_+", 15 },
+			},
+			stats = {
+				"is_area_damage",
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["SandGolemSpikeSlamCreateSpike"] = {
+	name = "SandGolemSpikeSlamCreateSpike",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, [SkillType.Spell] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "SandGolemSpikeSlamCreateSpike",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GTSandGolemSpikeSlamSpikes"] = {
+	name = "GTSandGolemSpikeSlamSpikes",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GTSandGolemSpikeSlamSpikes",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GASandGolemEmergeSlam"] = {
+	name = "GASandGolemEmergeSlam",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GASandGolemEmergeSlam",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["UrchinLeapGeometryAttack"] = {
+	name = "UrchinLeapGeometryAttack",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 0.8, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "UrchinLeapGeometryAttack",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "melee_range_+", 22 },
+			},
+			stats = {
+				"is_area_damage",
+				"action_attack_or_cast_time_uses_animation_length",
+				"base_skill_can_be_blocked",
+				"base_skill_can_be_avoided_by_dodge_roll",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["DTTUrchinKid"] = {
+	name = "DTTUrchinKid",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Movement] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 10, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "DTTUrchinKid",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+			},
+			constantStats = {
+				{ "leap_slam_minimum_distance", 29 },
+				{ "spell_maximum_action_distance_+%", -62 },
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["WerewolfProwlerHowlEAS"] = {
+	name = "WerewolfProwlerHowlEAS",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, },
+	castTime = 2,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 15, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "WerewolfProwlerHowlEAS",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["SSMWerewolfProwlerConquerorsSummonWolves"] = {
+	name = "SSMWerewolfProwlerConquerorsSummonWolves",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Multicastable] = true, [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "SSMWerewolfProwlerConquerorsSummonWolves",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "number_of_monsters_to_summon", 1 },
+				{ "alternate_minion", 1147 },
+				{ "summon_specific_monsters_radius_+%", -99 },
+			},
+			stats = {
+				"summoned_monsters_no_drops_or_experience",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GTWerewolfConquerorsSummonWolves"] = {
+	name = "GTWerewolfConquerorsSummonWolves",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 13, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "GTWerewolfConquerorsSummonWolves",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GSBaronWolfSummonDeathExplode"] = {
+	name = "GSBaronWolfSummonDeathExplode",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { critChance = 6, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GSBaronWolfSummonDeathExplode",
+			baseEffectiveness = 8,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "geometry_spell",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			stats = {
+				"spell_minimum_base_cold_damage",
+				"spell_maximum_base_cold_damage",
+				"active_skill_area_of_effect_+%_final",
+				"is_area_damage",
+				"action_attack_or_cast_time_uses_animation_length",
+				"base_skill_can_be_blocked",
+				"base_skill_can_be_avoided_by_dodge_roll",
+			},
+			notMinionStat = {
+				"spell_minimum_base_cold_damage",
+				"spell_maximum_base_cold_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+				[2] = { 0.80000001192093, 1.2000000476837, 25, statInterpolation = { 3, 3, 1, }, actorLevel = 75, },
+			},
+		},
+	}
+}
+skills["EASGargoyleRunemarkedFlameBreath"] = {
+	name = "EASGargoyleRunemarkedFlameBreath",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 12, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "EASGargoyleRunemarkedFlameBreath",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+			},
+			constantStats = {
+				{ "spell_maximum_action_distance_+%", -55 },
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GSGargoyleRunemarkedFlameBreath"] = {
+	name = "GSGargoyleRunemarkedFlameBreath",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { critChance = 5, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GSGargoyleRunemarkedFlameBreath",
+			baseEffectiveness = 2,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "geometry_spell",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "active_skill_ignite_chance_+%_final", 100 },
+			},
+			stats = {
+				"spell_minimum_base_fire_damage",
+				"spell_maximum_base_fire_damage",
+				"is_area_damage",
+			},
+			notMinionStat = {
+				"spell_minimum_base_fire_damage",
+				"spell_maximum_base_fire_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MAASGargoyleRunemarkedSweep"] = {
+	name = "Basic Attack",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/iconbasicattack.dds",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.RangedAttack] = true, [SkillType.MirageArcherCanUse] = true, [SkillType.Projectile] = true, [SkillType.Strike] = true, [SkillType.Melee] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 12, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "Basic Attack",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				melee = true,
+				projectile = true,
+			},
+			constantStats = {
+				{ "attack_maximum_action_distance_+", 40 },
+				{ "active_skill_base_physical_damage_%_to_convert_to_fire", 60 },
+			},
+			stats = {
+				"skill_can_fire_arrows",
+				"skill_can_fire_wand_projectiles",
+				"action_attack_or_cast_time_uses_animation_length",
+				"projectile_uses_contact_position",
+				"use_scaled_contact_offset",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GAGargoyleRunemarkedLacerate"] = {
+	name = "GAGargoyleRunemarkedLacerate",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 2, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GAGargoyleRunemarkedLacerate",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "active_skill_base_physical_damage_%_to_convert_to_fire", 100 },
+				{ "voll_slam_damage_+%_final_at_centre", 25 },
+			},
+			stats = {
+				"is_area_damage",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MPWInfectedMercenarySnipe"] = {
+	name = "MPWInfectedMercenarySnipe",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.RangedAttack] = true, [SkillType.MirageArcherCanUse] = true, [SkillType.Projectile] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 2.5, cooldown = 6.7, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "Projectile",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				projectile = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "active_skill_hit_damage_stun_multiplier_+%_final", 100 },
+				{ "enemy_phys_reduction_%_penalty_vs_hit", 30 },
+				{ "projectile_base_number_of_targets_to_pierce", 0 },
+				{ "spell_maximum_action_distance_+%", -45 },
+			},
+			stats = {
+				"base_is_projectile",
+				"action_attack_or_cast_time_uses_animation_length",
+				"check_for_targets_between_initiator_and_projectile_source",
+				"projectile_ballistic_angle_from_target_distance",
+				"projectile_uses_contact_position",
+				"use_scaled_contact_offset",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MPWInfectedMercenaryMinigun"] = {
+	name = "MPWInfectedMercenaryMinigun",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.RangedAttack] = true, [SkillType.MirageArcherCanUse] = true, [SkillType.Projectile] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "Hidden",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				projectile = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "main_hand_base_maximum_attack_distance", 25 },
+				{ "projectile_spread_radius", 3 },
+				{ "chance_to_apply_suppression_on_hit_%", 100 },
+			},
+			stats = {
+				"base_is_projectile",
+				"check_for_targets_between_initiator_and_projectile_source",
+				"projectile_uses_contact_position",
+				"use_scaled_contact_offset",
+				"cast_time_overrides_attack_duration",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["BurstShotArmourPiercingBoltMonster"] = {
+	name = "Fragmentation Rounds",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/BurstShotPhysical.dds",
+	description = "Fire Piercing bolts that fragment in flight. Bolts that hit a Frozen enemy Consume the Freeze and cause an explosion of ice shards. These fragments can Merge.",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.RangedAttack] = true, [SkillType.Projectile] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.CrossbowSkill] = true, [SkillType.Totemable] = true, [SkillType.UsableWhileMoving] = true, [SkillType.SkillConsumesFreeze] = true, [SkillType.Area] = true, [SkillType.MirageArcherCanUse] = true, [SkillType.Merging] = true, },
+	weaponTypes = {
+		["Crossbow"] = true,
+	},
+	castTime = 1.5,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 0.4, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "Fragmentation Rounds",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "fragmentation_rounds_statset_0",
+			baseFlags = {
+				area = true,
+				attack = true,
+				projectile = true,
+			},
+			constantStats = {
+				{ "projectiles_normal_distribution_height_mean", 1 },
+				{ "projectiles_normal_distribution_height_standard_deviation", 3 },
+				{ "projectiles_normal_distribution_spread_standard_deviation", 8 },
+				{ "action_required_target_facing_angle_tolerance_degrees", 90 },
+				{ "base_number_of_projectiles", 8 },
+				{ "projectile_distance_variance", 10 },
+				{ "active_skill_projectile_speed_+%_variation_final", 60 },
+				{ "active_skill_hit_damage_stun_multiplier_+%_final", 100 },
+				{ "enemy_phys_reduction_%_penalty_vs_hit", 30 },
+				{ "projectile_base_number_of_targets_to_pierce", 2 },
+				{ "base_knockback_distance", 100 },
+				{ "attack_maximum_action_distance_+", -45 },
+			},
+			stats = {
+				"base_is_projectile",
+				"projectiles_can_shotgun",
+				"action_requires_aiming_stance",
+				"projectile_uses_contact_position",
+				"projectile_uses_contact_direction",
+				"check_for_targets_between_initiator_and_projectile_source",
+				"cannot_cancel_skill_before_contact_point",
+				"destroy_frost_wall_segment_on_hit",
+				"disable_visual_hit_effect",
+				"action_attack_or_cast_time_uses_animation_length",
+				"active_skill_ignores_crossbow_manager",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["BurstShotIncendiaryBoltMonster"] = {
+	name = "Incendiary Shot",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/BurstShotIncendiary.dds",
+	description = "Fire flaming bolts that fragment in flight, damaging and Igniting enemies on hit, and in a small cone behind their final target. These fragments can Merge.",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.RangedAttack] = true, [SkillType.Projectile] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.Area] = true, [SkillType.CrossbowSkill] = true, [SkillType.Totemable] = true, [SkillType.Fire] = true, [SkillType.UsableWhileMoving] = true, [SkillType.MirageArcherCanUse] = true, [SkillType.Merging] = true, },
+	weaponTypes = {
+		["Crossbow"] = true,
+	},
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { attackSpeedMultiplier = -20, baseMultiplier = 0.15, levelRequirement = 0, cost = { Mana = 12, }, },
+	},
+	statSets = {
+		[1] = {
+			label = "Incendiary Shot",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "incendiary_shot",
+			baseFlags = {
+				area = true,
+				attack = true,
+				projectile = true,
+			},
+			constantStats = {
+				{ "projectiles_normal_distribution_height_mean", 1 },
+				{ "projectiles_normal_distribution_height_standard_deviation", 3 },
+				{ "projectiles_normal_distribution_spread_standard_deviation", 8 },
+				{ "action_required_target_facing_angle_tolerance_degrees", 90 },
+				{ "base_number_of_projectiles", 8 },
+				{ "projectile_distance_variance", 10 },
+				{ "active_skill_projectile_speed_+%_variation_final", 40 },
+				{ "active_skill_hit_damage_stun_multiplier_+%_final", 0 },
+				{ "active_skill_base_physical_damage_%_to_convert_to_fire", 80 },
+				{ "base_knockback_distance", 75 },
+				{ "burst_shot_cone_angle", 220 },
+				{ "active_skill_base_area_of_effect_radius", 14 },
+				{ "attack_maximum_action_distance_+", -45 },
+			},
+			stats = {
+				"base_is_projectile",
+				"projectiles_can_shotgun",
+				"disable_visual_hit_effect",
+				"action_requires_aiming_stance",
+				"projectile_uses_contact_position",
+				"projectile_uses_contact_direction",
+				"check_for_targets_between_initiator_and_projectile_source",
+				"cannot_cancel_skill_before_contact_point",
+				"active_skill_compounding_ignites",
+				"always_ignite",
+				"active_skill_ignores_crossbow_manager",
+			},
+			levels = {
+				[1] = { actorLevel = 15.932000160217, },
+			},
+		},
+	}
+}
+skills["RapidShotIncendiaryBoltMonster"] = {
+	name = "Rapid Shot",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/RapidShotIncendiary.dds",
+	description = "Fire a stream of heated bolts. Heat builds up on your Crossbow as you fire up to a maximum. Other Skills can Consume Heat for extra benefits.",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.RangedAttack] = true, [SkillType.Projectile] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.CrossbowSkill] = true, [SkillType.Totemable] = true, [SkillType.UsableWhileMoving] = true, [SkillType.Fire] = true, [SkillType.MirageArcherCanUse] = true, },
+	weaponTypes = {
+		["Crossbow"] = true,
+	},
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { attackSpeedMultiplier = 700, baseMultiplier = 0.15, levelRequirement = 0, cost = { Mana = 2, }, },
+	},
+	statSets = {
+		[1] = {
+			label = "Rapid Shot",
+			baseEffectiveness = 0.33000001311302,
+			incrementalEffectiveness = 0.027599999681115,
+			damageIncrementalEffectiveness = 0.010739999823272,
+			statDescriptionScope = "rapid_shot",
+			baseFlags = {
+				attack = true,
+				projectile = true,
+			},
+			constantStats = {
+				{ "action_required_target_facing_angle_tolerance_degrees", 60 },
+				{ "active_skill_base_physical_damage_%_to_convert_to_fire", 60 },
+				{ "base_skill_effect_duration", 80 },
+				{ "active_skill_override_turn_duration_ms", 100 },
+				{ "active_skill_facing_angle_turn_duration_ms", 100 },
+				{ "base_knockback_distance", 30 },
+				{ "attack_maximum_action_distance_+", -50 },
+			},
+			stats = {
+				"maximum_number_of_crossbow_heat_stacks",
+				"base_is_projectile",
+				"action_requires_aiming_stance",
+				"projectile_uses_contact_position",
+				"projectile_uses_contact_direction",
+				"check_for_targets_between_initiator_and_projectile_source",
+				"projectiles_crossbow_barrage",
+				"disable_visual_hit_effect",
+				"action_do_not_face_target",
+				"can_perform_skill_while_moving",
+				"active_skill_ignores_crossbow_manager",
+			},
+			levels = {
+				[1] = { 12, statInterpolation = { 1, }, actorLevel = 15.932000160217, },
+			},
+		},
+	}
+}
+skills["GAInfectedMercIncendiaryBoltImpact"] = {
+	name = "GAInfectedMercIncendiaryBoltImpact",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 2.15, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GAInfectedMercIncendiaryBoltImpact",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "active_skill_base_physical_damage_%_to_convert_to_fire", 80 },
+			},
+			stats = {
+				"is_area_damage",
+				"action_attack_or_cast_time_uses_animation_length",
+				"base_is_projectile",
+				"base_skill_can_be_blocked",
+				"base_skill_can_be_avoided_by_dodge_roll",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MPWInfectedMercenarySnipeIncin"] = {
+	name = "MPWInfectedMercenarySnipeIncin",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.RangedAttack] = true, [SkillType.MirageArcherCanUse] = true, [SkillType.Projectile] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 6.7, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "MPWInfectedMercenarySnipeIncin",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				projectile = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "active_skill_base_physical_damage_%_to_convert_to_fire", 60 },
+				{ "projectile_base_number_of_targets_to_pierce", 0 },
+				{ "spell_maximum_action_distance_+%", -45 },
+			},
+			stats = {
+				"base_is_projectile",
+				"action_attack_or_cast_time_uses_animation_length",
+				"check_for_targets_between_initiator_and_projectile_source",
+				"projectile_ballistic_angle_from_target_distance",
+				"projectile_uses_contact_position",
+				"use_scaled_contact_offset",
+				"base_deal_no_damage",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["DTTExecutionerMinionsJumpToArena"] = {
+	name = "DTTExecutionerMinionsJumpToArena",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Movement] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "DTTExecutionerMinionsJumpToArena",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+			},
+			constantStats = {
+				{ "walk_emerge_extra_distance", 0 },
+				{ "leap_slam_minimum_distance", 30 },
+				{ "spell_maximum_action_distance_+%", 150 },
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MPWInfectedMercIncendiaryBolt"] = {
+	name = "MPWInfectedMercIncendiaryBolt",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.RangedAttack] = true, [SkillType.MirageArcherCanUse] = true, [SkillType.Projectile] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 2.5,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "MPWInfectedMercIncendiaryBolt",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				projectile = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "attack_maximum_action_distance_+", 40 },
+				{ "active_skill_base_physical_damage_%_to_convert_to_fire", 80 },
+			},
+			stats = {
+				"base_is_projectile",
+				"projectile_uses_contact_position",
+				"maintain_projectile_direction_when_using_contact_position",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["EASInfectedMercArenaTaunt"] = {
+	name = "EASInfectedMercArenaTaunt",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 3.5, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "EASInfectedMercArenaTaunt",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["ExecutionerMinionLeapSlam"] = {
+	name = "Leap Slam",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/BruteLeapSlam.dds",
+	description = "Jump into the air, damaging and Knocking Back enemies with your mace where you land. Enemies you would land on are\npushed out of the way.",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.Area] = true, [SkillType.Melee] = true, [SkillType.Slam] = true, [SkillType.Totemable] = true, [SkillType.Travel] = true, [SkillType.Jumping] = true, [SkillType.ConsumesFullyBrokenArmour] = true, },
+	weaponTypes = {
+		["One Hand Mace"] = true,
+		["Two Hand Mace"] = true,
+	},
+	castTime = 1.4,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 1.4, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "Leap Slam",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "leap_slam",
+			baseFlags = {
+				area = true,
+				attack = true,
+				melee = true,
+			},
+			constantStats = {
+				{ "leap_slam_minimum_distance", 30 },
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+				"base_deal_no_damage",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GTInfectedMercIncendiaryBolt"] = {
+	name = "GTInfectedMercIncendiaryBolt",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GTInfectedMercIncendiaryBolt",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GCEInfectedMercIncendiaryBolt"] = {
+	name = "GCEInfectedMercIncendiaryBolt",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Area] = true, [SkillType.Hit] = true, [SkillType.Triggerable] = true, [SkillType.Duration] = true, [SkillType.AreaSpell] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GCEInfectedMercIncendiaryBolt",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				area = true,
+				duration = true,
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "active_skill_area_of_effect_radius_+%_final", -35 },
+				{ "base_skill_effect_duration", 6000 },
+				{ "ground_fire_art_variation", 1005 },
+			},
+			stats = {
+				"base_fire_damage_to_deal_per_minute",
+			},
+			notMinionStat = {
+				"base_fire_damage_to_deal_per_minute",
+			},
+			levels = {
+				[1] = { 33.333334078391, statInterpolation = { 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GTInfectedMercIncendiaryBoltPostFight"] = {
+	name = "GTInfectedMercIncendiaryBoltPostFight",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GTInfectedMercIncendiaryBoltPostFight",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["WalkEmergeSanctumPortal"] = {
+	name = "WalkEmergeSanctumPortal",
+	hidden = true,
+	icon = "",
+	skillTypes = { },
+	castTime = 1.6,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "WalkEmergeSanctumPortal",
+			incrementalEffectiveness = 0.10000000149012,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+			},
+			constantStats = {
+				{ "walk_emerge_distance", 225 },
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MonsterSplitArrow"] = {
+	name = "Split Arrow",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/iconsplitarrow.dds",
+	description = "Fires multiple arrows at different targets.",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.RangedAttack] = true, [SkillType.MirageArcherCanUse] = true, [SkillType.Projectile] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.Totemable] = true, [SkillType.Triggerable] = true, [SkillType.Physical] = true, [SkillType.Bow] = true, [SkillType.AttackInPlace] = true, },
+	weaponTypes = {
+		["Bow"] = true,
+	},
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 1.2, levelRequirement = 0, },
+		[2] = { baseMultiplier = 1.2, levelRequirement = 0, },
+		[3] = { baseMultiplier = 1.2, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "Split Arrow",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				projectile = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "base_projectile_speed_+%", -30 },
+			},
+			stats = {
+				"number_of_additional_arrows",
+				"active_skill_damage_+%_final",
+				"skill_can_fire_arrows",
+			},
+			notMinionStat = {
+				"active_skill_damage_+%_final",
+			},
+			levels = {
+				[1] = { 2, 0, statInterpolation = { 1, 1, }, actorLevel = 1, },
+				[2] = { 2, 0, statInterpolation = { 1, 1, }, actorLevel = 30, },
+				[3] = { 2, 0, statInterpolation = { 1, 1, }, actorLevel = 60, },
+			},
+		},
+	}
+}
+skills["MonsterBurningArrow"] = {
+	name = "Burning Arrow",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/firearrow.dds",
+	description = "Fires a burning arrow that deals fire damage and has a chance to ignite.",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.RangedAttack] = true, [SkillType.MirageArcherCanUse] = true, [SkillType.Projectile] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.Totemable] = true, [SkillType.Fire] = true, [SkillType.ThresholdJewelArea] = true, [SkillType.Triggerable] = true, [SkillType.Bow] = true, [SkillType.AttackInPlace] = true, },
+	weaponTypes = {
+		["Bow"] = true,
+	},
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 1.25, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "Burning Arrow",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				projectile = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "ignite_chance_+%", 25 },
+				{ "burn_damage_+%", 25 },
+				{ "active_skill_base_physical_damage_%_to_convert_to_fire", 100 },
+			},
+			stats = {
+				"skill_can_fire_arrows",
+				"base_is_projectile",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MPWMonsterLightningArrow"] = {
+	name = "MPWMonsterLightningArrow",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.RangedAttack] = true, [SkillType.MirageArcherCanUse] = true, [SkillType.Projectile] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "Projectile",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				projectile = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "active_skill_base_physical_damage_%_to_convert_to_lightning", 70 },
+				{ "spell_maximum_action_distance_+%", -40 },
+				{ "shock_chance_+%", 100 },
+			},
+			stats = {
+				"base_is_projectile",
+				"projectile_uses_contact_position",
+				"use_scaled_contact_offset",
+				"action_attack_or_cast_time_uses_animation_length",
+				"projectile_ballistic_angle_from_reference_event",
+				"base_deal_no_damage",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GSMonsterLightningArrow"] = {
+	name = "GSMonsterLightningArrow",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 1.3, critChance = 6, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GSMonsterLightningArrow",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "shock_chance_+%", 100 },
+			},
+			stats = {
+				"is_area_damage",
+				"base_is_projectile",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MPSBasicSkeletonProjectileCold"] = {
+	name = "MPSBasicSkeletonProjectileCold",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/passives/MaceNotable2.dds",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Projectile] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.Triggerable] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { critChance = 8, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "Projectile",
+			baseEffectiveness = 2.25,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				projectile = true,
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "spell_maximum_action_distance_+%", -30 },
+				{ "active_skill_hit_damage_freeze_multiplier_+%_final", 100 },
+			},
+			stats = {
+				"spell_minimum_base_cold_damage",
+				"spell_maximum_base_cold_damage",
+				"base_is_projectile",
+				"use_scaled_contact_offset",
+				"projectile_uses_contact_position",
+				"maintain_projectile_direction_when_using_contact_position",
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			notMinionStat = {
+				"spell_minimum_base_cold_damage",
+				"spell_maximum_base_cold_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 8, },
+			},
+		},
+	}
+}
+skills["MPSBasicSkeletonProjectileFire"] = {
+	name = "MPSBasicSkeletonProjectileFire",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/passives/MaceNotable2.dds",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Projectile] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.Triggerable] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { critChance = 6, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "Projectile",
+			baseEffectiveness = 2.5,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				projectile = true,
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "spell_maximum_action_distance_+%", -30 },
+				{ "ignite_chance_+%", 100 },
+			},
+			stats = {
+				"spell_minimum_base_fire_damage",
+				"spell_maximum_base_fire_damage",
+				"base_is_projectile",
+				"use_scaled_contact_offset",
+				"projectile_uses_contact_position",
+				"maintain_projectile_direction_when_using_contact_position",
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			notMinionStat = {
+				"spell_minimum_base_fire_damage",
+				"spell_maximum_base_fire_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 8, },
+			},
+		},
+	}
+}
+skills["MPSBasicSkeletonProjectileLightning"] = {
+	name = "MPSBasicSkeletonProjectileLightning",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/passives/MaceNotable2.dds",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Projectile] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.Triggerable] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { critChance = 7, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "Projectile",
+			baseEffectiveness = 2.5,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				projectile = true,
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "spell_maximum_action_distance_+%", -30 },
+				{ "shock_chance_+%", 100 },
+			},
+			stats = {
+				"spell_minimum_base_lightning_damage",
+				"spell_maximum_base_lightning_damage",
+				"base_is_projectile",
+				"use_scaled_contact_offset",
+				"projectile_uses_contact_position",
+				"maintain_projectile_direction_when_using_contact_position",
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			notMinionStat = {
+				"spell_minimum_base_lightning_damage",
+				"spell_maximum_base_lightning_damage",
+			},
+			levels = {
+				[1] = { 0.5, 1.5, statInterpolation = { 3, 3, }, actorLevel = 8, },
+			},
+		},
+	}
+}
+skills["MASExtraAttackDistance4"] = {
+	name = "Basic Attack",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/iconbasicattack.dds",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.RangedAttack] = true, [SkillType.MirageArcherCanUse] = true, [SkillType.Projectile] = true, [SkillType.Strike] = true, [SkillType.Melee] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "Basic Attack",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				melee = true,
+				projectile = true,
+			},
+			constantStats = {
+				{ "attack_maximum_action_distance_+", 4 },
+			},
+			stats = {
+				"skill_can_fire_arrows",
+				"skill_can_fire_wand_projectiles",
+				"action_attack_or_cast_time_uses_animation_length",
+				"projectile_uses_contact_position",
+				"use_scaled_contact_offset",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["EmptyActionMutewindBanditLeap"] = {
+	name = "EmptyActionMutewindBanditLeap",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Attack] = true, },
+	castTime = 2,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 10, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "EmptyActionMutewindBanditLeap",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+			},
+			constantStats = {
+				{ "attack_maximum_action_distance_+", 40 },
+			},
+			stats = {
+				"skill_cannot_be_stunned",
+				"skill_cannot_be_knocked_back",
+				"skill_cannot_be_interrupted",
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["EmptyActionMutewindBanditCombo"] = {
+	name = "EmptyActionMutewindBanditCombo",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Attack] = true, },
+	castTime = 1.666,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 5, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "EmptyActionMutewindBanditCombo",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+			},
+			constantStats = {
+				{ "attack_maximum_action_distance_+", 12 },
+			},
+			stats = {
+				"skill_cannot_be_stunned",
+				"skill_cannot_be_knocked_back",
+				"skill_cannot_be_interrupted",
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MutewindBanditWomanCombo1"] = {
+	name = "MutewindBanditWomanCombo1",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "MutewindBanditWomanCombo1",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			stats = {
+				"is_area_damage",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MutewindBanditWomanCombo2"] = {
+	name = "MutewindBanditWomanCombo2",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "MutewindBanditWomanCombo2",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			stats = {
+				"is_area_damage",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MutewindBanditWomanCombo3"] = {
+	name = "MutewindBanditWomanCombo3",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "MutewindBanditWomanCombo3",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			stats = {
+				"is_area_damage",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["WalkEmergeMutewind"] = {
+	name = "WalkEmergeMutewind",
+	hidden = true,
+	icon = "",
+	skillTypes = { },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "WalkEmergeMutewind",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+			},
+			constantStats = {
+				{ "walk_emerge_distance", 300 },
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GAMutewindWomanSpearStab2"] = {
+	name = "GAMutewindWomanSpearStab2",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 0.5, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GAMutewindWomanSpearStab2",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			stats = {
+				"is_area_damage",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["EASSpearFighterWomanRunemarkedBeamSpearThrow"] = {
+	name = "EASSpearFighterWomanRunemarkedBeamSpearThrow",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 18, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "EASSpearFighterWomanRunemarkedBeamSpearThrow",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+			},
+			constantStats = {
+				{ "spell_maximum_action_distance_+%", -85 },
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["SOSpearFighterWomanRunemarkedBeamSpear"] = {
+	name = "SOSpearFighterWomanRunemarkedBeamSpear",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, [SkillType.Spell] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "SOSpearFighterWomanRunemarkedBeamSpear",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GASpearFighterWomanRunemarkedBeamSpearImpact"] = {
+	name = "GASpearFighterWomanRunemarkedBeamSpearImpact",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 2, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GASpearFighterWomanRunemarkedBeamSpearImpact",
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "active_skill_base_physical_damage_%_to_convert_to_lightning", 80 },
+				{ "active_skill_shock_chance_+%_final", 50 },
+				{ "voll_slam_damage_+%_final_at_centre", 33 },
+			},
+			stats = {
+				"is_area_damage",
+				"base_is_projectile",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GSSpearFighterWomanRunemarkedBeamSpearPulse"] = {
+	name = "GSSpearFighterWomanRunemarkedBeamSpearPulse",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GSSpearFighterWomanRunemarkedBeamSpearPulse",
+			baseEffectiveness = 1.4500000476837,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "geometry_spell",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			stats = {
+				"spell_minimum_base_lightning_damage",
+				"spell_maximum_base_lightning_damage",
+				"is_area_damage",
+				"base_is_projectile",
+			},
+			notMinionStat = {
+				"spell_minimum_base_lightning_damage",
+				"spell_maximum_base_lightning_damage",
+			},
+			levels = {
+				[1] = { 0.5, 1.5, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MeleeAtAnimationSpeedComboTEMP2"] = {
+	name = "Basic Attack",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/iconbasicattack.dds",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.RangedAttack] = true, [SkillType.MirageArcherCanUse] = true, [SkillType.Projectile] = true, [SkillType.Strike] = true, [SkillType.Melee] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "Basic Attack",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				melee = true,
+				projectile = true,
+			},
+			constantStats = {
+				{ "monster_penalty_against_minions_damage_+%_final_vs_player_minions", 100 },
+			},
+			stats = {
+				"skill_can_fire_arrows",
+				"skill_can_fire_wand_projectiles",
+				"action_attack_or_cast_time_uses_animation_length",
+				"projectile_uses_contact_position",
+				"use_scaled_contact_offset",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["JavelinThrow"] = {
+	name = "JavelinThrow",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.RangedAttack] = true, [SkillType.MirageArcherCanUse] = true, [SkillType.Projectile] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "Projectile",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				projectile = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "spell_maximum_action_distance_+%", -40 },
+			},
+			stats = {
+				"base_is_projectile",
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["FlankSpawnMarker"] = {
+	name = "FlankSpawnMarker",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, [SkillType.Spell] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "FlankSpawnMarker",
+			baseEffectiveness = 0,
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			stats = {
+				"base_skill_is_instant",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["FlankTrigger80"] = {
+	name = "FlankTrigger80",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 0,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 20, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "FlankTrigger80",
+			baseEffectiveness = 0,
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["FlankDestroyMarker"] = {
+	name = "FlankDestroyMarker",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, },
+	castTime = 0,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 0.1, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "FlankDestroyMarker",
+			baseEffectiveness = 0,
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+			},
+			stats = {
+				"base_skill_is_instant",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MASExtraAttackDistance30"] = {
+	name = "Basic Attack",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/iconbasicattack.dds",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.RangedAttack] = true, [SkillType.MirageArcherCanUse] = true, [SkillType.Projectile] = true, [SkillType.Strike] = true, [SkillType.Melee] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "Basic Attack",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				melee = true,
+				projectile = true,
+			},
+			constantStats = {
+				{ "attack_maximum_action_distance_+", 30 },
+			},
+			stats = {
+				"skill_can_fire_arrows",
+				"skill_can_fire_wand_projectiles",
+				"action_attack_or_cast_time_uses_animation_length",
+				"projectile_uses_contact_position",
+				"use_scaled_contact_offset",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MASExtraAttackDistance60"] = {
+	name = "Basic Attack",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/iconbasicattack.dds",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.RangedAttack] = true, [SkillType.MirageArcherCanUse] = true, [SkillType.Projectile] = true, [SkillType.Strike] = true, [SkillType.Melee] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "Basic Attack",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				melee = true,
+				projectile = true,
+			},
+			constantStats = {
+				{ "attack_maximum_action_distance_+", 60 },
+			},
+			stats = {
+				"skill_can_fire_arrows",
+				"skill_can_fire_wand_projectiles",
+				"action_attack_or_cast_time_uses_animation_length",
+				"projectile_uses_contact_position",
+				"use_scaled_contact_offset",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MPWMutewindGirlGhostSpear"] = {
+	name = "MPWMutewindGirlGhostSpear",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.RangedAttack] = true, [SkillType.MirageArcherCanUse] = true, [SkillType.Projectile] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 2.17,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "MPWMutewindGirlGhostSpear",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				projectile = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "spell_maximum_action_distance_+%", -40 },
+			},
+			stats = {
+				"base_is_projectile",
+				"use_scaled_contact_offset",
+				"projectile_uses_contact_position",
+				"cast_time_overrides_attack_duration",
+				"maintain_projectile_direction_when_using_contact_position",
+				"always_pierce",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GAMutewindGirlSlam"] = {
+	name = "GAMutewindGirlSlam",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1.83,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { critChance = 5, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GAMutewindGirlSlam",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "main_hand_base_maximum_attack_distance", 25 },
+			},
+			stats = {
+				"is_area_damage",
+				"cast_time_overrides_attack_duration",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["DTTMutewindManDualSwordGrimLeapslam"] = {
+	name = "Dash",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/iconbasicattack.dds",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.Movement] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 15, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "Leap Slam",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+			},
+			constantStats = {
+				{ "walk_emerge_extra_distance", 10 },
+				{ "leap_slam_minimum_distance", 30 },
+				{ "skill_maximum_travel_distance", 90 },
+				{ "spell_maximum_action_distance_+%", -35 },
+			},
+			stats = {
+				"base_cannot_be_stunned",
+				"skill_cannot_be_interrupted",
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GAMutewindManDualSwordGrimLeapslamImpact"] = {
+	name = "GAMutewindManDualSwordGrimLeapslamImpact",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GAMutewindManDualSwordGrimLeapslamImpact",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			stats = {
+				"is_area_damage",
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MeleeAtAnimationSpeedComboTeleport"] = {
+	name = "Basic Attack",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/iconbasicattack.dds",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.RangedAttack] = true, [SkillType.MirageArcherCanUse] = true, [SkillType.Projectile] = true, [SkillType.Strike] = true, [SkillType.Melee] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 12, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "Basic Attack",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				melee = true,
+				projectile = true,
+			},
+			constantStats = {
+				{ "attack_maximum_action_distance_+", 100 },
+			},
+			stats = {
+				"skill_can_fire_arrows",
+				"skill_can_fire_wand_projectiles",
+				"action_attack_or_cast_time_uses_animation_length",
+				"projectile_uses_contact_position",
+				"use_scaled_contact_offset",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["DTTMutewindWomanDualDaggerGrimSmokeDash"] = {
+	name = "DTTMutewindWomanDualDaggerGrimSmokeDash",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Movement] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 12, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "Leap Slam",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+			},
+			constantStats = {
+				{ "walk_emerge_extra_distance", 5 },
+				{ "leap_slam_minimum_distance", 50 },
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GTBlackStriderMassMortar"] = {
+	name = "GTBlackStriderMassMortar",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 2.33,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 7, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "GTBlackStriderMassMortar",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "spell_maximum_action_distance_+%", -65 },
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["EASBlackstriderRunemarkedTeleportStrike"] = {
+	name = "EASBlackstriderRunemarkedTeleportStrike",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 12, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "EASBlackstriderRunemarkedTeleportStrike",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+			},
+			constantStats = {
+				{ "spell_maximum_action_distance_+%", -50 },
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GABlackstriderRunemarkedTeleportStrike"] = {
+	name = "GABlackstriderRunemarkedTeleportStrike",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 1.8, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GABlackstriderRunemarkedTeleportStrike",
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "active_skill_base_physical_damage_%_to_convert_to_cold", 60 },
+				{ "voll_slam_damage_+%_final_at_centre", 25 },
+			},
+			stats = {
+				"is_area_damage",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MeleeSpiderWebAttach"] = {
+	name = "Ensnaring Arrow",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/EnsnaringArrow.dds",
+	description = "Fires an arrow that remains in the ground behind its final target, tethering that enemy to it. Ensnared enemies always count as moving, and have less movement speed while trying to break the snare. The snare will break if they leave the area of effect.",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.RangedAttack] = true, [SkillType.MirageArcherCanUse] = true, [SkillType.Projectile] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.Totemable] = true, [SkillType.Triggerable] = true, [SkillType.Area] = true, [SkillType.Barrageable] = true, [SkillType.Bow] = true, [SkillType.AttackInPlace] = true, },
+	weaponTypes = {
+		["Bow"] = true,
+	},
+	castTime = 1.7,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 3.5, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "Ensnaring Arrow",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				area = true,
+				attack = true,
+				projectile = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "base_tethered_movement_speed_+%_final", -20 },
+				{ "base_tethered_movement_speed_+%_final_vs_unique_and_rare", -20 },
+				{ "tethering_arrow_display_rope_limit", 4 },
+				{ "base_projectile_speed_+%", -10 },
+				{ "base_skill_effect_duration", 10000 },
+				{ "attack_maximum_action_distance_+", 60 },
+			},
+			stats = {
+				"is_area_damage",
+				"base_is_projectile",
+				"projectile_uses_contact_position",
+				"base_deal_no_damage",
+				"use_scaled_contact_offset",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MeleeSpiderViperStrike"] = {
+	name = "Basic Attack",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/iconbasicattack.dds",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.RangedAttack] = true, [SkillType.MirageArcherCanUse] = true, [SkillType.Projectile] = true, [SkillType.Strike] = true, [SkillType.Melee] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 1.5, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "Basic Attack",
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				melee = true,
+				projectile = true,
+			},
+			constantStats = {
+				{ "base_chance_to_poison_on_hit_%", 100 },
+				{ "base_skill_effect_duration", 4000 },
+				{ "poison_art_variation", 100 },
+			},
+			stats = {
+				"poison_duration_is_skill_duration",
+				"visual_hit_effect_chaos_is_green",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MAASSerpentClanEmerge"] = {
+	name = "Basic Attack",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/iconbasicattack.dds",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.RangedAttack] = true, [SkillType.MirageArcherCanUse] = true, [SkillType.Projectile] = true, [SkillType.Strike] = true, [SkillType.Melee] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "Basic Attack",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				melee = true,
+				projectile = true,
+			},
+			stats = {
+				"skill_can_fire_arrows",
+				"skill_can_fire_wand_projectiles",
+				"action_attack_or_cast_time_uses_animation_length",
+				"projectile_uses_contact_position",
+				"use_scaled_contact_offset",
+				"skill_does_not_pathfind",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["EAASaltGolemSlamRuckus"] = {
+	name = "EAASaltGolemSlamRuckus",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Attack] = true, },
+	castTime = 3,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 12, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "Slam",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+			},
+			constantStats = {
+				{ "attack_maximum_action_distance_+", -4 },
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["SOSaltGolemGroundFissure"] = {
+	name = "SOSaltGolemGroundFissure",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, [SkillType.Spell] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "SOSaltGolemGroundFissure",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GASaltGolemEarthquakeSmallImpact"] = {
+	name = "GASaltGolemEarthquakeSmallImpact",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 1.1, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GASaltGolemEarthquakeSmallImpact",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			stats = {
+				"is_area_damage",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GASaltGolemEarthquakeLargeImpact"] = {
+	name = "GASaltGolemEarthquakeLargeImpact",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 1.6, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GASaltGolemEarthquakeLargeImpact",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "monster_penalty_against_minions_damage_+%_final_vs_player_minions", -40 },
+			},
+			stats = {
+				"is_area_damage",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["SSMSaltGolemSanctumRockWall"] = {
+	name = "SSMSaltGolemSanctumRockWall",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Multicastable] = true, [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "SSMSaltGolemSanctumRockWall",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "number_of_monsters_to_summon", 1 },
+				{ "alternate_minion", 1087 },
+				{ "summon_specific_monsters_radius_+%", -99 },
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GTSaltGolemSanctumRockWall"] = {
+	name = "GTSaltGolemSanctumRockWall",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 12, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "GTSaltGolemSanctumRockWall",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "spell_maximum_action_distance_+%", -40 },
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GTSaltGolemFallingRocks"] = {
+	name = "GTSaltGolemFallingRocks",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GTSaltGolemFallingRocks",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GASaltGolemFallingRock"] = {
+	name = "GASaltGolemFallingRock",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 1.15, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GASaltGolemFallingRock",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "active_skill_base_physical_damage_%_to_convert_to_fire", 40 },
+			},
+			stats = {
+				"is_area_damage",
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["EAASaltGolemFallingRocks"] = {
+	name = "EAASaltGolemFallingRocks",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Attack] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 12, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "EAASaltGolemFallingRocks",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+			},
+			constantStats = {
+				{ "attack_maximum_action_distance_+", 50 },
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["SaltGolemWalkEmergeSanctumPortal"] = {
+	name = "SaltGolemWalkEmergeSanctumPortal",
+	hidden = true,
+	icon = "",
+	skillTypes = { },
+	castTime = 1.6,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "SaltGolemWalkEmergeSanctumPortal",
+			incrementalEffectiveness = 0.10000000149012,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+			},
+			constantStats = {
+				{ "walk_emerge_distance", 225 },
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["RathbreakerCharge"] = {
+	name = "RathbreakerCharge",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/iconshieldcharge.dds",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.Melee] = true, [SkillType.Movement] = true, [SkillType.Travel] = true, [SkillType.AttackInPlace] = true, },
+	weaponTypes = {
+		["Claw"] = true,
+		["Dagger"] = true,
+		["Flail"] = true,
+		["None"] = true,
+		["One Hand Axe"] = true,
+		["One Hand Mace"] = true,
+		["One Hand Sword"] = true,
+		["Spear"] = true,
+	},
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 8, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "RathbreakerCharge",
+			baseEffectiveness = 0,
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				melee = true,
+			},
+			constantStats = {
+				{ "base_movement_velocity_+%", 70 },
+				{ "shield_charge_extra_distance", 30 },
+			},
+			stats = {
+				"ignores_proximity_shield",
+				"global_knockback",
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GARathbreakerChargeSlash"] = {
+	name = "GARathbreakerChargeSlash",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 2.05, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GARathbreakerChargeSlash",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "monster_penalty_against_minions_damage_+%_final_vs_player_minions", 60 },
+				{ "voll_slam_damage_+%_final_at_centre", 15 },
+			},
+			stats = {
+				"is_area_damage",
+				"global_knockback",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["EGHyenaDogpileBig"] = {
+	name = "EGHyenaDogpileBig",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, },
+	castTime = 1.433,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "EGHyenaDogpileBig",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				triggerable = true,
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GTRathbreakerBossSpawnPack"] = {
+	name = "GTRathbreakerBossSpawnPack",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GTRathbreakerBossSpawnPack",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GARathbreakerSpearRain"] = {
+	name = "GARathbreakerSpearRain",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 0.68, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GARathbreakerSpearRain",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "monster_penalty_against_minions_damage_+%_final_vs_player_minions", 50 },
+			},
+			stats = {
+				"is_area_damage",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GTRathbreakerSpearRainCascade"] = {
+	name = "GTRathbreakerSpearRainCascade",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GTRathbreakerSpearRainCascade",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["EAARathbreakerLacerateSlam"] = {
+	name = "EAARathbreakerLacerateSlam",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Attack] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 15, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "EAARathbreakerLacerateSlam",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+			},
+			constantStats = {
+				{ "attack_maximum_action_distance_+", 36 },
+			},
+			stats = {
+				"base_cannot_be_parried",
+				"base_cannot_be_blocked",
+				"cannot_be_light_stunned_during_action",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GARathbreakerLacerateLeft"] = {
+	name = "GARathbreakerLacerateLeft",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 2, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GARathbreakerLacerateLeft",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			stats = {
+				"is_area_damage",
+				"base_skill_can_be_blocked",
+				"base_skill_can_be_avoided_by_dodge_roll",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GARathbreakerSlam"] = {
+	name = "GARathbreakerSlam",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 3.35, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GARathbreakerSlam",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "voll_slam_damage_+%_final_at_centre", 15 },
+			},
+			stats = {
+				"is_area_damage",
+				"base_cannot_be_parried",
+				"base_cannot_be_blocked",
+				"cannot_be_light_stunned_during_action",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GARathbreakerLacerateRight"] = {
+	name = "GARathbreakerLacerateRight",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 2, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GARathbreakerLacerateRight",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			stats = {
+				"is_area_damage",
+				"base_skill_can_be_blocked",
+				"base_skill_can_be_avoided_by_dodge_roll",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MPSSandGolemancerProjectile"] = {
+	name = "MPSSandGolemancerProjectile",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/passives/MaceNotable2.dds",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Projectile] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.Triggerable] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { critChance = 5, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "Projectile",
+			baseEffectiveness = 5,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				projectile = true,
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "spell_maximum_action_distance_+%", -30 },
+			},
+			stats = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+				"base_is_projectile",
+				"projectile_uses_contact_position",
+				"maintain_projectile_direction_when_using_contact_position",
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			notMinionStat = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["EGGolemancerRevive"] = {
+	name = "EGGolemancerRevive",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 10, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "EGGolemancerRevive",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				triggerable = true,
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MDGolemancerTornado"] = {
+	name = "MDGolemancerTornado",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Multicastable] = true, [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, [SkillType.Spell] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 25, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "MDGolemancerTornado",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GSGolemancerTornado"] = {
+	name = "GSGolemancerTornado",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { critChance = 5, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GSGolemancerTornado",
+			baseEffectiveness = 2,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "geometry_spell",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "monster_penalty_against_minions_damage_+%_final_vs_player_minions", -60 },
+			},
+			stats = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+				"is_area_damage",
+			},
+			notMinionStat = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MarAcolyteSlam"] = {
+	name = "MarAcolyteSlam",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1.67,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 1.15, cooldown = 4, critChance = 5, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "Slam",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+			},
+			constantStats = {
+				{ "main_hand_base_maximum_attack_distance", 45 },
+				{ "active_skill_base_physical_damage_%_to_convert_to_fire", 40 },
+				{ "active_skill_base_area_of_effect_radius", 55 },
+				{ "ground_slam_cone_angle_override", 30 },
+				{ "ground_slam_wave_duration_override_ms", 450 },
+				{ "brutus_ground_slam_effect_step", 250 },
+				{ "brutus_ground_slam_number_of_effects_at_max", 5 },
+				{ "brutus_ground_slam_number_of_effects_at_min", 3 },
+			},
+			stats = {
+				"is_area_damage",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MarAcolyteThrowFire"] = {
+	name = "MarAcolyteThrowFire",
+	hidden = true,
+	icon = "",
+	description = "Generic monster mortar skill. Like Monster Projectile but has an impact effect.",
+	skillTypes = { [SkillType.Projectile] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.Area] = true, [SkillType.Totemable] = true, [SkillType.Multicastable] = true, [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1.33,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 1, critChance = 5, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "Mortar",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				area = true,
+				attack = true,
+				projectile = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "attack_maximum_action_distance_+", 60 },
+				{ "active_skill_base_physical_damage_%_to_convert_to_fire", 100 },
+			},
+			stats = {
+				"is_area_damage",
+				"base_is_projectile",
+				"projectile_uses_contact_position",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["BoneCultistSavageBeastBuff"] = {
+	name = "BoneCultistSavageBeastBuff",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, },
+	castTime = 2.33,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "BoneCultistSavageBeastBuff",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				triggerable = true,
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GABoneCultistWhip"] = {
+	name = "GABoneCultistWhip",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 2.33,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 1.75, cooldown = 6, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "GABoneCultistWhip",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "melee_range_+", 30 },
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GABoneCultistWhipRashida"] = {
+	name = "GABoneCultistWhipRashida",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 2.33,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GABoneCultistWhipRashida",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "active_skill_attack_speed_+%_final", -7 },
+				{ "melee_range_+", 30 },
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["EAS_EAA_Generic"] = {
+	name = "EAS_EAA_Generic",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "EAS_EAA_Generic",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+			},
+			constantStats = {
+				{ "attack_maximum_action_distance_+", 10 },
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["EASBoneCultistBeastRashidaMining"] = {
+	name = "EASBoneCultistBeastRashidaMining",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, },
+	castTime = 1.377,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "EASBoneCultistBeastRashidaMining",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["DTTBoneCultistBeastRunemarkedLeapSlam"] = {
+	name = "DTTBoneCultistBeastRunemarkedLeapSlam",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Movement] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 10, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "DTTBoneCultistBeastRunemarkedLeapSlam",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+			},
+			constantStats = {
+				{ "walk_emerge_extra_distance", -10 },
+				{ "leap_slam_minimum_distance", 45 },
+				{ "skill_maximum_travel_distance", 65 },
+				{ "spell_maximum_action_distance_+%", -50 },
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GABoneCultistBeastRunemarkedLeapSlamImpact"] = {
+	name = "GABoneCultistBeastRunemarkedLeapSlamImpact",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 2.2, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GABoneCultistBeastRunemarkedLeapSlamImpact",
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "voll_slam_damage_+%_final_at_centre", 33 },
+			},
+			stats = {
+				"is_area_damage",
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["DeceleratingProjectileSerpentClanSanctum"] = {
+	name = "DeceleratingProjectileSerpentClanSanctum",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Projectile] = true, [SkillType.Triggerable] = true, [SkillType.Hit] = true, [SkillType.Attack] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { critChance = 5, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "DeceleratingProjectileSerpentClanSanctum",
+			baseEffectiveness = 4,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				projectile = true,
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "decelerating_projectile_speed_variation_+%", 150 },
+			},
+			stats = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+				"base_is_projectile",
+				"use_scaled_contact_offset",
+				"projectile_uses_contact_position",
+				"maintain_projectile_direction_when_using_contact_position",
+				"casting_spell",
+				"action_attack_or_cast_time_uses_animation_length",
+				"base_deal_no_damage",
+			},
+			notMinionStat = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GSSerpentClanSpellNova"] = {
+	name = "GSSerpentClanSpellNova",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { critChance = 5, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GSSerpentClanSpellNova",
+			baseEffectiveness = 4.75,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "geometry_spell",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "active_skill_area_of_effect_radius_+%_final", 30 },
+			},
+			stats = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+				"is_area_damage",
+				"action_attack_or_cast_time_uses_animation_length",
+				"base_is_projectile",
+			},
+			notMinionStat = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["SSMSerpentClanVulnerability"] = {
+	name = "SSMSerpentClanVulnerability",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Multicastable] = true, [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 10, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "SSMSerpentClanVulnerability",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "alternate_minion", 1059 },
+				{ "number_of_monsters_to_summon", 1 },
+				{ "summon_specific_monsters_radius_+%", -99 },
+				{ "spell_maximum_action_distance_+%", -40 },
+			},
+			stats = {
+				"summoned_monsters_are_minions",
+				"monster_no_drops_or_experience",
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["CaveDwellerUndercroftEyeOfWinter"] = {
+	name = "Eye of Winter",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/FrozenSphere.dds",
+	description = "Fires a single eye projectile which constantly releases shard projectiles in a spiral. The shards will damage enemies they impact, dealing cold damage. The eye cannot damage enemies. When the eye dissipates or collides with terrain, it releases a faster spiral of extra shards.",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.Projectile] = true, [SkillType.ProjectileSpiral] = true, [SkillType.SingleMainProjectile] = true, [SkillType.Cold] = true, [SkillType.Totemable] = true, [SkillType.Multicastable] = true, [SkillType.Unleashable] = true, [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { critChance = 6, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "Eye of Winter",
+			baseEffectiveness = 1.6599999666214,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				projectile = true,
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "freezing_pulse_damage_+%_final_at_long_range", 0 },
+				{ "eye_of_winter_base_explosion_shards", 0 },
+				{ "projectile_firing_forward_distance_override", 0 },
+				{ "base_projectile_speed_+%", -20 },
+				{ "eye_of_winter_spiral_fire_frequency_+%", -60 },
+			},
+			stats = {
+				"spell_minimum_base_cold_damage",
+				"spell_maximum_base_cold_damage",
+				"base_is_projectile",
+				"single_primary_projectile",
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			notMinionStat = {
+				"spell_minimum_base_cold_damage",
+				"spell_maximum_base_cold_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GSUndercroftCaveDwellerSonicPulse"] = {
+	name = "GSUndercroftCaveDwellerSonicPulse",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 2.266,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 12, critChance = 5, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "GSUndercroftCaveDwellerSonicPulse",
+			baseEffectiveness = 0.80000001192093,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "geometry_spell",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "base_skill_effect_duration", 3000 },
+			},
+			stats = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+				"is_area_damage",
+			},
+			notMinionStat = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GSPlagueNymphLaserIce"] = {
+	name = "GSPlagueNymphLaserIce",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GSPlagueNymphLaserIce",
+			baseEffectiveness = 4.25,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "geometry_spell",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			stats = {
+				"is_area_damage",
+				"action_attack_or_cast_time_uses_animation_length",
+				"base_is_projectile",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MPSPlagueNymphRailGunIce"] = {
+	name = "MPSPlagueNymphRailGunIce",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/passives/MaceNotable2.dds",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Projectile] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.Triggerable] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { critChance = 7, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "MPSPlagueNymphRailGunIce",
+			baseEffectiveness = 4.5,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				projectile = true,
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "spell_maximum_action_distance_+%", -45 },
+			},
+			stats = {
+				"spell_minimum_base_cold_damage",
+				"spell_maximum_base_cold_damage",
+				"base_is_projectile",
+				"projectile_uses_contact_position",
+				"use_scaled_contact_offset",
+				"action_attack_or_cast_time_uses_animation_length",
+				"always_pierce",
+			},
+			notMinionStat = {
+				"spell_minimum_base_cold_damage",
+				"spell_maximum_base_cold_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GATwilightOfficerSmiteSpectre"] = {
+	name = "GATwilightOfficerSmiteSpectre",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 1.2, cooldown = 12, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "GATwilightOfficerSmiteSpectre",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "active_skill_base_physical_damage_%_to_convert_to_lightning", 80 },
+				{ "damage_vs_tiki_totems_+%", 3000 },
+				{ "voll_slam_damage_+%_final_at_centre", 20 },
+			},
+			stats = {
+				"is_area_damage",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["EGTwilightOrderOfficerSmiteAura"] = {
+	name = "EGTwilightOrderOfficerSmiteAura",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "EGTwilightOrderOfficerSmiteAura",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				triggerable = true,
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["EGTwilightOrderOfficerWarcry"] = {
+	name = "EGTwilightOrderOfficerWarcry",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 16, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "EGTwilightOrderOfficerWarcry",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				triggerable = true,
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["EASTwilightOfficerFrozenLegion"] = {
+	name = "EASTwilightOfficerFrozenLegion",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 4, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "EASTwilightOfficerFrozenLegion",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GATwilightOfficerFrozenLegionTriggered"] = {
+	name = "GATwilightOfficerFrozenLegionTriggered",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 1.1, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GATwilightOfficerFrozenLegionTriggered",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			stats = {
+				"is_area_damage",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["TwilightDodgeLeft"] = {
+	name = "TwilightDodgeLeft",
+	hidden = true,
+	icon = "",
+	skillTypes = { },
+	castTime = 1.13,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 4, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "TwilightDodgeLeft",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+			},
+			constantStats = {
+				{ "monster_dodge_distance", 26 },
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["TwilightDodgeRight"] = {
+	name = "TwilightDodgeRight",
+	hidden = true,
+	icon = "",
+	skillTypes = { },
+	castTime = 1.13,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 4, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "TwilightDodgeRight",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+			},
+			constantStats = {
+				{ "monster_dodge_direction", 1 },
+				{ "monster_dodge_distance", 26 },
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["TwilightDodgeBack"] = {
+	name = "TwilightDodgeBack",
+	hidden = true,
+	icon = "",
+	skillTypes = { },
+	castTime = 1.5,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 4, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "TwilightDodgeBack",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+			},
+			constantStats = {
+				{ "monster_dodge_direction", 3 },
+				{ "monster_dodge_distance", 11 },
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["TwilightTeleport"] = {
+	name = "Basic Attack",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/iconbasicattack.dds",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.RangedAttack] = true, [SkillType.MirageArcherCanUse] = true, [SkillType.Projectile] = true, [SkillType.Strike] = true, [SkillType.Melee] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 2,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 6, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "Basic Attack",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				melee = true,
+				projectile = true,
+			},
+			constantStats = {
+				{ "attack_maximum_action_distance_+", 50 },
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MPWTwilightShurikenSpin"] = {
+	name = "MPWTwilightShurikenSpin",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.RangedAttack] = true, [SkillType.MirageArcherCanUse] = true, [SkillType.Projectile] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1.07,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 1.5, cooldown = 5, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "Projectile",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				projectile = true,
+				triggerable = true,
+			},
+			stats = {
+				"use_scaled_contact_offset",
+				"projectile_uses_contact_position",
+				"base_is_projectile",
+				"action_attack_or_cast_time_uses_animation_length",
+				"maintain_projectile_direction_when_using_contact_position",
+				"global_maim_on_hit",
+				"projectile_ballistic_angle_from_target_distance",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MPWTwilightShurikenStraight"] = {
+	name = "MPWTwilightShurikenStraight",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.RangedAttack] = true, [SkillType.MirageArcherCanUse] = true, [SkillType.Projectile] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1.07,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 5, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "Projectile",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				projectile = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "number_of_additional_projectiles", 2 },
+			},
+			stats = {
+				"use_scaled_contact_offset",
+				"projectile_uses_contact_position",
+				"base_is_projectile",
+				"action_attack_or_cast_time_uses_animation_length",
+				"maintain_projectile_direction_when_using_contact_position",
+				"projectile_ballistic_angle_from_target_distance",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GATwilightAssassinReave"] = {
+	name = "GATwilightAssassinReave",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 1.2, cooldown = 3, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "GATwilightAssassinReave",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			stats = {
+				"is_area_damage",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GATwilightAssassinTeleport"] = {
+	name = "GATwilightAssassinTeleport",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 1.35, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GATwilightAssassinTeleport",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GATwilightOrderAssassinCloneDamage"] = {
+	name = "GATwilightOrderAssassinCloneDamage",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 1.25, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GATwilightOrderAssassinCloneDamage",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			stats = {
+				"is_area_damage",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GATwilightOrderAssassinCloneAttack"] = {
+	name = "GATwilightOrderAssassinCloneAttack",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 1.25, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GATwilightOrderAssassinCloneAttack",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			stats = {
+				"is_area_damage",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GATwilightSoldierPierceTrigger"] = {
+	name = "GATwilightSoldierPierceTrigger",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 1.35, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GATwilightSoldierPierceTrigger",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "active_skill_base_physical_damage_%_to_convert_to_fire", 60 },
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["EASPatrolEndTurn"] = {
+	name = "EASPatrolEndTurn",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, },
+	castTime = 1.2,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "EASPatrolEndTurn",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+				"cannot_stun",
+				"cannot_be_knocked_back",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MeleeAtAnimationSpeedFireTorch"] = {
+	name = "Basic Attack",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/iconbasicattack.dds",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.RangedAttack] = true, [SkillType.MirageArcherCanUse] = true, [SkillType.Projectile] = true, [SkillType.Strike] = true, [SkillType.Melee] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "Basic Attack",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				melee = true,
+				projectile = true,
+			},
+			constantStats = {
+				{ "active_skill_base_physical_damage_%_to_convert_to_fire", 40 },
+			},
+			stats = {
+				"skill_can_fire_arrows",
+				"skill_can_fire_wand_projectiles",
+				"action_attack_or_cast_time_uses_animation_length",
+				"projectile_uses_contact_position",
+				"use_scaled_contact_offset",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GPSTwilightOrderOverseerRock"] = {
+	name = "GPSTwilightOrderOverseerRock",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { critChance = 5, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GPSTwilightOrderOverseerRock",
+			baseEffectiveness = 2.5,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			stats = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+				"base_is_projectile",
+				"use_scaled_contact_offset",
+				"projectile_uses_contact_position",
+				"action_attack_or_cast_time_uses_animation_length",
+				"projectile_ballistic_angle_from_target_distance",
+			},
+			notMinionStat = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+			},
+			levels = {
+				[1] = { 0.89999997615814, 1.1000000238419, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GTTwilightOverseerRockBlast"] = {
+	name = "GTTwilightOverseerRockBlast",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 12, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "GTTwilightOverseerRockBlast",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "spell_maximum_action_distance_+%", -65 },
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GSTwilightOrderOverseerRockImpact"] = {
+	name = "GSTwilightOrderOverseerRockImpact",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GSTwilightOrderOverseerRockImpact",
+			baseEffectiveness = 6.0999999046326,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "geometry_spell",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			stats = {
+				"is_area_damage",
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GSTwilightOverseerDomesStaffBlast"] = {
+	name = "GSTwilightOverseerDomesStaffBlast",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { critChance = 5, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GSTwilightOverseerDomesStaffBlast",
+			baseEffectiveness = 5.5,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "geometry_spell",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "spell_maximum_action_distance_+%", -65 },
+				{ "active_skill_base_physical_damage_%_to_convert_to_lightning", 80 },
+			},
+			stats = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+				"is_area_damage",
+			},
+			notMinionStat = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GSTwilightOverseerHolyFireRain"] = {
+	name = "GSTwilightOverseerHolyFireRain",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { critChance = 5, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GSTwilightOverseerHolyFireRain",
+			baseEffectiveness = 6.5,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "geometry_spell",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "active_skill_base_physical_damage_%_to_convert_to_fire", 80 },
+			},
+			stats = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+				"is_area_damage",
+			},
+			notMinionStat = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["EASTwilightOverseerHolyFireRain"] = {
+	name = "EASTwilightOverseerHolyFireRain",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 8, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "EASTwilightOverseerHolyFireRain",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+			},
+			constantStats = {
+				{ "spell_maximum_action_distance_+%", -40 },
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MPSWingedCreatureUndercroftFrostbolt"] = {
+	name = "MPSWingedCreatureUndercroftFrostbolt",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/passives/MaceNotable2.dds",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Projectile] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.Triggerable] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "Projectile",
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				projectile = true,
+				spell = true,
+				triggerable = true,
+			},
+			stats = {
+				"base_is_projectile",
+				"base_deal_no_damage",
+				"projectile_uses_contact_position",
+				"use_scaled_contact_offset",
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GSWingedCreatureUndercroftFrostboltExplosion"] = {
+	name = "GSWingedCreatureUndercroftFrostboltExplosion",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { critChance = 8, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GSWingedCreatureUndercroftFrostboltExplosion",
+			baseEffectiveness = 3.3299999237061,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "geometry_spell",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			stats = {
+				"spell_minimum_base_cold_damage",
+				"spell_maximum_base_cold_damage",
+				"base_is_projectile",
+				"is_area_damage",
+			},
+			notMinionStat = {
+				"spell_minimum_base_cold_damage",
+				"spell_maximum_base_cold_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GACannibalGiantGroundSlam"] = {
+	name = "GACannibalGiantGroundSlam",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 1.5, cooldown = 6, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "Slam",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			stats = {
+				"is_area_damage",
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["CGECannibalGiantCausticGround"] = {
+	name = "CGECannibalGiantCausticGround",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Area] = true, [SkillType.Hit] = true, [SkillType.Triggerable] = true, [SkillType.Duration] = true, [SkillType.AreaSpell] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "CGECannibalGiantCausticGround",
+			baseEffectiveness = 10,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				area = true,
+				duration = true,
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "active_skill_area_of_effect_radius_+%_final", 0 },
+				{ "ground_caustic_art_variation", 1003 },
+				{ "base_skill_effect_duration", 8000 },
+			},
+			stats = {
+				"base_chaos_damage_to_deal_per_minute",
+			},
+			levels = {
+				[1] = { 16.666667039196, statInterpolation = { 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MPSVaalSavageShamanFireball"] = {
+	name = "MPSVaalSavageShamanFireball",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/passives/MaceNotable2.dds",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Projectile] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.Triggerable] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1.5,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { critChance = 5, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "Fireball",
+			baseEffectiveness = 4.5,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				projectile = true,
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "spell_maximum_action_distance_+%", -35 },
+			},
+			stats = {
+				"spell_minimum_base_fire_damage",
+				"spell_maximum_base_fire_damage",
+				"base_is_projectile",
+				"projectile_uses_contact_position",
+				"use_scaled_contact_offset",
+				"action_attack_or_cast_time_uses_animation_length",
+				"check_for_targets_between_initiator_and_projectile_source",
+				"maintain_projectile_direction_when_using_contact_position",
+			},
+			notMinionStat = {
+				"spell_minimum_base_fire_damage",
+				"spell_maximum_base_fire_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GSVaalShamanFireballImpact"] = {
+	name = "GSVaalShamanFireballImpact",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { critChance = 5, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "Explosion",
+			baseEffectiveness = 4.1999998092651,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "geometry_spell",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			stats = {
+				"spell_minimum_base_fire_damage",
+				"spell_maximum_base_fire_damage",
+				"is_area_damage",
+			},
+			notMinionStat = {
+				"spell_minimum_base_fire_damage",
+				"spell_maximum_base_fire_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["CarverShamanDetonateDead"] = {
+	name = "CarverShamanDetonateDead",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Area] = true, [SkillType.Hit] = true, [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { critChance = 5, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "CarverShamanDetonateDead",
+			baseEffectiveness = 10,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				area = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "corpse_explosion_monster_life_%", 0 },
+				{ "base_skill_effect_duration", 2000 },
+				{ "upheaval_number_of_spikes", 2 },
+				{ "active_skill_area_of_effect_radius_+%_final", -35 },
+			},
+			stats = {
+				"spell_minimum_base_fire_damage",
+				"spell_maximum_base_fire_damage",
+				"action_attack_or_cast_time_uses_animation_length",
+				"is_area_damage",
+				"corpse_skill_has_triggers",
+			},
+			notMinionStat = {
+				"spell_minimum_base_fire_damage",
+				"spell_maximum_base_fire_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["EGCarverShamanDD"] = {
+	name = "EGCarverShamanDD",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 8, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "EGCarverShamanDD",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				triggerable = true,
+			},
+			constantStats = {
+				{ "spell_maximum_action_distance_+%", -30 },
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["WatcherToColossusShapeShift"] = {
+	name = "WatcherToColossusShapeShift",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "WatcherToColossusShapeShift",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				triggerable = true,
+			},
+			constantStats = {
+				{ "base_skill_effect_duration", 750 },
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["EGWatcherAlert"] = {
+	name = "EGWatcherAlert",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "EGWatcherAlert",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				triggerable = true,
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GSWatcherEyeLaser"] = {
+	name = "GSWatcherEyeLaser",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GSWatcherEyeLaser",
+			baseEffectiveness = 3,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "geometry_spell",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "spell_maximum_action_distance_+%", -45 },
+			},
+			stats = {
+				"spell_minimum_base_lightning_damage",
+				"spell_maximum_base_lightning_damage",
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			notMinionStat = {
+				"spell_minimum_base_lightning_damage",
+				"spell_maximum_base_lightning_damage",
+			},
+			levels = {
+				[1] = { 0.5, 1.5, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GADoryaniColossus"] = {
+	name = "GADoryaniColossus",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 1.5, cooldown = 8, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "GADoryaniColossus",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "attack_maximum_action_distance_+", 14 },
+			},
+			stats = {
+				"is_area_damage",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GTDoryaniColossusEyeBeams"] = {
+	name = "GTDoryaniColossusEyeBeams",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 16, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "GTDoryaniColossusEyeBeams",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "spell_maximum_action_distance_+%", -65 },
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MAASDoryaniGuardianCleave"] = {
+	name = "Basic Attack",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/iconbasicattack.dds",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.RangedAttack] = true, [SkillType.MirageArcherCanUse] = true, [SkillType.Projectile] = true, [SkillType.Strike] = true, [SkillType.Melee] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 1.4, cooldown = 4, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "Basic Attack",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				melee = true,
+				projectile = true,
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["AzmeriPictMaleDetonateDead"] = {
+	name = "AzmeriPictMaleDetonateDead",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Area] = true, [SkillType.Hit] = true, [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 5, critChance = 5, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "AzmeriPictMaleDetonateDead",
+			baseEffectiveness = 5,
+			incrementalEffectiveness = 0.15000000596046,
+			damageIncrementalEffectiveness = 0.014999999664724,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				area = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "corpse_explosion_monster_life_%", 2 },
+				{ "base_skill_effect_duration", 2000 },
+				{ "upheaval_number_of_spikes", 2 },
+				{ "active_skill_area_of_effect_radius_+%_final", -28 },
+				{ "active_skill_base_fire_damage_%_to_convert_to_chaos", 70 },
+				{ "spell_maximum_action_distance_+%", -60 },
+			},
+			stats = {
+				"spell_minimum_base_fire_damage",
+				"spell_maximum_base_fire_damage",
+				"action_attack_or_cast_time_uses_animation_length",
+				"is_area_damage",
+				"corpse_skill_has_triggers",
+			},
+			notMinionStat = {
+				"spell_minimum_base_fire_damage",
+				"spell_maximum_base_fire_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GPSVaalSkitterbot"] = {
+	name = "GPSVaalSkitterbot",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 4, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "GPSVaalSkitterbot",
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "number_of_chains", 3 },
+				{ "projectile_ballistic_gravity_override", 2000 },
+				{ "number_of_additional_projectiles", 3 },
+			},
+			stats = {
+				"base_is_projectile",
+				"use_scaled_contact_offset",
+				"projectiles_not_offset",
+				"skill_ignore_moving_slowdown_on_shift_attack",
+				"projectile_ballistic_angle_from_reference_event",
+				"distribute_projectiles_over_contact_points",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["EASSkitterbotTurnAround"] = {
+	name = "EASSkitterbotTurnAround",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 8, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "EASSkitterbotTurnAround",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+				"action_do_not_face_target",
+				"skill_ignore_moving_slowdown_on_shift_attack",
+				"cannot_stun",
+				"cannot_be_knocked_back",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["SkitterbotCorneredSuicideExplode"] = {
+	name = "SkitterbotCorneredSuicideExplode",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Area] = true, [SkillType.Hit] = true, [SkillType.AreaSpell] = true, [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1.5,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "Explosion",
+			baseEffectiveness = 6.25,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				area = true,
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "active_skill_area_of_effect_radius_+%_final", 35 },
+			},
+			stats = {
+				"secondary_minimum_base_fire_damage",
+				"secondary_maximum_base_fire_damage",
+				"is_area_damage",
+				"skill_cannot_be_interrupted",
+				"skill_cannot_be_stunned",
+			},
+			notMinionStat = {
+				"secondary_minimum_base_fire_damage",
+				"secondary_maximum_base_fire_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GAUndeadVaalGuardSpearSlam"] = {
+	name = "GAUndeadVaalGuardSpearSlam",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1.666,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 2, cooldown = 7, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "Slam",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "attack_maximum_action_distance_+", 10 },
+			},
+			stats = {
+				"is_area_damage",
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MPAViperLegionnaireClawToss"] = {
+	name = "MPAViperLegionnaireClawToss",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.RangedAttack] = true, [SkillType.MirageArcherCanUse] = true, [SkillType.Projectile] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 10, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "MPAViperLegionnaireClawToss",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				projectile = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "spell_maximum_action_distance_+%", -70 },
+			},
+			stats = {
+				"base_is_projectile",
+				"projectile_uses_contact_direction",
+				"projectile_uses_contact_position",
+				"use_scaled_contact_offset",
+				"action_attack_or_cast_time_uses_animation_length",
+				"projectile_ballistic_angle_from_reference_event",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["EASViperLegionnaireTeleport"] = {
+	name = "EASViperLegionnaireTeleport",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, },
+	castTime = 0.5,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 10, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "EASViperLegionnaireTeleport",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+			},
+			constantStats = {
+				{ "spell_maximum_action_distance_+%", -30 },
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["DTTViperLegionnaireWhirlingBlades"] = {
+	name = "DTTViperLegionnaireWhirlingBlades",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Movement] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 8, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "DTTViperLegionnaireWhirlingBlades",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+			},
+			constantStats = {
+				{ "walk_emerge_extra_distance", 10 },
+				{ "leap_slam_minimum_distance", 40 },
+				{ "spell_maximum_action_distance_+%", -40 },
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GAViperLegionnaireWhirlingBlades"] = {
+	name = "GAViperLegionnaireWhirlingBlades",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 1.1, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GAViperLegionnaireWhirlingBlades",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["EASViperLegionnaireShieldTurnLeft"] = {
+	name = "EASViperLegionnaireShieldTurnLeft",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "EASViperLegionnaireShieldTurnLeft",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["EASViperLegionnaireShieldTurnRight"] = {
+	name = "EASViperLegionnaireShieldTurnRight",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "EASViperLegionnaireShieldTurnRight",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["EASViperSkill5"] = {
+	name = "EASViperSkill5",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "EASViperSkill5",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+			},
+			constantStats = {
+				{ "melee_range_+", 70 },
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GAViperNapuatziGuardsAtttack"] = {
+	name = "GAViperNapuatziGuardsAtttack",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 2, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GAViperNapuatziGuardsAtttack",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "base_chance_to_poison_on_hit_%", 100 },
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+				"base_skill_can_be_blocked",
+				"base_skill_can_be_avoided_by_dodge_roll",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MAASViperNapuatziSoldierStep"] = {
+	name = "Basic Attack",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/iconbasicattack.dds",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.RangedAttack] = true, [SkillType.MirageArcherCanUse] = true, [SkillType.Projectile] = true, [SkillType.Strike] = true, [SkillType.Melee] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 0.5, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "Basic Attack",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				melee = true,
+				projectile = true,
+			},
+			stats = {
+				"skill_can_fire_arrows",
+				"skill_can_fire_wand_projectiles",
+				"action_attack_or_cast_time_uses_animation_length",
+				"projectile_uses_contact_position",
+				"use_scaled_contact_offset",
+				"skill_no_los_required",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["EAAViperNapuatziSoldierShove"] = {
+	name = "EAAViperNapuatziSoldierShove",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Attack] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "EAAViperNapuatziSoldierShove",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+			},
+			stats = {
+				"skill_no_los_required",
+				"action_do_not_face_target",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GAViperNapuatziSoldierShove"] = {
+	name = "GAViperNapuatziSoldierShove",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 0.75, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GAViperNapuatziSoldierShove",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			stats = {
+				"is_area_damage",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["EAAViperLegionaireShieldFlinch"] = {
+	name = "EAAViperLegionaireShieldFlinch",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Attack] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "EAAViperLegionaireShieldFlinch",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+				"skill_no_los_required",
+				"action_do_not_face_target",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["EGViperNapuatziSoldierBadShove"] = {
+	name = "EGViperNapuatziSoldierBadShove",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "EGViperNapuatziSoldierBadShove",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				triggerable = true,
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GAVaalZealotKnifeStickBloodSlash"] = {
+	name = "GAVaalZealotKnifeStickBloodSlash",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 1.5, cooldown = 4, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "GAVaalZealotKnifeStickBloodSlash",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "attack_maximum_action_distance_+", 12 },
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+				"base_skill_can_be_blocked",
+				"base_skill_can_be_avoided_by_dodge_roll",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GAVaalZealotKnifeStickChaosSlash"] = {
+	name = "GAVaalZealotKnifeStickChaosSlash",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 1.5, cooldown = 4, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "GAVaalZealotKnifeStickChaosSlash",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "attack_maximum_action_distance_+", 12 },
+				{ "base_chance_to_poison_on_hit_%", 100 },
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+				"base_skill_can_be_blocked",
+				"base_skill_can_be_avoided_by_dodge_roll",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["VaalZealotColdCleave"] = {
+	name = "Basic Attack",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/iconbasicattack.dds",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.RangedAttack] = true, [SkillType.MirageArcherCanUse] = true, [SkillType.Projectile] = true, [SkillType.Strike] = true, [SkillType.Melee] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1.67,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 1.8, cooldown = 5.5, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "Basic Attack",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				melee = true,
+				projectile = true,
+			},
+			constantStats = {
+				{ "active_skill_base_physical_damage_%_to_convert_to_cold", 60 },
+				{ "hit_damage_freeze_multiplier_+%", 40 },
+			},
+			stats = {
+				"active_skill_damage_+%_final",
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			notMinionStat = {
+				"active_skill_damage_+%_final",
+			},
+			levels = {
+				[1] = { 0, statInterpolation = { 1, }, actorLevel = 1, },
+				[2] = { 15, statInterpolation = { 1, }, actorLevel = 45, },
+				[3] = { 30, statInterpolation = { 1, }, actorLevel = 68, },
+			},
+		},
+	}
+}
+skills["VaalZealotFireCleave"] = {
+	name = "Basic Attack",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/iconbasicattack.dds",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.RangedAttack] = true, [SkillType.MirageArcherCanUse] = true, [SkillType.Projectile] = true, [SkillType.Strike] = true, [SkillType.Melee] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1.67,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 1.8, cooldown = 5.5, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "Basic Attack",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				melee = true,
+				projectile = true,
+			},
+			constantStats = {
+				{ "active_skill_base_physical_damage_%_to_convert_to_fire", 60 },
+			},
+			stats = {
+				"active_skill_damage_+%_final",
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			notMinionStat = {
+				"active_skill_damage_+%_final",
+			},
+			levels = {
+				[1] = { 0, statInterpolation = { 1, }, actorLevel = 1, },
+				[2] = { 15, statInterpolation = { 1, }, actorLevel = 45, },
+				[3] = { 30, statInterpolation = { 1, }, actorLevel = 68, },
+			},
+		},
+	}
+}
+skills["GAVaalZealotLightningSlam"] = {
+	name = "GAVaalZealotLightningSlam",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1.67,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 1.7, cooldown = 6, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "GAVaalZealotLightningSlam",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "melee_range_+", 40 },
+				{ "active_skill_base_physical_damage_%_to_convert_to_lightning", 40 },
+				{ "active_skill_shock_as_though_damage_+%_final", 50 },
+			},
+			stats = {
+				"active_skill_damage_+%_final",
+			},
+			notMinionStat = {
+				"active_skill_damage_+%_final",
+			},
+			levels = {
+				[1] = { 0, statInterpolation = { 1, }, actorLevel = 1, },
+				[2] = { 15, statInterpolation = { 1, }, actorLevel = 45, },
+				[3] = { 30, statInterpolation = { 1, }, actorLevel = 68, },
+			},
+		},
+	}
+}
+skills["MMSVaalZealotBloodMortar"] = {
+	name = "MMSVaalZealotBloodMortar",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/passives/MaceNotable2.dds",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Projectile] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.Triggerable] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1.2,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { critChance = 5, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "Mortar",
+			baseEffectiveness = 3.2999999523163,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				projectile = true,
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "spell_maximum_action_distance_+%", -35 },
+				{ "active_skill_projectile_speed_+%_variation_final", 15 },
+				{ "projectile_spread_radius", 5 },
+				{ "base_number_of_projectiles", 1 },
+			},
+			stats = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+				"base_is_projectile",
+				"projectile_uses_contact_position",
+				"maintain_projectile_direction_when_using_contact_position",
+				"action_attack_or_cast_time_uses_animation_length",
+				"projectile_ballistic_angle_from_reference_event",
+				"use_scaled_contact_offset",
+			},
+			notMinionStat = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["CGEVaalZealotBloodGround"] = {
+	name = "CGEVaalZealotBloodGround",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Area] = true, [SkillType.Hit] = true, [SkillType.Triggerable] = true, [SkillType.Duration] = true, [SkillType.AreaSpell] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 2,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 10, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "CGEVaalZealotBloodGround",
+			baseEffectiveness = 11,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				area = true,
+				duration = true,
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "ground_blood_art_variation", 1000 },
+				{ "base_skill_effect_duration", 6500 },
+				{ "active_skill_area_of_effect_radius_+%_final", -20 },
+			},
+			stats = {
+				"base_physical_damage_to_deal_per_minute",
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { 16.666667039196, statInterpolation = { 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MPSVaalZealotColdProjectile"] = {
+	name = "MPSVaalZealotColdProjectile",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/passives/MaceNotable2.dds",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Projectile] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.Triggerable] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1.2,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { critChance = 7, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "Projectile",
+			baseEffectiveness = 3,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				projectile = true,
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "spell_maximum_action_distance_+%", -30 },
+			},
+			stats = {
+				"spell_minimum_base_cold_damage",
+				"spell_maximum_base_cold_damage",
+				"base_is_projectile",
+				"use_scaled_contact_offset",
+				"projectile_uses_contact_position",
+				"maintain_projectile_direction_when_using_contact_position",
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			notMinionStat = {
+				"spell_minimum_base_cold_damage",
+				"spell_maximum_base_cold_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["VaalZealotColdEyeOfWinter"] = {
+	name = "Eye of Winter",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/FrozenSphere.dds",
+	description = "Fires a single eye projectile which constantly releases shard projectiles in a spiral. The shards will damage enemies they impact, dealing cold damage. The eye cannot damage enemies. When the eye dissipates or collides with terrain, it releases a faster spiral of extra shards.",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.Projectile] = true, [SkillType.ProjectileSpiral] = true, [SkillType.SingleMainProjectile] = true, [SkillType.Cold] = true, [SkillType.Totemable] = true, [SkillType.Multicastable] = true, [SkillType.Unleashable] = true, [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 10.5, critChance = 7, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "Eye of Winter",
+			baseEffectiveness = 2,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				projectile = true,
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "freezing_pulse_damage_+%_final_at_long_range", 0 },
+				{ "eye_of_winter_base_explosion_shards", 0 },
+				{ "projectile_firing_forward_distance_override", 100 },
+				{ "base_projectile_speed_+%", -20 },
+				{ "eye_of_winter_spiral_fire_frequency_+%", -60 },
+			},
+			stats = {
+				"spell_minimum_base_cold_damage",
+				"spell_maximum_base_cold_damage",
+				"base_is_projectile",
+				"single_primary_projectile",
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			notMinionStat = {
+				"spell_minimum_base_cold_damage",
+				"spell_maximum_base_cold_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GTVaalZealotSpearFireStorm"] = {
+	name = "GTVaalZealotSpearFireStorm",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 2,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 10, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "GTVaalZealotSpearFireStorm",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "spell_maximum_action_distance_+%", -30 },
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MPSVaalZealotFireProjectile"] = {
+	name = "MPSVaalZealotFireProjectile",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/passives/MaceNotable2.dds",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Projectile] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.Triggerable] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1.2,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { critChance = 6, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "Projectile",
+			baseEffectiveness = 3.5,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				projectile = true,
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "spell_maximum_action_distance_+%", -35 },
+			},
+			stats = {
+				"spell_minimum_base_fire_damage",
+				"spell_maximum_base_fire_damage",
+				"base_is_projectile",
+				"use_scaled_contact_offset",
+				"projectile_uses_contact_position",
+				"maintain_projectile_direction_when_using_contact_position",
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			notMinionStat = {
+				"spell_minimum_base_fire_damage",
+				"spell_maximum_base_fire_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["EDSVaalZealotFireStorm"] = {
+	name = "EDSVaalZealotFireStorm",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { critChance = 6, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "EDSVaalZealotFireStorm",
+			baseEffectiveness = 7,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			stats = {
+				"spell_minimum_base_fire_damage",
+				"spell_maximum_base_fire_damage",
+				"action_attack_or_cast_time_uses_animation_length",
+				"is_area_damage",
+				"base_cannot_be_blocked",
+				"base_skill_can_be_avoided_by_dodge_roll",
+			},
+			notMinionStat = {
+				"spell_minimum_base_fire_damage",
+				"spell_maximum_base_fire_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["DTTVaalGuardSpearLeap"] = {
+	name = "DTTVaalGuardSpearLeap",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Movement] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 4.5, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "DTTVaalGuardSpearLeap",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+			},
+			constantStats = {
+				{ "walk_emerge_extra_distance", -15 },
+				{ "leap_slam_minimum_distance", 15 },
+				{ "spell_maximum_action_distance_+%", -50 },
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GAVaalGuardSpearLeapImpact"] = {
+	name = "GAVaalGuardSpearLeapImpact",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GAVaalGuardSpearLeapImpact",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			stats = {
+				"is_area_damage",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GAVaalGoliathCrystalStomp"] = {
+	name = "GAVaalGoliathCrystalStomp",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 5, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "GAVaalGoliathCrystalStomp",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			stats = {
+				"is_area_damage",
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MPAVaalGoliathLivingCannisterCrystal"] = {
+	name = "MPAVaalGoliathLivingCannisterCrystal",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.RangedAttack] = true, [SkillType.MirageArcherCanUse] = true, [SkillType.Projectile] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "MPAVaalGoliathLivingCannisterCrystal",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				projectile = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "projectile_ballistic_gravity_override", 1381 },
+				{ "active_skill_projectile_speed_+%_variation_final", 0 },
+			},
+			stats = {
+				"base_is_projectile",
+				"projectile_uses_contact_position",
+				"maintain_projectile_direction_when_using_contact_position",
+				"action_attack_or_cast_time_uses_animation_length",
+				"base_deal_no_damage",
+				"projectile_ballistic_angle_from_reference_event",
+				"ballistic_projectiles_always_bounce",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GSVaalGoliathCrystalExplosion"] = {
+	name = "GSVaalGoliathCrystalExplosion",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GSVaalGoliathCrystalExplosion",
+			baseEffectiveness = 4,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "geometry_spell",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			stats = {
+				"spell_minimum_base_fire_damage",
+				"spell_maximum_base_fire_damage",
+				"is_area_damage",
+				"base_is_projectile",
+			},
+			notMinionStat = {
+				"spell_minimum_base_fire_damage",
+				"spell_maximum_base_fire_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["EASBloodBatherFlameEnrage"] = {
+	name = "EASBloodBatherFlameEnrage",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "EASBloodBatherFlameEnrage",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["CGEBloodBatherFireGround"] = {
+	name = "CGEBloodBatherFireGround",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Area] = true, [SkillType.Hit] = true, [SkillType.Triggerable] = true, [SkillType.Duration] = true, [SkillType.AreaSpell] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "CGEBloodBatherFireGround",
+			baseEffectiveness = 2.6400001049042,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				area = true,
+				duration = true,
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "active_skill_area_of_effect_radius_+%_final", -45 },
+				{ "base_skill_effect_duration", 3000 },
+				{ "ground_fire_art_variation", 1004 },
+			},
+			stats = {
+				"base_fire_damage_to_deal_per_minute",
+			},
+			notMinionStat = {
+				"base_fire_damage_to_deal_per_minute",
+			},
+			levels = {
+				[1] = { 16.666667039196, statInterpolation = { 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GABloodBatherMaceGroundSlam"] = {
+	name = "GABloodBatherMaceGroundSlam",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 1.55, cooldown = 5, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "Slam",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "attack_maximum_action_distance_+", 8 },
+			},
+			stats = {
+				"is_area_damage",
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GABloodBatherMaceGroundSlamFire"] = {
+	name = "GABloodBatherMaceGroundSlamFire",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 1.55, cooldown = 5, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "Slam",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "attack_maximum_action_distance_+", 8 },
+			},
+			stats = {
+				"is_area_damage",
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MPSBloodBatherFlailFireBall"] = {
+	name = "MPSBloodBatherFlailFireBall",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/passives/MaceNotable2.dds",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Projectile] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.Triggerable] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 3, critChance = 5, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "Projectile",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				projectile = true,
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "projectile_spread_radius", 6 },
+				{ "spell_maximum_action_distance_+%", -40 },
+				{ "number_of_additional_projectiles", 4 },
+			},
+			stats = {
+				"spell_minimum_base_fire_damage",
+				"spell_maximum_base_fire_damage",
+				"base_is_projectile",
+				"projectile_uses_contact_position",
+				"projectile_uses_contact_direction",
+				"action_attack_or_cast_time_uses_animation_length",
+				"projectile_ballistic_angle_from_reference_event",
+				"base_deal_no_damage",
+				"distribute_projectiles_over_contact_points",
+			},
+			notMinionStat = {
+				"spell_minimum_base_fire_damage",
+				"spell_maximum_base_fire_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GSBloodBatherFlailProj"] = {
+	name = "GSBloodBatherFlailProj",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { critChance = 5.5, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GSBloodBatherFlailProj",
+			baseEffectiveness = 2.7999999523163,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "geometry_spell",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			stats = {
+				"spell_minimum_base_fire_damage",
+				"spell_maximum_base_fire_damage",
+				"is_area_damage",
+				"base_skill_can_be_blocked",
+				"base_is_projectile",
+				"base_skill_can_be_avoided_by_dodge_roll",
+			},
+			notMinionStat = {
+				"spell_minimum_base_fire_damage",
+				"spell_maximum_base_fire_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GSBloodBatherFlailProjAir"] = {
+	name = "GSBloodBatherFlailProjAir",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { critChance = 5.5, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GSBloodBatherFlailProjAir",
+			baseEffectiveness = 2.7999999523163,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "geometry_spell",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			stats = {
+				"spell_minimum_base_fire_damage",
+				"spell_maximum_base_fire_damage",
+				"is_area_damage",
+				"base_skill_can_be_blocked",
+				"base_is_projectile",
+				"base_skill_can_be_avoided_by_dodge_roll",
+			},
+			notMinionStat = {
+				"spell_minimum_base_fire_damage",
+				"spell_maximum_base_fire_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["BloodBatherBlazingSpear"] = {
+	name = "Blazing Lance",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/HuntressBlazingLance.dds",
+	description = "Throw a spear leaving a trail of Fire in its wake, Burning enemies. Then throws a second spear in the same direction, causing the trail of Fire to expand outwards.",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.Projectile] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.RangedAttack] = true, [SkillType.Fire] = true, [SkillType.Barrageable] = true, [SkillType.Spear] = true, [SkillType.UsableWhileMounted] = true, [SkillType.AttackInPlace] = true, },
+	weaponTypes = {
+		["Spear"] = true,
+	},
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "Blazing Lance",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				projectile = true,
+			},
+			constantStats = {
+				{ "active_skill_base_physical_damage_%_to_convert_to_fire", 100 },
+				{ "base_secondary_skill_effect_duration", 200 },
+				{ "base_skill_effect_duration", 2000 },
+				{ "fire_wake_spear_wall_speed", 500 },
+			},
+			stats = {
+				"attack_minimum_added_fire_damage",
+				"attack_maximum_added_fire_damage",
+				"base_is_projectile",
+				"use_scaled_contact_offset",
+				"always_pierce",
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GASlumsFilfthMonsterSlam"] = {
+	name = "GASlumsFilfthMonsterSlam",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 1.15, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GASlumsFilfthMonsterSlam",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "voll_slam_damage_+%_final_at_centre", 25 },
+			},
+			stats = {
+				"is_area_damage",
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GASlumsFilfthMonsterSlamMinor"] = {
+	name = "GASlumsFilfthMonsterSlamMinor",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 0.75, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GASlumsFilfthMonsterSlamMinor",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "voll_slam_damage_+%_final_at_centre", 25 },
+			},
+			stats = {
+				"is_area_damage",
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["EAASlumsFilfthMonsterDoubleSlam"] = {
+	name = "EAASlumsFilfthMonsterDoubleSlam",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Attack] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 6, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "EAASlumsFilfthMonsterDoubleSlam",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+			},
+			constantStats = {
+				{ "attack_maximum_action_distance_+", 14 },
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["EAASlumsFilfthMonsterRollSlam"] = {
+	name = "EAASlumsFilfthMonsterRollSlam",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Attack] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 8, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "EAASlumsFilfthMonsterRollSlam",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+			},
+			constantStats = {
+				{ "attack_maximum_action_distance_+", 61 },
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["EAASlumsFilfthMonsterOverheadSlam"] = {
+	name = "EAASlumsFilfthMonsterOverheadSlam",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Attack] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "EAASlumsFilfthMonsterOverheadSlam",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+			},
+			constantStats = {
+				{ "attack_maximum_action_distance_+", 10 },
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MAASSlumsFilthCombo"] = {
+	name = "Basic Attack",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/iconbasicattack.dds",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.RangedAttack] = true, [SkillType.MirageArcherCanUse] = true, [SkillType.Projectile] = true, [SkillType.Strike] = true, [SkillType.Melee] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "Basic Attack",
+			baseEffectiveness = 0,
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				melee = true,
+				projectile = true,
+			},
+			constantStats = {
+				{ "attack_maximum_action_distance_+", 0 },
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["PrisonSkeletonWalkEmerge"] = {
+	name = "PrisonSkeletonWalkEmerge",
+	hidden = true,
+	icon = "",
+	skillTypes = { },
+	castTime = 1.772,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "PrisonSkeletonWalkEmerge",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+			},
+			constantStats = {
+				{ "walk_emerge_distance", 195 },
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["SOGoblinVoltaxicStorm"] = {
+	name = "SOGoblinVoltaxicStorm",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, [SkillType.Spell] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "SOGoblinVoltaxicStorm",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "spell_maximum_action_distance_+%", -45 },
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GSGoblinVoltaxicStorm"] = {
+	name = "GSGoblinVoltaxicStorm",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { critChance = 5, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GSGoblinVoltaxicStorm",
+			baseEffectiveness = 4.25,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "geometry_spell",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "active_skill_base_physical_damage_%_to_convert_to_lightning", 40 },
+			},
+			stats = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+				"is_area_damage",
+			},
+			notMinionStat = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GTGoblinVoltaxicStorm"] = {
+	name = "GTGoblinVoltaxicStorm",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 8, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "GTGoblinVoltaxicStorm",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "spell_maximum_action_distance_+%", -45 },
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GTConqGoblinVoltaxicStormLesser"] = {
+	name = "GTConqGoblinVoltaxicStormLesser",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GTConqGoblinVoltaxicStormLesser",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GTConqGoblinVoltaxicStormGreater"] = {
+	name = "GTConqGoblinVoltaxicStormGreater",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GTConqGoblinVoltaxicStormGreater",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["EASGoblinDance"] = {
+	name = "EASGoblinDance",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "EASGoblinDance",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+			},
+			constantStats = {
+				{ "attack_maximum_action_distance_+", 10 },
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["EASConqGoblinShamanGesture"] = {
+	name = "EASConqGoblinShamanGesture",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "EASConqGoblinShamanGesture",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["EASConqGoblinShamanJumpDown"] = {
+	name = "EASConqGoblinShamanJumpDown",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "EASConqGoblinShamanJumpDown",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["KaruiSpiritDodgeLeft"] = {
+	name = "KaruiSpiritDodgeLeft",
+	hidden = true,
+	icon = "",
+	skillTypes = { },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "KaruiSpiritDodgeLeft",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+			},
+			constantStats = {
+				{ "monster_dodge_distance", 20 },
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["KaruiSpiritDodgeRight"] = {
+	name = "KaruiSpiritDodgeRight",
+	hidden = true,
+	icon = "",
+	skillTypes = { },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "KaruiSpiritDodgeRight",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+			},
+			constantStats = {
+				{ "monster_dodge_direction", 1 },
+				{ "monster_dodge_distance", 20 },
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GAOctopusParasiteSpammableSlam"] = {
+	name = "GAOctopusParasiteSpammableSlam",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 1.15, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GAOctopusParasiteSpammableSlam",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "voll_slam_damage_+%_final_at_centre", 15 },
+			},
+			stats = {
+				"is_area_damage",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GAOctopusParasiteInkSpray"] = {
+	name = "GAOctopusParasiteInkSpray",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 8, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "GAOctopusParasiteInkSpray",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "global_chance_to_blind_on_hit_%", 100 },
+				{ "attack_maximum_action_distance_+", 15 },
+			},
+			stats = {
+				"is_area_damage",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["EASOctopusParasiteWaterBalls"] = {
+	name = "EASOctopusParasiteWaterBalls",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 10, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "EASOctopusParasiteWaterBalls",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["DTTExpeditionCarrierAntPounce"] = {
+	name = "DTTExpeditionCarrierAntPounce",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Movement] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 14, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "DTTExpeditionCarrierAntPounce",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+			},
+			constantStats = {
+				{ "walk_emerge_extra_distance", -9 },
+				{ "leap_slam_minimum_distance", 40 },
+				{ "skill_maximum_travel_distance", 60 },
+				{ "spell_maximum_action_distance_+%", -50 },
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["CGECarrierAntPounce"] = {
+	name = "CGECarrierAntPounce",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Area] = true, [SkillType.Hit] = true, [SkillType.Triggerable] = true, [SkillType.Duration] = true, [SkillType.AreaSpell] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "CGECarrierAntPounce",
+			baseEffectiveness = 9,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				area = true,
+				duration = true,
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "ground_caustic_art_variation", 1013 },
+				{ "active_skill_area_of_effect_radius_+%_final", 25 },
+				{ "base_skill_effect_duration", 13000 },
+			},
+			stats = {
+				"base_physical_damage_to_deal_per_minute",
+				"is_area_damage",
+			},
+			levels = {
+				[1] = { 16.666667039196, statInterpolation = { 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["TCExpeditionAntCarrierCharge"] = {
+	name = "Table Charge",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/iconshieldcharge.dds",
+	description = "Charges at an enemy, bashing it with the character's shield and striking it. This knocks it back and stuns it. Enemies in the way are pushed to the side. Damage and stun are proportional to distance travelled. Cannot be supported by Multistrike.",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.Melee] = true, [SkillType.Strike] = true, [SkillType.Movement] = true, [SkillType.Travel] = true, [SkillType.AttackInPlace] = true, },
+	weaponTypes = {
+		["Claw"] = true,
+		["Dagger"] = true,
+		["Flail"] = true,
+		["None"] = true,
+		["One Hand Axe"] = true,
+		["One Hand Mace"] = true,
+		["One Hand Sword"] = true,
+		["Spear"] = true,
+	},
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 0.2, cooldown = 14, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "Table Charge",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				melee = true,
+			},
+			stats = {
+				"ignores_proximity_shield",
+				"is_area_damage",
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GAAntCarrierCharge"] = {
+	name = "GAAntCarrierCharge",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 1.5, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GAAntCarrierCharge",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "base_chance_to_poison_on_hit_%", 100 },
+			},
+			stats = {
+				"is_area_damage",
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GAAntCarrierLeapImpact"] = {
+	name = "GAAntCarrierLeapImpact",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 1.25, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GAAntCarrierLeapImpact",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "voll_slam_damage_+%_final_at_centre", 25 },
+			},
+			stats = {
+				"is_area_damage",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GSCreepyHagProjectileChannel"] = {
+	name = "GSCreepyHagProjectileChannel",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Channel] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GSCreepyHagProjectileChannel",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GSCreepyHagCurse"] = {
+	name = "GSCreepyHagCurse",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 10, critChance = 5, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "GSCreepyHagCurse",
+			baseEffectiveness = 6,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "geometry_spell",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "active_skill_hit_damage_freeze_multiplier_+%_final", 200 },
+				{ "spell_maximum_action_distance_+%", -37 },
+			},
+			stats = {
+				"spell_minimum_base_cold_damage",
+				"spell_maximum_base_cold_damage",
+			},
+			notMinionStat = {
+				"spell_minimum_base_cold_damage",
+				"spell_maximum_base_cold_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MPSCreepyHagProjectile"] = {
+	name = "MPSCreepyHagProjectile",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/passives/MaceNotable2.dds",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Projectile] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.Triggerable] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { critChance = 5, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "Projectile",
+			baseEffectiveness = 3,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				projectile = true,
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "active_skill_hit_damage_freeze_multiplier_+%_final", 50 },
+				{ "spell_maximum_action_distance_+%", -37 },
+			},
+			stats = {
+				"spell_minimum_base_cold_damage",
+				"spell_maximum_base_cold_damage",
+				"base_is_projectile",
+				"use_scaled_contact_offset",
+				"projectile_uses_contact_position",
+				"maintain_projectile_direction_when_using_contact_position",
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			notMinionStat = {
+				"spell_minimum_base_cold_damage",
+				"spell_maximum_base_cold_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["EASCreepyHagTeleport"] = {
+	name = "EASCreepyHagTeleport",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 1.5, levelRequirement = 0, storedUses = 3, },
+	},
+	statSets = {
+		[1] = {
+			label = "EASCreepyHagTeleport",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+			},
+			constantStats = {
+				{ "spell_maximum_action_distance_+%", -30 },
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["CGERootedSporeLightning"] = {
+	name = "CGERootedSporeLightning",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Area] = true, [SkillType.Hit] = true, [SkillType.Triggerable] = true, [SkillType.Duration] = true, [SkillType.AreaSpell] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "CGERootedSporeLightning",
+			baseEffectiveness = 9,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				area = true,
+				duration = true,
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "active_skill_area_of_effect_radius_+%_final", -60 },
+				{ "base_skill_effect_duration", 3000 },
+				{ "ground_sulphite_art_variation", 1000 },
+			},
+			stats = {
+				"base_physical_damage_to_deal_per_minute",
+				"base_lightning_damage_to_deal_per_minute",
+			},
+			levels = {
+				[1] = { 8.3333335195979, 8.3333335195979, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["EASRootedStartSpores"] = {
+	name = "EASRootedStartSpores",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 15, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "EASRootedStartSpores",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+			},
+			constantStats = {
+				{ "spell_maximum_action_distance_+%", -75 },
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["CGERootedSporeLightningStun"] = {
+	name = "CGERootedSporeLightningStun",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Area] = true, [SkillType.Hit] = true, [SkillType.Triggerable] = true, [SkillType.Duration] = true, [SkillType.AreaSpell] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 4, levelRequirement = 0, storedUses = 2, },
+	},
+	statSets = {
+		[1] = {
+			label = "CGERootedSporeLightningStun",
+			baseEffectiveness = 9,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				area = true,
+				duration = true,
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "active_skill_area_of_effect_radius_+%_final", -40 },
+				{ "base_skill_effect_duration", 3000 },
+				{ "ground_sulphite_art_variation", 1000 },
+			},
+			stats = {
+				"base_physical_damage_to_deal_per_minute",
+				"base_lightning_damage_to_deal_per_minute",
+			},
+			levels = {
+				[1] = { 8.3333335195979, 8.3333335195979, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GABagLadySlamChaos"] = {
+	name = "GABagLadySlamChaos",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 1.5, cooldown = 5, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "Slam",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "attack_maximum_action_distance_+", 5 },
+				{ "base_chance_to_poison_on_hit_%", 33 },
+				{ "voll_slam_damage_+%_final_at_centre", 20 },
+			},
+			stats = {
+				"is_area_damage",
+				"action_attack_or_cast_time_uses_animation_length",
+				"visual_hit_effect_chaos_is_green",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["CGEBagLadyCausticGround"] = {
+	name = "CGEBagLadyCausticGround",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Area] = true, [SkillType.Hit] = true, [SkillType.Triggerable] = true, [SkillType.Duration] = true, [SkillType.AreaSpell] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "CGEBagLadyCausticGround",
+			baseEffectiveness = 7,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				area = true,
+				duration = true,
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "active_skill_area_of_effect_radius_+%_final", 0 },
+				{ "base_skill_effect_duration", 6000 },
+				{ "ground_caustic_art_variation", 1013 },
+			},
+			stats = {
+				"base_chaos_damage_to_deal_per_minute",
+			},
+			levels = {
+				[1] = { 16.666667039196, statInterpolation = { 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GABagLadySlamPhysical"] = {
+	name = "GABagLadySlamPhysical",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 1.5, cooldown = 5, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "Slam",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "attack_maximum_action_distance_+", 5 },
+				{ "active_skill_hit_damage_stun_multiplier_+%_final", 100 },
+				{ "voll_slam_damage_+%_final_at_centre", 20 },
+			},
+			stats = {
+				"is_area_damage",
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GSScreecherScreech"] = {
+	name = "GSScreecherScreech",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { critChance = 5, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GSScreecherScreech",
+			baseEffectiveness = 0.69999998807907,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "geometry_spell",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "spell_maximum_action_distance_+%", -66 },
+				{ "base_skill_effect_duration", 3000 },
+			},
+			stats = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+			},
+			notMinionStat = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GTScreecherScreech"] = {
+	name = "GTScreecherScreech",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GTScreecherScreech",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "spell_maximum_action_distance_+%", -60 },
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GSRootedRootCascade"] = {
+	name = "GSRootedRootCascade",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { critChance = 5, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GSRootedRootCascade",
+			baseEffectiveness = 3.25,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "geometry_spell",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			stats = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+				"is_area_damage",
+				"base_skill_can_be_blocked",
+				"base_skill_can_be_avoided_by_dodge_roll",
+			},
+			notMinionStat = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GTRootedRootCascade"] = {
+	name = "GTRootedRootCascade",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 5, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "GTRootedRootCascade",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "spell_maximum_action_distance_+%", -55 },
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GARootedScytheCleave"] = {
+	name = "Basic Attack",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/iconbasicattack.dds",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.RangedAttack] = true, [SkillType.MirageArcherCanUse] = true, [SkillType.Projectile] = true, [SkillType.Strike] = true, [SkillType.Melee] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 1.25, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "Basic Attack",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				melee = true,
+				projectile = true,
+			},
+			constantStats = {
+				{ "attack_maximum_action_distance_+", 2 },
+			},
+			stats = {
+				"is_area_damage",
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GARootedWhip"] = {
+	name = "Basic Attack",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/iconbasicattack.dds",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.RangedAttack] = true, [SkillType.MirageArcherCanUse] = true, [SkillType.Projectile] = true, [SkillType.Strike] = true, [SkillType.Melee] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 1.05, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "Basic Attack",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				melee = true,
+				projectile = true,
+			},
+			constantStats = {
+				{ "attack_maximum_action_distance_+", 3 },
+			},
+			stats = {
+				"is_area_damage",
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GSRootedHeadPop"] = {
+	name = "GSRootedHeadPop",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GSRootedHeadPop",
+			baseEffectiveness = 4.25,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "geometry_spell",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "active_skill_base_physical_damage_%_to_convert_to_fire", 33 },
+			},
+			stats = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+				"is_area_damage",
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			notMinionStat = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MPSRootedHeadSpike"] = {
+	name = "MPSRootedHeadSpike",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.RangedAttack] = true, [SkillType.MirageArcherCanUse] = true, [SkillType.Projectile] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "MPSRootedHeadSpike",
+			baseEffectiveness = 0.5,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				projectile = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "projectile_spread_radius", 15 },
+				{ "active_skill_base_physical_damage_%_to_convert_to_fire", 66 },
+			},
+			stats = {
+				"base_is_projectile",
+				"projectile_uses_contact_position",
+				"action_attack_or_cast_time_uses_animation_length",
+				"projectile_ballistic_angle_from_target_distance",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GTRootedGuyHeadExplode"] = {
+	name = "GTRootedGuyHeadExplode",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 6, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "GTRootedGuyHeadExplode",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "spell_maximum_action_distance_+%", -60 },
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GPSRootedGuy4Proj"] = {
+	name = "GPSRootedGuy4Proj",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { critChance = 5, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GPSRootedGuy4Proj",
+			baseEffectiveness = 2.2000000476837,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "spell_maximum_action_distance_+%", -45 },
+			},
+			stats = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+				"base_is_projectile",
+				"use_scaled_contact_offset",
+				"projectile_uses_contact_position",
+				"base_deal_no_damage",
+				"base_skill_can_be_blocked",
+				"base_skill_can_be_avoided_by_dodge_roll",
+			},
+			notMinionStat = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GTRootedSporeProjectilePlacement"] = {
+	name = "GTRootedSporeProjectilePlacement",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 9, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "GTRootedSporeProjectilePlacement",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "spell_maximum_action_distance_+%", -45 },
+			},
+			stats = {
+				"base_skill_can_be_blocked",
+				"base_skill_can_be_avoided_by_dodge_roll",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["SORootedSporeProjectileOrigin"] = {
+	name = "SORootedSporeProjectileOrigin",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, [SkillType.Spell] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "SORootedSporeProjectileOrigin",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			stats = {
+				"base_skill_can_be_blocked",
+				"base_skill_can_be_avoided_by_dodge_roll",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GSRootedSporeProjectileImpact"] = {
+	name = "GSRootedSporeProjectileImpact",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { critChance = 5, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GSRootedSporeProjectileImpact",
+			baseEffectiveness = 2.2000000476837,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "geometry_spell",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "active_skill_base_physical_damage_%_to_convert_to_lightning", 30 },
+			},
+			stats = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+				"is_area_damage",
+				"base_is_projectile",
+				"base_skill_can_be_blocked",
+				"base_skill_can_be_avoided_by_dodge_roll",
+			},
+			notMinionStat = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GSRootedGuy4SporeProjectileCreateExplosion"] = {
+	name = "GSRootedGuy4SporeProjectileCreateExplosion",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { critChance = 5, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GSRootedGuy4SporeProjectileCreateExplosion",
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "geometry_spell",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "active_skill_base_physical_damage_%_to_convert_to_lightning", 70 },
+			},
+			stats = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+				"is_area_damage",
+				"base_skill_can_be_blocked",
+				"base_skill_can_be_avoided_by_dodge_roll",
+			},
+			notMinionStat = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MPSRootedHeadProjectile"] = {
+	name = "MPSRootedHeadProjectile",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/passives/MaceNotable2.dds",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Projectile] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.Triggerable] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "Projectile",
+			baseEffectiveness = 3,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				projectile = true,
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "spell_maximum_action_distance_+%", -50 },
+				{ "projectile_spread_radius", 5 },
+			},
+			stats = {
+				"spell_minimum_base_chaos_damage",
+				"spell_maximum_base_chaos_damage",
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+				"base_is_projectile",
+				"projectile_ballistic_angle_from_reference_event",
+				"projectile_uses_contact_position",
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			notMinionStat = {
+				"spell_minimum_base_chaos_damage",
+				"spell_maximum_base_chaos_damage",
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+			},
+			levels = {
+				[1] = { 0.40000000596046, 0.60000002384186, 0.40000000596046, 0.60000002384186, statInterpolation = { 3, 3, 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MPSRootedRootProjectile"] = {
+	name = "MPSRootedRootProjectile",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/passives/MaceNotable2.dds",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Projectile] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.Triggerable] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 20, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "Projectile",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				projectile = true,
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "spell_maximum_action_distance_+%", -40 },
+			},
+			stats = {
+				"base_is_projectile",
+				"projectile_uses_contact_position",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["SSMRootedRootPrison"] = {
+	name = "SSMRootedRootPrison",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Multicastable] = true, [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "SSMRootedRootPrison",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "alternate_minion", 1039 },
+				{ "number_of_monsters_to_summon", 1 },
+				{ "summon_specific_monsters_radius_+%", -95 },
+			},
+			stats = {
+				"summoned_monsters_are_minions",
+				"monster_no_drops_or_experience",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["EGRootedRevive"] = {
+	name = "EGRootedRevive",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "EGRootedRevive",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				triggerable = true,
+			},
+			constantStats = {
+				{ "generic_skill_trigger_id", 0 },
+				{ "generic_skill_trigger_%", 0 },
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GTRootedRootPrisonLeft"] = {
+	name = "GTRootedRootPrisonLeft",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GTRootedRootPrisonLeft",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GTRootedRootPrisonRight"] = {
+	name = "GTRootedRootPrisonRight",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GTRootedRootPrisonRight",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["TBRootedRevive"] = {
+	name = "TBRootedRevive",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "TBRootedRevive",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "generic_skill_trigger_skills_with_id", 1 },
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["EGRootedReviveDeath"] = {
+	name = "EGRootedReviveDeath",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "EGRootedReviveDeath",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				triggerable = true,
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["RSMRootedGuyRevive"] = {
+	name = "RSMRootedGuyRevive",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Area] = true, [SkillType.Triggerable] = true, [SkillType.AreaSpell] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "RSMRootedGuyRevive",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				area = true,
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "generic_skill_trigger_id", 1 },
+				{ "generic_skill_trigger_%", 100 },
+				{ "active_skill_area_of_effect_radius_+%_final", -90 },
+			},
+			stats = {
+				"skill_allow_base_use_time_when_using_anim_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["RootedGrowingGround"] = {
+	name = "RootedGrowingGround",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Area] = true, [SkillType.Hit] = true, [SkillType.Triggerable] = true, [SkillType.AreaSpell] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "RootedGrowingGround",
+			baseEffectiveness = 5,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				area = true,
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "base_skill_effect_duration", 10000 },
+				{ "ground_fire_art_variation", 1001 },
+				{ "active_skill_area_of_effect_+%_final", -85 },
+			},
+			stats = {
+				"base_fire_damage_to_deal_per_minute",
+				"is_area_damage",
+			},
+			notMinionStat = {
+				"base_fire_damage_to_deal_per_minute",
+			},
+			levels = {
+				[1] = { 6, statInterpolation = { 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GSRootedHeadProjectileImpact"] = {
+	name = "GSRootedHeadProjectileImpact",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GSRootedHeadProjectileImpact",
+			baseEffectiveness = 3.5,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "geometry_spell",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			stats = {
+				"spell_minimum_base_chaos_damage",
+				"spell_maximum_base_chaos_damage",
+				"is_area_damage",
+				"base_is_projectile",
+			},
+			notMinionStat = {
+				"spell_minimum_base_chaos_damage",
+				"spell_maximum_base_chaos_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MDRootedGuyFissure"] = {
+	name = "MDRootedGuyFissure",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Multicastable] = true, [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, [SkillType.Spell] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "MDRootedGuyFissure",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "spell_maximum_action_distance_+%", -40 },
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GSRootedGuyFissureDamage"] = {
+	name = "GSRootedGuyFissureDamage",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { critChance = 5, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GSRootedGuyFissureDamage",
+			baseEffectiveness = 2.0999999046326,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "geometry_spell",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			stats = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+				"is_area_damage",
+			},
+			notMinionStat = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GTRootedGuyPods"] = {
+	name = "GTRootedGuyPods",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 7, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "GTRootedGuyPods",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "spell_maximum_action_distance_+%", -65 },
+				{ "active_skill_cast_speed_+%_final", -12 },
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GSRootedGuyPodDamage"] = {
+	name = "GSRootedGuyPodDamage",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { critChance = 5, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GSRootedGuyPodDamage",
+			baseEffectiveness = 1.5,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "geometry_spell",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			stats = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+				"is_area_damage",
+			},
+			notMinionStat = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MASTumourStatue2Flurry"] = {
+	name = "Basic Attack",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/iconbasicattack.dds",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.RangedAttack] = true, [SkillType.MirageArcherCanUse] = true, [SkillType.Projectile] = true, [SkillType.Strike] = true, [SkillType.Melee] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 0.5, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "Basic Attack",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				melee = true,
+				projectile = true,
+			},
+			constantStats = {
+				{ "attack_maximum_action_distance_+", 9 },
+			},
+			stats = {
+				"skill_can_fire_arrows",
+				"skill_can_fire_wand_projectiles",
+				"action_attack_or_cast_time_uses_animation_length",
+				"projectile_uses_contact_position",
+				"use_scaled_contact_offset",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MASTumourStatue3Puncture"] = {
+	name = "Basic Attack",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/iconbasicattack.dds",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.RangedAttack] = true, [SkillType.MirageArcherCanUse] = true, [SkillType.Projectile] = true, [SkillType.Strike] = true, [SkillType.Melee] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 1.3, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "Basic Attack",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				melee = true,
+				projectile = true,
+			},
+			constantStats = {
+				{ "attack_maximum_action_distance_+", -1 },
+			},
+			stats = {
+				"skill_can_fire_arrows",
+				"skill_can_fire_wand_projectiles",
+				"action_attack_or_cast_time_uses_animation_length",
+				"projectile_uses_contact_position",
+				"use_scaled_contact_offset",
+				"attacks_inflict_bleeding_on_hit",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MPWTumourStatueRailgun"] = {
+	name = "MPWTumourStatueRailgun",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.RangedAttack] = true, [SkillType.MirageArcherCanUse] = true, [SkillType.Projectile] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 1.25, cooldown = 15, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "Projectile",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				projectile = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "spell_maximum_action_distance_+%", -45 },
+			},
+			stats = {
+				"base_is_projectile",
+				"action_attack_or_cast_time_uses_animation_length",
+				"check_for_targets_between_initiator_and_projectile_source",
+				"projectile_uses_contact_position",
+				"maintain_projectile_direction_when_using_contact_position",
+				"use_scaled_contact_offset",
+				"projectile_ballistic_angle_from_target_distance",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["TumourSpiderGooAttach"] = {
+	name = "Ensnaring Arrow",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/EnsnaringArrow.dds",
+	description = "Fires an arrow that remains in the ground behind its final target, tethering that enemy to it. Ensnared enemies always count as moving, and have less movement speed while trying to break the snare. The snare will break if they leave the area of effect.",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.RangedAttack] = true, [SkillType.MirageArcherCanUse] = true, [SkillType.Projectile] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.Totemable] = true, [SkillType.Triggerable] = true, [SkillType.Area] = true, [SkillType.Barrageable] = true, [SkillType.Bow] = true, [SkillType.AttackInPlace] = true, },
+	weaponTypes = {
+		["Bow"] = true,
+	},
+	castTime = 1.7,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "Ensnaring Arrow",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				area = true,
+				attack = true,
+				projectile = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "base_tethered_movement_speed_+%_final", -20 },
+				{ "base_tethered_movement_speed_+%_final_vs_unique_and_rare", -20 },
+				{ "tethering_arrow_display_rope_limit", 3 },
+				{ "base_projectile_speed_+%", -30 },
+				{ "base_skill_effect_duration", 10000 },
+				{ "attack_maximum_action_distance_+", 52 },
+			},
+			stats = {
+				"is_area_damage",
+				"base_is_projectile",
+				"projectile_uses_contact_position",
+				"base_deal_no_damage",
+				"use_scaled_contact_offset",
+				"global_always_hit",
+				"projectile_ballistic_angle_from_reference_event",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GSBabyTumourSpiderDeathExplode"] = {
+	name = "GSBabyTumourSpiderDeathExplode",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { critChance = 5, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GSBabyTumourSpiderDeathExplode",
+			baseEffectiveness = 5,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "geometry_spell",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "spell_maximum_action_distance_+%", -90 },
+			},
+			stats = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+				"is_area_damage",
+			},
+			notMinionStat = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["DTTTumourSpiderLeap"] = {
+	name = "Dash",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/iconbasicattack.dds",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.Movement] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 8, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "Dash",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+			},
+			constantStats = {
+				{ "walk_emerge_extra_distance", -10 },
+				{ "leap_slam_minimum_distance", 35 },
+				{ "skill_maximum_travel_distance", 70 },
+				{ "spell_maximum_action_distance_+%", -40 },
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GATumourSpiderLeapImpact"] = {
+	name = "GATumourSpiderLeapImpact",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 1.5, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GATumourSpiderLeapImpact",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GATumourSnakeSlam"] = {
+	name = "GATumourSnakeSlam",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GATumourSnakeSlam",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "voll_slam_damage_+%_final_at_centre", 50 },
+			},
+			stats = {
+				"is_area_damage",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GATumourSnakeStatueStabLance"] = {
+	name = "GATumourSnakeStatueStabLance",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 1.65, cooldown = 4, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "GATumourSnakeStatueStabLance",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "attack_maximum_action_distance_+", 13 },
+			},
+			stats = {
+				"is_area_damage",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MeleeAtAnimationSpeed3"] = {
+	name = "Basic Attack",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/iconbasicattack.dds",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.RangedAttack] = true, [SkillType.MirageArcherCanUse] = true, [SkillType.Projectile] = true, [SkillType.Strike] = true, [SkillType.Melee] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "Basic Attack",
+			baseEffectiveness = 0,
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				melee = true,
+				projectile = true,
+			},
+			stats = {
+				"skill_can_fire_arrows",
+				"skill_can_fire_wand_projectiles",
+				"action_attack_or_cast_time_uses_animation_length",
+				"projectile_uses_contact_position",
+				"use_scaled_contact_offset",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GABellBearerRingYourBell"] = {
+	name = "GABellBearerRingYourBell",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 1.1, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GABellBearerRingYourBell",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			stats = {
+				"base_skill_can_be_avoided_by_dodge_roll",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MPSIceHermitSpiderProjectile"] = {
+	name = "MPSIceHermitSpiderProjectile",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 2.66,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "MPSIceHermitSpiderProjectile",
+			baseEffectiveness = 3.1500000953674,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "projectile_spread_radius", 3 },
+				{ "spell_maximum_action_distance_+%", -37 },
+			},
+			stats = {
+				"spell_minimum_base_cold_damage",
+				"spell_maximum_base_cold_damage",
+				"base_is_projectile",
+				"projectile_ballistic_angle_from_target_distance",
+				"always_pierce",
+				"projectile_uses_contact_position",
+			},
+			notMinionStat = {
+				"spell_minimum_base_cold_damage",
+				"spell_maximum_base_cold_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["EASCarnivorousPlantPath"] = {
+	name = "EASCarnivorousPlantPath",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "EASCarnivorousPlantPath",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["EASCarnivorousPlantSummonVines"] = {
+	name = "EASCarnivorousPlantSummonVines",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 12, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "EASCarnivorousPlantSummonVines",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["CarnivorousPlantOrbProjectileFire"] = {
+	name = "CarnivorousPlantOrbProjectileFire",
+	hidden = true,
+	icon = "",
+	skillTypes = { },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 10, critChance = 5, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "CarnivorousPlantOrbProjectileFire",
+			baseEffectiveness = 2.0999999046326,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+			},
+			stats = {
+				"spell_minimum_base_fire_damage",
+				"spell_maximum_base_fire_damage",
+				"base_is_projectile",
+				"projectile_uses_contact_position",
+				"maintain_projectile_direction_when_using_contact_position",
+				"use_scaled_contact_offset",
+			},
+			notMinionStat = {
+				"spell_minimum_base_fire_damage",
+				"spell_maximum_base_fire_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GSPrimordialBatScreech"] = {
+	name = "GSPrimordialBatScreech",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { critChance = 6, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GSPrimordialBatScreech",
+			baseEffectiveness = 0.85000002384186,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "geometry_spell",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "spell_maximum_action_distance_+%", -75 },
+			},
+			stats = {
+				"spell_minimum_base_lightning_damage",
+				"spell_maximum_base_lightning_damage",
+				"is_area_damage",
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			notMinionStat = {
+				"spell_minimum_base_lightning_damage",
+				"spell_maximum_base_lightning_damage",
+			},
+			levels = {
+				[1] = { 0.5, 1.5, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["DTTPrimordialBeast3LeapAttack"] = {
+	name = "DTTPrimordialBeast3LeapAttack",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Movement] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "DTTPrimordialBeast3LeapAttack",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+			},
+			constantStats = {
+				{ "walk_emerge_extra_distance", -10 },
+				{ "leap_slam_minimum_distance", 25 },
+				{ "spell_maximum_action_distance_+%", -40 },
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GAPrimordialMonster3Leap"] = {
+	name = "GAPrimordialMonster3Leap",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 0.38, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GAPrimordialMonster3Leap",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			stats = {
+				"is_area_damage",
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["SSMPrimordialMothFirefly"] = {
+	name = "SSMPrimordialMothFirefly",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Multicastable] = true, [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 7, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "SSMPrimordialMothFirefly",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "alternate_minion", 1142 },
+				{ "number_of_monsters_to_summon", 1 },
+				{ "spell_maximum_action_distance_+%", -40 },
+				{ "summon_specific_monsters_in_front_offset", 150 },
+			},
+			stats = {
+				"summoned_monsters_are_minions",
+				"monster_no_drops_or_experience",
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["DTTScarecrowLeap"] = {
+	name = "Dash",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/iconbasicattack.dds",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.Movement] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 6, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "Dash",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+			},
+			constantStats = {
+				{ "walk_emerge_extra_distance", -15 },
+				{ "leap_slam_minimum_distance", 15 },
+				{ "spell_maximum_action_distance_+%", -50 },
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["EASScarecrowCrowStorm"] = {
+	name = "Basic Attack",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/iconbasicattack.dds",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.RangedAttack] = true, [SkillType.MirageArcherCanUse] = true, [SkillType.Projectile] = true, [SkillType.Strike] = true, [SkillType.Melee] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 12, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "Basic Attack",
+			baseEffectiveness = 0,
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				melee = true,
+				projectile = true,
+			},
+			stats = {
+				"skill_can_fire_arrows",
+				"skill_can_fire_wand_projectiles",
+				"action_attack_or_cast_time_uses_animation_length",
+				"projectile_uses_contact_position",
+				"use_scaled_contact_offset",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GAScarecrowLeapSlam"] = {
+	name = "GAScarecrowLeapSlam",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 1.8, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GAScarecrowLeapSlam",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			stats = {
+				"is_area_damage",
+				"base_skill_can_be_blocked",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GAScarecrowComboAttack1"] = {
+	name = "GAScarecrowComboAttack1",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GAScarecrowComboAttack1",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			stats = {
+				"is_area_damage",
+				"base_skill_can_be_blocked",
+				"base_skill_can_be_avoided_by_dodge_roll",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GAScarecrowComboAttack2"] = {
+	name = "GAScarecrowComboAttack2",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GAScarecrowComboAttack2",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			stats = {
+				"is_area_damage",
+				"base_skill_can_be_blocked",
+				"base_skill_can_be_avoided_by_dodge_roll",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GAScarecrowBeastBlade"] = {
+	name = "GAScarecrowBeastBlade",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 1.8, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GAScarecrowBeastBlade",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			stats = {
+				"is_area_damage",
+				"base_skill_can_be_blocked",
+				"base_skill_can_be_avoided_by_dodge_roll",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["CrowScarecrowCrows"] = {
+	name = "CrowScarecrowCrows",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 0.7, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "CrowScarecrowCrows",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GSScarecrowBeastRunemarkedBirdImpact"] = {
+	name = "GSScarecrowBeastRunemarkedBirdImpact",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { critChance = 5, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GSScarecrowBeastRunemarkedBirdImpact",
+			baseEffectiveness = 1.3300000429153,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "geometry_spell",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			stats = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+				"is_area_damage",
+			},
+			notMinionStat = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GTScarecrowBeastRunemarkedBirdStorm"] = {
+	name = "GTScarecrowBeastRunemarkedBirdStorm",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GTScarecrowBeastRunemarkedBirdStorm",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["EASScarecrowBeastRunemarkedBirdStorm"] = {
+	name = "EASScarecrowBeastRunemarkedBirdStorm",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "EASScarecrowBeastRunemarkedBirdStorm",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["EASPrimordialHoundChargeUp"] = {
+	name = "EASPrimordialHoundChargeUp",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 12, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "EASPrimordialHoundChargeUp",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GSPrimordialHoundNova"] = {
+	name = "GSPrimordialHoundNova",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GSPrimordialHoundNova",
+			baseEffectiveness = 2.5,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "geometry_spell",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "active_skill_base_physical_damage_%_to_convert_to_lightning", 70 },
+			},
+			stats = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+				"is_area_damage",
+			},
+			notMinionStat = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MPSCocoonLightningMortarCharged"] = {
+	name = "MPSCocoonLightningMortarCharged",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/passives/MaceNotable2.dds",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Projectile] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.Triggerable] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 4, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "Mortar",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				projectile = true,
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "spell_maximum_action_distance_+%", -30 },
+			},
+			stats = {
+				"base_is_projectile",
+				"projectile_uses_contact_position",
+				"action_attack_or_cast_time_uses_animation_length",
+				"projectile_ballistic_angle_from_reference_event",
+				"base_deal_no_damage",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MPSCocoonLightningMortar"] = {
+	name = "MPSCocoonLightningMortar",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/passives/MaceNotable2.dds",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Projectile] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.Triggerable] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 4, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "Mortar",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				projectile = true,
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "spell_maximum_action_distance_+%", -30 },
+			},
+			stats = {
+				"base_is_projectile",
+				"projectile_uses_contact_position",
+				"action_attack_or_cast_time_uses_animation_length",
+				"projectile_ballistic_angle_from_reference_event",
+				"base_deal_no_damage",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["EASCocoonLightingCharge"] = {
+	name = "EASCocoonLightingCharge",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 12, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "EASCocoonLightingCharge",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["TBCocoonLightningBeam"] = {
+	name = "TBCocoonLightningBeam",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { critChance = 6, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "TBCocoonLightningBeam",
+			baseEffectiveness = 1.1100000143051,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "generic_skill_trigger_skills_with_id", 1 },
+			},
+			stats = {
+				"spell_minimum_base_lightning_damage",
+				"spell_maximum_base_lightning_damage",
+			},
+			notMinionStat = {
+				"spell_minimum_base_lightning_damage",
+				"spell_maximum_base_lightning_damage",
+			},
+			levels = {
+				[1] = { 0.5, 1.5, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GSCocoonMortarImpact"] = {
+	name = "GSCocoonMortarImpact",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { critChance = 6, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GSCocoonMortarImpact",
+			baseEffectiveness = 3,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "geometry_spell",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			stats = {
+				"spell_minimum_base_lightning_damage",
+				"spell_maximum_base_lightning_damage",
+				"is_area_damage",
+				"base_is_projectile",
+			},
+			notMinionStat = {
+				"spell_minimum_base_lightning_damage",
+				"spell_maximum_base_lightning_damage",
+			},
+			levels = {
+				[1] = { 0.5, 1.5, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GSCocoonMortarImpactAir"] = {
+	name = "GSCocoonMortarImpactAir",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { critChance = 6, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GSCocoonMortarImpactAir",
+			baseEffectiveness = 3,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "geometry_spell",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			stats = {
+				"spell_minimum_base_lightning_damage",
+				"spell_maximum_base_lightning_damage",
+				"is_area_damage",
+				"base_is_projectile",
+			},
+			notMinionStat = {
+				"spell_minimum_base_lightning_damage",
+				"spell_maximum_base_lightning_damage",
+			},
+			levels = {
+				[1] = { 0.5, 1.5, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["WalkEmergeFireFlyVolatile"] = {
+	name = "WalkEmergeFireFlyVolatile",
+	hidden = true,
+	icon = "",
+	skillTypes = { },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "WalkEmergeFireFlyVolatile",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+			},
+			constantStats = {
+				{ "walk_emerge_distance", 5 },
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GSFireFlyVolatileExplosion"] = {
+	name = "GSFireFlyVolatileExplosion",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { critChance = 5, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GSFireFlyVolatileExplosion",
+			baseEffectiveness = 5,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017000000923872,
+			statDescriptionScope = "geometry_spell",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "spell_maximum_action_distance_+%", -50 },
+			},
+			stats = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+				"is_area_damage",
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			notMinionStat = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GTCocoonCasterTendrils"] = {
+	name = "GTCocoonCasterTendrils",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 4.2, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "GTCocoonCasterTendrils",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "spell_maximum_action_distance_+%", -45 },
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["CGECocoonSporeRelease"] = {
+	name = "CGECocoonSporeRelease",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Area] = true, [SkillType.Hit] = true, [SkillType.Triggerable] = true, [SkillType.Duration] = true, [SkillType.AreaSpell] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "CGECocoonSporeRelease",
+			baseEffectiveness = 10,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				area = true,
+				duration = true,
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "base_skill_effect_duration", 4500 },
+				{ "ground_sulphite_art_variation", 1000 },
+				{ "active_skill_area_of_effect_+%_final", -50 },
+			},
+			stats = {
+				"base_lightning_damage_to_deal_per_minute",
+				"base_physical_damage_to_deal_per_minute",
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { 8.3333335195979, 8.3333335195979, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["TBCocoonLightningTendrils"] = {
+	name = "TBCocoonLightningTendrils",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { critChance = 6, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "TBCocoonLightningTendrils",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "generic_skill_trigger_skills_with_id", 1 },
+			},
+			stats = {
+				"spell_minimum_base_lightning_damage",
+				"spell_maximum_base_lightning_damage",
+				"base_deal_no_damage",
+			},
+			notMinionStat = {
+				"spell_minimum_base_lightning_damage",
+				"spell_maximum_base_lightning_damage",
+			},
+			levels = {
+				[1] = { 0.5, 1.5, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["EASCocoonSporeRelease"] = {
+	name = "EASCocoonSporeRelease",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 18, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "EASCocoonSporeRelease",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+			},
+			constantStats = {
+				{ "spell_maximum_action_distance_+%", -60 },
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GSCocoonTendrilImpact"] = {
+	name = "GSCocoonTendrilImpact",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { critChance = 6, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GSCocoonTendrilImpact",
+			baseEffectiveness = 1.1499999761581,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "geometry_spell",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "generic_skill_trigger_id", 1 },
+			},
+			stats = {
+				"spell_minimum_base_lightning_damage",
+				"spell_maximum_base_lightning_damage",
+				"is_area_damage",
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			notMinionStat = {
+				"spell_minimum_base_lightning_damage",
+				"spell_maximum_base_lightning_damage",
+			},
+			levels = {
+				[1] = { 0.5, 1.5, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GSPlantWormBouncingFire"] = {
+	name = "GSPlantWormBouncingFire",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 4, critChance = 5.5, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "GSPlantWormBouncingFire",
+			baseEffectiveness = 6,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "geometry_spell",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "spell_maximum_action_distance_+%", -60 },
+				{ "active_skill_base_physical_damage_%_to_convert_to_fire", 75 },
+				{ "base_chance_to_poison_on_hit_%", 50 },
+			},
+			stats = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+				"is_area_damage",
+				"action_attack_or_cast_time_uses_animation_length",
+				"base_fire_damage_can_poison",
+			},
+			notMinionStat = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MASExtraAttackDistance12"] = {
+	name = "Basic Attack",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/iconbasicattack.dds",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.RangedAttack] = true, [SkillType.MirageArcherCanUse] = true, [SkillType.Projectile] = true, [SkillType.Strike] = true, [SkillType.Melee] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "Basic Attack",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				melee = true,
+				projectile = true,
+			},
+			constantStats = {
+				{ "attack_maximum_action_distance_+", 12 },
+			},
+			stats = {
+				"skill_can_fire_arrows",
+				"skill_can_fire_wand_projectiles",
+				"action_attack_or_cast_time_uses_animation_length",
+				"projectile_uses_contact_position",
+				"use_scaled_contact_offset",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["DTTExecratusExecutionerDash"] = {
+	name = "DTTExecratusExecutionerDash",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Movement] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 6.5, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "DTTExecratusExecutionerDash",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+			},
+			constantStats = {
+				{ "walk_emerge_extra_distance", -17 },
+				{ "leap_slam_minimum_distance", 32 },
+				{ "skill_maximum_travel_distance", 55 },
+				{ "spell_maximum_action_distance_+%", -50 },
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["DTTExecratusExecutionerDash2"] = {
+	name = "DTTExecratusExecutionerDash2",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Movement] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 6.5, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "DTTExecratusExecutionerDash2",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+			},
+			constantStats = {
+				{ "walk_emerge_extra_distance", -10 },
+				{ "leap_slam_minimum_distance", 32 },
+				{ "skill_maximum_travel_distance", 55 },
+				{ "spell_maximum_action_distance_+%", -50 },
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GAExecratusExecutionerDashSlam"] = {
+	name = "GAExecratusExecutionerDashSlam",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 1.2, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GAExecratusExecutionerDashSlam",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "voll_slam_damage_+%_final_at_centre", 15 },
+			},
+			stats = {
+				"is_area_damage",
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MASExecratusCleave"] = {
+	name = "Basic Attack",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/iconbasicattack.dds",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.RangedAttack] = true, [SkillType.MirageArcherCanUse] = true, [SkillType.Projectile] = true, [SkillType.Strike] = true, [SkillType.Melee] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 2, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "Basic Attack",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				melee = true,
+				projectile = true,
+			},
+			constantStats = {
+				{ "attack_maximum_action_distance_+", 14 },
+			},
+			stats = {
+				"skill_can_fire_arrows",
+				"skill_can_fire_wand_projectiles",
+				"action_attack_or_cast_time_uses_animation_length",
+				"projectile_uses_contact_position",
+				"use_scaled_contact_offset",
+				"attacks_inflict_bleeding_on_hit",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MPSExecratusExecutionerHolyBlast"] = {
+	name = "MPSExecratusExecutionerHolyBlast",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/passives/MaceNotable2.dds",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Projectile] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.Triggerable] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 8, critChance = 5, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "MPSExecratusExecutionerHolyBlast",
+			baseEffectiveness = 2.5,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				projectile = true,
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "number_of_additional_projectiles", 2 },
+			},
+			stats = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+				"base_is_projectile",
+				"action_attack_or_cast_time_uses_animation_length",
+				"check_for_targets_between_initiator_and_projectile_source",
+				"projectile_uses_contact_position",
+				"maintain_projectile_direction_when_using_contact_position",
+				"use_scaled_contact_offset",
+				"projectile_uses_contact_direction",
+				"projectiles_not_offset",
+				"distribute_projectiles_over_contact_points",
+			},
+			notMinionStat = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["ExecratusExecutionerMeleeCombo"] = {
+	name = "Basic Attack",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/iconbasicattack.dds",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.RangedAttack] = true, [SkillType.MirageArcherCanUse] = true, [SkillType.Projectile] = true, [SkillType.Strike] = true, [SkillType.Melee] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "Basic Attack",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				melee = true,
+				projectile = true,
+			},
+			stats = {
+				"skill_can_fire_arrows",
+				"skill_can_fire_wand_projectiles",
+				"action_attack_or_cast_time_uses_animation_length",
+				"projectile_uses_contact_position",
+				"use_scaled_contact_offset",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["EASFallenGodBlasphamy"] = {
+	name = "EASFallenGodBlasphamy",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "EASFallenGodBlasphamy",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GAFallenGodHexblastSlam"] = {
+	name = "GAFallenGodHexblastSlam",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 0.7, cooldown = 7, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "GAFallenGodHexblastSlam",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "attack_maximum_action_distance_+", 31 },
+			},
+			stats = {
+				"is_area_damage",
+				"action_attack_or_cast_time_uses_animation_length",
+				"base_skill_can_be_avoided_by_dodge_roll",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GAFallenGodHexblastSlamChaos"] = {
+	name = "GAFallenGodHexblastSlamChaos",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 0.7, cooldown = 7, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "GAFallenGodHexblastSlamChaos",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "attack_maximum_action_distance_+", 31 },
+				{ "base_chance_to_poison_on_hit_%", 50 },
+			},
+			stats = {
+				"is_area_damage",
+				"action_attack_or_cast_time_uses_animation_length",
+				"base_skill_can_be_avoided_by_dodge_roll",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["EASFallenGodSplitLeft"] = {
+	name = "EASFallenGodSplitLeft",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "EASFallenGodSplitLeft",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["EASFallenGodSplitRight"] = {
+	name = "EASFallenGodSplitRight",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "EASFallenGodSplitRight",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+				"action_do_not_face_target",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GAFallenGodGrowthSlam"] = {
+	name = "GAFallenGodGrowthSlam",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 0.95, cooldown = 6, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "GAFallenGodGrowthSlam",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "attack_maximum_action_distance_+", 14 },
+				{ "voll_slam_damage_+%_final_at_centre", 66 },
+			},
+			stats = {
+				"is_area_damage",
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MPSFallenCrawlerFireProjectile"] = {
+	name = "MPSFallenCrawlerFireProjectile",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/passives/MaceNotable2.dds",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Projectile] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.Triggerable] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 3, critChance = 5, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "MPSFallenCrawlerFireProjectile",
+			baseEffectiveness = 2.5,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				projectile = true,
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "spell_maximum_action_distance_+%", -40 },
+				{ "active_skill_ignite_chance_+%_final", 150 },
+			},
+			stats = {
+				"spell_minimum_base_fire_damage",
+				"spell_maximum_base_fire_damage",
+				"base_is_projectile",
+				"action_attack_or_cast_time_uses_animation_length",
+				"projectile_uses_contact_position",
+				"use_scaled_contact_offset",
+				"projectile_ballistic_angle_from_target_distance",
+			},
+			notMinionStat = {
+				"spell_minimum_base_fire_damage",
+				"spell_maximum_base_fire_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["SGLFallenFireGroundLaser"] = {
+	name = "SGLFallenFireGroundLaser",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 10, critChance = 5, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "SGLFallenFireGroundLaser",
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "spell_maximum_action_distance_+%", -69 },
+			},
+			stats = {
+				"spell_minimum_base_fire_damage",
+				"spell_maximum_base_fire_damage",
+				"is_area_damage",
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			notMinionStat = {
+				"spell_minimum_base_fire_damage",
+				"spell_maximum_base_fire_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GAFallenLunarisWalk"] = {
+	name = "GAFallenLunarisWalk",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 0.7, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GAFallenLunarisWalk",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			stats = {
+				"is_area_damage",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["CGEFallenFireBeam"] = {
+	name = "CGEFallenFireBeam",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Area] = true, [SkillType.Hit] = true, [SkillType.Triggerable] = true, [SkillType.Duration] = true, [SkillType.AreaSpell] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "CGEFallenFireBeam",
+			baseEffectiveness = 6.5,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				area = true,
+				duration = true,
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "active_skill_area_of_effect_radius_+%_final", -40 },
+				{ "base_skill_effect_duration", 10000 },
+				{ "ground_fire_art_variation", 1015 },
+			},
+			stats = {
+				"base_fire_damage_to_deal_per_minute",
+			},
+			notMinionStat = {
+				"base_fire_damage_to_deal_per_minute",
+			},
+			levels = {
+				[1] = { 33.333334078391, statInterpolation = { 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MPSSolarisMonsterVomit"] = {
+	name = "MPSSolarisMonsterVomit",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/passives/MaceNotable2.dds",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Projectile] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.Triggerable] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { critChance = 5, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "Projectile",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				projectile = true,
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "projectile_ballistic_gravity_override", 3000 },
+				{ "projectile_spread_radius", 30 },
+				{ "spell_maximum_action_distance_+%", -50 },
+			},
+			stats = {
+				"spell_minimum_base_chaos_damage",
+				"spell_maximum_base_chaos_damage",
+				"base_is_projectile",
+				"projectile_uses_contact_position",
+				"maintain_projectile_direction_when_using_contact_position",
+				"action_attack_or_cast_time_uses_animation_length",
+				"projectile_ballistic_angle_from_reference_event",
+				"base_deal_no_damage",
+			},
+			notMinionStat = {
+				"spell_minimum_base_chaos_damage",
+				"spell_maximum_base_chaos_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GSFallenSolarisVomitImpact"] = {
+	name = "GSFallenSolarisVomitImpact",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { critChance = 5, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GSFallenSolarisVomitImpact",
+			baseEffectiveness = 1.75,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "geometry_spell",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "base_chance_to_poison_on_hit_%", 100 },
+			},
+			stats = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+				"is_area_damage",
+				"action_attack_or_cast_time_uses_animation_length",
+				"visual_hit_effect_chaos_is_green",
+				"base_is_projectile",
+				"base_skill_can_be_blocked",
+				"base_skill_can_be_avoided_by_dodge_roll",
+			},
+			notMinionStat = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GAGorillaDemonSunder"] = {
+	name = "GAGorillaDemonSunder",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 1.35, cooldown = 4, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "GAGorillaDemonSunder",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "attack_maximum_action_distance_+", 18 },
+				{ "voll_slam_damage_+%_final_at_centre", 25 },
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GAGorillaDemonLeapImpact"] = {
+	name = "GAGorillaDemonLeapImpact",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GAGorillaDemonLeapImpact",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "attack_maximum_action_distance_+", 30 },
+				{ "voll_slam_damage_+%_final_at_centre", 50 },
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["DTTGorillaDemonLeapSlam"] = {
+	name = "DTTGorillaDemonLeapSlam",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Movement] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 4, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "DTTGorillaDemonLeapSlam",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+			},
+			constantStats = {
+				{ "walk_emerge_extra_distance", -5 },
+				{ "leap_slam_minimum_distance", 30 },
+				{ "skill_maximum_travel_distance", 65 },
+				{ "spell_maximum_action_distance_+%", -45 },
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["EASGorillaDemonBuff"] = {
+	name = "EASGorillaDemonBuff",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 8.5, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "EASGorillaDemonBuff",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["TCFallenStag"] = {
+	name = "Table Charge",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/iconshieldcharge.dds",
+	description = "Charges at an enemy, bashing it with the character's shield and striking it. This knocks it back and stuns it. Enemies in the way are pushed to the side. Damage and stun are proportional to distance travelled. Cannot be supported by Multistrike.",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.Melee] = true, [SkillType.Strike] = true, [SkillType.Movement] = true, [SkillType.Travel] = true, [SkillType.AttackInPlace] = true, },
+	weaponTypes = {
+		["Claw"] = true,
+		["Dagger"] = true,
+		["Flail"] = true,
+		["None"] = true,
+		["One Hand Axe"] = true,
+		["One Hand Mace"] = true,
+		["One Hand Sword"] = true,
+		["Spear"] = true,
+	},
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 0.33, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "Charge",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				melee = true,
+			},
+			stats = {
+				"skill_cannot_be_knocked_back",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GAFallenGodStagChargeImpact"] = {
+	name = "GAFallenGodStagChargeImpact",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 0.8, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GAFallenGodStagChargeImpact",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			stats = {
+				"is_area_damage",
+				"base_skill_can_be_blocked",
+				"base_skill_can_be_avoided_by_dodge_roll",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GAFallenStagTentacles"] = {
+	name = "GAFallenStagTentacles",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "Slam",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "attack_maximum_action_distance_+", 15 },
+				{ "inflict_%_of_damage_as_corrupted_blood_on_hit", 100 },
+			},
+			stats = {
+				"is_area_damage",
+				"action_attack_or_cast_time_uses_animation_length",
+				"base_skill_can_be_blocked",
+				"base_skill_can_be_avoided_by_dodge_roll",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["WalkEmergeGinseng"] = {
+	name = "WalkEmergeGinseng",
+	hidden = true,
+	icon = "",
+	skillTypes = { },
+	castTime = 3,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "WalkEmergeGinseng",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+			},
+			constantStats = {
+				{ "walk_emerge_distance", 500 },
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MPWGinsengSpine"] = {
+	name = "MPWGinsengSpine",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.RangedAttack] = true, [SkillType.MirageArcherCanUse] = true, [SkillType.Projectile] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "Projectile",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				projectile = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "number_of_additional_projectiles", 0 },
+			},
+			stats = {
+				"base_is_projectile",
+				"projectile_uses_contact_position",
+				"base_deal_no_damage",
+				"always_pierce",
+				"action_attack_or_cast_time_uses_animation_length",
+				"projectile_ballistic_angle_from_target_distance",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MPWGinsengPod"] = {
+	name = "MPWGinsengPod",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.RangedAttack] = true, [SkillType.MirageArcherCanUse] = true, [SkillType.Projectile] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 6, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "Projectile",
+			baseEffectiveness = 2.5,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				projectile = true,
+				triggerable = true,
+			},
+			stats = {
+				"base_is_projectile",
+				"projectile_uses_contact_position",
+				"base_deal_no_damage",
+				"always_pierce",
+				"projectile_ballistic_angle_from_reference_event",
+				"projectile_uses_contact_direction",
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GTGinsengSpine"] = {
+	name = "GTGinsengSpine",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GTGinsengSpine",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GinsengTurnAttack"] = {
+	name = "Basic Attack",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/iconbasicattack.dds",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.RangedAttack] = true, [SkillType.MirageArcherCanUse] = true, [SkillType.Projectile] = true, [SkillType.Strike] = true, [SkillType.Melee] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "Slam",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				melee = true,
+				projectile = true,
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+				"action_do_not_face_target",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["RootSerpentForwardSlam"] = {
+	name = "Basic Attack",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/iconbasicattack.dds",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.RangedAttack] = true, [SkillType.MirageArcherCanUse] = true, [SkillType.Projectile] = true, [SkillType.Strike] = true, [SkillType.Melee] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 4, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "Slam",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				melee = true,
+				projectile = true,
+			},
+			constantStats = {
+				{ "melee_range_+", 10 },
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["EASLeftTurn180"] = {
+	name = "EASLeftTurn180",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "EASLeftTurn180",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+				"action_do_not_face_target",
+				"skill_does_not_pathfind",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["RootSerpentButtSlam"] = {
+	name = "Basic Attack",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/iconbasicattack.dds",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.RangedAttack] = true, [SkillType.MirageArcherCanUse] = true, [SkillType.Projectile] = true, [SkillType.Strike] = true, [SkillType.Melee] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "Slam",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				melee = true,
+				projectile = true,
+			},
+			stats = {
+				"skill_can_fire_arrows",
+				"skill_can_fire_wand_projectiles",
+				"action_attack_or_cast_time_uses_animation_length",
+				"projectile_uses_contact_position",
+				"use_scaled_contact_offset",
+				"action_should_face_away_from_target",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GTCactusMonsterProjFront"] = {
+	name = "GTCactusMonsterProjFront",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.RangedAttack] = true, [SkillType.MirageArcherCanUse] = true, [SkillType.Projectile] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GTCactusMonsterProjFront",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				projectile = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "projectile_spread_radius", 22 },
+				{ "base_chance_to_poison_on_hit_%", 100 },
+				{ "active_skill_poison_effect_+%_final", 100 },
+				{ "number_of_additional_projectiles", 3 },
+				{ "projectile_speed_variation_+%", 15 },
+			},
+			stats = {
+				"base_is_projectile",
+				"projectile_uses_contact_position",
+				"distribute_projectiles_over_contact_points",
+				"projectile_uses_contact_direction",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GTCactusMonsterProjLeft"] = {
+	name = "GTCactusMonsterProjLeft",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.RangedAttack] = true, [SkillType.MirageArcherCanUse] = true, [SkillType.Projectile] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GTCactusMonsterProjLeft",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				projectile = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "projectile_spread_radius", 22 },
+				{ "base_chance_to_poison_on_hit_%", 100 },
+				{ "active_skill_poison_effect_+%_final", 100 },
+				{ "number_of_additional_projectiles", 3 },
+				{ "projectile_speed_variation_+%", 15 },
+			},
+			stats = {
+				"base_is_projectile",
+				"projectile_uses_contact_position",
+				"distribute_projectiles_over_contact_points",
+				"projectile_uses_contact_direction",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GTCactusMonsterProjRight"] = {
+	name = "GTCactusMonsterProjRight",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.RangedAttack] = true, [SkillType.MirageArcherCanUse] = true, [SkillType.Projectile] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GTCactusMonsterProjRight",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				projectile = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "projectile_spread_radius", 22 },
+				{ "base_chance_to_poison_on_hit_%", 100 },
+				{ "active_skill_poison_effect_+%_final", 100 },
+				{ "number_of_additional_projectiles", 3 },
+				{ "projectile_speed_variation_+%", 15 },
+			},
+			stats = {
+				"base_is_projectile",
+				"projectile_uses_contact_position",
+				"distribute_projectiles_over_contact_points",
+				"projectile_uses_contact_direction",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GPACactusSpikeShots"] = {
+	name = "GPACactusSpikeShots",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GPACactusSpikeShots",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "monster_projectile_variation", 1072 },
+				{ "melee_range_+", 40 },
+			},
+			stats = {
+				"base_is_projectile",
+				"projectile_uses_contact_position",
+				"projectile_uses_contact_direction",
+				"projectile_ballistic_angle_from_target_distance",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MPWCactusSpikeShots"] = {
+	name = "MPWCactusSpikeShots",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.RangedAttack] = true, [SkillType.MirageArcherCanUse] = true, [SkillType.Projectile] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "MPWCactusSpikeShots",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				projectile = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "projectile_spread_radius", 22 },
+				{ "base_chance_to_poison_on_hit_%", 100 },
+				{ "active_skill_poison_effect_+%_final", 100 },
+				{ "number_of_additional_projectiles", 3 },
+				{ "projectile_speed_variation_+%", 15 },
+			},
+			stats = {
+				"base_is_projectile",
+				"projectile_uses_contact_position",
+				"distribute_projectiles_over_contact_points",
+				"projectile_uses_contact_direction",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MPSWormsMaggotSpray"] = {
+	name = "MPSWormsMaggotSpray",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/passives/MaceNotable2.dds",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Projectile] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.Triggerable] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 6, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "MPSWormsMaggotSpray",
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				projectile = true,
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "spell_maximum_action_distance_+%", -52 },
+				{ "projectile_ballistic_gravity_override", 4000 },
+				{ "active_skill_projectile_speed_+%_variation_final", 60 },
+				{ "projectile_spread_radius", 10 },
+				{ "projectile_maximum_range_override", 20 },
+				{ "projectile_speed_variation_+%", 50 },
+				{ "projectile_minimum_range", 10 },
+			},
+			stats = {
+				"base_is_projectile",
+				"projectile_uses_contact_position",
+				"use_scaled_contact_offset",
+				"projectile_uses_contact_direction",
+				"projectile_ballistic_angle_from_target_distance",
+				"base_deal_no_damage",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["CGEWormsMaggotPool"] = {
+	name = "CGEWormsMaggotPool",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Area] = true, [SkillType.Hit] = true, [SkillType.Triggerable] = true, [SkillType.Duration] = true, [SkillType.AreaSpell] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "CGEWormsMaggotPool",
+			baseEffectiveness = 10,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				area = true,
+				duration = true,
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "base_skill_effect_duration", 5000 },
+				{ "ground_blood_art_variation", 1023 },
+				{ "active_skill_area_of_effect_+%_final", -60 },
+			},
+			stats = {
+				"base_physical_damage_to_deal_per_minute",
+			},
+			levels = {
+				[1] = { 16.666667039196, statInterpolation = { 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GSWormsMaggotSprayImpact"] = {
+	name = "GSWormsMaggotSprayImpact",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { critChance = 5, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GSWormsMaggotSprayImpact",
+			baseEffectiveness = 1.7000000476837,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "geometry_spell",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "base_chance_to_poison_on_hit_%", 33 },
+			},
+			stats = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+				"base_is_projectile",
+				"is_area_damage",
+			},
+			notMinionStat = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["TCCockroachManCharge"] = {
+	name = "Table Charge",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/iconshieldcharge.dds",
+	description = "Charges at an enemy, bashing it with the character's shield and striking it. This knocks it back and stuns it. Enemies in the way are pushed to the side. Damage and stun are proportional to distance travelled. Cannot be supported by Multistrike.",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.Melee] = true, [SkillType.Strike] = true, [SkillType.Movement] = true, [SkillType.Travel] = true, [SkillType.AttackInPlace] = true, },
+	weaponTypes = {
+		["Claw"] = true,
+		["Dagger"] = true,
+		["Flail"] = true,
+		["None"] = true,
+		["One Hand Axe"] = true,
+		["One Hand Mace"] = true,
+		["One Hand Sword"] = true,
+		["Spear"] = true,
+	},
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 0.6, cooldown = 7, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "Charge",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				melee = true,
+			},
+			constantStats = {
+				{ "spell_maximum_action_distance_+%", -40 },
+			},
+			stats = {
+				"ignores_proximity_shield",
+				"is_area_damage",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GSCockroachManBugRelease"] = {
+	name = "GSCockroachManBugRelease",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 8, critChance = 5, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "GSCockroachManBugRelease",
+			baseEffectiveness = 4,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "geometry_spell",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "spell_maximum_action_distance_+%", -75 },
+			},
+			stats = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+				"is_area_damage",
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			notMinionStat = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["CGECreepingHumanVomit"] = {
+	name = "CGECreepingHumanVomit",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Area] = true, [SkillType.Hit] = true, [SkillType.Triggerable] = true, [SkillType.Duration] = true, [SkillType.AreaSpell] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "CGECreepingHumanVomit",
+			baseEffectiveness = 9,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				area = true,
+				duration = true,
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "active_skill_area_of_effect_radius_+%_final", -33 },
+				{ "base_skill_effect_duration", 3500 },
+				{ "ground_caustic_art_variation", 1014 },
+			},
+			stats = {
+				"base_chaos_damage_to_deal_per_minute",
+			},
+			levels = {
+				[1] = { 16.666667039196, statInterpolation = { 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MPWCreepingHumanVomit"] = {
+	name = "MPWCreepingHumanVomit",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.RangedAttack] = true, [SkillType.MirageArcherCanUse] = true, [SkillType.Projectile] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "MPWCreepingHumanVomit",
+			baseEffectiveness = 1.2000000476837,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				projectile = true,
+				triggerable = true,
+			},
+			stats = {
+				"base_is_projectile",
+				"projectile_ballistic_angle_from_target_distance",
+				"projectile_uses_contact_position",
+				"use_scaled_contact_offset",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GTCreepingHumanVomit"] = {
+	name = "GTCreepingHumanVomit",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 6, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "GTCreepingHumanVomit",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "spell_maximum_action_distance_+%", -73 },
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["WalkEmergeRat"] = {
+	name = "WalkEmergeRat",
+	hidden = true,
+	icon = "",
+	skillTypes = { },
+	castTime = 2.678,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "WalkEmergeRat",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+			},
+			constantStats = {
+				{ "walk_emerge_distance", 1125 },
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GAGemlingSwordsmanCleave"] = {
+	name = "Basic Attack",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/iconbasicattack.dds",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.RangedAttack] = true, [SkillType.MirageArcherCanUse] = true, [SkillType.Projectile] = true, [SkillType.Strike] = true, [SkillType.Melee] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 0.77, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "Basic Attack",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				melee = true,
+				projectile = true,
+			},
+			constantStats = {
+				{ "base_chance_to_inflict_bleeding_%", 20 },
+				{ "base_bleeding_effect_+%", 100 },
+			},
+			stats = {
+				"skill_can_fire_arrows",
+				"skill_can_fire_wand_projectiles",
+				"action_attack_or_cast_time_uses_animation_length",
+				"projectile_uses_contact_position",
+				"use_scaled_contact_offset",
+				"base_skill_can_be_blocked",
+				"base_skill_can_be_avoided_by_dodge_roll",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GAGemlingSwordsmanPuncture"] = {
+	name = "GAGemlingSwordsmanPuncture",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 1.25, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GAGemlingSwordsmanPuncture",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "attack_maximum_action_distance_+", 2 },
+				{ "base_chance_to_inflict_bleeding_%", 20 },
+			},
+			stats = {
+				"base_skill_can_be_blocked",
+				"base_skill_can_be_avoided_by_dodge_roll",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GAGemlingSwordsmanSwordSlash"] = {
+	name = "GAGemlingSwordsmanSwordSlash",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GAGemlingSwordsmanSwordSlash",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			stats = {
+				"base_skill_can_be_blocked",
+				"base_skill_can_be_avoided_by_dodge_roll",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GAGemlingSwordsmanCleave2"] = {
+	name = "GAGemlingSwordsmanCleave2",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GAGemlingSwordsmanCleave2",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			stats = {
+				"skill_can_fire_arrows",
+				"skill_can_fire_wand_projectiles",
+				"action_attack_or_cast_time_uses_animation_length",
+				"projectile_uses_contact_position",
+				"use_scaled_contact_offset",
+				"base_skill_can_be_blocked",
+				"base_skill_can_be_avoided_by_dodge_roll",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["DTTScientist3Engage"] = {
+	name = "Dash",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/iconbasicattack.dds",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.Movement] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 15, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "Dash",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+			},
+			constantStats = {
+				{ "walk_emerge_extra_distance", -10 },
+				{ "leap_slam_minimum_distance", 15 },
+				{ "skill_maximum_travel_distance", 35 },
+				{ "spell_maximum_action_distance_+%", -50 },
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["DTTScientist3Disengage"] = {
+	name = "DTTScientist3Disengage",
+	hidden = true,
+	icon = "",
+	skillTypes = { },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 15, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "DTTScientist3Disengage",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+			},
+			constantStats = {
+				{ "monster_dodge_direction", 3 },
+				{ "monster_dodge_distance", 40 },
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GAScientist3Dash"] = {
+	name = "GAScientist3Dash",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GAScientist3Dash",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "active_skill_base_physical_damage_%_to_convert_to_cold", 60 },
+			},
+			stats = {
+				"base_skill_can_be_blocked",
+				"base_skill_can_be_avoided_by_dodge_roll",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MPWScientist3IceSpear"] = {
+	name = "MPWScientist3IceSpear",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.RangedAttack] = true, [SkillType.MirageArcherCanUse] = true, [SkillType.Projectile] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 1.5, cooldown = 8, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "Projectile",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				projectile = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "spell_maximum_action_distance_+%", -40 },
+				{ "active_skill_base_physical_damage_%_to_convert_to_cold", 60 },
+			},
+			stats = {
+				"base_is_projectile",
+				"projectile_uses_contact_position",
+				"projectile_ballistic_angle_from_target_distance",
+				"action_attack_or_cast_time_uses_animation_length",
+				"base_deal_no_damage",
+				"base_skill_can_be_blocked",
+				"base_skill_can_be_avoided_by_dodge_roll",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GSScientist3LightningSpearNova"] = {
+	name = "GSScientist3LightningSpearNova",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { critChance = 7, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GSScientist3LightningSpearNova",
+			baseEffectiveness = 4.75,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "geometry_spell",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			stats = {
+				"spell_minimum_base_cold_damage",
+				"spell_maximum_base_cold_damage",
+				"is_area_damage",
+				"base_is_projectile",
+				"base_skill_can_be_blocked",
+				"base_skill_can_be_avoided_by_dodge_roll",
+			},
+			notMinionStat = {
+				"spell_minimum_base_cold_damage",
+				"spell_maximum_base_cold_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MeleeAtAnimationSpeedColdCombo35"] = {
+	name = "Basic Attack",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/iconbasicattack.dds",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.RangedAttack] = true, [SkillType.MirageArcherCanUse] = true, [SkillType.Projectile] = true, [SkillType.Strike] = true, [SkillType.Melee] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "Basic Attack",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				melee = true,
+				projectile = true,
+			},
+			constantStats = {
+				{ "active_skill_base_physical_damage_%_to_convert_to_cold", 35 },
+			},
+			stats = {
+				"skill_can_fire_arrows",
+				"skill_can_fire_wand_projectiles",
+				"action_attack_or_cast_time_uses_animation_length",
+				"projectile_uses_contact_position",
+				"use_scaled_contact_offset",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GSScientist5ShieldBurst"] = {
+	name = "GSScientist5ShieldBurst",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 1.25, cooldown = 12, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "GSScientist5ShieldBurst",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "geometry_spell",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "active_skill_base_physical_damage_%_to_convert_to_fire", 100 },
+				{ "voll_slam_damage_+%_final_at_centre", 67 },
+				{ "spell_maximum_action_distance_+%", -68 },
+			},
+			stats = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+				"is_area_damage",
+			},
+			notMinionStat = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GAScientist5SwordBurst"] = {
+	name = "GAScientist5SwordBurst",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 12, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "GAScientist5SwordBurst",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "attack_maximum_action_distance_+", 6 },
+			},
+			stats = {
+				"is_area_damage",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["EASScientist5ShieldBuff"] = {
+	name = "EASScientist5ShieldBuff",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "EASScientist5ShieldBuff",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+			},
+			constantStats = {
+				{ "attack_maximum_action_distance_+", 10 },
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["LieutenantBruteShieldCrushMain"] = {
+	name = "LieutenantBruteShieldCrushMain",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 1.35, cooldown = 6, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "LieutenantBruteShieldCrushMain",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "attack_maximum_action_distance_+", 10 },
+			},
+			stats = {
+				"is_area_damage",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["LieutenantBruteShieldCrushSecondaryLeft"] = {
+	name = "LieutenantBruteShieldCrushSecondaryLeft",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 1.2, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "LieutenantBruteShieldCrushSecondaryLeft",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			stats = {
+				"is_area_damage",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["LieutenantBruteShieldCrushSecondaryRight"] = {
+	name = "LieutenantBruteShieldCrushSecondaryRight",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 1.2, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "LieutenantBruteShieldCrushSecondaryRight",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			stats = {
+				"is_area_damage",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["TCLieutenantBruteCharge"] = {
+	name = "Table Charge",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/iconshieldcharge.dds",
+	description = "Charges at an enemy, bashing it with the character's shield and striking it. This knocks it back and stuns it. Enemies in the way are pushed to the side. Damage and stun are proportional to distance travelled. Cannot be supported by Multistrike.",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.Melee] = true, [SkillType.Strike] = true, [SkillType.Movement] = true, [SkillType.Travel] = true, [SkillType.AttackInPlace] = true, },
+	weaponTypes = {
+		["Claw"] = true,
+		["Dagger"] = true,
+		["Flail"] = true,
+		["None"] = true,
+		["One Hand Axe"] = true,
+		["One Hand Mace"] = true,
+		["One Hand Sword"] = true,
+		["Spear"] = true,
+	},
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 0.25, cooldown = 7, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "Charge",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				melee = true,
+			},
+			constantStats = {
+				{ "base_movement_velocity_+%", 225 },
+				{ "spell_maximum_action_distance_+%", -30 },
+			},
+			stats = {
+				"ignores_proximity_shield",
+				"is_area_damage",
+				"skill_cannot_be_knocked_back",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GTLieutenantBruteChargeSlam"] = {
+	name = "GTLieutenantBruteChargeSlam",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GTLieutenantBruteChargeSlam",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GALieutenantBruteSunder"] = {
+	name = "GALieutenantBruteSunder",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 0.35, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GALieutenantBruteSunder",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			stats = {
+				"is_area_damage",
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GALieutenantBruteShieldCrushLong"] = {
+	name = "GALieutenantBruteShieldCrushLong",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 1.2, cooldown = 6, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "GALieutenantBruteShieldCrushLong",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "attack_maximum_action_distance_+", 42 },
+			},
+			stats = {
+				"is_area_damage",
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["EASLieutenantBruteShieldCrushMain"] = {
+	name = "EASLieutenantBruteShieldCrushMain",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 6, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "EASLieutenantBruteShieldCrushMain",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+			},
+			constantStats = {
+				{ "spell_maximum_action_distance_+%", -75 },
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["LieutenantBruteShieldCrushIndoorMain"] = {
+	name = "LieutenantBruteShieldCrushIndoorMain",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 1.35, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "LieutenantBruteShieldCrushIndoorMain",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "attack_maximum_action_distance_+", 10 },
+			},
+			stats = {
+				"is_area_damage",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["LieutenantBruteShieldCrushIndoorSecondaryLeft"] = {
+	name = "LieutenantBruteShieldCrushIndoorSecondaryLeft",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 1.2, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "LieutenantBruteShieldCrushIndoorSecondaryLeft",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			stats = {
+				"is_area_damage",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["LieutenantBruteShieldCrushIndoorSecondaryRight"] = {
+	name = "LieutenantBruteShieldCrushIndoorSecondaryRight",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 1.2, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "LieutenantBruteShieldCrushIndoorSecondaryRight",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			stats = {
+				"is_area_damage",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GALieutenantBruteIndoorShieldCrushLong"] = {
+	name = "GALieutenantBruteIndoorShieldCrushLong",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 1.2, cooldown = 6, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "GALieutenantBruteIndoorShieldCrushLong",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "attack_maximum_action_distance_+", 42 },
+			},
+			stats = {
+				"is_area_damage",
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GALieutenantBruteIndoorSunder"] = {
+	name = "GALieutenantBruteIndoorSunder",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 1.2, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GALieutenantBruteIndoorSunder",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			stats = {
+				"is_area_damage",
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["EASLieutenantBruteShieldCrushIndoorMain"] = {
+	name = "EASLieutenantBruteShieldCrushIndoorMain",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 6, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "EASLieutenantBruteShieldCrushIndoorMain",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MPSScientist1FlaskProj"] = {
+	name = "MPSScientist1FlaskProj",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/passives/MaceNotable2.dds",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Projectile] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.Triggerable] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "Projectile",
+			baseEffectiveness = 2.5999999046326,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				projectile = true,
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "spell_maximum_action_distance_+%", -37 },
+				{ "projectile_spread_radius", 3 },
+			},
+			stats = {
+				"spell_minimum_base_lightning_damage",
+				"spell_maximum_base_lightning_damage",
+				"base_is_projectile",
+				"projectile_uses_contact_position",
+				"maintain_projectile_direction_when_using_contact_position",
+				"projectile_ballistic_angle_from_target_distance",
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			notMinionStat = {
+				"spell_minimum_base_lightning_damage",
+				"spell_maximum_base_lightning_damage",
+			},
+			levels = {
+				[1] = { 0.5, 1.5, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["Scientist1Spark"] = {
+	name = "Scientist1Spark",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Projectile] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.Hit] = true, [SkillType.Duration] = true, [SkillType.Totemable] = true, [SkillType.Multicastable] = true, [SkillType.Triggerable] = true, [SkillType.Lightning] = true, [SkillType.Unleashable] = true, [SkillType.Invokable] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "Scientist1Spark",
+			baseEffectiveness = 2.8499999046326,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				duration = true,
+				projectile = true,
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "base_skill_effect_duration", 1500 },
+				{ "number_of_additional_projectiles", 5 },
+				{ "spark_random_duration_%", 50 },
+			},
+			stats = {
+				"projectiles_nova",
+				"base_is_projectile",
+				"projectiles_should_collide_with_flying_monsters",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GSScientist1LightningNova"] = {
+	name = "GSScientist1LightningNova",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GSScientist1LightningNova",
+			baseEffectiveness = 2.2200000286102,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "geometry_spell",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			stats = {
+				"spell_minimum_base_lightning_damage",
+				"spell_maximum_base_lightning_damage",
+				"is_area_damage",
+				"base_is_projectile",
+			},
+			notMinionStat = {
+				"spell_minimum_base_lightning_damage",
+				"spell_maximum_base_lightning_damage",
+			},
+			levels = {
+				[1] = { 0.5, 1.5, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["SSMScientist1OrbOfStorms"] = {
+	name = "SSMScientist1OrbOfStorms",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Multicastable] = true, [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "SSMScientist1OrbOfStorms",
+			baseEffectiveness = 1.5,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "number_of_monsters_to_summon", 1 },
+				{ "alternate_minion", 1122 },
+				{ "summon_specific_monsters_radius_+%", -99 },
+			},
+			stats = {
+				"summoned_monsters_are_minions",
+				"summoned_monsters_no_drops_or_experience",
+				"minion_dies_when_parent_dies",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MDSoulGemlingBeam"] = {
+	name = "MDSoulGemlingBeam",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Multicastable] = true, [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, [SkillType.Spell] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "MDSoulGemlingBeam",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["EASSoulGemlingBeam"] = {
+	name = "EASSoulGemlingBeam",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 20, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "EASSoulGemlingBeam",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+			},
+			constantStats = {
+				{ "attack_maximum_action_distance_+", 10 },
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GSSoulGemlingLightningClap"] = {
+	name = "GSSoulGemlingLightningClap",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 15, critChance = 6, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "GSSoulGemlingLightningClap",
+			baseEffectiveness = 6.0999999046326,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "geometry_spell",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			stats = {
+				"spell_minimum_base_lightning_damage",
+				"spell_maximum_base_lightning_damage",
+				"is_area_damage",
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			notMinionStat = {
+				"spell_minimum_base_lightning_damage",
+				"spell_maximum_base_lightning_damage",
+			},
+			levels = {
+				[1] = { 0.5, 1.5, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MPWDemonFemaleRemakeSpike"] = {
+	name = "MPWDemonFemaleRemakeSpike",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.RangedAttack] = true, [SkillType.MirageArcherCanUse] = true, [SkillType.Projectile] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 0.5, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "MPWDemonFemaleRemakeSpike",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				projectile = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "spell_maximum_action_distance_+%", -37 },
+				{ "projectile_spread_radius", 5 },
+				{ "inflict_%_of_damage_as_corrupted_blood_on_hit", 150 },
+			},
+			stats = {
+				"base_is_projectile",
+				"action_attack_or_cast_time_uses_animation_length",
+				"projectile_ballistic_angle_from_target_distance",
+				"distribute_projectiles_over_contact_points",
+				"projectile_uses_contact_position",
+				"maintain_projectile_direction_when_using_contact_position",
+				"use_scaled_contact_offset",
+				"projectile_ballistic_angle_from_reference_event",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GSDemonicSpikerBarrage"] = {
+	name = "GSDemonicSpikerBarrage",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Channel] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GSDemonicSpikerBarrage",
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "spell_maximum_action_distance_+%", -37 },
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["BlueflameMeleeCombo"] = {
+	name = "Basic Attack",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/iconbasicattack.dds",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.RangedAttack] = true, [SkillType.MirageArcherCanUse] = true, [SkillType.Projectile] = true, [SkillType.Strike] = true, [SkillType.Melee] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 8, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "Basic Attack",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				melee = true,
+				projectile = true,
+			},
+			constantStats = {
+				{ "active_skill_base_physical_damage_%_to_convert_to_fire", 30 },
+			},
+			stats = {
+				"skill_can_fire_arrows",
+				"skill_can_fire_wand_projectiles",
+				"action_attack_or_cast_time_uses_animation_length",
+				"projectile_uses_contact_position",
+				"use_scaled_contact_offset",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MPSBlueflameDoubleProj"] = {
+	name = "MPSBlueflameDoubleProj",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/passives/MaceNotable2.dds",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Projectile] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.Triggerable] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 8, critChance = 6, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "MPSBlueflameDoubleProj",
+			baseEffectiveness = 6.0999999046326,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				projectile = true,
+				spell = true,
+				triggerable = true,
+			},
+			stats = {
+				"spell_minimum_base_fire_damage",
+				"spell_maximum_base_fire_damage",
+				"base_is_projectile",
+				"projectile_uses_contact_position",
+				"use_scaled_contact_offset",
+				"action_attack_or_cast_time_uses_animation_length",
+				"check_for_targets_between_initiator_and_projectile_source",
+				"maintain_projectile_direction_when_using_contact_position",
+			},
+			notMinionStat = {
+				"spell_minimum_base_fire_damage",
+				"spell_maximum_base_fire_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GSBlueflameNova"] = {
+	name = "GSBlueflameNova",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { critChance = 6, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GSBlueflameNova",
+			baseEffectiveness = 6.0999999046326,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "geometry_spell",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			stats = {
+				"spell_minimum_base_fire_damage",
+				"spell_maximum_base_fire_damage",
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			notMinionStat = {
+				"spell_minimum_base_fire_damage",
+				"spell_maximum_base_fire_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["DATTGimpDogmanLeapSlam"] = {
+	name = "DATTGimpDogmanLeapSlam",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Movement] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 6, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "Leap Slam",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+			},
+			constantStats = {
+				{ "walk_emerge_extra_distance", -7 },
+				{ "leap_slam_minimum_distance", 60 },
+				{ "skill_maximum_travel_distance", 70 },
+				{ "spell_maximum_action_distance_+%", -40 },
+			},
+			stats = {
+				"base_cannot_be_stunned",
+				"skill_cannot_be_interrupted",
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GAMamaBabyBurst"] = {
+	name = "GAMamaBabyBurst",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 1.35, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "Slam",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "active_skill_base_physical_damage_%_to_convert_to_fire", 40 },
+				{ "voll_slam_damage_+%_final_at_centre", 20 },
+			},
+			stats = {
+				"is_area_damage",
+				"base_is_projectile",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MPWOverheadBabyToss"] = {
+	name = "MPWOverheadBabyToss",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.RangedAttack] = true, [SkillType.MirageArcherCanUse] = true, [SkillType.Projectile] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "Projectile",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				projectile = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "melee_range_+", 65 },
+			},
+			stats = {
+				"base_is_projectile",
+				"use_scaled_contact_offset",
+				"projectile_uses_contact_position",
+				"maintain_projectile_direction_when_using_contact_position",
+				"action_attack_or_cast_time_uses_animation_length",
+				"projectile_ballistic_angle_from_reference_event",
+				"base_deal_no_damage",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MPWBabyBowling"] = {
+	name = "Explosive Grenade",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/ExplosiveGrenade.dds",
+	description = "Fire a bouncing Grenade that unleashes a devastating fiery blast when its fuse expires.",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.RangedAttack] = true, [SkillType.Area] = true, [SkillType.ProjectileNumber] = true, [SkillType.ProjectileSpeed] = true, [SkillType.Cooldown] = true, [SkillType.Grenade] = true, [SkillType.Fire] = true, [SkillType.UsableWhileMoving] = true, [SkillType.DetonatesAfterTime] = true, [SkillType.Projectile] = true, [SkillType.Detonator] = true, [SkillType.MirageArcherCanUse] = true, },
+	weaponTypes = {
+		["Crossbow"] = true,
+	},
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 1.35, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "Explosive Grenade",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "explosive_grenade",
+			baseFlags = {
+				area = true,
+				attack = true,
+				projectile = true,
+			},
+			constantStats = {
+				{ "skill_art_variation", 1 },
+				{ "base_skill_detonation_time", 900 },
+				{ "attack_maximum_action_distance_+", 65 },
+			},
+			stats = {
+				"base_is_projectile",
+				"use_scaled_contact_offset",
+				"projectile_uses_contact_position",
+				"maintain_projectile_direction_when_using_contact_position",
+				"action_attack_or_cast_time_uses_animation_length",
+				"projectile_ballistic_angle_from_reference_event",
+				"base_deal_no_damage",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GAMamaBabyBurstThrown"] = {
+	name = "GAMamaBabyBurstThrown",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 1.35, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GAMamaBabyBurstThrown",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "active_skill_base_physical_damage_%_to_convert_to_fire", 40 },
+				{ "voll_slam_damage_+%_final_at_centre", 20 },
+			},
+			stats = {
+				"is_area_damage",
+				"base_is_projectile",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GAMamaBabySlam"] = {
+	name = "GAMamaBabySlam",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 1.35, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GAMamaBabySlam",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "active_skill_base_physical_damage_%_to_convert_to_fire", 40 },
+				{ "attack_maximum_action_distance_+", 6 },
+				{ "voll_slam_damage_+%_final_at_centre", 20 },
+			},
+			stats = {
+				"is_area_damage",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GSMamaBabyExplode"] = {
+	name = "GSMamaBabyExplode",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { critChance = 6, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GSMamaBabyExplode",
+			baseEffectiveness = 3,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "geometry_spell",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "spell_maximum_action_distance_+%", -95 },
+				{ "active_skill_base_physical_damage_%_to_convert_to_fire", 60 },
+			},
+			stats = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+				"is_area_damage",
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			notMinionStat = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MPSIncenseCasterFireball"] = {
+	name = "MPSIncenseCasterFireball",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/passives/MaceNotable2.dds",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Projectile] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.Triggerable] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { critChance = 6, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "Projectile",
+			baseEffectiveness = 2.8499999046326,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				projectile = true,
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "spell_maximum_action_distance_+%", -37 },
+				{ "projectile_spread_radius", 2 },
+			},
+			stats = {
+				"spell_minimum_base_fire_damage",
+				"spell_maximum_base_fire_damage",
+				"base_is_projectile",
+				"projectile_uses_contact_position",
+				"maintain_projectile_direction_when_using_contact_position",
+				"projectile_ballistic_angle_from_target_distance",
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			notMinionStat = {
+				"spell_minimum_base_fire_damage",
+				"spell_maximum_base_fire_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GSIncenseCasterIncenseWave"] = {
+	name = "GSIncenseCasterIncenseWave",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 6, critChance = 6, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "GSIncenseCasterIncenseWave",
+			baseEffectiveness = 3.5,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "geometry_spell",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "spell_maximum_action_distance_+%", -65 },
+			},
+			stats = {
+				"spell_minimum_base_fire_damage",
+				"spell_maximum_base_fire_damage",
+				"is_area_damage",
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			notMinionStat = {
+				"spell_minimum_base_fire_damage",
+				"spell_maximum_base_fire_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["EASIncenseCasterBurst"] = {
+	name = "EASIncenseCasterBurst",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "EASIncenseCasterBurst",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+			},
+			constantStats = {
+				{ "spell_maximum_action_distance_+%", -50 },
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GAIncenseCasterSlam"] = {
+	name = "GAIncenseCasterSlam",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 1.25, cooldown = 2.25, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "Slam",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "active_skill_base_physical_damage_%_to_convert_to_fire", 60 },
+				{ "attack_maximum_action_distance_+", 4 },
+				{ "voll_slam_damage_+%_final_at_centre", 25 },
+			},
+			stats = {
+				"is_area_damage",
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MAASSlaveRiderMaleStab"] = {
+	name = "Basic Attack",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/iconbasicattack.dds",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.RangedAttack] = true, [SkillType.MirageArcherCanUse] = true, [SkillType.Projectile] = true, [SkillType.Strike] = true, [SkillType.Melee] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "Basic Attack",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				melee = true,
+				projectile = true,
+			},
+			constantStats = {
+				{ "attack_maximum_action_distance_+", 13 },
+			},
+			stats = {
+				"skill_can_fire_arrows",
+				"skill_can_fire_wand_projectiles",
+				"action_attack_or_cast_time_uses_animation_length",
+				"projectile_uses_contact_position",
+				"use_scaled_contact_offset",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["TCGladiatorPitbull"] = {
+	name = "Table Charge",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/iconshieldcharge.dds",
+	description = "Charges at an enemy, bashing it with the character's shield and striking it. This knocks it back and stuns it. Enemies in the way are pushed to the side. Damage and stun are proportional to distance travelled. Cannot be supported by Multistrike.",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.Melee] = true, [SkillType.Strike] = true, [SkillType.Movement] = true, [SkillType.Travel] = true, [SkillType.AttackInPlace] = true, },
+	weaponTypes = {
+		["Claw"] = true,
+		["Dagger"] = true,
+		["Flail"] = true,
+		["None"] = true,
+		["One Hand Axe"] = true,
+		["One Hand Mace"] = true,
+		["One Hand Sword"] = true,
+		["Spear"] = true,
+	},
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 8, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "Charge",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				melee = true,
+			},
+			constantStats = {
+				{ "base_movement_velocity_+%", 0 },
+			},
+			stats = {
+				"ignores_proximity_shield",
+				"is_area_damage",
+				"skill_cannot_be_interrupted",
+				"skill_cannot_be_stunned",
+				"skill_cannot_be_knocked_back",
+				"global_knockback",
+				"action_attack_or_cast_time_uses_animation_length",
+				"base_skill_can_be_blocked",
+				"base_skill_can_be_avoided_by_dodge_roll",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GAGladiatorPitbullComboSlam"] = {
+	name = "GAGladiatorPitbullComboSlam",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GAGladiatorPitbullComboSlam",
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "voll_slam_damage_+%_final_at_centre", 50 },
+			},
+			stats = {
+				"is_area_damage",
+				"action_attack_or_cast_time_uses_animation_length",
+				"base_skill_can_be_blocked",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GladiatorPitbullHeadbutt"] = {
+	name = "Basic Attack",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/iconbasicattack.dds",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.RangedAttack] = true, [SkillType.MirageArcherCanUse] = true, [SkillType.Projectile] = true, [SkillType.Strike] = true, [SkillType.Melee] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 1.35, cooldown = 6, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "Basic Attack",
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				melee = true,
+				projectile = true,
+			},
+			constantStats = {
+				{ "active_skill_hit_damage_stun_multiplier_+%_final", 50 },
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+				"base_skill_can_be_blocked",
+				"base_skill_can_be_avoided_by_dodge_roll",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GladiatorPitbullComboAttack"] = {
+	name = "Basic Attack",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/iconbasicattack.dds",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.RangedAttack] = true, [SkillType.MirageArcherCanUse] = true, [SkillType.Projectile] = true, [SkillType.Strike] = true, [SkillType.Melee] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 0.65, cooldown = 6, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "Basic Attack",
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				melee = true,
+				projectile = true,
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+				"base_skill_can_be_blocked",
+				"base_skill_can_be_avoided_by_dodge_roll",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["EASGladiatorPitbullSandToss"] = {
+	name = "EASGladiatorPitbullSandToss",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "EASGladiatorPitbullSandToss",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+			},
+			constantStats = {
+				{ "spell_maximum_action_distance_+%", -60 },
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["EGGladiatorPitbullSandToss"] = {
+	name = "EGGladiatorPitbullSandToss",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "EGGladiatorPitbullSandToss",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				triggerable = true,
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+				"base_skill_can_be_blocked",
+				"base_skill_can_be_avoided_by_dodge_roll",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GAGladiatorPitbullLungeSlam"] = {
+	name = "GAGladiatorPitbullLungeSlam",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 8, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "GAGladiatorPitbullLungeSlam",
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "attack_maximum_action_distance_+", 50 },
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+				"base_skill_can_be_blocked",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GAGladiatorPitbullSandToss"] = {
+	name = "GAGladiatorPitbullSandToss",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 0.45, cooldown = 6, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "GAGladiatorPitbullSandToss",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "attack_maximum_action_distance_+", 10 },
+				{ "attacks_chance_to_blind_on_hit_%", 66 },
+			},
+			stats = {
+				"is_area_damage",
+				"base_skill_can_be_blocked",
+				"base_skill_can_be_avoided_by_dodge_roll",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GAPitbullDashDamage"] = {
+	name = "GAPitbullDashDamage",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 0.15, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GAPitbullDashDamage",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			stats = {
+				"is_area_damage",
+				"base_skill_can_be_blocked",
+				"base_skill_can_be_avoided_by_dodge_roll",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["EGGladiatorFireBuffAllies"] = {
+	name = "EGGladiatorFireBuffAllies",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 15, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "EGGladiatorFireBuffAllies",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				triggerable = true,
+			},
+			constantStats = {
+				{ "spell_maximum_action_distance_+%", -40 },
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GSGladiatorFireHorn"] = {
+	name = "GSGladiatorFireHorn",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { critChance = 3, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GSGladiatorFireHorn",
+			baseEffectiveness = 0.77499997615814,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "geometry_spell",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "active_skill_ignite_effect_+%_final", 66 },
+			},
+			stats = {
+				"spell_minimum_base_fire_damage",
+				"spell_maximum_base_fire_damage",
+				"is_area_damage",
+				"base_skill_can_be_blocked",
+				"base_skill_can_be_avoided_by_dodge_roll",
+			},
+			notMinionStat = {
+				"spell_minimum_base_fire_damage",
+				"spell_maximum_base_fire_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["EASGladiatorHornBlow"] = {
+	name = "EASGladiatorHornBlow",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 8, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "EASGladiatorHornBlow",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+			},
+			constantStats = {
+				{ "spell_maximum_action_distance_+%", -60 },
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MAASUndeadGladiatorFireHorn"] = {
+	name = "Basic Attack",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/iconbasicattack.dds",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.RangedAttack] = true, [SkillType.MirageArcherCanUse] = true, [SkillType.Projectile] = true, [SkillType.Strike] = true, [SkillType.Melee] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 5, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "Basic Attack",
+			baseEffectiveness = 0,
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				melee = true,
+				projectile = true,
+			},
+			constantStats = {
+				{ "attack_maximum_action_distance_+", 9 },
+				{ "active_skill_base_physical_damage_%_to_convert_to_fire", 30 },
+			},
+			stats = {
+				"skill_can_fire_arrows",
+				"skill_can_fire_wand_projectiles",
+				"action_attack_or_cast_time_uses_animation_length",
+				"projectile_uses_contact_position",
+				"use_scaled_contact_offset",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MPWGladiatorBoloThrowDagger"] = {
+	name = "MPWGladiatorBoloThrowDagger",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.RangedAttack] = true, [SkillType.MirageArcherCanUse] = true, [SkillType.Projectile] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 1.85, cooldown = 5, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "MPWGladiatorBoloThrowDagger",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				projectile = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "attack_maximum_action_distance_+", 50 },
+				{ "bleed_on_hit_with_attacks_%", 100 },
+				{ "base_bleeding_effect_+%", 100 },
+			},
+			stats = {
+				"base_is_projectile",
+				"action_attack_or_cast_time_uses_animation_length",
+				"check_for_targets_between_initiator_and_projectile_source",
+				"projectile_uses_contact_position",
+				"maintain_projectile_direction_when_using_contact_position",
+				"use_scaled_contact_offset",
+				"projectile_uses_contact_direction",
+				"projectile_ballistic_angle_from_reference_event",
+				"projectile_ballistic_ignore_force_while_exploding",
+				"projectiles_not_offset",
+				"distribute_projectiles_over_contact_points",
+				"projectile_uses_bearing_as_firing_orientation",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MASExtraAttackDistance9"] = {
+	name = "Basic Attack",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/iconbasicattack.dds",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.RangedAttack] = true, [SkillType.MirageArcherCanUse] = true, [SkillType.Projectile] = true, [SkillType.Strike] = true, [SkillType.Melee] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "Basic Attack",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				melee = true,
+				projectile = true,
+			},
+			constantStats = {
+				{ "attack_maximum_action_distance_+", 9 },
+			},
+			stats = {
+				"skill_can_fire_arrows",
+				"skill_can_fire_wand_projectiles",
+				"action_attack_or_cast_time_uses_animation_length",
+				"projectile_uses_contact_position",
+				"use_scaled_contact_offset",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["EAAGladiatorMinotaurTearEarth"] = {
+	name = "EAAGladiatorMinotaurTearEarth",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Attack] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 10, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "EAAGladiatorMinotaurTearEarth",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+			},
+			constantStats = {
+				{ "attack_maximum_action_distance_+", 28 },
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+				"base_skill_can_be_blocked",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GAGladiatorMinotaurTearEarthOne"] = {
+	name = "GAGladiatorMinotaurTearEarthOne",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 1.3, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "Slam",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "voll_slam_damage_+%_final_at_centre", 20 },
+			},
+			stats = {
+				"is_area_damage",
+				"base_skill_can_be_blocked",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GAGladiatorMinotaurTearEarthTwo"] = {
+	name = "GAGladiatorMinotaurTearEarthTwo",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 1.3, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GAGladiatorMinotaurTearEarthTwo",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "voll_slam_damage_+%_final_at_centre", 20 },
+			},
+			stats = {
+				"is_area_damage",
+				"base_skill_can_be_blocked",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GAGladiatorMinotaurTearEarthCircle"] = {
+	name = "GAGladiatorMinotaurTearEarthCircle",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 1.45, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GAGladiatorMinotaurTearEarthCircle",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "voll_slam_damage_+%_final_at_centre", 20 },
+			},
+			stats = {
+				"is_area_damage",
+				"base_skill_can_be_blocked",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GAGladiatorMinotaurLeapSlam"] = {
+	name = "GAGladiatorMinotaurLeapSlam",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GAGladiatorMinotaurLeapSlam",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "voll_slam_damage_+%_final_at_centre", 20 },
+			},
+			stats = {
+				"is_area_damage",
+				"base_skill_can_be_blocked",
+				"base_skill_can_be_avoided_by_dodge_roll",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["DTTMinotaurGladiatorLeapSlam"] = {
+	name = "Dash",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/iconbasicattack.dds",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.Movement] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 10, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "Leap Slam",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+			},
+			constantStats = {
+				{ "walk_emerge_extra_distance", -10 },
+				{ "leap_slam_minimum_distance", 48 },
+				{ "skill_maximum_travel_distance", 68 },
+				{ "spell_maximum_action_distance_+%", -45 },
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+				"base_skill_can_be_blocked",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["EAAGladiatorMinotaurTearEarthRare"] = {
+	name = "EAAGladiatorMinotaurTearEarthRare",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Attack] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 10, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "EAAGladiatorMinotaurTearEarthRare",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+			},
+			constantStats = {
+				{ "attack_maximum_action_distance_+", 10 },
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+				"base_skill_can_be_blocked",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GAMinotaurRareDonutSlam"] = {
+	name = "GAMinotaurRareDonutSlam",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 2, critChance = 5, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GAMinotaurRareDonutSlam",
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+				"base_skill_can_be_blocked",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GAMinotaurRareDonutInner"] = {
+	name = "GAMinotaurRareDonutInner",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 2, critChance = 5, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GAMinotaurRareDonutInner",
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "voll_slam_damage_+%_final_at_centre", 25 },
+			},
+			stats = {
+				"is_area_damage",
+				"base_skill_can_be_blocked",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GSTwilightOrderJudgeHolyHammer"] = {
+	name = "GSTwilightOrderJudgeHolyHammer",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 8, critChance = 5, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "GSTwilightOrderJudgeHolyHammer",
+			baseEffectiveness = 6.5,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "geometry_spell",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "active_skill_base_physical_damage_%_to_convert_to_lightning", 40 },
+				{ "spell_maximum_action_distance_+%", -75 },
+				{ "voll_slam_damage_+%_final_at_centre", 50 },
+			},
+			stats = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+				"is_area_damage",
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			notMinionStat = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GSTwilightOrderJudgeLightningWarp"] = {
+	name = "GSTwilightOrderJudgeLightningWarp",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 10, critChance = 5, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "GSTwilightOrderJudgeLightningWarp",
+			baseEffectiveness = 6.5,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "geometry_spell",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "voll_slam_damage_+%_final_at_centre", 25 },
+			},
+			stats = {
+				"spell_minimum_base_lightning_damage",
+				"spell_maximum_base_lightning_damage",
+				"is_area_damage",
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			notMinionStat = {
+				"spell_minimum_base_lightning_damage",
+				"spell_maximum_base_lightning_damage",
+			},
+			levels = {
+				[1] = { 0.5, 1.5, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["TwilightOrderJudgeCorruptedLightningWarp"] = {
+	name = "TwilightOrderJudgeCorruptedLightningWarp",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Area] = true, [SkillType.Hit] = true, [SkillType.AreaSpell] = true, [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { critChance = 5, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "TwilightOrderJudgeCorruptedLightningWarp",
+			baseEffectiveness = 6.5,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				area = true,
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "active_skill_base_physical_damage_%_to_convert_to_lightning", 60 },
+				{ "active_skill_area_of_effect_radius_+%_final", 40 },
+				{ "voll_slam_damage_+%_final_at_centre", 50 },
+			},
+			stats = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+				"is_area_damage",
+				"skill_cannot_be_interrupted",
+				"skill_cannot_be_stunned",
+				"skill_cannot_be_knocked_back",
+			},
+			notMinionStat = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["EDSTwilightClericDelayedBlastSpam"] = {
+	name = "EDSTwilightClericDelayedBlastSpam",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { critChance = 5, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "EDSTwilightClericDelayedBlastSpam",
+			baseEffectiveness = 6.5,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "active_skill_area_of_effect_radius_+%_final", 50 },
+				{ "active_skill_base_physical_damage_%_to_convert_to_fire", 30 },
+			},
+			stats = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+				"is_area_damage",
+				"action_attack_or_cast_time_uses_animation_length",
+				"skill_no_los_required",
+			},
+			notMinionStat = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["EDSTwilightClericDelayedBlastCorrupted"] = {
+	name = "EDSTwilightClericDelayedBlastCorrupted",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 20, critChance = 5, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "EDSTwilightClericDelayedBlastCorrupted",
+			baseEffectiveness = 8.5,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "spell_maximum_action_distance_+%", -45 },
+				{ "active_skill_base_physical_damage_%_to_convert_to_fire", 30 },
+			},
+			stats = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+				"is_area_damage",
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			notMinionStat = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["SOTwilightOrderClericBubbleBarrier"] = {
+	name = "SOTwilightOrderClericBubbleBarrier",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, [SkillType.Spell] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 16, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "SOTwilightOrderClericBubbleBarrier",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GTLandmarkClericDelayedBlasts"] = {
+	name = "GTLandmarkClericDelayedBlasts",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GTLandmarkClericDelayedBlasts",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["DATTExecratusSpearLeapSlam"] = {
+	name = "Dash",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/iconbasicattack.dds",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.Movement] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 8, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "Dash",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+			},
+			constantStats = {
+				{ "walk_emerge_extra_distance", -20 },
+				{ "leap_slam_minimum_distance", 30 },
+				{ "skill_maximum_travel_distance", 55 },
+				{ "spell_maximum_action_distance_+%", -45 },
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GAExecratusSpearLeapSlamImpact"] = {
+	name = "GAExecratusSpearLeapSlamImpact",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GAExecratusSpearLeapSlamImpact",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MPWExecratusBlackPrinceLacerate1"] = {
+	name = "MPWExecratusBlackPrinceLacerate1",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.RangedAttack] = true, [SkillType.MirageArcherCanUse] = true, [SkillType.Projectile] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "MPWExecratusBlackPrinceLacerate1",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				projectile = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "number_of_additional_projectiles", 0 },
+				{ "total_projectile_spread_angle_override", 15 },
+				{ "projectile_distance_override", 60 },
+			},
+			stats = {
+				"base_is_projectile",
+				"use_scaled_contact_offset",
+				"projectile_uses_contact_position",
+				"maintain_projectile_direction_when_using_contact_position",
+				"always_pierce",
+				"always_ignite",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MPWExecratusBlackPrinceLacerate2"] = {
+	name = "MPWExecratusBlackPrinceLacerate2",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.RangedAttack] = true, [SkillType.MirageArcherCanUse] = true, [SkillType.Projectile] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "MPWExecratusBlackPrinceLacerate2",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				projectile = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "number_of_additional_projectiles", 0 },
+				{ "total_projectile_spread_angle_override", 15 },
+				{ "projectile_distance_override", 60 },
+			},
+			stats = {
+				"base_is_projectile",
+				"use_scaled_contact_offset",
+				"projectile_uses_contact_position",
+				"maintain_projectile_direction_when_using_contact_position",
+				"always_pierce",
+				"always_ignite",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MPWExecratusBlackPrinceLacerate3"] = {
+	name = "MPWExecratusBlackPrinceLacerate3",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.RangedAttack] = true, [SkillType.MirageArcherCanUse] = true, [SkillType.Projectile] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "MPWExecratusBlackPrinceLacerate3",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				projectile = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "number_of_additional_projectiles", 0 },
+				{ "total_projectile_spread_angle_override", 35 },
+				{ "projectile_distance_override", 60 },
+			},
+			stats = {
+				"base_is_projectile",
+				"use_scaled_contact_offset",
+				"projectile_uses_contact_position",
+				"maintain_projectile_direction_when_using_contact_position",
+				"always_pierce",
+				"always_ignite",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["EAAExecratusBlackPrinceLacerate"] = {
+	name = "EAAExecratusBlackPrinceLacerate",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Attack] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 12, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "EAAExecratusBlackPrinceLacerate",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+			},
+			constantStats = {
+				{ "melee_range_+", 45 },
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["DTTExecratusBlackPrinceDash1"] = {
+	name = "DTTExecratusBlackPrinceDash1",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Movement] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 6.5, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "DTTExecratusBlackPrinceDash1",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+			},
+			constantStats = {
+				{ "walk_emerge_extra_distance", -5 },
+				{ "leap_slam_minimum_distance", 35 },
+				{ "skill_maximum_travel_distance", 55 },
+				{ "spell_maximum_action_distance_+%", 0 },
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GAExecratusBlackPrinceDashDMG"] = {
+	name = "GAExecratusBlackPrinceDashDMG",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GAExecratusBlackPrinceDashDMG",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			stats = {
+				"is_area_damage",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MPWMarakethWarriorBowAttack"] = {
+	name = "MPWMarakethWarriorBowAttack",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.RangedAttack] = true, [SkillType.MirageArcherCanUse] = true, [SkillType.Projectile] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "Projectile",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				projectile = true,
+				triggerable = true,
+			},
+			stats = {
+				"skill_can_fire_arrows",
+				"skill_can_fire_wand_projectiles",
+				"action_attack_or_cast_time_uses_animation_length",
+				"projectile_uses_contact_position",
+				"use_scaled_contact_offset",
+				"maintain_projectile_direction_when_using_contact_position",
+				"check_for_targets_between_initiator_and_projectile_source",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["EmptyActionMutewindWomanDodgeLeft"] = {
+	name = "EmptyActionMutewindWomanDodgeLeft",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Attack] = true, },
+	castTime = 0.666,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 5, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "EmptyActionMutewindWomanDodgeLeft",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+			},
+			constantStats = {
+				{ "attack_maximum_action_distance_+", 70 },
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["EmptyActionMutewindWomanDodgeRight"] = {
+	name = "EmptyActionMutewindWomanDodgeRight",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Attack] = true, },
+	castTime = 0.666,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 5, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "EmptyActionMutewindWomanDodgeRight",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+			},
+			constantStats = {
+				{ "attack_maximum_action_distance_+", 70 },
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MutewindWomanWhirlingBlades"] = {
+	name = "Whirling Blades",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/iconbladeflurry.dds",
+	description = "Dive through enemies, dealing weapon damage. Only works with daggers, claws and one handed swords. Cannot be supported by Multistrike.",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.Melee] = true, [SkillType.Movement] = true, [SkillType.Travel] = true, [SkillType.AttackInPlace] = true, },
+	weaponTypes = {
+		["Claw"] = true,
+		["Dagger"] = true,
+		["One Hand Sword"] = true,
+	},
+	castTime = 1.066,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 0.8, cooldown = 5, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "Whirling Blades",
+			baseEffectiveness = 0,
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				melee = true,
+			},
+			constantStats = {
+				{ "monster_flurry", 1 },
+			},
+			stats = {
+				"ignores_proximity_shield",
+				"cast_time_overrides_attack_duration",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["EmptyActionMutewindWomanDodgeLeftIdle"] = {
+	name = "EmptyActionMutewindWomanDodgeLeftIdle",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Attack] = true, },
+	castTime = 0.5,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 5, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "EmptyActionMutewindWomanDodgeLeftIdle",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+			},
+			constantStats = {
+				{ "attack_maximum_action_distance_+", 70 },
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["EmptyActionMutewindWomanDodgeRightIdle"] = {
+	name = "EmptyActionMutewindWomanDodgeRightIdle",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Attack] = true, },
+	castTime = 0.5,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 5, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "EmptyActionMutewindWomanDodgeRightIdle",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+			},
+			constantStats = {
+				{ "attack_maximum_action_distance_+", 70 },
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GSDwarvenCloneDetonate"] = {
+	name = "GSDwarvenCloneDetonate",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GSDwarvenCloneDetonate",
+			baseEffectiveness = 6.6599998474121,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "geometry_spell",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			stats = {
+				"is_area_damage",
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["CTS1DwarvenBossCloneLeft"] = {
+	name = "CTS1DwarvenBossCloneLeft",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "CTS1DwarvenBossCloneLeft",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["CTS1DwarvenBossCloneRight"] = {
+	name = "CTS1DwarvenBossCloneRight",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "CTS1DwarvenBossCloneRight",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["EASCerberusDash"] = {
+	name = "Dash",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/iconbasicattack.dds",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.Movement] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 8, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "Dash",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+			},
+			constantStats = {
+				{ "walk_emerge_extra_distance", 3 },
+				{ "leap_slam_minimum_distance", 50 },
+				{ "skill_maximum_travel_distance", 75 },
+				{ "spell_maximum_action_distance_+%", -40 },
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["CerberusCreatureMeleeCombo"] = {
+	name = "Basic Attack",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/iconbasicattack.dds",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.RangedAttack] = true, [SkillType.MirageArcherCanUse] = true, [SkillType.Projectile] = true, [SkillType.Strike] = true, [SkillType.Melee] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 0.65, cooldown = 6, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "Basic Attack",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				melee = true,
+				projectile = true,
+			},
+			constantStats = {
+				{ "attack_maximum_action_distance_+", 20 },
+			},
+			stats = {
+				"skill_can_fire_arrows",
+				"skill_can_fire_wand_projectiles",
+				"action_attack_or_cast_time_uses_animation_length",
+				"projectile_uses_contact_position",
+				"use_scaled_contact_offset",
+				"global_bleed_on_hit",
+				"base_skill_can_be_blocked",
+				"base_skill_can_be_avoided_by_dodge_roll",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GACerberusDoubleHowl"] = {
+	name = "GACerberusDoubleHowl",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 14, critChance = 5, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "GACerberusDoubleHowl",
+			baseEffectiveness = 0.25,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "geometry_spell",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "spell_maximum_action_distance_+%", -60 },
+			},
+			stats = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+				"action_attack_or_cast_time_uses_animation_length",
+				"global_maim_on_hit",
+				"base_skill_can_be_blocked",
+				"base_skill_can_be_avoided_by_dodge_roll",
+			},
+			notMinionStat = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GACerberusCreatureLeapDamage"] = {
+	name = "GACerberusCreatureLeapDamage",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 0.32, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GACerberusCreatureLeapDamage",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+				"base_skill_can_be_blocked",
+				"base_skill_can_be_avoided_by_dodge_roll",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["EAAAbyssCorpseStrideSlams"] = {
+	name = "EAAAbyssCorpseStrideSlams",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Attack] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 20, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "Slam",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+			},
+			constantStats = {
+				{ "attack_maximum_action_distance_+", 55 },
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GACorpseStrideSlams"] = {
+	name = "GACorpseStrideSlams",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 0.5, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GACorpseStrideSlams",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "active_skill_base_physical_damage_%_to_convert_to_lightning", 60 },
+				{ "attack_maximum_action_distance_+", 55 },
+			},
+			stats = {
+				"is_area_damage",
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GACorpseStrideSlamsPB"] = {
+	name = "GACorpseStrideSlamsPB",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 0.5, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GACorpseStrideSlamsPB",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "active_skill_base_physical_damage_%_to_convert_to_lightning", 60 },
+				{ "attack_maximum_action_distance_+", 55 },
+			},
+			stats = {
+				"is_area_damage",
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GTCorpseStriderLighting"] = {
+	name = "GTCorpseStriderLighting",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 16.5, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "GTCorpseStriderLighting",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+			},
+			constantStats = {
+				{ "spell_maximum_action_distance_+%", -45 },
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GSCorpseStriderLighting"] = {
+	name = "GSCorpseStriderLighting",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { critChance = 6, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GSCorpseStriderLighting",
+			baseEffectiveness = 3,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "geometry_spell",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			stats = {
+				"spell_minimum_base_lightning_damage",
+				"spell_maximum_base_lightning_damage",
+				"is_area_damage",
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			notMinionStat = {
+				"spell_minimum_base_lightning_damage",
+				"spell_maximum_base_lightning_damage",
+			},
+			levels = {
+				[1] = { 0.5, 1.5, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["EASVaseMonsterUndercroftSummonSwarm"] = {
+	name = "EASVaseMonsterUndercroftSummonSwarm",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 15, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "EASVaseMonsterUndercroftSummonSwarm",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+			},
+			constantStats = {
+				{ "spell_maximum_action_distance_+%", -40 },
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MMSVaseMonsterUndercroftSummonSwarm"] = {
+	name = "MMSVaseMonsterUndercroftSummonSwarm",
+	hidden = true,
+	icon = "",
+	description = "Generic monster mortar skill. Like Monster Projectile but has an impact effect.",
+	skillTypes = { [SkillType.Projectile] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.Area] = true, [SkillType.Totemable] = true, [SkillType.Multicastable] = true, [SkillType.Triggerable] = true, [SkillType.AreaSpell] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "MMSVaseMonsterUndercroftSummonSwarm",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				area = true,
+				projectile = true,
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "monster_projectile_variation", 1523 },
+			},
+			stats = {
+				"base_is_projectile",
+				"projectile_uses_contact_position",
+				"use_scaled_contact_offset",
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MDVaseMonsterUndercroftSummonSwarm"] = {
+	name = "MDVaseMonsterUndercroftSummonSwarm",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Multicastable] = true, [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, [SkillType.Spell] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "MDVaseMonsterUndercroftSummonSwarm",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MarakethUndeadPriestRollingMagma"] = {
+	name = "Rolling Magma",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/SorceressRollingMagma.dds",
+	description = "Lob a fiery orb that deals area damage as it hits the ground. The skill Chains, bouncing forward to deal damage multiple times. The number of  Chains is refreshed when passing through a Flame Wall.",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.Area] = true, [SkillType.Totemable] = true, [SkillType.Triggerable] = true, [SkillType.Fire] = true, [SkillType.Projectile] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.Multicastable] = true, [SkillType.Unleashable] = true, [SkillType.AreaSpell] = true, [SkillType.UsableWhileMoving] = true, },
+	castTime = 0.7,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { critChance = 7, levelRequirement = 0, cost = { Mana = 1, }, },
+		[2] = { levelRequirement = 0, cost = { Mana = 1, }, },
+		[3] = { levelRequirement = 0, cost = { Mana = 1, }, },
+		[4] = { levelRequirement = 0, cost = { Mana = 1, }, },
+		[5] = { levelRequirement = 0, cost = { Mana = 1, }, },
+		[6] = { levelRequirement = 0, cost = { Mana = 1, }, },
+		[7] = { levelRequirement = 0, cost = { Mana = 1, }, },
+		[8] = { levelRequirement = 0, cost = { Mana = 1, }, },
+		[9] = { levelRequirement = 0, cost = { Mana = 1, }, },
+		[10] = { levelRequirement = 0, cost = { Mana = 1, }, },
+		[11] = { levelRequirement = 0, cost = { Mana = 1, }, },
+		[12] = { levelRequirement = 0, cost = { Mana = 1, }, },
+		[13] = { levelRequirement = 0, cost = { Mana = 1, }, },
+		[14] = { levelRequirement = 0, cost = { Mana = 1, }, },
+		[15] = { levelRequirement = 0, cost = { Mana = 1, }, },
+		[16] = { levelRequirement = 0, cost = { Mana = 1, }, },
+		[17] = { levelRequirement = 0, cost = { Mana = 1, }, },
+		[18] = { levelRequirement = 0, cost = { Mana = 1, }, },
+		[19] = { levelRequirement = 0, cost = { Mana = 1, }, },
+		[20] = { levelRequirement = 0, cost = { Mana = 1, }, },
+		[21] = { levelRequirement = 0, cost = { Mana = 1, }, },
+		[22] = { levelRequirement = 0, cost = { Mana = 1, }, },
+		[23] = { levelRequirement = 0, cost = { Mana = 1, }, },
+		[24] = { levelRequirement = 0, cost = { Mana = 1, }, },
+		[25] = { levelRequirement = 0, cost = { Mana = 1, }, },
+		[26] = { levelRequirement = 0, cost = { Mana = 1, }, },
+		[27] = { levelRequirement = 0, cost = { Mana = 1, }, },
+		[28] = { levelRequirement = 0, cost = { Mana = 1, }, },
+		[29] = { levelRequirement = 0, cost = { Mana = 1, }, },
+		[30] = { levelRequirement = 0, cost = { Mana = 1, }, },
+		[31] = { levelRequirement = 0, cost = { Mana = 1, }, },
+		[32] = { levelRequirement = 0, cost = { Mana = 1, }, },
+		[33] = { levelRequirement = 0, cost = { Mana = 1, }, },
+		[34] = { levelRequirement = 0, cost = { Mana = 1, }, },
+		[35] = { levelRequirement = 0, cost = { Mana = 1, }, },
+		[36] = { levelRequirement = 0, cost = { Mana = 1, }, },
+		[37] = { levelRequirement = 0, cost = { Mana = 1, }, },
+		[38] = { levelRequirement = 0, cost = { Mana = 1, }, },
+		[39] = { levelRequirement = 0, cost = { Mana = 1, }, },
+		[40] = { levelRequirement = 0, cost = { Mana = 1, }, },
+	},
+	statSets = {
+		[1] = {
+			label = "Rolling Magma",
+			baseEffectiveness = 5.25,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				area = true,
+				projectile = true,
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "movement_speed_+%_final_while_performing_action", 0 },
+				{ "movement_speed_acceleration_+%_per_second_while_performing_action", 50 },
+				{ "base_projectile_speed_+%", 150 },
+				{ "active_skill_base_area_of_effect_radius", 10 },
+				{ "magma_orb_base_bounce_range", 7 },
+				{ "magma_orb_base_projectile_range", 25 },
+				{ "magma_orb_minimum_action_distance", 12 },
+				{ "number_of_additional_projectiles", 2 },
+			},
+			stats = {
+				"spell_minimum_base_fire_damage",
+				"spell_maximum_base_fire_damage",
+				"number_of_chains",
+				"is_area_damage",
+				"base_is_projectile",
+				"display_projectiles_chain_when_impacting_ground",
+				"projectile_uses_contact_position",
+				"projectile_uses_contact_direction",
+				"projectiles_refresh_chains_when_passing_a_flame_wall",
+				"can_perform_skill_while_moving",
+				"should_use_additive_aiming_animation",
+				"no_mana_cost",
+			},
+			notMinionStat = {
+				"spell_minimum_base_fire_damage",
+				"spell_maximum_base_fire_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, 2, statInterpolation = { 3, 3, 1, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MeleeAtAnimationSpeed40Dist"] = {
+	name = "Basic Attack",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/iconbasicattack.dds",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.RangedAttack] = true, [SkillType.MirageArcherCanUse] = true, [SkillType.Projectile] = true, [SkillType.Strike] = true, [SkillType.Melee] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "Basic Attack",
+			baseEffectiveness = 0,
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				melee = true,
+				projectile = true,
+			},
+			constantStats = {
+				{ "attack_maximum_action_distance_+", 40 },
+			},
+			stats = {
+				"skill_can_fire_arrows",
+				"skill_can_fire_wand_projectiles",
+				"action_attack_or_cast_time_uses_animation_length",
+				"projectile_uses_contact_position",
+				"use_scaled_contact_offset",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MPSUndeadMarakethPriestMagmaOrb"] = {
+	name = "MPSUndeadMarakethPriestMagmaOrb",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/passives/MaceNotable2.dds",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Projectile] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.Triggerable] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "MPSUndeadMarakethPriestMagmaOrb",
+			baseEffectiveness = 1.25,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				projectile = true,
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "number_of_additional_projectiles", 2 },
+				{ "projectile_spread_radius", 15 },
+				{ "active_skill_projectile_speed_+%_variation_final", 25 },
+				{ "number_of_chains", 3 },
+			},
+			stats = {
+				"spell_minimum_base_fire_damage",
+				"spell_maximum_base_fire_damage",
+				"base_is_projectile",
+				"projectile_ballistic_angle_from_target_distance",
+				"maintain_projectile_direction_when_using_contact_position",
+				"projectile_uses_contact_position",
+				"use_scaled_contact_offset",
+				"action_attack_or_cast_time_uses_animation_length",
+				"projectile_uses_contact_direction",
+				"projectiles_not_offset",
+				"check_for_targets_between_initiator_and_projectile_source",
+			},
+			notMinionStat = {
+				"spell_minimum_base_fire_damage",
+				"spell_maximum_base_fire_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GSUndeadMarakethPriestMagmaOrbImpact"] = {
+	name = "GSUndeadMarakethPriestMagmaOrbImpact",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { critChance = 5, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GSUndeadMarakethPriestMagmaOrbImpact",
+			baseEffectiveness = 1.25,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "geometry_spell",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			stats = {
+				"spell_minimum_base_fire_damage",
+				"spell_maximum_base_fire_damage",
+				"is_area_damage",
+				"action_attack_or_cast_time_uses_animation_length",
+				"base_is_projectile",
+			},
+			notMinionStat = {
+				"spell_minimum_base_fire_damage",
+				"spell_maximum_base_fire_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["EDSMarakethPriestSanctumFlameBlast"] = {
+	name = "EDSMarakethPriestSanctumFlameBlast",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 8, critChance = 5, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "EDSMarakethPriestSanctumFlameBlast",
+			baseEffectiveness = 17.5,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "spell_maximum_action_distance_+%", -60 },
+			},
+			stats = {
+				"spell_minimum_base_fire_damage",
+				"spell_maximum_base_fire_damage",
+				"is_area_damage",
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			notMinionStat = {
+				"spell_minimum_base_fire_damage",
+				"spell_maximum_base_fire_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["SSMRagingFireSpiritsSanctum"] = {
+	name = "SSMRagingFireSpiritsSanctum",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Multicastable] = true, [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "SSMRagingFireSpiritsSanctum",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "number_of_monsters_to_summon", 1 },
+				{ "alternate_minion", 1091 },
+				{ "summon_specific_monsters_radius_+%", -99 },
+			},
+			stats = {
+				"summoned_monsters_are_minions",
+				"monster_no_drops_or_experience",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GTRagingFireSpiritsSanctum"] = {
+	name = "GTRagingFireSpiritsSanctum",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GTRagingFireSpiritsSanctum",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MPWBreachBossSpiderWeb"] = {
+	name = "MPWBreachBossSpiderWeb",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.RangedAttack] = true, [SkillType.MirageArcherCanUse] = true, [SkillType.Projectile] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "Projectile",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				projectile = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "projectile_spread_radius", 0 },
+				{ "projectile_ballistic_gravity_override", 981 },
+				{ "projectile_maximum_range_override", 150 },
+				{ "active_skill_projectile_speed_+%_variation_final", 0 },
+				{ "number_of_projectiles_override", 1 },
+			},
+			stats = {
+				"base_is_projectile",
+				"action_attack_or_cast_time_uses_animation_length",
+				"projectile_ballistic_angle_from_target_distance",
+				"projectile_uses_contact_direction",
+				"projectile_uses_contact_position",
+				"use_scaled_contact_offset",
+				"skill_does_not_pathfind",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MAASBreachBossSpiderLeapAttack"] = {
+	name = "Basic Attack",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/iconbasicattack.dds",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.RangedAttack] = true, [SkillType.MirageArcherCanUse] = true, [SkillType.Projectile] = true, [SkillType.Strike] = true, [SkillType.Melee] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 1.5, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "Basic Attack",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				melee = true,
+				projectile = true,
+			},
+			stats = {
+				"skill_can_fire_arrows",
+				"skill_can_fire_wand_projectiles",
+				"action_attack_or_cast_time_uses_animation_length",
+				"projectile_uses_contact_position",
+				"use_scaled_contact_offset",
+				"skill_does_not_pathfind",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MPSDruidicFungusZombieTreeHollowProjectile"] = {
+	name = "MPSDruidicFungusZombieTreeHollowProjectile",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/passives/MaceNotable2.dds",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Projectile] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.Triggerable] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "Projectile",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				projectile = true,
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "projectile_spread_radius", 15 },
+				{ "projectile_speed_variation_+%", 15 },
+			},
+			stats = {
+				"attack_minimum_added_chaos_damage",
+				"attack_maximum_added_chaos_damage",
+				"base_is_projectile",
+				"action_attack_or_cast_time_uses_animation_length",
+				"check_for_targets_between_initiator_and_projectile_source",
+				"projectile_uses_contact_position",
+				"maintain_projectile_direction_when_using_contact_position",
+				"use_scaled_contact_offset",
+				"projectile_uses_contact_direction",
+				"projectile_ballistic_angle_from_reference_event",
+				"projectile_ballistic_ignore_force_while_exploding",
+				"ballistic_projectiles_always_bounce",
+				"projectiles_not_offset",
+				"distribute_projectiles_over_contact_points",
+				"projectile_uses_bearing_as_firing_orientation",
+				"projectiles_travel_at_fixed_height",
+				"base_deal_no_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GSDruidicFungusZombieTreeHollowProjectileImpact"] = {
+	name = "GSDruidicFungusZombieTreeHollowProjectileImpact",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GSDruidicFungusZombieTreeHollowProjectileImpact",
+			baseEffectiveness = 3.5,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "geometry_spell",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			stats = {
+				"spell_minimum_base_chaos_damage",
+				"spell_maximum_base_chaos_damage",
+				"is_area_damage",
+				"action_attack_or_cast_time_uses_animation_length",
+				"base_is_projectile",
+			},
+			notMinionStat = {
+				"spell_minimum_base_chaos_damage",
+				"spell_maximum_base_chaos_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MPSDruidicFungusZombieTreeHollowBarrage"] = {
+	name = "MPSDruidicFungusZombieTreeHollowBarrage",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/passives/MaceNotable2.dds",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Projectile] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.Triggerable] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 20, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "Projectile",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				projectile = true,
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "projectile_spread_radius", 30 },
+				{ "projectile_speed_variation_+%", 50 },
+				{ "number_of_additional_projectiles", 5 },
+			},
+			stats = {
+				"attack_minimum_added_chaos_damage",
+				"attack_maximum_added_chaos_damage",
+				"base_is_projectile",
+				"action_attack_or_cast_time_uses_animation_length",
+				"check_for_targets_between_initiator_and_projectile_source",
+				"projectile_uses_contact_position",
+				"maintain_projectile_direction_when_using_contact_position",
+				"use_scaled_contact_offset",
+				"projectile_uses_contact_direction",
+				"projectile_ballistic_angle_from_reference_event",
+				"projectile_ballistic_ignore_force_while_exploding",
+				"ballistic_projectiles_always_bounce",
+				"projectiles_not_offset",
+				"projectile_uses_bearing_as_firing_orientation",
+				"projectiles_travel_at_fixed_height",
+				"base_deal_no_damage",
+				"distribute_projectiles_over_contact_points",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GSVolatileScarabExplode"] = {
+	name = "GSVolatileScarabExplode",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GSVolatileScarabExplode",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "geometry_spell",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			stats = {
+				"spell_minimum_base_lightning_damage",
+				"spell_maximum_base_lightning_damage",
+				"is_area_damage",
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			notMinionStat = {
+				"spell_minimum_base_lightning_damage",
+				"spell_maximum_base_lightning_damage",
+			},
+			levels = {
+				[1] = { 0.5, 1.5, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["CGEVolatileScarabExplode"] = {
+	name = "CGEVolatileScarabExplode",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Area] = true, [SkillType.Hit] = true, [SkillType.Triggerable] = true, [SkillType.Duration] = true, [SkillType.AreaSpell] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "CGEVolatileScarabExplode",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				area = true,
+				duration = true,
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "ground_lightning_art_variation", 1006 },
+				{ "active_skill_area_of_effect_radius_+%_final", -25 },
+				{ "shock_art_variation", 1001 },
+			},
+			stats = {
+				"infinite_skill_effect_duration",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GSPrecursorCentipedeDefibulate"] = {
+	name = "GSPrecursorCentipedeDefibulate",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 6, critChance = 6, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "GSPrecursorCentipedeDefibulate",
+			baseEffectiveness = 2.5,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "geometry_spell",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "spell_maximum_action_distance_+%", -80 },
+			},
+			stats = {
+				"spell_minimum_base_lightning_damage",
+				"spell_maximum_base_lightning_damage",
+				"is_area_damage",
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			notMinionStat = {
+				"spell_minimum_base_lightning_damage",
+				"spell_maximum_base_lightning_damage",
+			},
+			levels = {
+				[1] = { 0.5, 1.5, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GAGemlingBossEmpoweringWarcry"] = {
+	name = "GAGemlingBossEmpoweringWarcry",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 12.5, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "GAGemlingBossEmpoweringWarcry",
+			baseEffectiveness = 0,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "attack_maximum_action_distance_+", 50 },
+			},
+			stats = {
+				"is_area_damage",
+				"action_attack_or_cast_time_uses_animation_length",
+				"base_deal_no_damage",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MDGemlingBossWhirlingBladeEmpowered"] = {
+	name = "MDGemlingBossWhirlingBladeEmpowered",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Multicastable] = true, [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, [SkillType.Spell] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 15, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "MDGemlingBossWhirlingBladeEmpowered",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MDGemlingBossWhirlingBlade"] = {
+	name = "MDGemlingBossWhirlingBlade",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Multicastable] = true, [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, [SkillType.Spell] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 15, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "MDGemlingBossWhirlingBlade",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["TCGemlingBossBloodHunt"] = {
+	name = "Table Charge",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/iconshieldcharge.dds",
+	description = "Charges at an enemy, bashing it with the character's shield and striking it. This knocks it back and stuns it. Enemies in the way are pushed to the side. Damage and stun are proportional to distance travelled. Cannot be supported by Multistrike.",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.Melee] = true, [SkillType.Strike] = true, [SkillType.Movement] = true, [SkillType.Travel] = true, [SkillType.AttackInPlace] = true, },
+	weaponTypes = {
+		["Claw"] = true,
+		["Dagger"] = true,
+		["Flail"] = true,
+		["None"] = true,
+		["One Hand Axe"] = true,
+		["One Hand Mace"] = true,
+		["One Hand Sword"] = true,
+		["Spear"] = true,
+	},
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 17.5, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "Table Charge",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				melee = true,
+			},
+			stats = {
+				"ignores_proximity_shield",
+				"is_area_damage",
+				"skill_cannot_be_interrupted",
+				"skill_cannot_be_stunned",
+				"skill_cannot_be_knocked_back",
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["TCGemlingBossBloodHuntEmpowered"] = {
+	name = "Table Charge",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/iconshieldcharge.dds",
+	description = "Charges at an enemy, bashing it with the character's shield and striking it. This knocks it back and stuns it. Enemies in the way are pushed to the side. Damage and stun are proportional to distance travelled. Cannot be supported by Multistrike.",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.Melee] = true, [SkillType.Strike] = true, [SkillType.Movement] = true, [SkillType.Travel] = true, [SkillType.AttackInPlace] = true, },
+	weaponTypes = {
+		["Claw"] = true,
+		["Dagger"] = true,
+		["Flail"] = true,
+		["None"] = true,
+		["One Hand Axe"] = true,
+		["One Hand Mace"] = true,
+		["One Hand Sword"] = true,
+		["Spear"] = true,
+	},
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 17.5, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "Table Charge",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				melee = true,
+			},
+			stats = {
+				"ignores_proximity_shield",
+				"is_area_damage",
+				"skill_cannot_be_interrupted",
+				"skill_cannot_be_stunned",
+				"skill_cannot_be_knocked_back",
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GemlingBossGemBlastCombo"] = {
+	name = "Basic Attack",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/iconbasicattack.dds",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.RangedAttack] = true, [SkillType.MirageArcherCanUse] = true, [SkillType.Projectile] = true, [SkillType.Strike] = true, [SkillType.Melee] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 23, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "Basic Attack",
+			baseEffectiveness = 0,
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				melee = true,
+				projectile = true,
+			},
+			constantStats = {
+				{ "attack_maximum_action_distance_+", 50 },
+			},
+			stats = {
+				"skill_can_fire_arrows",
+				"skill_can_fire_wand_projectiles",
+				"action_attack_or_cast_time_uses_animation_length",
+				"projectile_uses_contact_position",
+				"use_scaled_contact_offset",
+				"base_skill_can_be_avoided_by_dodge_roll",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GemlingBossGemBlastComboEmpowered"] = {
+	name = "Basic Attack",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/iconbasicattack.dds",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.RangedAttack] = true, [SkillType.MirageArcherCanUse] = true, [SkillType.Projectile] = true, [SkillType.Strike] = true, [SkillType.Melee] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 1.3, cooldown = 23, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "Basic Attack",
+			baseEffectiveness = 0,
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				melee = true,
+				projectile = true,
+			},
+			constantStats = {
+				{ "attack_maximum_action_distance_+", 50 },
+			},
+			stats = {
+				"skill_can_fire_arrows",
+				"skill_can_fire_wand_projectiles",
+				"action_attack_or_cast_time_uses_animation_length",
+				"projectile_uses_contact_position",
+				"use_scaled_contact_offset",
+				"base_skill_can_be_avoided_by_dodge_roll",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GPGemlingBossPorcupineNova"] = {
+	name = "GPGemlingBossPorcupineNova",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 1.1, cooldown = 20, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "GPGemlingBossPorcupineNova",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "projectile_ballistic_gravity_override", 2500 },
+				{ "projectile_ballistic_angle_override", 10 },
+				{ "projectile_ballistic_angle_override_variance", 30 },
+				{ "attack_maximum_action_distance_+", 50 },
+			},
+			stats = {
+				"base_is_projectile",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GPGemlingBossPorcupineNovaEmpowered"] = {
+	name = "GPGemlingBossPorcupineNovaEmpowered",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 1.43, cooldown = 20, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "GPGemlingBossPorcupineNovaEmpowered",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "projectile_ballistic_gravity_override", 2500 },
+				{ "projectile_ballistic_angle_override", 10 },
+				{ "projectile_ballistic_angle_override_variance", 30 },
+				{ "attack_maximum_action_distance_+", 50 },
+			},
+			stats = {
+				"base_is_projectile",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MPWGemlingBossPorcupineSkyFall"] = {
+	name = "MPWGemlingBossPorcupineSkyFall",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.RangedAttack] = true, [SkillType.MirageArcherCanUse] = true, [SkillType.Projectile] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "MPWGemlingBossPorcupineSkyFall",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				projectile = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "projectile_ballistic_angle_override", 75 },
+				{ "projectile_ballistic_angle_override_variance", 2 },
+				{ "number_of_additional_projectiles", 79 },
+				{ "active_skill_projectile_speed_+%_variation_final", 50 },
+				{ "projectile_ballistic_gravity_override", 2500 },
+				{ "projectile_angle_variance_+%", 10 },
+			},
+			stats = {
+				"base_is_projectile",
+				"projectile_uses_contact_position",
+				"use_scaled_contact_offset",
+				"projectiles_not_offset",
+				"distribute_projectiles_over_contact_points",
+				"maintain_projectile_direction_when_using_contact_position",
+				"projectile_uses_contact_direction",
+				"projectiles_nova",
+				"base_deal_no_damage",
+				"skill_can_be_active_blocked_from_all_directions",
+				"base_skill_can_be_avoided_by_dodge_roll",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GAGemlingBossSlipAttackLeft"] = {
+	name = "GAGemlingBossSlipAttackLeft",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 0.33, cooldown = 6.5, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "GAGemlingBossSlipAttackLeft",
+			baseEffectiveness = 0,
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "attack_maximum_action_distance_+", 50 },
+			},
+			stats = {
+				"is_area_damage",
+				"action_attack_or_cast_time_uses_animation_length",
+				"action_do_not_face_target",
+				"base_skill_can_be_blocked",
+				"base_skill_can_be_avoided_by_dodge_roll",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GAGemlingBossSlipAttackRight"] = {
+	name = "GAGemlingBossSlipAttackRight",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 0.33, cooldown = 6.5, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "GAGemlingBossSlipAttackRight",
+			baseEffectiveness = 0,
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "attack_maximum_action_distance_+", 50 },
+			},
+			stats = {
+				"is_area_damage",
+				"action_attack_or_cast_time_uses_animation_length",
+				"action_do_not_face_target",
+				"base_skill_can_be_blocked",
+				"base_skill_can_be_avoided_by_dodge_roll",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GAGemlingBossGemBlastSlam"] = {
+	name = "GAGemlingBossGemBlastSlam",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 1.66, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GAGemlingBossGemBlastSlam",
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "voll_slam_damage_+%_final_at_centre", 25 },
+			},
+			stats = {
+				"is_area_damage",
+				"action_attack_or_cast_time_uses_animation_length",
+				"base_skill_can_be_blocked",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GSGemlingBossGemBlast"] = {
+	name = "GSGemlingBossGemBlast",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { critChance = 5, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GSGemlingBossGemBlast",
+			baseEffectiveness = 2.5,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "geometry_spell",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "ground_blood_art_variation", 1014 },
+				{ "base_skill_effect_duration", 8000 },
+			},
+			stats = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+				"base_physical_damage_to_deal_per_minute",
+				"is_area_damage",
+				"action_attack_or_cast_time_uses_animation_length",
+				"dodge_roll_can_avoid_all_damage",
+			},
+			notMinionStat = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, 16.666667039196, statInterpolation = { 3, 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GAWhirlingBladeTickDamage"] = {
+	name = "GAWhirlingBladeTickDamage",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 1.25, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GAWhirlingBladeTickDamage",
+			baseEffectiveness = 8.5,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "ground_blood_art_variation", 1013 },
+				{ "base_skill_effect_duration", 5000 },
+			},
+			stats = {
+				"base_physical_damage_to_deal_per_minute",
+				"is_area_damage",
+				"action_attack_or_cast_time_uses_animation_length",
+				"dodge_roll_can_avoid_all_damage",
+			},
+			levels = {
+				[1] = { 16.666667039196, statInterpolation = { 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GAWhirlingBladeTickDamage2"] = {
+	name = "GAWhirlingBladeTickDamage2",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 1.25, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GAWhirlingBladeTickDamage2",
+			baseEffectiveness = 8.5,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			stats = {
+				"base_physical_damage_to_deal_per_minute",
+				"is_area_damage",
+				"action_attack_or_cast_time_uses_animation_length",
+				"dodge_roll_can_avoid_all_damage",
+			},
+			levels = {
+				[1] = { 16.666667039196, statInterpolation = { 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["CGEGemlingBossBloodTrail"] = {
+	name = "CGEGemlingBossBloodTrail",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Area] = true, [SkillType.Hit] = true, [SkillType.Triggerable] = true, [SkillType.Duration] = true, [SkillType.AreaSpell] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "CGEGemlingBossBloodTrail",
+			baseEffectiveness = 2.5,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				area = true,
+				duration = true,
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "ground_blood_art_variation", 1013 },
+				{ "base_skill_effect_duration", 10000 },
+				{ "active_skill_area_of_effect_radius_+%_final", -40 },
+			},
+			stats = {
+				"base_physical_damage_to_deal_per_minute",
+			},
+			levels = {
+				[1] = { 16.666667039196, statInterpolation = { 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GSGemlingBossGemBreath"] = {
+	name = "GSGemlingBossGemBreath",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { critChance = 5, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GSGemlingBossGemBreath",
+			baseEffectiveness = 1.25,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "geometry_spell",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			stats = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+				"is_area_damage",
+				"action_attack_or_cast_time_uses_animation_length",
+				"dodge_roll_can_avoid_all_damage",
+				"base_skill_can_be_avoided_by_dodge_roll",
+			},
+			notMinionStat = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GSGemlingBossBloodPool"] = {
+	name = "GSGemlingBossBloodPool",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GSGemlingBossBloodPool",
+			baseEffectiveness = 2.5,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "geometry_spell",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "ground_blood_art_variation", 1018 },
+				{ "base_skill_effect_duration", 20000 },
+				{ "active_skill_area_of_effect_radius_+%_final", 0 },
+			},
+			stats = {
+				"base_physical_damage_to_deal_per_minute",
+			},
+			levels = {
+				[1] = { 16.666667039196, statInterpolation = { 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GPGemlingBossWhirlingBladeEmpoweredNova"] = {
+	name = "GPGemlingBossWhirlingBladeEmpoweredNova",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 0.77, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GPGemlingBossWhirlingBladeEmpoweredNova",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			stats = {
+				"base_is_projectile",
+				"use_scaled_contact_offset",
+				"projectile_uses_contact_position",
+				"action_attack_or_cast_time_uses_animation_length",
+				"base_skill_can_be_avoided_by_dodge_roll",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["TCGemlingBossBloodHuntEmpoweredBounce"] = {
+	name = "Table Charge",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/iconshieldcharge.dds",
+	description = "Charges at an enemy, bashing it with the character's shield and striking it. This knocks it back and stuns it. Enemies in the way are pushed to the side. Damage and stun are proportional to distance travelled. Cannot be supported by Multistrike.",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.Melee] = true, [SkillType.Strike] = true, [SkillType.Movement] = true, [SkillType.Travel] = true, [SkillType.AttackInPlace] = true, },
+	weaponTypes = {
+		["Claw"] = true,
+		["Dagger"] = true,
+		["Flail"] = true,
+		["None"] = true,
+		["One Hand Axe"] = true,
+		["One Hand Mace"] = true,
+		["One Hand Sword"] = true,
+		["Spear"] = true,
+	},
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "Table Charge",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				melee = true,
+			},
+			stats = {
+				"ignores_proximity_shield",
+				"is_area_damage",
+				"skill_cannot_be_interrupted",
+				"skill_cannot_be_stunned",
+				"skill_cannot_be_knocked_back",
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["TCGemlingBossBloodHuntEmpoweredCrash"] = {
+	name = "Table Charge",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/iconshieldcharge.dds",
+	description = "Charges at an enemy, bashing it with the character's shield and striking it. This knocks it back and stuns it. Enemies in the way are pushed to the side. Damage and stun are proportional to distance travelled. Cannot be supported by Multistrike.",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.Melee] = true, [SkillType.Strike] = true, [SkillType.Movement] = true, [SkillType.Travel] = true, [SkillType.AttackInPlace] = true, },
+	weaponTypes = {
+		["Claw"] = true,
+		["Dagger"] = true,
+		["Flail"] = true,
+		["None"] = true,
+		["One Hand Axe"] = true,
+		["One Hand Mace"] = true,
+		["One Hand Sword"] = true,
+		["Spear"] = true,
+	},
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "Table Charge",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				melee = true,
+			},
+			stats = {
+				"ignores_proximity_shield",
+				"is_area_damage",
+				"skill_cannot_be_interrupted",
+				"skill_cannot_be_stunned",
+				"skill_cannot_be_knocked_back",
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GSGemlingBossPorcupineSkyFallImpact"] = {
+	name = "GSGemlingBossPorcupineSkyFallImpact",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { critChance = 5, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GSGemlingBossPorcupineSkyFallImpact",
+			baseEffectiveness = 1.25,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "geometry_spell",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			stats = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+				"is_area_damage",
+				"action_attack_or_cast_time_uses_animation_length",
+				"dodge_roll_can_avoid_all_damage",
+			},
+			notMinionStat = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GAWhirlingBladeTickDamageWide"] = {
+	name = "GAWhirlingBladeTickDamageWide",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 1.25, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GAWhirlingBladeTickDamageWide",
+			baseEffectiveness = 8.5,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			stats = {
+				"base_physical_damage_to_deal_per_minute",
+				"is_area_damage",
+				"action_attack_or_cast_time_uses_animation_length",
+				"dodge_roll_can_avoid_all_damage",
+			},
+			levels = {
+				[1] = { 16.666667039196, statInterpolation = { 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GAGemlingBossMeleeSlam"] = {
+	name = "GAGemlingBossMeleeSlam",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GAGemlingBossMeleeSlam",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+				"dodge_roll_can_avoid_all_damage",
+				"base_skill_can_be_avoided_by_dodge_roll",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MPAPirateBarrelTossOriath"] = {
+	name = "MPAPirateBarrelTossOriath",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.RangedAttack] = true, [SkillType.MirageArcherCanUse] = true, [SkillType.Projectile] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "Projectile",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				projectile = true,
+				triggerable = true,
+			},
+			stats = {
+				"base_is_projectile",
+				"projectile_uses_contact_position",
+				"use_scaled_contact_offset",
+				"check_for_targets_between_initiator_and_projectile_source",
+				"projectile_ballistic_angle_from_reference_event",
+				"base_deal_no_damage",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["EASPirateBarrelPickup"] = {
+	name = "EASPirateBarrelPickup",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "EASPirateBarrelPickup",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+			},
+			constantStats = {
+				{ "attack_maximum_action_distance_+", 10 },
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["EASPirateBarrelBurn"] = {
+	name = "EASPirateBarrelBurn",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "EASPirateBarrelBurn",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+			},
+			constantStats = {
+				{ "attack_maximum_action_distance_+", 10 },
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GAPirateBarrelTossImpact"] = {
+	name = "GAPirateBarrelTossImpact",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { critChance = 5, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GAPirateBarrelTossImpact",
+			baseEffectiveness = 4.25,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "geometry_spell",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "active_skill_base_physical_damage_%_to_convert_to_fire", 60 },
+			},
+			stats = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+				"is_area_damage",
+				"base_is_projectile",
+			},
+			notMinionStat = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["DATTGoatmanGladiatorLeapSlam"] = {
+	name = "Dash",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/iconbasicattack.dds",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.Movement] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 8, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "Dash",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+			},
+			constantStats = {
+				{ "walk_emerge_extra_distance", -15 },
+				{ "leap_slam_minimum_distance", 40 },
+				{ "skill_maximum_travel_distance", 60 },
+				{ "spell_maximum_action_distance_+%", -45 },
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GAGoatmanGladiatorLeapSlam"] = {
+	name = "GAGoatmanGladiatorLeapSlam",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 1.15, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GAGoatmanGladiatorLeapSlam",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "voll_slam_damage_+%_final_at_centre", 15 },
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+				"base_skill_can_be_blocked",
+				"base_skill_can_be_avoided_by_dodge_roll",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MAASGoatmanRareCleave"] = {
+	name = "Basic Attack",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/iconbasicattack.dds",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.RangedAttack] = true, [SkillType.MirageArcherCanUse] = true, [SkillType.Projectile] = true, [SkillType.Strike] = true, [SkillType.Melee] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 1.45, cooldown = 8, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "Basic Attack",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				melee = true,
+				projectile = true,
+			},
+			constantStats = {
+				{ "attack_maximum_action_distance_+", 12 },
+			},
+			stats = {
+				"skill_can_fire_arrows",
+				"skill_can_fire_wand_projectiles",
+				"action_attack_or_cast_time_uses_animation_length",
+				"projectile_uses_contact_position",
+				"use_scaled_contact_offset",
+				"base_skill_can_be_blocked",
+				"base_skill_can_be_avoided_by_dodge_roll",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MAASGoatmanRareLacerate"] = {
+	name = "Basic Attack",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/iconbasicattack.dds",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.RangedAttack] = true, [SkillType.MirageArcherCanUse] = true, [SkillType.Projectile] = true, [SkillType.Strike] = true, [SkillType.Melee] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 1.45, cooldown = 8, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "Basic Attack",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				melee = true,
+				projectile = true,
+			},
+			constantStats = {
+				{ "attack_maximum_action_distance_+", 15 },
+			},
+			stats = {
+				"skill_can_fire_arrows",
+				"skill_can_fire_wand_projectiles",
+				"action_attack_or_cast_time_uses_animation_length",
+				"projectile_uses_contact_position",
+				"use_scaled_contact_offset",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GAGoatmanRareLacerate"] = {
+	name = "GAGoatmanRareLacerate",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 1.45, critChance = 5, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GAGoatmanRareLacerate",
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+				"global_bleed_on_hit",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["DTTChimeraCreatureFlameLeap"] = {
+	name = "DTTChimeraCreatureFlameLeap",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Movement] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 12, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "DTTChimeraCreatureFlameLeap",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+			},
+			constantStats = {
+				{ "walk_emerge_extra_distance", -40 },
+				{ "leap_slam_minimum_distance", 0 },
+				{ "skill_maximum_travel_distance", 0 },
+				{ "spell_maximum_action_distance_+%", 0 },
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MPSChimeraCreatureFlakCannon"] = {
+	name = "MPSChimeraCreatureFlakCannon",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/passives/MaceNotable2.dds",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Projectile] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.Triggerable] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 8, critChance = 6, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "MPSChimeraCreatureFlakCannon",
+			baseEffectiveness = 2.5,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				projectile = true,
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "number_of_additional_projectiles", 1 },
+				{ "spell_maximum_action_distance_+%", -45 },
+			},
+			stats = {
+				"spell_minimum_base_fire_damage",
+				"spell_maximum_base_fire_damage",
+				"base_is_projectile",
+				"projectile_uses_contact_position",
+				"projectile_uses_contact_direction",
+				"action_attack_or_cast_time_uses_animation_length",
+				"distribute_projectiles_over_contact_points",
+				"projectile_ballistic_angle_from_reference_event",
+				"base_deal_no_damage",
+			},
+			notMinionStat = {
+				"spell_minimum_base_fire_damage",
+				"spell_maximum_base_fire_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GSChimeraCreatureFlameLeapCone"] = {
+	name = "GSChimeraCreatureFlameLeapCone",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { critChance = 6, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GSChimeraCreatureFlameLeapCone",
+			baseEffectiveness = 4,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "geometry_spell",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			stats = {
+				"spell_minimum_base_fire_damage",
+				"spell_maximum_base_fire_damage",
+				"is_area_damage",
+				"action_attack_or_cast_time_uses_animation_length",
+				"base_skill_can_be_blocked",
+			},
+			notMinionStat = {
+				"spell_minimum_base_fire_damage",
+				"spell_maximum_base_fire_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GSChimeraCreatureFlakCannonExplosion"] = {
+	name = "GSChimeraCreatureFlakCannonExplosion",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { critChance = 6, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GSChimeraCreatureFlakCannonExplosion",
+			baseEffectiveness = 3.2000000476837,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "geometry_spell",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			stats = {
+				"spell_minimum_base_fire_damage",
+				"spell_maximum_base_fire_damage",
+				"is_area_damage",
+				"base_skill_can_be_blocked",
+			},
+			notMinionStat = {
+				"spell_minimum_base_fire_damage",
+				"spell_maximum_base_fire_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GAChimeraDownwardFlamebreath"] = {
+	name = "GAChimeraDownwardFlamebreath",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Channel] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GAChimeraDownwardFlamebreath",
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			stats = {
+				"is_area_damage",
+				"action_attack_or_cast_time_uses_animation_length",
+				"base_skill_can_be_blocked",
+				"base_skill_can_be_avoided_by_dodge_roll",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GSChimeraDownwardFlamebreathNova"] = {
+	name = "GSChimeraDownwardFlamebreathNova",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { critChance = 6, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GSChimeraDownwardFlamebreathNova",
+			baseEffectiveness = 3,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "geometry_spell",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "active_skill_hit_damage_stun_multiplier_+%_final", -200 },
+			},
+			stats = {
+				"spell_minimum_base_fire_damage",
+				"spell_maximum_base_fire_damage",
+				"is_area_damage",
+				"action_attack_or_cast_time_uses_animation_length",
+				"base_skill_can_be_blocked",
+				"base_skill_can_be_avoided_by_dodge_roll",
+			},
+			notMinionStat = {
+				"spell_minimum_base_fire_damage",
+				"spell_maximum_base_fire_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GSChimeraCreatureTailExplosion"] = {
+	name = "GSChimeraCreatureTailExplosion",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 12, critChance = 6, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "GSChimeraCreatureTailExplosion",
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "geometry_spell",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			stats = {
+				"spell_minimum_base_fire_damage",
+				"spell_maximum_base_fire_damage",
+				"is_area_damage",
+				"action_attack_or_cast_time_uses_animation_length",
+				"base_skill_can_be_blocked",
+			},
+			notMinionStat = {
+				"spell_minimum_base_fire_damage",
+				"spell_maximum_base_fire_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MPSChimeraCreatureTailExplosion"] = {
+	name = "MPSChimeraCreatureTailExplosion",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/passives/MaceNotable2.dds",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Projectile] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.Triggerable] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { critChance = 5, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "MPSChimeraCreatureTailExplosion",
+			baseEffectiveness = 1.3300000429153,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				projectile = true,
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "projectile_spread_radius", 10 },
+				{ "projectile_minimum_range", 15 },
+				{ "projectile_speed_variation_+%", 50 },
+				{ "base_chance_to_poison_on_hit_%", 50 },
+			},
+			stats = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+				"is_area_damage",
+				"base_is_projectile",
+				"projectile_uses_contact_position",
+				"projectile_uses_contact_direction",
+				"projectile_ballistic_angle_from_reference_event",
+			},
+			notMinionStat = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GSChimeraCreatureTailExplosionImpact"] = {
+	name = "GSChimeraCreatureTailExplosionImpact",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { critChance = 5, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GSChimeraCreatureTailExplosionImpact",
+			baseEffectiveness = 3.75,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "geometry_spell",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			stats = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+				"is_area_damage",
+				"action_attack_or_cast_time_uses_animation_length",
+				"base_skill_can_be_blocked",
+			},
+			notMinionStat = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GSChimeraCreatureTailExplosionImpactTerrain"] = {
+	name = "GSChimeraCreatureTailExplosionImpactTerrain",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { critChance = 5, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GSChimeraCreatureTailExplosionImpactTerrain",
+			baseEffectiveness = 3.75,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "geometry_spell",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "active_skill_area_of_effect_radius_+%_final", 0 },
+				{ "base_skill_effect_duration", 6000 },
+				{ "ground_oil_art_variation", 2001 },
+			},
+			stats = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+				"is_area_damage",
+				"action_attack_or_cast_time_uses_animation_length",
+				"base_skill_can_be_blocked",
+			},
+			notMinionStat = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["TriggerIgniteOilGroundChimeraCreature"] = {
+	name = "TriggerIgniteOilGroundChimeraCreature",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Area] = true, [SkillType.Hit] = true, [SkillType.Triggerable] = true, [SkillType.Duration] = true, [SkillType.AreaSpell] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "TriggerIgniteOilGroundChimeraCreature",
+			baseEffectiveness = 6,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				area = true,
+				duration = true,
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "base_skill_effect_duration", 6000 },
+				{ "ground_caustic_art_variation", 1040 },
+				{ "active_skill_base_area_of_effect_radius", 18 },
+			},
+			stats = {
+				"base_chaos_damage_to_deal_per_minute",
+				"base_skill_can_be_blocked",
+			},
+			levels = {
+				[1] = { 16.666667039196, statInterpolation = { 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GSChimeraCreatureGasExplode"] = {
+	name = "GSChimeraCreatureGasExplode",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { critChance = 5, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GSChimeraCreatureGasExplode",
+			baseEffectiveness = 3.7000000476837,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "geometry_spell",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			stats = {
+				"spell_minimum_base_fire_damage",
+				"spell_maximum_base_fire_damage",
+				"base_fire_damage_to_deal_per_minute",
+				"is_area_damage",
+				"base_skill_can_be_blocked",
+			},
+			notMinionStat = {
+				"spell_minimum_base_fire_damage",
+				"spell_maximum_base_fire_damage",
+				"base_fire_damage_to_deal_per_minute",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, 16.666667039196, statInterpolation = { 3, 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MPSTongueCasterProj"] = {
+	name = "MPSTongueCasterProj",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/passives/MaceNotable2.dds",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Projectile] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.Triggerable] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { critChance = 5, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "MPSTongueCasterProj",
+			baseEffectiveness = 2.6500000953674,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				projectile = true,
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "spell_maximum_action_distance_+%", -37 },
+			},
+			stats = {
+				"spell_minimum_base_fire_damage",
+				"spell_maximum_base_fire_damage",
+				"base_is_projectile",
+				"projectile_uses_contact_position",
+				"maintain_projectile_direction_when_using_contact_position",
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			notMinionStat = {
+				"spell_minimum_base_fire_damage",
+				"spell_maximum_base_fire_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GSTongueCasterCrossSlashBlood"] = {
+	name = "GSTongueCasterCrossSlashBlood",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 12, critChance = 6, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "GSTongueCasterCrossSlashBlood",
+			baseEffectiveness = 3,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "geometry_spell",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "spell_maximum_action_distance_+%", -47 },
+				{ "inflict_%_of_damage_as_corrupted_blood_on_hit", 67 },
+			},
+			stats = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+				"is_area_damage",
+			},
+			notMinionStat = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GSTongueCasterCrossSlashLightning"] = {
+	name = "GSTongueCasterCrossSlashLightning",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { critChance = 5, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GSTongueCasterCrossSlashLightning",
+			baseEffectiveness = 3,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "geometry_spell",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "spell_maximum_action_distance_+%", -47 },
+			},
+			stats = {
+				"spell_minimum_base_fire_damage",
+				"spell_maximum_base_fire_damage",
+				"is_area_damage",
+			},
+			notMinionStat = {
+				"spell_minimum_base_fire_damage",
+				"spell_maximum_base_fire_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MAASSlaveRiderFemaleAStab"] = {
+	name = "Basic Attack",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/iconbasicattack.dds",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.RangedAttack] = true, [SkillType.MirageArcherCanUse] = true, [SkillType.Projectile] = true, [SkillType.Strike] = true, [SkillType.Melee] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "Basic Attack",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				melee = true,
+				projectile = true,
+			},
+			constantStats = {
+				{ "attack_maximum_action_distance_+", 4 },
+			},
+			stats = {
+				"skill_can_fire_arrows",
+				"skill_can_fire_wand_projectiles",
+				"action_attack_or_cast_time_uses_animation_length",
+				"projectile_uses_contact_position",
+				"use_scaled_contact_offset",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MAASSlaveRiderFemaleBStab"] = {
+	name = "Basic Attack",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/iconbasicattack.dds",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.RangedAttack] = true, [SkillType.MirageArcherCanUse] = true, [SkillType.Projectile] = true, [SkillType.Strike] = true, [SkillType.Melee] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "Basic Attack",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				melee = true,
+				projectile = true,
+			},
+			constantStats = {
+				{ "attack_maximum_action_distance_+", 4 },
+			},
+			stats = {
+				"skill_can_fire_arrows",
+				"skill_can_fire_wand_projectiles",
+				"action_attack_or_cast_time_uses_animation_length",
+				"projectile_uses_contact_position",
+				"use_scaled_contact_offset",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MPSPainterTriElementProjectile"] = {
+	name = "MPSPainterTriElementProjectile",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/passives/MaceNotable2.dds",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Projectile] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.Triggerable] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 6, critChance = 6, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "MPSPainterTriElementProjectile",
+			baseEffectiveness = 2.5,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				projectile = true,
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "number_of_additional_projectiles", 4 },
+				{ "projectile_ballistic_gravity_override", 300 },
+				{ "spell_maximum_action_distance_+%", -40 },
+			},
+			stats = {
+				"spell_minimum_base_lightning_damage",
+				"spell_maximum_base_lightning_damage",
+				"base_is_projectile",
+				"projectile_uses_contact_position",
+				"projectile_uses_contact_direction",
+				"action_attack_or_cast_time_uses_animation_length",
+				"distribute_projectiles_over_contact_points",
+				"projectile_ballistic_angle_from_reference_event",
+			},
+			notMinionStat = {
+				"spell_minimum_base_lightning_damage",
+				"spell_maximum_base_lightning_damage",
+			},
+			levels = {
+				[1] = { 0.5, 1.5, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MPSPainterTriggerProjectileCold"] = {
+	name = "MPSPainterTriggerProjectileCold",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/passives/MaceNotable2.dds",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Projectile] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.Triggerable] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { critChance = 7, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "MPSPainterTriggerProjectileCold",
+			baseEffectiveness = 2.5,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				projectile = true,
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "projectile_ballistic_gravity_override", 300 },
+			},
+			stats = {
+				"spell_minimum_base_cold_damage",
+				"spell_maximum_base_cold_damage",
+				"base_is_projectile",
+				"projectile_uses_contact_position",
+				"projectile_uses_contact_direction",
+				"action_attack_or_cast_time_uses_animation_length",
+				"projectile_ballistic_angle_from_reference_event",
+			},
+			notMinionStat = {
+				"spell_minimum_base_cold_damage",
+				"spell_maximum_base_cold_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MPSPainterTriggerProjectileFire"] = {
+	name = "MPSPainterTriggerProjectileFire",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/passives/MaceNotable2.dds",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Projectile] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.Triggerable] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { critChance = 6, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "MPSPainterTriggerProjectileFire",
+			baseEffectiveness = 2.5,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				projectile = true,
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "projectile_ballistic_gravity_override", 300 },
+			},
+			stats = {
+				"spell_minimum_base_fire_damage",
+				"spell_maximum_base_fire_damage",
+				"base_is_projectile",
+				"projectile_uses_contact_position",
+				"projectile_uses_contact_direction",
+				"action_attack_or_cast_time_uses_animation_length",
+				"projectile_ballistic_angle_from_reference_event",
+			},
+			notMinionStat = {
+				"spell_minimum_base_fire_damage",
+				"spell_maximum_base_fire_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MPSPainterBasicProjectileLightning"] = {
+	name = "MPSPainterBasicProjectileLightning",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/passives/MaceNotable2.dds",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Projectile] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.Triggerable] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 2, critChance = 6, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "MPSPainterBasicProjectileLightning",
+			baseEffectiveness = 2.5,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				projectile = true,
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "projectile_ballistic_gravity_override", 300 },
+				{ "spell_maximum_action_distance_+%", -40 },
+			},
+			stats = {
+				"spell_minimum_base_lightning_damage",
+				"spell_maximum_base_lightning_damage",
+				"base_is_projectile",
+				"projectile_uses_contact_position",
+				"projectile_uses_contact_direction",
+				"action_attack_or_cast_time_uses_animation_length",
+				"projectile_ballistic_angle_from_reference_event",
+			},
+			notMinionStat = {
+				"spell_minimum_base_lightning_damage",
+				"spell_maximum_base_lightning_damage",
+			},
+			levels = {
+				[1] = { 0.5, 1.5, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MPSPainterBasicProjectileCold"] = {
+	name = "MPSPainterBasicProjectileCold",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/passives/MaceNotable2.dds",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Projectile] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.Triggerable] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 2, critChance = 7, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "MPSPainterBasicProjectileCold",
+			baseEffectiveness = 2.5,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				projectile = true,
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "projectile_ballistic_gravity_override", 300 },
+				{ "spell_maximum_action_distance_+%", -40 },
+			},
+			stats = {
+				"spell_minimum_base_cold_damage",
+				"spell_maximum_base_cold_damage",
+				"base_is_projectile",
+				"projectile_uses_contact_position",
+				"projectile_uses_contact_direction",
+				"action_attack_or_cast_time_uses_animation_length",
+				"projectile_ballistic_angle_from_reference_event",
+			},
+			notMinionStat = {
+				"spell_minimum_base_cold_damage",
+				"spell_maximum_base_cold_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MPSPainterBasicProjectileFire"] = {
+	name = "MPSPainterBasicProjectileFire",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/passives/MaceNotable2.dds",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Projectile] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.Triggerable] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 2, critChance = 6, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "MPSPainterBasicProjectileFire",
+			baseEffectiveness = 2.5,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				projectile = true,
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "projectile_ballistic_gravity_override", 300 },
+				{ "spell_maximum_action_distance_+%", -40 },
+			},
+			stats = {
+				"spell_minimum_base_fire_damage",
+				"spell_maximum_base_fire_damage",
+				"base_is_projectile",
+				"projectile_uses_contact_position",
+				"projectile_uses_contact_direction",
+				"action_attack_or_cast_time_uses_animation_length",
+				"projectile_ballistic_angle_from_reference_event",
+			},
+			notMinionStat = {
+				"spell_minimum_base_fire_damage",
+				"spell_maximum_base_fire_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GSPainterTriSlam"] = {
+	name = "GSPainterTriSlam",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { critChance = 6, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GSPainterTriSlam",
+			baseEffectiveness = 3.2999999523163,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "geometry_spell",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "generic_ground_art_variation", 1001 },
+				{ "active_skill_area_of_effect_radius_+%_final", 0 },
+			},
+			stats = {
+				"spell_minimum_base_lightning_damage",
+				"spell_maximum_base_lightning_damage",
+				"base_fire_damage_to_deal_per_minute",
+				"is_area_damage",
+				"action_attack_or_cast_time_uses_animation_length",
+				"infinite_skill_effect_duration",
+			},
+			notMinionStat = {
+				"spell_minimum_base_lightning_damage",
+				"spell_maximum_base_lightning_damage",
+				"base_fire_damage_to_deal_per_minute",
+			},
+			levels = {
+				[1] = { 0.5, 1.5, 16.666667039196, statInterpolation = { 3, 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GTPainterTriSlamFirstCascade"] = {
+	name = "GTPainterTriSlamFirstCascade",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GTPainterTriSlamFirstCascade",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GSPainterTriSlamFirstCascade"] = {
+	name = "GSPainterTriSlamFirstCascade",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { critChance = 7, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GSPainterTriSlamFirstCascade",
+			baseEffectiveness = 2.5,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "geometry_spell",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "generic_ground_art_variation", 1001 },
+				{ "active_skill_area_of_effect_radius_+%_final", 0 },
+			},
+			stats = {
+				"spell_minimum_base_fire_damage",
+				"spell_maximum_base_fire_damage",
+				"base_fire_damage_to_deal_per_minute",
+				"is_area_damage",
+				"action_attack_or_cast_time_uses_animation_length",
+				"infinite_skill_effect_duration",
+			},
+			notMinionStat = {
+				"spell_minimum_base_fire_damage",
+				"spell_maximum_base_fire_damage",
+				"base_fire_damage_to_deal_per_minute",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, 16.666667039196, statInterpolation = { 3, 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GTPainterTriSlamSecondCascade"] = {
+	name = "GTPainterTriSlamSecondCascade",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GTPainterTriSlamSecondCascade",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GSPainterTriSlamSecondCascade"] = {
+	name = "GSPainterTriSlamSecondCascade",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { critChance = 6, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GSPainterTriSlamSecondCascade",
+			baseEffectiveness = 2.5,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "geometry_spell",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "generic_ground_art_variation", 1001 },
+				{ "active_skill_area_of_effect_radius_+%_final", 0 },
+			},
+			stats = {
+				"spell_minimum_base_cold_damage",
+				"spell_maximum_base_cold_damage",
+				"base_fire_damage_to_deal_per_minute",
+				"is_area_damage",
+				"action_attack_or_cast_time_uses_animation_length",
+				"infinite_skill_effect_duration",
+			},
+			notMinionStat = {
+				"spell_minimum_base_cold_damage",
+				"spell_maximum_base_cold_damage",
+				"base_fire_damage_to_deal_per_minute",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, 16.666667039196, statInterpolation = { 3, 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GTPainterTriSlamThirdCascade"] = {
+	name = "GTPainterTriSlamThirdCascade",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GTPainterTriSlamThirdCascade",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GSPainterFireProjExplode"] = {
+	name = "GSPainterFireProjExplode",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { critChance = 6, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GSPainterFireProjExplode",
+			baseEffectiveness = 1.25,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "geometry_spell",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			stats = {
+				"spell_minimum_base_fire_damage",
+				"spell_maximum_base_fire_damage",
+				"is_area_damage",
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			notMinionStat = {
+				"spell_minimum_base_fire_damage",
+				"spell_maximum_base_fire_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GSPainterColdProjExplode"] = {
+	name = "GSPainterColdProjExplode",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { critChance = 7, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GSPainterColdProjExplode",
+			baseEffectiveness = 1.25,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "geometry_spell",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			stats = {
+				"spell_minimum_base_cold_damage",
+				"spell_maximum_base_cold_damage",
+				"is_area_damage",
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			notMinionStat = {
+				"spell_minimum_base_cold_damage",
+				"spell_maximum_base_cold_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GSPainterLightningProjExplode"] = {
+	name = "GSPainterLightningProjExplode",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { critChance = 6, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GSPainterLightningProjExplode",
+			baseEffectiveness = 1.25,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "geometry_spell",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			stats = {
+				"spell_minimum_base_lightning_damage",
+				"spell_maximum_base_lightning_damage",
+				"is_area_damage",
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			notMinionStat = {
+				"spell_minimum_base_lightning_damage",
+				"spell_maximum_base_lightning_damage",
+			},
+			levels = {
+				[1] = { 0.5, 1.5, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["EGPainterChangeGround"] = {
+	name = "EGPainterChangeGround",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 20, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "EGPainterChangeGround",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				triggerable = true,
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["EASPainterTriSlam"] = {
+	name = "EASPainterTriSlam",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 22, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "EASPainterTriSlam",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+			},
+			constantStats = {
+				{ "spell_maximum_action_distance_+%", -40 },
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["SGLAsalasDevotedIceBeam"] = {
+	name = "SGLAsalasDevotedIceBeam",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 10, critChance = 5, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "SGLAsalasDevotedIceBeam",
+			baseEffectiveness = 0.5,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			stats = {
+				"spell_minimum_base_cold_damage",
+				"spell_maximum_base_cold_damage",
+				"is_area_damage",
+			},
+			notMinionStat = {
+				"spell_minimum_base_cold_damage",
+				"spell_maximum_base_cold_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GAAsalasDevotedGroundStab"] = {
+	name = "GAAsalasDevotedGroundStab",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 0.6, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GAAsalasDevotedGroundStab",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "active_skill_base_physical_damage_%_to_convert_to_cold", 80 },
+				{ "voll_slam_damage_+%_final_at_centre", 15 },
+			},
+			stats = {
+				"is_area_damage",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["EAAAsalasDevotedStabFlurry"] = {
+	name = "EAAAsalasDevotedStabFlurry",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Attack] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 6, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "EAAAsalasDevotedStabFlurry",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+			},
+			constantStats = {
+				{ "attack_maximum_action_distance_+", 8 },
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["CGEAsalasDevotedIceGround"] = {
+	name = "CGEAsalasDevotedIceGround",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Area] = true, [SkillType.Hit] = true, [SkillType.Triggerable] = true, [SkillType.Duration] = true, [SkillType.AreaSpell] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "CGEAsalasDevotedIceGround",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				area = true,
+				duration = true,
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "base_skill_effect_duration", 3500 },
+				{ "active_skill_area_of_effect_radius_+%_final", -70 },
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["DTTAsalasSpiderServentSkyStab"] = {
+	name = "Basic Attack",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/iconbasicattack.dds",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.RangedAttack] = true, [SkillType.MirageArcherCanUse] = true, [SkillType.Projectile] = true, [SkillType.Strike] = true, [SkillType.Melee] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 2.5,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 8, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "Basic Attack",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				melee = true,
+				projectile = true,
+			},
+			constantStats = {
+				{ "attack_maximum_action_distance_+", 37 },
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GAAsalasSpiderServentSkyStabForward"] = {
+	name = "GAAsalasSpiderServentSkyStabForward",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GAAsalasSpiderServentSkyStabForward",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "active_skill_base_physical_damage_%_to_convert_to_cold", 70 },
+			},
+			stats = {
+				"is_area_damage",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MAASAsalasSpiderServent"] = {
+	name = "Basic Attack",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/iconbasicattack.dds",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.RangedAttack] = true, [SkillType.MirageArcherCanUse] = true, [SkillType.Projectile] = true, [SkillType.Strike] = true, [SkillType.Melee] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "Basic Attack",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				melee = true,
+				projectile = true,
+			},
+			constantStats = {
+				{ "active_skill_base_physical_damage_%_to_convert_to_cold", 60 },
+				{ "active_skill_attack_speed_+%_final", -8 },
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["EASAsalasSpiderServentWaterForm"] = {
+	name = "EASAsalasSpiderServentWaterForm",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 16, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "EASAsalasSpiderServentWaterForm",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GSAsalasSpiderServentWaterFormExplode"] = {
+	name = "GSAsalasSpiderServentWaterFormExplode",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { critChance = 5, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GSAsalasSpiderServentWaterFormExplode",
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "geometry_spell",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "spell_maximum_action_distance_+%", -90 },
+			},
+			stats = {
+				"spell_minimum_base_cold_damage",
+				"spell_maximum_base_cold_damage",
+				"is_area_damage",
+			},
+			notMinionStat = {
+				"spell_minimum_base_cold_damage",
+				"spell_maximum_base_cold_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MPSAsalasEliteGuardWorshipperIceSpike"] = {
+	name = "MPSAsalasEliteGuardWorshipperIceSpike",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/passives/MaceNotable2.dds",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Projectile] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.Triggerable] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "MPSAsalasEliteGuardWorshipperIceSpike",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				projectile = true,
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "spell_maximum_action_distance_+%", -30 },
+			},
+			stats = {
+				"base_is_projectile",
+				"projectile_uses_contact_position",
+				"use_scaled_contact_offset",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GSAsalasEliteGuardWorshipperIceSpikeExplode"] = {
+	name = "GSAsalasEliteGuardWorshipperIceSpikeExplode",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { critChance = 5, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GSAsalasEliteGuardWorshipperIceSpikeExplode",
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "geometry_spell",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			stats = {
+				"spell_minimum_base_cold_damage",
+				"spell_maximum_base_cold_damage",
+				"base_is_projectile",
+				"is_area_damage",
+			},
+			notMinionStat = {
+				"spell_minimum_base_cold_damage",
+				"spell_maximum_base_cold_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GSAsalasEliteGuardWorshipperIceSpikeSmallExplode"] = {
+	name = "GSAsalasEliteGuardWorshipperIceSpikeSmallExplode",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { critChance = 5, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GSAsalasEliteGuardWorshipperIceSpikeSmallExplode",
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "geometry_spell",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			stats = {
+				"spell_minimum_base_cold_damage",
+				"spell_maximum_base_cold_damage",
+				"base_is_projectile",
+				"is_area_damage",
+			},
+			notMinionStat = {
+				"spell_minimum_base_cold_damage",
+				"spell_maximum_base_cold_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GPSAsalasEliteGuardWorshipperIceSpikeSmall"] = {
+	name = "GPSAsalasEliteGuardWorshipperIceSpikeSmall",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GPSAsalasEliteGuardWorshipperIceSpikeSmall",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "projectile_spread_radius", 10 },
+			},
+			stats = {
+				"base_is_projectile",
+				"projectile_uses_contact_position",
+				"use_scaled_contact_offset",
+				"projectile_ballistic_angle_from_target_distance",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GSAsalasEliteGuardWorshipperIceSpikeSmallExplodeGround"] = {
+	name = "GSAsalasEliteGuardWorshipperIceSpikeSmallExplodeGround",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { critChance = 5, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GSAsalasEliteGuardWorshipperIceSpikeSmallExplodeGround",
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "geometry_spell",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			stats = {
+				"spell_minimum_base_cold_damage",
+				"spell_maximum_base_cold_damage",
+				"base_is_projectile",
+				"is_area_damage",
+			},
+			notMinionStat = {
+				"spell_minimum_base_cold_damage",
+				"spell_maximum_base_cold_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GTAsalasGuardEliteIceSpikeBarrage"] = {
+	name = "GTAsalasGuardEliteIceSpikeBarrage",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 8, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "GTAsalasGuardEliteIceSpikeBarrage",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "spell_maximum_action_distance_+%", -40 },
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GAAsalaCentaurLacerate"] = {
+	name = "GAAsalaCentaurLacerate",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 1.65, cooldown = 10, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "GAAsalaCentaurLacerate",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "attack_maximum_action_distance_+", 50 },
+			},
+			stats = {
+				"is_area_damage",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["EASBlightedParasiteEmerge"] = {
+	name = "EASBlightedParasiteEmerge",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "EASBlightedParasiteEmerge",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MPSBlightedParasiteBlightProjectile"] = {
+	name = "MPSBlightedParasiteBlightProjectile",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/passives/MaceNotable2.dds",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Projectile] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.Triggerable] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 10, critChance = 6, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "MPSBlightedParasiteBlightProjectile",
+			baseEffectiveness = 2.5,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				projectile = true,
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "number_of_additional_projectiles", 2 },
+			},
+			stats = {
+				"spell_minimum_base_lightning_damage",
+				"spell_maximum_base_lightning_damage",
+				"base_is_projectile",
+				"action_attack_or_cast_time_uses_animation_length",
+				"check_for_targets_between_initiator_and_projectile_source",
+				"projectile_uses_contact_position",
+				"maintain_projectile_direction_when_using_contact_position",
+				"use_scaled_contact_offset",
+				"projectile_uses_contact_direction",
+				"projectile_ballistic_angle_from_reference_event",
+				"projectile_ballistic_ignore_force_while_exploding",
+				"ballistic_projectiles_always_bounce",
+				"projectiles_not_offset",
+				"distribute_projectiles_over_contact_points",
+				"projectile_uses_bearing_as_firing_orientation",
+				"projectiles_travel_at_fixed_height",
+			},
+			notMinionStat = {
+				"spell_minimum_base_lightning_damage",
+				"spell_maximum_base_lightning_damage",
+			},
+			levels = {
+				[1] = { 0.5, 1.5, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GABlightedParasiteGroundSlam"] = {
+	name = "GABlightedParasiteGroundSlam",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 8, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "GABlightedParasiteGroundSlam",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "attack_maximum_action_distance_+", 30 },
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GSBlightedParasiteBlightProjectileImpact"] = {
+	name = "GSBlightedParasiteBlightProjectileImpact",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { critChance = 6, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GSBlightedParasiteBlightProjectileImpact",
+			baseEffectiveness = 6.0999999046326,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "geometry_spell",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "shocked_ground_base_magnitude_override", 30 },
+				{ "ground_lightning_art_variation", 1007 },
+				{ "base_skill_effect_duration", 12000 },
+				{ "active_skill_area_of_effect_radius_+%_final", 0 },
+			},
+			stats = {
+				"spell_minimum_base_lightning_damage",
+				"spell_maximum_base_lightning_damage",
+				"is_area_damage",
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			notMinionStat = {
+				"spell_minimum_base_lightning_damage",
+				"spell_maximum_base_lightning_damage",
+			},
+			levels = {
+				[1] = { 0.5, 1.5, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GSBlightedParasiteNova"] = {
+	name = "GSBlightedParasiteNova",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 12, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "GSBlightedParasiteNova",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "geometry_spell",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			stats = {
+				"is_area_damage",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MAASProcessionAssassinTeleportAttack"] = {
+	name = "Basic Attack",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/iconbasicattack.dds",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.RangedAttack] = true, [SkillType.MirageArcherCanUse] = true, [SkillType.Projectile] = true, [SkillType.Strike] = true, [SkillType.Melee] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 6, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "Basic Attack",
+			baseEffectiveness = 0,
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				melee = true,
+				projectile = true,
+			},
+			constantStats = {
+				{ "attack_maximum_action_distance_+", 60 },
+			},
+			stats = {
+				"skill_can_fire_arrows",
+				"skill_can_fire_wand_projectiles",
+				"action_attack_or_cast_time_uses_animation_length",
+				"projectile_uses_contact_position",
+				"use_scaled_contact_offset",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MAASProcessionAssassinTeleportSlam"] = {
+	name = "Basic Attack",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/iconbasicattack.dds",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.RangedAttack] = true, [SkillType.MirageArcherCanUse] = true, [SkillType.Projectile] = true, [SkillType.Strike] = true, [SkillType.Melee] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 18, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "Basic Attack",
+			baseEffectiveness = 0,
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				melee = true,
+				projectile = true,
+			},
+			constantStats = {
+				{ "attack_maximum_action_distance_+", 60 },
+			},
+			stats = {
+				"skill_can_fire_arrows",
+				"skill_can_fire_wand_projectiles",
+				"action_attack_or_cast_time_uses_animation_length",
+				"projectile_uses_contact_position",
+				"use_scaled_contact_offset",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["EAAProcessionAssassinDaggerSpin"] = {
+	name = "EAAProcessionAssassinDaggerSpin",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Attack] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "EAAProcessionAssassinDaggerSpin",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GAProcessionAssassinDaggerExplode"] = {
+	name = "GAProcessionAssassinDaggerExplode",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GAProcessionAssassinDaggerExplode",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GAProcessionAssassinTeleportSlam"] = {
+	name = "GAProcessionAssassinTeleportSlam",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GAProcessionAssassinTeleportSlam",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GPAProcessionAssassinDaggerBarrage"] = {
+	name = "GPAProcessionAssassinDaggerBarrage",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 12, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "GPAProcessionAssassinDaggerBarrage",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "attack_maximum_action_distance_+", 50 },
+			},
+			stats = {
+				"base_is_projectile",
+				"use_scaled_contact_offset",
+				"projectile_uses_contact_position",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MPAProcessionAssassinDaggerExplode"] = {
+	name = "MPAProcessionAssassinDaggerExplode",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.RangedAttack] = true, [SkillType.MirageArcherCanUse] = true, [SkillType.Projectile] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 12, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "MPAProcessionAssassinDaggerExplode",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				projectile = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "number_of_additional_projectiles", 7 },
+				{ "projectile_spread_radius", 5 },
+			},
+			stats = {
+				"base_is_projectile",
+				"check_for_targets_between_initiator_and_projectile_source",
+				"projectile_uses_contact_position",
+				"use_scaled_contact_offset",
+				"projectile_uses_contact_direction",
+				"projectile_ballistic_angle_from_reference_event",
+				"distribute_projectiles_over_contact_points",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["SGLTwilightOrderMessengerLaser"] = {
+	name = "SGLTwilightOrderMessengerLaser",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 10, critChance = 5, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "SGLTwilightOrderMessengerLaser",
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "spell_maximum_action_distance_+%", -45 },
+			},
+			stats = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+				"is_area_damage",
+			},
+			notMinionStat = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GSMessengerStaffSlam"] = {
+	name = "GSMessengerStaffSlam",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { critChance = 5, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GSMessengerStaffSlam",
+			baseEffectiveness = 5,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "geometry_spell",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "armour_break_physical_damage_%_dealt_as_armour_break", 300 },
+				{ "spell_maximum_action_distance_+%", -86 },
+			},
+			stats = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+				"is_area_damage",
+				"base_skill_can_be_blocked",
+				"base_skill_can_be_avoided_by_dodge_roll",
+			},
+			notMinionStat = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MDMessengerBirdStorm"] = {
+	name = "MDMessengerBirdStorm",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Multicastable] = true, [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, [SkillType.Spell] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "MDMessengerBirdStorm",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GABeastTumourSpiderLeap"] = {
+	name = "GABeastTumourSpiderLeap",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GABeastTumourSpiderLeap",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			stats = {
+				"is_area_damage",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GSTumourSpiderBeastDeathExplode"] = {
+	name = "GSTumourSpiderBeastDeathExplode",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { critChance = 5, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GSTumourSpiderBeastDeathExplode",
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "geometry_spell",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			stats = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+				"is_area_damage",
+			},
+			notMinionStat = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GACorruptedBloaterBeastHandCannon"] = {
+	name = "GACorruptedBloaterBeastHandCannon",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.RangedAttack] = true, [SkillType.MirageArcherCanUse] = true, [SkillType.Projectile] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 0.85, cooldown = 10, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "GACorruptedBloaterBeastHandCannon",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				projectile = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "spell_maximum_action_distance_+%", -50 },
+				{ "number_of_additional_projectiles", 11 },
+				{ "projectile_spread_radius", 20 },
+				{ "base_chance_to_inflict_bleeding_%", 100 },
+				{ "projectile_ballistic_gravity_override", 1100 },
+			},
+			stats = {
+				"base_is_projectile",
+				"projectile_uses_contact_position",
+				"use_scaled_contact_offset",
+				"distribute_projectiles_over_contact_points",
+				"projectile_uses_contact_direction",
+				"projectile_ballistic_angle_from_reference_event",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MAASCountGuardSpearCombo"] = {
+	name = "Basic Attack",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/iconbasicattack.dds",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.RangedAttack] = true, [SkillType.MirageArcherCanUse] = true, [SkillType.Projectile] = true, [SkillType.Strike] = true, [SkillType.Melee] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 4, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "Basic Attack",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				melee = true,
+				projectile = true,
+			},
+			constantStats = {
+				{ "attack_maximum_action_distance_+", -3 },
+			},
+			stats = {
+				"skill_can_fire_arrows",
+				"skill_can_fire_wand_projectiles",
+				"action_attack_or_cast_time_uses_animation_length",
+				"projectile_uses_contact_position",
+				"use_scaled_contact_offset",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["DTTCountsGuardSpearLeap"] = {
+	name = "DTTCountsGuardSpearLeap",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Movement] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 10, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "DTTCountsGuardSpearLeap",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+			},
+			constantStats = {
+				{ "walk_emerge_extra_distance", -10 },
+				{ "leap_slam_minimum_distance", 25 },
+				{ "skill_maximum_travel_distance", 60 },
+				{ "spell_maximum_action_distance_+%", -40 },
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GACountsGuardLeapAttack1"] = {
+	name = "GACountsGuardLeapAttack1",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GACountsGuardLeapAttack1",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			stats = {
+				"is_area_damage",
+				"base_skill_can_be_blocked",
+				"base_skill_can_be_avoided_by_dodge_roll",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GACountsGuardLeapAttack2"] = {
+	name = "GACountsGuardLeapAttack2",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GACountsGuardLeapAttack2",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			stats = {
+				"is_area_damage",
+				"base_skill_can_be_blocked",
+				"base_skill_can_be_avoided_by_dodge_roll",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MAASLeapAttack"] = {
+	name = "Basic Attack",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/iconbasicattack.dds",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.RangedAttack] = true, [SkillType.MirageArcherCanUse] = true, [SkillType.Projectile] = true, [SkillType.Strike] = true, [SkillType.Melee] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 8, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "Leap Slam",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				melee = true,
+				projectile = true,
+			},
+			constantStats = {
+				{ "attack_maximum_action_distance_+", 20 },
+			},
+			stats = {
+				"skill_can_fire_arrows",
+				"skill_can_fire_wand_projectiles",
+				"action_attack_or_cast_time_uses_animation_length",
+				"projectile_uses_contact_position",
+				"use_scaled_contact_offset",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GTTumourMonsterBeastChestBurst"] = {
+	name = "GTTumourMonsterBeastChestBurst",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 10, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "GTTumourMonsterBeastChestBurst",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "spell_maximum_action_distance_+%", -45 },
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MPSTumourStatueBeastBloodMortar"] = {
+	name = "MPSTumourStatueBeastBloodMortar",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/passives/MaceNotable2.dds",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Projectile] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.Triggerable] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "MPSTumourStatueBeastBloodMortar",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				projectile = true,
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "projectile_ballistic_gravity_override", 1150 },
+			},
+			stats = {
+				"base_is_projectile",
+				"projectile_uses_contact_position",
+				"use_scaled_contact_offset",
+				"projectile_ballistic_angle_from_target_distance",
+				"base_deal_no_damage",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GSTumourStatueBeastMortarImpact"] = {
+	name = "GSTumourStatueBeastMortarImpact",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { critChance = 5, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GSTumourStatueBeastMortarImpact",
+			baseEffectiveness = 4,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "geometry_spell",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			stats = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+				"is_area_damage",
+				"base_is_projectile",
+			},
+			notMinionStat = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["DTTCyclopsSpiderBeast"] = {
+	name = "Dash",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/iconbasicattack.dds",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.Movement] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 8, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "Dash",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+			},
+			constantStats = {
+				{ "walk_emerge_extra_distance", -5 },
+				{ "leap_slam_minimum_distance", 30 },
+				{ "skill_maximum_travel_distance", 80 },
+				{ "attack_maximum_action_distance_+", 40 },
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GACyclopsSpiderBeastLeap"] = {
+	name = "GACyclopsSpiderBeastLeap",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 1.25, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GACyclopsSpiderBeastLeap",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "voll_slam_damage_+%_final_at_centre", 33 },
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GACyclopsSpiderBeastSlam"] = {
+	name = "GACyclopsSpiderBeastSlam",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GACyclopsSpiderBeastSlam",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			stats = {
+				"base_skill_can_be_avoided_by_dodge_roll",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GACyclopsSpiderBeastUpheaval"] = {
+	name = "GACyclopsSpiderBeastUpheaval",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 1.75, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GACyclopsSpiderBeastUpheaval",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["EAACyclopsSpiderBeastUpheaval"] = {
+	name = "EAACyclopsSpiderBeastUpheaval",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Attack] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 4, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "EAACyclopsSpiderBeastUpheaval",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+			},
+			constantStats = {
+				{ "attack_maximum_action_distance_+", 30 },
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MAASSpectacularDemonBeastSweepSlam"] = {
+	name = "Basic Attack",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/iconbasicattack.dds",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.RangedAttack] = true, [SkillType.MirageArcherCanUse] = true, [SkillType.Projectile] = true, [SkillType.Strike] = true, [SkillType.Melee] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 1.3, cooldown = 10, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "Basic Attack",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				melee = true,
+				projectile = true,
+			},
+			constantStats = {
+				{ "attack_maximum_action_distance_+", 8 },
+			},
+			stats = {
+				"skill_can_fire_arrows",
+				"skill_can_fire_wand_projectiles",
+				"action_attack_or_cast_time_uses_animation_length",
+				"projectile_uses_contact_position",
+				"use_scaled_contact_offset",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GASpectacularDemonBeastSlam"] = {
+	name = "GASpectacularDemonBeastSlam",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 1.75, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GASpectacularDemonBeastSlam",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "voll_slam_damage_+%_final_at_centre", 50 },
+			},
+			stats = {
+				"is_area_damage",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["EASSpectacularDemonBeastEyeBlast"] = {
+	name = "EASSpectacularDemonBeastEyeBlast",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 10, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "EASSpectacularDemonBeastEyeBlast",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+			},
+			constantStats = {
+				{ "spell_maximum_action_distance_+%", -70 },
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GSSpectacularDemonBeastEyeBlastAoE"] = {
+	name = "GSSpectacularDemonBeastEyeBlastAoE",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { critChance = 5, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GSSpectacularDemonBeastEyeBlastAoE",
+			baseEffectiveness = 1.5,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "geometry_spell",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "active_skill_base_physical_damage_%_to_convert_to_fire", 40 },
+			},
+			stats = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+				"is_area_damage",
+				"base_skill_can_be_avoided_by_dodge_roll",
+			},
+			notMinionStat = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+			},
+			levels = {
+				[1] = { 0.5, 1.5, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MPWCreepyMoutVomitProj"] = {
+	name = "MPWCreepyMoutVomitProj",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.RangedAttack] = true, [SkillType.MirageArcherCanUse] = true, [SkillType.Projectile] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 6, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "MPWCreepyMoutVomitProj",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				projectile = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "projectile_spread_radius", 7 },
+			},
+			stats = {
+				"base_is_projectile",
+				"check_for_targets_between_initiator_and_projectile_source",
+				"projectile_uses_contact_position",
+				"use_scaled_contact_offset",
+				"projectile_ballistic_angle_from_reference_event",
+				"projectiles_not_offset",
+				"projectile_uses_bearing_as_firing_orientation",
+				"base_deal_no_damage",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GACreepyMoutVomitImpact"] = {
+	name = "GACreepyMoutVomitImpact",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 0.66, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GACreepyMoutVomitImpact",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "inflict_%_of_damage_as_corrupted_blood_on_hit", 33 },
+			},
+			stats = {
+				"base_is_projectile",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GAEtchedBeetleBeastSunder"] = {
+	name = "GAEtchedBeetleBeastSunder",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 6, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "GAEtchedBeetleBeastSunder",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "attack_maximum_action_distance_+", 14 },
+			},
+			stats = {
+				"is_area_damage",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MAASFleshEaterBloodyChomp"] = {
+	name = "Basic Attack",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/iconbasicattack.dds",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.RangedAttack] = true, [SkillType.MirageArcherCanUse] = true, [SkillType.Projectile] = true, [SkillType.Strike] = true, [SkillType.Melee] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 1.3, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "Basic Attack",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				melee = true,
+				projectile = true,
+			},
+			constantStats = {
+				{ "attack_maximum_action_distance_+", 0 },
+				{ "base_chance_to_inflict_bleeding_%", 50 },
+				{ "active_skill_bleeding_effect_+%_final", 30 },
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MDParasiteBlob"] = {
+	name = "MDParasiteBlob",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Multicastable] = true, [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, [SkillType.Spell] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 15, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "MDParasiteBlob",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GAParasiteHostBeastSlam"] = {
+	name = "GAParasiteHostBeastSlam",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 1.75, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GAParasiteHostBeastSlam",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "attack_maximum_action_distance_+", 28 },
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MAASHookDancerCombo"] = {
+	name = "Basic Attack",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/iconbasicattack.dds",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.RangedAttack] = true, [SkillType.MirageArcherCanUse] = true, [SkillType.Projectile] = true, [SkillType.Strike] = true, [SkillType.Melee] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 8, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "Basic Attack",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				melee = true,
+				projectile = true,
+			},
+			constantStats = {
+				{ "attack_maximum_action_distance_+", 14 },
+			},
+			stats = {
+				"skill_can_fire_arrows",
+				"skill_can_fire_wand_projectiles",
+				"action_attack_or_cast_time_uses_animation_length",
+				"projectile_uses_contact_position",
+				"use_scaled_contact_offset",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MPSBeastMoleRatSpitProj"] = {
+	name = "MPSBeastMoleRatSpitProj",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/passives/MaceNotable2.dds",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Projectile] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.Triggerable] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 6, critChance = 5, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "MPSBeastMoleRatSpitProj",
+			baseEffectiveness = 2,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				projectile = true,
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "spell_maximum_action_distance_+%", -45 },
+			},
+			stats = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+				"base_is_projectile",
+				"projectile_uses_contact_position",
+				"use_scaled_contact_offset",
+				"projectile_ballistic_angle_from_reference_event",
+				"distribute_projectiles_over_contact_points",
+				"projectile_uses_contact_direction",
+			},
+			notMinionStat = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["DTTFragileAngelSlam"] = {
+	name = "Dash",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/iconbasicattack.dds",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.Movement] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 10, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "Dash",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+			},
+			constantStats = {
+				{ "spell_maximum_action_distance_+%", -50 },
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GAFragileAngelLungeStab"] = {
+	name = "GAFragileAngelLungeStab",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 1.3, cooldown = 6, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "GAFragileAngelLungeStab",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "attack_maximum_action_distance_+", 16 },
+				{ "active_skill_base_physical_damage_%_to_convert_to_chaos", 70 },
+				{ "chaos_skill_chance_to_ignite_%", 0 },
+			},
+			stats = {
+				"is_area_damage",
+				"base_chaos_damage_can_ignite",
+				"base_ignite_deals_chaos_instead",
+				"use_unique_blackflame_ignite_effect",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GAFragileAngelLungeSlam"] = {
+	name = "GAFragileAngelLungeSlam",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 1.5, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GAFragileAngelLungeSlam",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "active_skill_base_physical_damage_%_to_convert_to_chaos", 70 },
+				{ "chaos_skill_chance_to_ignite_%", 0 },
+			},
+			stats = {
+				"is_area_damage",
+				"base_chaos_damage_can_ignite",
+				"base_ignite_deals_chaos_instead",
+				"use_unique_blackflame_ignite_effect",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MPSVirginMotherBasicProjectile"] = {
+	name = "MPSVirginMotherBasicProjectile",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/passives/MaceNotable2.dds",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Projectile] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.Triggerable] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 4, critChance = 5, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "MPSVirginMotherBasicProjectile",
+			baseEffectiveness = 3.5,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				projectile = true,
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "spell_maximum_action_distance_+%", -40 },
+				{ "active_skill_base_physical_damage_%_to_convert_to_fire", 60 },
+			},
+			stats = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+				"base_is_projectile",
+				"projectile_uses_contact_position",
+				"use_scaled_contact_offset",
+			},
+			notMinionStat = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GSVirginMotherGlassGroundExplode"] = {
+	name = "GSVirginMotherGlassGroundExplode",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 6, critChance = 5, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "GSVirginMotherGlassGroundExplode",
+			baseEffectiveness = 12.5,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "geometry_spell",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "spell_maximum_action_distance_+%", -40 },
+			},
+			stats = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+				"is_area_damage",
+			},
+			notMinionStat = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["VirginMotherTeleport"] = {
+	name = "Basic Attack",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/iconbasicattack.dds",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.RangedAttack] = true, [SkillType.MirageArcherCanUse] = true, [SkillType.Projectile] = true, [SkillType.Strike] = true, [SkillType.Melee] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 1.5, cooldown = 6, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "Basic Attack",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				melee = true,
+				projectile = true,
+			},
+			constantStats = {
+				{ "attack_maximum_action_distance_+", 65 },
+				{ "active_skill_base_physical_damage_%_to_convert_to_fire", 60 },
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GACountessHands1SpearSlam"] = {
+	name = "GACountessHands1SpearSlam",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 2, cooldown = 12, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "GACountessHands1SpearSlam",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "attack_maximum_action_distance_+", -4 },
+			},
+			stats = {
+				"is_area_damage",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MAASCountessHands2Combo"] = {
+	name = "Basic Attack",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/iconbasicattack.dds",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.RangedAttack] = true, [SkillType.MirageArcherCanUse] = true, [SkillType.Projectile] = true, [SkillType.Strike] = true, [SkillType.Melee] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 10, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "Basic Attack",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				melee = true,
+				projectile = true,
+			},
+			constantStats = {
+				{ "monster_penalty_against_minions_damage_+%_final_vs_player_minions", 100 },
+			},
+			stats = {
+				"skill_can_fire_arrows",
+				"skill_can_fire_wand_projectiles",
+				"action_attack_or_cast_time_uses_animation_length",
+				"projectile_uses_contact_position",
+				"use_scaled_contact_offset",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MPWCountessHands2DaggerThrow"] = {
+	name = "MPWCountessHands2DaggerThrow",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.RangedAttack] = true, [SkillType.MirageArcherCanUse] = true, [SkillType.Projectile] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 0.9, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "MPWCountessHands2DaggerThrow",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				projectile = true,
+				triggerable = true,
+			},
+			stats = {
+				"base_is_projectile",
+				"projectile_uses_contact_position",
+				"use_scaled_contact_offset",
+				"projectile_ballistic_angle_from_reference_event",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GACountessHands3FlailSlam"] = {
+	name = "GACountessHands3FlailSlam",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 1.8, cooldown = 8, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "GACountessHands3FlailSlam",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "attack_maximum_action_distance_+", 22 },
+			},
+			stats = {
+				"is_area_damage",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["EAAMartyrStatueCyclone"] = {
+	name = "EAAMartyrStatueCyclone",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Attack] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 8, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "EAAMartyrStatueCyclone",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+			},
+			constantStats = {
+				{ "attack_maximum_action_distance_+", 12 },
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GAMartyrStatueCyclone"] = {
+	name = "GAMartyrStatueCyclone",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GAMartyrStatueCyclone",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			stats = {
+				"is_area_damage",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["EASMartyrStatueSwordFlurry"] = {
+	name = "EASMartyrStatueSwordFlurry",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 12, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "EASMartyrStatueSwordFlurry",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+			},
+			constantStats = {
+				{ "spell_maximum_action_distance_+%", -70 },
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GSMartyrStatueSwordExplode"] = {
+	name = "GSMartyrStatueSwordExplode",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { critChance = 5, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GSMartyrStatueSwordExplode",
+			baseEffectiveness = 1.2000000476837,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "geometry_spell",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "active_skill_base_physical_damage_%_to_convert_to_lightning", 70 },
+			},
+			stats = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+				"is_area_damage",
+			},
+			notMinionStat = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MPWKaruiJadeSpearThrow"] = {
+	name = "MPWKaruiJadeSpearThrow",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.RangedAttack] = true, [SkillType.MirageArcherCanUse] = true, [SkillType.Projectile] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 6, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "MPWKaruiJadeSpearThrow",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				projectile = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "active_skill_base_physical_damage_%_to_convert_to_cold", 20 },
+			},
+			stats = {
+				"base_is_projectile",
+				"check_for_targets_between_initiator_and_projectile_source",
+				"projectile_uses_contact_position",
+				"maintain_projectile_direction_when_using_contact_position",
+				"use_scaled_contact_offset",
+				"projectile_uses_contact_direction",
+				"projectile_ballistic_angle_from_reference_event",
+				"projectile_ballistic_angle_from_target_distance",
+				"projectile_ballistic_ignore_force_while_exploding",
+				"ballistic_projectiles_always_bounce",
+				"projectiles_not_offset",
+				"distribute_projectiles_over_contact_points",
+				"projectile_uses_bearing_as_firing_orientation",
+				"projectiles_travel_at_fixed_height",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GAJadeWomanHalberdStab"] = {
+	name = "GAJadeWomanHalberdStab",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 1.75, cooldown = 6, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "GAJadeWomanHalberdStab",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "attack_maximum_action_distance_+", 28 },
+			},
+			stats = {
+				"is_area_damage",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GAJadeWomanFlipSlam"] = {
+	name = "GAJadeWomanFlipSlam",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 1.5, cooldown = 10, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "GAJadeWomanFlipSlam",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "attack_maximum_action_distance_+", 55 },
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GAScorpionDemonTailSlam"] = {
+	name = "GAScorpionDemonTailSlam",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 1.25, cooldown = 4.5, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "GAScorpionDemonTailSlam",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "attack_maximum_action_distance_+", 10 },
+				{ "active_skill_base_physical_damage_%_to_convert_to_fire", 20 },
+				{ "voll_slam_damage_+%_final_at_centre", 25 },
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["EAASculptorFissureSlam"] = {
+	name = "EAASculptorFissureSlam",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Attack] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 10, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "EAASculptorFissureSlam",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+			},
+			constantStats = {
+				{ "attack_maximum_action_distance_+", 30 },
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["SOSculptorFissureEndRock"] = {
+	name = "SOSculptorFissureEndRock",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, [SkillType.Spell] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "SOSculptorFissureEndRock",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GASculptorFissureFire"] = {
+	name = "GASculptorFissureFire",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GASculptorFissureFire",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GASculptorFissurePhys"] = {
+	name = "GASculptorFissurePhys",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GASculptorFissurePhys",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GASculptorEndRockExplode"] = {
+	name = "GASculptorEndRockExplode",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 2.8, critChance = 5, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GASculptorEndRockExplode",
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GASculptorRockStrike"] = {
+	name = "GASculptorRockStrike",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 2, cooldown = 10, critChance = 5, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "GASculptorRockStrike",
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "attack_maximum_action_distance_+", 20 },
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GASculptorEndRockFire"] = {
+	name = "GASculptorEndRockFire",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GASculptorEndRockFire",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["SOSculptorRockStrike"] = {
+	name = "SOSculptorRockStrike",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, [SkillType.Spell] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "SOSculptorRockStrike",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GASculptorFissureSlam"] = {
+	name = "GASculptorFissureSlam",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GASculptorFissureSlam",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MAASOriathPirateCleave"] = {
+	name = "Basic Attack",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/iconbasicattack.dds",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.RangedAttack] = true, [SkillType.MirageArcherCanUse] = true, [SkillType.Projectile] = true, [SkillType.Strike] = true, [SkillType.Melee] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 1.5, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "Basic Attack",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				melee = true,
+				projectile = true,
+			},
+			constantStats = {
+				{ "base_chance_to_inflict_bleeding_%", 100 },
+			},
+			stats = {
+				"skill_can_fire_arrows",
+				"skill_can_fire_wand_projectiles",
+				"action_attack_or_cast_time_uses_animation_length",
+				"projectile_uses_contact_position",
+				"use_scaled_contact_offset",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GAPirateBehemothSlam"] = {
+	name = "GAPirateBehemothSlam",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 1.35, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GAPirateBehemothSlam",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "voll_slam_damage_+%_final_at_centre", 50 },
+				{ "attack_maximum_action_distance_+", 7 },
+			},
+			stats = {
+				"is_area_damage",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["LivingBloodGroundSmall"] = {
+	name = "LivingBloodGroundSmall",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Area] = true, [SkillType.Hit] = true, [SkillType.Triggerable] = true, [SkillType.Duration] = true, [SkillType.AreaSpell] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "LivingBloodGroundSmall",
+			baseEffectiveness = 8,
+			incrementalEffectiveness = 0.21999999880791,
+			damageIncrementalEffectiveness = 0.013000000268221,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				area = true,
+				duration = true,
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "active_skill_area_of_effect_radius_+%_final", -35 },
+				{ "base_skill_effect_duration", 4000 },
+				{ "monster_penalty_against_minions_damage_+%_final_vs_player_minions", -40 },
+			},
+			stats = {
+				"base_physical_damage_to_deal_per_minute",
+				"is_area_damage",
+			},
+			levels = {
+				[1] = { 16.666667039196, statInterpolation = { 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["CourtesanBloodBurstBeam"] = {
+	name = "CourtesanBloodBurstBeam",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, },
+	castTime = 2.5,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 8, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "CourtesanBloodBurstBeam",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["CourtesanBloodSpearAreaOfEffect"] = {
+	name = "CourtesanBloodSpearAreaOfEffect",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { critChance = 5, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "CourtesanBloodSpearAreaOfEffect",
+			baseEffectiveness = 2.75,
+			incrementalEffectiveness = 0.21999999880791,
+			damageIncrementalEffectiveness = 0.013000000268221,
+			statDescriptionScope = "geometry_spell",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "monster_penalty_against_minions_damage_+%_final_vs_player_minions", -40 },
+			},
+			stats = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+				"is_area_damage",
+				"base_skill_can_be_blocked",
+				"base_is_projectile",
+			},
+			notMinionStat = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["CourtesanBloodSpearEmptyAction"] = {
+	name = "CourtesanBloodSpearEmptyAction",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, },
+	castTime = 2.5,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 8, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "CourtesanBloodSpearEmptyAction",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["CourtesanBloodSpear"] = {
+	name = "CourtesanBloodSpear",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 2.5,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "CourtesanBloodSpear",
+			baseEffectiveness = 1.5,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			stats = {
+				"base_is_projectile",
+				"always_pierce",
+				"projectile_uses_contact_position",
+				"base_deal_no_damage",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["CourtesanBloodSpear2"] = {
+	name = "CourtesanBloodSpear2",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "CourtesanBloodSpear2",
+			baseEffectiveness = 1.5,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			stats = {
+				"base_is_projectile",
+				"always_pierce",
+				"projectile_uses_contact_position",
+				"base_deal_no_damage",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["CourtesanBloodSpear3"] = {
+	name = "CourtesanBloodSpear3",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "CourtesanBloodSpear3",
+			baseEffectiveness = 1.5,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			stats = {
+				"base_is_projectile",
+				"always_pierce",
+				"projectile_uses_contact_position",
+				"base_deal_no_damage",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["EASCourtesanConquerorsBloodRain"] = {
+	name = "EASCourtesanConquerorsBloodRain",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "EASCourtesanConquerorsBloodRain",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GPSWingedCreatureBallLightning"] = {
+	name = "GPSWingedCreatureBallLightning",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 8, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "GPSWingedCreatureBallLightning",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "spell_maximum_action_distance_+%", -35 },
+			},
+			stats = {
+				"spell_minimum_base_lightning_damage",
+				"spell_maximum_base_lightning_damage",
+				"base_is_projectile",
+				"use_scaled_contact_offset",
+				"projectile_uses_contact_position",
+				"action_attack_or_cast_time_uses_animation_length",
+				"always_pierce",
+				"base_deal_no_damage",
+			},
+			notMinionStat = {
+				"spell_minimum_base_lightning_damage",
+				"spell_maximum_base_lightning_damage",
+			},
+			levels = {
+				[1] = { 0.5, 1.5, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GSWingedCreatureBallLightning"] = {
+	name = "GSWingedCreatureBallLightning",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { critChance = 6, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GSWingedCreatureBallLightning",
+			baseEffectiveness = 0.75,
+			incrementalEffectiveness = 0.3910000026226,
+			damageIncrementalEffectiveness = 0.012749999761581,
+			statDescriptionScope = "geometry_spell",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "shock_chance_+%", 20 },
+			},
+			stats = {
+				"spell_minimum_base_lightning_damage",
+				"spell_maximum_base_lightning_damage",
+				"is_area_damage",
+				"action_attack_or_cast_time_uses_animation_length",
+				"base_is_projectile",
+			},
+			notMinionStat = {
+				"spell_minimum_base_lightning_damage",
+				"spell_maximum_base_lightning_damage",
+			},
+			levels = {
+				[1] = { 0.5, 1.5, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["EASWingedCreatureConquerorsStorm"] = {
+	name = "EASWingedCreatureConquerorsStorm",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "EASWingedCreatureConquerorsStorm",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GAVampireChimeraEliteEmergeSlam"] = {
+	name = "GAVampireChimeraEliteEmergeSlam",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GAVampireChimeraEliteEmergeSlam",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			stats = {
+				"is_area_damage",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GAChimeraBossGroundslam"] = {
+	name = "GAChimeraBossGroundslam",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 2.5, cooldown = 10, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "GAChimeraBossGroundslam",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "attack_maximum_action_distance_+", 25 },
+				{ "monster_penalty_against_minions_damage_+%_final_vs_player_minions", 200 },
+				{ "voll_slam_damage_+%_final_at_centre", 30 },
+			},
+			stats = {
+				"is_area_damage",
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["DTTChimeraBossLeap"] = {
+	name = "DTTChimeraBossLeap",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Movement] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 9, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "DTTChimeraBossLeap",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+			},
+			constantStats = {
+				{ "walk_emerge_extra_distance", -15 },
+				{ "leap_slam_minimum_distance", 15 },
+				{ "spell_maximum_action_distance_+%", 0 },
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MPSChimeraWetlandsBossLightningBreath"] = {
+	name = "MPSChimeraWetlandsBossLightningBreath",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/passives/MaceNotable2.dds",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Projectile] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.Triggerable] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 20, critChance = 6, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "MPSChimeraWetlandsBossLightningBreath",
+			baseEffectiveness = 2.25,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				projectile = true,
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "spell_maximum_action_distance_+%", -20 },
+				{ "active_skill_shock_chance_+%_final", 200 },
+			},
+			stats = {
+				"spell_minimum_base_lightning_damage",
+				"spell_maximum_base_lightning_damage",
+				"base_is_projectile",
+				"projectile_uses_contact_position",
+				"action_attack_or_cast_time_uses_animation_length",
+				"projectile_ballistic_angle_from_reference_event",
+				"always_pierce",
+				"use_scaled_contact_offset",
+				"ballistic_projectiles_always_bounce",
+			},
+			notMinionStat = {
+				"spell_minimum_base_lightning_damage",
+				"spell_maximum_base_lightning_damage",
+			},
+			levels = {
+				[1] = { 0.5, 1.5, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MPSChimeraWetlandsBossChaosSpray"] = {
+	name = "MPSChimeraWetlandsBossChaosSpray",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/passives/MaceNotable2.dds",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Projectile] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.Triggerable] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 20, critChance = 5, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "MPSChimeraWetlandsBossChaosSpray",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				projectile = true,
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "spell_maximum_action_distance_+%", -35 },
+				{ "projectile_ballistic_gravity_override", 2000 },
+			},
+			stats = {
+				"spell_minimum_base_chaos_damage",
+				"spell_maximum_base_chaos_damage",
+				"base_is_projectile",
+				"projectile_uses_contact_position",
+				"action_attack_or_cast_time_uses_animation_length",
+				"projectile_ballistic_angle_from_reference_event",
+				"use_scaled_contact_offset",
+				"base_deal_no_damage",
+			},
+			notMinionStat = {
+				"spell_minimum_base_chaos_damage",
+				"spell_maximum_base_chaos_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GSChimeraWetlandsBossFrostBreath"] = {
+	name = "GSChimeraWetlandsBossFrostBreath",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 20, critChance = 7, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "GSChimeraWetlandsBossFrostBreath",
+			baseEffectiveness = 0.56999999284744,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "geometry_spell",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "base_skill_effect_duration", 10000 },
+				{ "ground_ice_art_variation", 1006 },
+				{ "monster_penalty_against_minions_damage_+%_final_vs_player_minions", 200 },
+			},
+			stats = {
+				"is_area_damage",
+				"action_attack_or_cast_time_uses_animation_length",
+				"base_deal_no_damage",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GSChimeraWetlandsBossFireSpray"] = {
+	name = "GSChimeraWetlandsBossFireSpray",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 15, critChance = 5, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "GSChimeraWetlandsBossFireSpray",
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "geometry_spell",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "base_chance_to_ignite_%", 100 },
+				{ "active_skill_ignite_effect_+%_final", 300 },
+			},
+			stats = {
+				"spell_minimum_base_fire_damage",
+				"spell_maximum_base_fire_damage",
+				"is_area_damage",
+				"action_attack_or_cast_time_uses_animation_length",
+				"base_skill_can_be_blocked",
+				"base_cannot_be_parried",
+				"base_skill_can_be_avoided_by_dodge_roll",
+			},
+			notMinionStat = {
+				"spell_minimum_base_fire_damage",
+				"spell_maximum_base_fire_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MPSChimeraWetlandsBossFireball"] = {
+	name = "MPSChimeraWetlandsBossFireball",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/passives/MaceNotable2.dds",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Projectile] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.Triggerable] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 15, critChance = 5, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "MPSChimeraWetlandsBossFireball",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				projectile = true,
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "spell_maximum_action_distance_+%", -25 },
+				{ "projectile_spread_radius", 0 },
+			},
+			stats = {
+				"spell_minimum_base_fire_damage",
+				"spell_maximum_base_fire_damage",
+				"base_is_projectile",
+				"projectile_uses_contact_position",
+				"maintain_projectile_direction_when_using_contact_position",
+				"action_attack_or_cast_time_uses_animation_length",
+				"base_deal_no_damage",
+				"check_for_targets_between_initiator_and_projectile_source",
+				"use_scaled_contact_offset",
+			},
+			notMinionStat = {
+				"spell_minimum_base_fire_damage",
+				"spell_maximum_base_fire_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["EASChimeraWetlandsBossDragonBreath"] = {
+	name = "EASChimeraWetlandsBossDragonBreath",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 20, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "EASChimeraWetlandsBossDragonBreath",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["EAAChimeraBossForwardDash180"] = {
+	name = "EAAChimeraBossForwardDash180",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Attack] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 7, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "EAAChimeraBossForwardDash180",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+				"skill_does_not_pathfind",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["EAAChimeraBossWindBlast180"] = {
+	name = "EAAChimeraBossWindBlast180",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Attack] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 10, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "EAAChimeraBossWindBlast180",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+				"skill_does_not_pathfind",
+				"action_do_not_face_target",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["EAAChimeraBossDodgeBackwards"] = {
+	name = "EAAChimeraBossDodgeBackwards",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Attack] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 5, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "EAAChimeraBossDodgeBackwards",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+			},
+			stats = {
+				"action_attack_or_cast_time_uses_animation_length",
+				"skill_does_not_pathfind",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GAChimeraBossLeapImpact"] = {
+	name = "GAChimeraBossLeapImpact",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 1.65, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GAChimeraBossLeapImpact",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "monster_penalty_against_minions_damage_+%_final_vs_player_minions", 200 },
+				{ "maim_on_hit_%", 100 },
+				{ "voll_slam_damage_+%_final_at_centre", 25 },
+			},
+			stats = {
+				"is_area_damage",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GSChimeraBossLightningBreath"] = {
+	name = "GSChimeraBossLightningBreath",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { critChance = 6, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GSChimeraBossLightningBreath",
+			baseEffectiveness = 2.5,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "geometry_spell",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "monster_penalty_against_minions_damage_+%_final_vs_player_minions", 200 },
+			},
+			stats = {
+				"spell_minimum_base_lightning_damage",
+				"spell_maximum_base_lightning_damage",
+				"is_area_damage",
+			},
+			notMinionStat = {
+				"spell_minimum_base_lightning_damage",
+				"spell_maximum_base_lightning_damage",
+			},
+			levels = {
+				[1] = { 0.5, 1.5, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GSChimeraBossLightningOrbArc"] = {
+	name = "GSChimeraBossLightningOrbArc",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { critChance = 6, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GSChimeraBossLightningOrbArc",
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "geometry_spell",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "base_chance_to_shock_%", 200 },
+			},
+			stats = {
+				"spell_minimum_base_lightning_damage",
+				"spell_maximum_base_lightning_damage",
+				"is_area_damage",
+				"action_attack_or_cast_time_uses_animation_length",
+				"base_skill_can_be_blocked",
+				"base_skill_can_be_avoided_by_dodge_roll",
+			},
+			notMinionStat = {
+				"spell_minimum_base_lightning_damage",
+				"spell_maximum_base_lightning_damage",
+			},
+			levels = {
+				[1] = { 0.5, 1.5, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GSChimeraBossLightningOrbExplosion"] = {
+	name = "GSChimeraBossLightningOrbExplosion",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { critChance = 6, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GSChimeraBossLightningOrbExplosion",
+			baseEffectiveness = 8.5,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "geometry_spell",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "base_chance_to_shock_%", 20 },
+			},
+			stats = {
+				"spell_minimum_base_lightning_damage",
+				"spell_maximum_base_lightning_damage",
+				"is_area_damage",
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			notMinionStat = {
+				"spell_minimum_base_lightning_damage",
+				"spell_maximum_base_lightning_damage",
+			},
+			levels = {
+				[1] = { 0.69999998807907, 1.2999999523163, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["CGEChimeraBossLightningBreath"] = {
+	name = "CGEChimeraBossLightningBreath",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Area] = true, [SkillType.Hit] = true, [SkillType.Triggerable] = true, [SkillType.Duration] = true, [SkillType.AreaSpell] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "CGEChimeraBossLightningBreath",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				area = true,
+				duration = true,
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "active_skill_area_of_effect_radius_+%_final", -65 },
+				{ "base_skill_effect_duration", 5000 },
+				{ "ground_lightning_art_variation", 0 },
+				{ "monster_penalty_against_minions_damage_+%_final_vs_player_minions", 200 },
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GSChimeraWetlandsBossChaosSprayImpact"] = {
+	name = "GSChimeraWetlandsBossChaosSprayImpact",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { critChance = 5, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GSChimeraWetlandsBossChaosSprayImpact",
+			baseEffectiveness = 4,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "geometry_spell",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "base_chance_to_poison_on_hit_%", 33 },
+			},
+			stats = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+				"is_area_damage",
+				"base_is_projectile",
+				"base_skill_can_be_blocked",
+				"base_skill_can_be_avoided_by_dodge_roll",
+			},
+			notMinionStat = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["CGEChimeraBossPoisonSpray"] = {
+	name = "CGEChimeraBossPoisonSpray",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Area] = true, [SkillType.Hit] = true, [SkillType.Triggerable] = true, [SkillType.Duration] = true, [SkillType.AreaSpell] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "CGEChimeraBossPoisonSpray",
+			baseEffectiveness = 8,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				area = true,
+				duration = true,
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "active_skill_area_of_effect_radius_+%_final", -70 },
+				{ "base_skill_effect_duration", 9000 },
+				{ "ground_caustic_art_variation", 1015 },
+			},
+			stats = {
+				"base_chaos_damage_to_deal_per_minute",
+			},
+			levels = {
+				[1] = { 16.666667039196, statInterpolation = { 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GSChimeraWetlandsBossFrostBreathImpact"] = {
+	name = "GSChimeraWetlandsBossFrostBreathImpact",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { critChance = 7, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GSChimeraWetlandsBossFrostBreathImpact",
+			baseEffectiveness = 0.49000000953674,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "geometry_spell",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "base_skill_effect_duration", 10000 },
+				{ "ground_ice_art_variation", 1006 },
+				{ "active_skill_chill_effect_+%_final", 200 },
+				{ "monster_penalty_against_minions_damage_+%_final_vs_player_minions", 200 },
+			},
+			stats = {
+				"spell_minimum_base_cold_damage",
+				"spell_maximum_base_cold_damage",
+				"is_area_damage",
+				"action_attack_or_cast_time_uses_animation_length",
+			},
+			notMinionStat = {
+				"spell_minimum_base_cold_damage",
+				"spell_maximum_base_cold_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["CGEChimeraBossFireSpray"] = {
+	name = "CGEChimeraBossFireSpray",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Area] = true, [SkillType.Hit] = true, [SkillType.Triggerable] = true, [SkillType.Duration] = true, [SkillType.AreaSpell] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "CGEChimeraBossFireSpray",
+			baseEffectiveness = 2.1500000953674,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				area = true,
+				duration = true,
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "active_skill_area_of_effect_radius_+%_final", 0 },
+				{ "base_skill_effect_duration", 20000 },
+				{ "ground_fire_art_variation", 1008 },
+				{ "monster_penalty_against_minions_damage_+%_final_vs_player_minions", 200 },
+			},
+			stats = {
+				"base_fire_damage_to_deal_per_minute",
+			},
+			notMinionStat = {
+				"base_fire_damage_to_deal_per_minute",
+			},
+			levels = {
+				[1] = { 16.666667039196, statInterpolation = { 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GSChimeraWetlandsBossFireballImpactGround"] = {
+	name = "GSChimeraWetlandsBossFireballImpactGround",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { critChance = 5, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GSChimeraWetlandsBossFireballImpactGround",
+			baseEffectiveness = 10,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "geometry_spell",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "monster_penalty_against_minions_damage_+%_final_vs_player_minions", 200 },
+			},
+			stats = {
+				"spell_minimum_base_fire_damage",
+				"spell_maximum_base_fire_damage",
+				"is_area_damage",
+				"base_is_projectile",
+				"base_skill_can_be_blocked",
+				"base_skill_can_be_avoided_by_dodge_roll",
+			},
+			notMinionStat = {
+				"spell_minimum_base_fire_damage",
+				"spell_maximum_base_fire_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GSChimeraWetlandsBossFireballImpactWall"] = {
+	name = "GSChimeraWetlandsBossFireballImpactWall",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { critChance = 5, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GSChimeraWetlandsBossFireballImpactWall",
+			baseEffectiveness = 10,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "geometry_spell",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "monster_penalty_against_minions_damage_+%_final_vs_player_minions", 200 },
+			},
+			stats = {
+				"spell_minimum_base_fire_damage",
+				"spell_maximum_base_fire_damage",
+				"is_area_damage",
+				"base_is_projectile",
+				"base_skill_can_be_blocked",
+				"base_skill_can_be_avoided_by_dodge_roll",
+			},
+			notMinionStat = {
+				"spell_minimum_base_fire_damage",
+				"spell_maximum_base_fire_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GSChimeraBossDragonBreath"] = {
+	name = "GSChimeraBossDragonBreath",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GSChimeraBossDragonBreath",
+			baseEffectiveness = 17,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "geometry_spell",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "active_skill_area_of_effect_radius_+%_final", 0 },
+				{ "base_skill_effect_duration", 8000 },
+				{ "ground_fire_art_variation", 0 },
+				{ "monster_penalty_against_minions_damage_+%_final_vs_player_minions", 200 },
+			},
+			stats = {
+				"base_fire_damage_to_deal_per_minute",
+				"is_area_damage",
+				"base_deal_no_spell_damage",
+			},
+			notMinionStat = {
+				"base_fire_damage_to_deal_per_minute",
+			},
+			levels = {
+				[1] = { 16.666667039196, statInterpolation = { 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["EDSChimeraBossFrozenHalfpipe"] = {
+	name = "EDSChimeraBossFrozenHalfpipe",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "EDSChimeraBossFrozenHalfpipe",
+			baseEffectiveness = 1.5,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			stats = {
+				"spell_minimum_base_cold_damage",
+				"spell_maximum_base_cold_damage",
+				"freeze_duration_+%",
+				"is_area_damage",
+				"always_freeze",
+			},
+			notMinionStat = {
+				"spell_minimum_base_cold_damage",
+				"spell_maximum_base_cold_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, 50, statInterpolation = { 3, 3, 1, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GAChimeraBossWindBlast"] = {
+	name = "GAChimeraBossWindBlast",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 0.5, critChance = 5, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GAChimeraBossWindBlast",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "active_skill_hit_damage_stun_multiplier_+%_final", 300 },
+				{ "attacks_chance_to_blind_on_hit_%", 100 },
+			},
+			stats = {
+				"is_area_damage",
+				"action_attack_or_cast_time_uses_animation_length",
+				"base_skill_can_be_blocked",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["EASVampireAssassinConquerorsBatPhaseOut"] = {
+	name = "EASVampireAssassinConquerorsBatPhaseOut",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 6, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "EASVampireAssassinConquerorsBatPhaseOut",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+			},
+			constantStats = {
+				{ "spell_maximum_action_distance_+%", -34 },
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MAASVampireAssassinConquerorsBatPhaseIn"] = {
+	name = "Basic Attack",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/iconbasicattack.dds",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.RangedAttack] = true, [SkillType.MirageArcherCanUse] = true, [SkillType.Projectile] = true, [SkillType.Strike] = true, [SkillType.Melee] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 0.8, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "Basic Attack",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				melee = true,
+				projectile = true,
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GAVampireAssassinConquerorsBloodWave"] = {
+	name = "GAVampireAssassinConquerorsBloodWave",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 1.5, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GAVampireAssassinConquerorsBloodWave",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "inflict_%_of_damage_as_corrupted_blood_on_hit", 33 },
+			},
+			stats = {
+				"is_area_damage",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GAVampireAssassinConquerorsBloodTwirl"] = {
+	name = "GAVampireAssassinConquerorsBloodTwirl",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 1.15, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GAVampireAssassinConquerorsBloodTwirl",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "inflict_%_of_damage_as_corrupted_blood_on_hit", 33 },
+			},
+			stats = {
+				"is_area_damage",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MAASVampireAssassinConquerorsTeleportCleave"] = {
+	name = "Basic Attack",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/iconbasicattack.dds",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.RangedAttack] = true, [SkillType.MirageArcherCanUse] = true, [SkillType.Projectile] = true, [SkillType.Strike] = true, [SkillType.Melee] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 7.5, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "Basic Attack",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				melee = true,
+				projectile = true,
+			},
+			constantStats = {
+				{ "attack_maximum_action_distance_+", 45 },
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GAVampireAssassinConquerorsTeleportCleave"] = {
+	name = "GAVampireAssassinConquerorsTeleportCleave",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 1.3, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GAVampireAssassinConquerorsTeleportCleave",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "inflict_%_of_damage_as_corrupted_blood_on_hit", 33 },
+			},
+			stats = {
+				"is_area_damage",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GTVampireAssassinConquerorsSpinBats"] = {
+	name = "GTVampireAssassinConquerorsSpinBats",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 9, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "GTVampireAssassinConquerorsSpinBats",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "spell_maximum_action_distance_+%", -50 },
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MDVampireAssassinConquerorsBatSwarm"] = {
+	name = "MDVampireAssassinConquerorsBatSwarm",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Multicastable] = true, [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, [SkillType.Spell] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "MDVampireAssassinConquerorsBatSwarm",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GTVampireAssassinConquerorsBatPillars"] = {
+	name = "GTVampireAssassinConquerorsBatPillars",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 10, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "GTVampireAssassinConquerorsBatPillars",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "spell_maximum_action_distance_+%", -40 },
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GSVampireAssassinConquerorsBatPillarUp"] = {
+	name = "GSVampireAssassinConquerorsBatPillarUp",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { critChance = 5, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GSVampireAssassinConquerorsBatPillarUp",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "geometry_spell",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			stats = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+				"base_deal_no_damage",
+			},
+			notMinionStat = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GSVampireAssassinConquerorsBatPillarDown"] = {
+	name = "GSVampireAssassinConquerorsBatPillarDown",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { critChance = 5, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GSVampireAssassinConquerorsBatPillarDown",
+			baseEffectiveness = 1.75,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "geometry_spell",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			stats = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+				"is_area_damage",
+			},
+			notMinionStat = {
+				"spell_minimum_base_physical_damage",
+				"spell_maximum_base_physical_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GTVampireAssassinConquerorsBatPillarDown"] = {
+	name = "GTVampireAssassinConquerorsBatPillarDown",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GTVampireAssassinConquerorsBatPillarDown",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GTVampireAssassinConquerorsBloodTwirl"] = {
+	name = "GTVampireAssassinConquerorsBloodTwirl",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GTVampireAssassinConquerorsBloodTwirl",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MPSBarrelHermitSpiderProj"] = {
+	name = "MPSBarrelHermitSpiderProj",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/passives/MaceNotable2.dds",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Projectile] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.Triggerable] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { critChance = 7, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "MPSBarrelHermitSpiderProj",
+			baseEffectiveness = 5.5500001907349,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				projectile = true,
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "number_of_additional_projectiles", 0 },
+				{ "projectile_spread_radius", 15 },
+				{ "spell_maximum_action_distance_+%", -40 },
+			},
+			stats = {
+				"spell_minimum_base_cold_damage",
+				"spell_maximum_base_cold_damage",
+				"base_is_projectile",
+				"projectile_uses_contact_position",
+				"use_scaled_contact_offset",
+				"action_attack_or_cast_time_uses_animation_length",
+				"always_pierce",
+			},
+			notMinionStat = {
+				"spell_minimum_base_cold_damage",
+				"spell_maximum_base_cold_damage",
+			},
+			levels = {
+				[1] = { 0.80000001192093, 1.2000000476837, statInterpolation = { 3, 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GSOgTheBonewallFlameJets"] = {
+	name = "GSOgTheBonewallFlameJets",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Spell] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GSOgTheBonewallFlameJets",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "geometry_spell",
+			baseFlags = {
+				spell = true,
+				triggerable = true,
+			},
+			stats = {
+				"is_area_damage",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["CGEOgTheBonewallFlameChargeGround"] = {
+	name = "CGEOgTheBonewallFlameChargeGround",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Spell] = true, [SkillType.Area] = true, [SkillType.Hit] = true, [SkillType.Triggerable] = true, [SkillType.Duration] = true, [SkillType.AreaSpell] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "CGEOgTheBonewallFlameChargeGround",
+			baseEffectiveness = 9,
+			incrementalEffectiveness = 0.10000000149012,
+			damageIncrementalEffectiveness = 0.017500000074506,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				area = true,
+				duration = true,
+				spell = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "ground_fire_art_variation", 1005 },
+				{ "active_skill_area_of_effect_radius_+%_final", -50 },
+				{ "base_skill_effect_duration", 10000 },
+			},
+			stats = {
+				"base_fire_damage_to_deal_per_minute",
+				"is_area_damage",
+			},
+			notMinionStat = {
+				"base_fire_damage_to_deal_per_minute",
+			},
+			levels = {
+				[1] = { 16.666667039196, statInterpolation = { 3, }, actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["TCOgTheBonewallFlameCharge"] = {
+	name = "Table Charge",
+	hidden = true,
+	icon = "Art/2DArt/SkillIcons/iconshieldcharge.dds",
+	description = "Charges at an enemy, bashing it with the character's shield and striking it. This knocks it back and stuns it. Enemies in the way are pushed to the side. Damage and stun are proportional to distance travelled. Cannot be supported by Multistrike.",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.Melee] = true, [SkillType.Strike] = true, [SkillType.Movement] = true, [SkillType.Travel] = true, [SkillType.AttackInPlace] = true, },
+	weaponTypes = {
+		["Claw"] = true,
+		["Dagger"] = true,
+		["Flail"] = true,
+		["None"] = true,
+		["One Hand Axe"] = true,
+		["One Hand Mace"] = true,
+		["One Hand Sword"] = true,
+		["Spear"] = true,
+	},
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { cooldown = 12, levelRequirement = 0, storedUses = 1, },
+	},
+	statSets = {
+		[1] = {
+			label = "Table Charge",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				melee = true,
+			},
+			stats = {
+				"ignores_proximity_shield",
+				"is_area_damage",
+				"skill_does_not_pathfind",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["GAOgTheManglerChargeSlam"] = {
+	name = "GAOgTheManglerChargeSlam",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Triggerable] = true, [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "GAOgTheManglerChargeSlam",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				triggerable = true,
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["MPANeedlebackBeastNova"] = {
+	name = "MPANeedlebackBeastNova",
+	hidden = true,
+	icon = "",
+	skillTypes = { [SkillType.Attack] = true, [SkillType.Hit] = true, [SkillType.RangedAttack] = true, [SkillType.MirageArcherCanUse] = true, [SkillType.Projectile] = true, [SkillType.ProjectilesFromUser] = true, [SkillType.Triggerable] = true, [SkillType.AttackInPlace] = true, },
+	castTime = 1,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { baseMultiplier = 1.75, levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "MPANeedlebackBeastNova",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "skill_stat_descriptions",
+			baseFlags = {
+				attack = true,
+				projectile = true,
+				triggerable = true,
+			},
+			constantStats = {
+				{ "number_of_additional_projectiles", 12 },
+				{ "spell_maximum_action_distance_+%", -40 },
+				{ "inflict_impale_X_times_on_hit", 1 },
+				{ "projectile_ballistic_gravity_override", 2500 },
+				{ "projectile_spread_radius", 4 },
+				{ "projectile_speed_variation_+%", 35 },
+			},
+			stats = {
+				"base_is_projectile",
+				"projectile_uses_contact_position",
+				"maintain_projectile_direction_when_using_contact_position",
+				"use_scaled_contact_offset",
+				"projectiles_not_offset",
+				"distribute_projectiles_over_contact_points",
+				"projectile_ballistic_angle_from_reference_event",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+			end

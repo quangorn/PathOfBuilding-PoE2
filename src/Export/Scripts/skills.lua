@@ -201,6 +201,11 @@ directiveTable.skill = function(state, args, out)
 		if displayName == args and not granted.IsSupport then
 			displayName = gemEffect and trueGemNames[gemEffect.Id] or granted.ActiveSkill.DisplayName
 		end
+		-- Monster skills often have no display name; fall back to the granted id
+		-- so the skill is still identifiable in the UI instead of showing blank.
+		if displayName == "" then
+			displayName = grantedId
+		end
 		skill.displayName = sanitiseText(displayName)
 		out:write('\tname = "', displayName, '",\n')
 		out:write('\thidden = true,\n')

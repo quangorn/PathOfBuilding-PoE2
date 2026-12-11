@@ -15135,7 +15135,7 @@ skills["LingeringIllusionPlayer"] = {
 	}
 }
 skills["LingeringIllusionSpawnPlayer"] = {
-	name = "",
+	name = "LingeringIllusionSpawnPlayer",
 	hidden = true,
 	icon = "",
 	skillTypes = { [SkillType.OngoingSkill] = true, [SkillType.Buff] = true, [SkillType.Duration] = true, [SkillType.AttackInPlace] = true, [SkillType.GeneratesRemnants] = true, [SkillType.GeneratesCharges] = true, [SkillType.DoesNotBreakStealth] = true, },

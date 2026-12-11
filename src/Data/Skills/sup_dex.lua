@@ -1078,7 +1078,7 @@ skills["SupportChargedMarkPlayer"] = {
 	}
 }
 skills["TriggeredChargedMarkPlayer"] = {
-	name = "",
+	name = "TriggeredChargedMarkPlayer",
 	hidden = true,
 	icon = "",
 	skillTypes = { [SkillType.Spell] = true, [SkillType.Area] = true, [SkillType.Hit] = true, [SkillType.Triggered] = true, [SkillType.Triggerable] = true, [SkillType.InbuiltTrigger] = true, [SkillType.Duration] = true, [SkillType.AreaSpell] = true, [SkillType.AttackInPlace] = true, [SkillType.SkillGrantedBySupport] = true, },

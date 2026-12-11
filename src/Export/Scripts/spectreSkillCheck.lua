@@ -19,9 +19,9 @@ local function loadSkillFile(path)
 end
 
 -- Load all skill sources
-loadSkillFile("../Data/Skills/Spectre.lua")
-loadSkillFile("../Data/Skills/Minion.lua")
-loadSkillFile("../Data/Skills/Other.lua")
+loadSkillFile("../Data/Skills/spectre.lua")
+loadSkillFile("../Data/Skills/minion.lua")
+loadSkillFile("../Data/Skills/other.lua")
 
 -- Parse Spectres.lua for ids + skillLists
 local spectres = {}

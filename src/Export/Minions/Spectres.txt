@@ -1958,5 +1958,770 @@ return function(mod, flag)
 
 #spectre Metadata/Monsters/MudBurrower/DevourerDuo/DevourerBossDuoHeadMinion
 #emit
+
+-- New in 1.0: spectres present in game data but not yet imported
+
+#spectre Metadata/Monsters/Wraith/WraithSpookyColdSanctumTrialTime
+#emit
+
+#spectre Metadata/Monsters/Wraith/WraithSpookyFireLANDMARK
+#emit
+
+#spectre Metadata/Monsters/MudBurrower/MudBurrowerHeadTrap
+#emit
+
+#spectre Metadata/Monsters/FungusZombie/FungusZombieLarge
+#emit
+
+#spectre Metadata/Monsters/MudGolem/SandGolemHidden__
+#emit
+
+#spectre Metadata/Monsters/Urchins/MeleeUrchin1
+#emit
+
+#spectre Metadata/Monsters/Skeletons/FungalSkeletonUnarmed
+#emit
+
+#spectre Metadata/Monsters/Werewolves/Conquerors/WerewolfProwlerLANDMARK
+#emit
+
+#spectre Metadata/Monsters/Werewolves/Conquerors/WerewolfProwlerLANDMARKMinion
+#emit
+
+#spectre Metadata/Monsters/Gargoyle/Runemarked/GargoyleGolemRunemarked
+#emit
+
+#spectre Metadata/Monsters/Mercenary/Infected/InfectedMercenaryCrossbow
+#emit
+
+#spectre Metadata/Monsters/Mercenary/Infected/InfectedMercenaryCrossbowIncin
+#emit
+
+#spectre Metadata/Monsters/Mercenary/Infected/InfectedMercenarySwordTorchIncin
+#emit
+
+#spectre Metadata/Monsters/Mercenary/Infected/InfectedMercenaryCrossbowExecutionerMinion
+#emit
+
+#spectre Metadata/Monsters/Mercenary/Infected/InfectedMercenaryAxeShieldExecutionerMinion
+#emit
+
+#spectre Metadata/Monsters/Skeletons/Maraketh/MarakethSkeletonOneHandSwordShieldHeavyArmourSanctumTrial
+#emit
+
+#spectre Metadata/Monsters/Skeletons/Maraketh/MarakethSkeletonBow
+#emit
+
+#spectre Metadata/Monsters/Skeletons/Maraketh/MarakethSkeletonCrossbow
+#emit
+
+#spectre Metadata/Monsters/SkeletonSoldier/Rusted/RustedSoldierCrossbow
+#emit
+
+#spectre Metadata/Monsters/Skeletons/Basic/GraveSkeletonBow
+#emit
+
+#spectre Metadata/Monsters/Skeletons/Basic/GraveSkeletonCasterCold
+#emit
+
+#spectre Metadata/Monsters/Skeletons/Basic/GraveSkeletonCasterFire
+#emit
+
+#spectre Metadata/Monsters/Skeletons/Basic/GraveSkeletonCasterLightning
+#emit
+
+#spectre Metadata/Monsters/Zombies/Farmer/FarmerZombieSkinny
+#emit
+
+#spectre Metadata/Monsters/Mutewind/Runemarked/MutewindWomanSpearRunemarked
+#emit
+
+#spectre Metadata/Monsters/Mutewind/MutewindMan2HSpearCorroded
+#emit
+
+#spectre Metadata/Monsters/Mutewind/MutewindWomanJavelinCorroded
+#emit
+
+#spectre Metadata/Monsters/Mutewind/MutewindGirlCorroded_
+#emit
+
+#spectre Metadata/Monsters/Mutewind/MutewindManDualSwordGrim
+#emit
+
+#spectre Metadata/Monsters/Mutewind/MutewindMan2HSpearGrim
+#emit
+
+#spectre Metadata/Monsters/Mutewind/MutewindWomanDualDaggerGrim
+#emit
+
+#spectre Metadata/Monsters/DemonSpiders/BlackStrider/Runemarked/BlackStriderRunemarked
+#emit
+
+#spectre Metadata/Monsters/DemonSpiders/MeleeSpiderRed
+#emit
+
+#spectre Metadata/Monsters/SerpentClanMonster/SerpentClan1SanctumTrial
+#emit
+
+#spectre Metadata/Monsters/SaltGolem/SaltGolemNoEmerge_
+#emit
+
+#spectre Metadata/Monsters/SaltGolem/SaltGolemNoEmergeSanctumTrial
+#emit
+
+#spectre Metadata/Monsters/HyenaMonster/RathbreakerBossCampaignSTANDALONE
+#emit
+
+#spectre Metadata/Monsters/SandGolemancer/SandGolemancerSanctumTrial
+#emit
+
+#spectre Metadata/Monsters/SandGolemancer/SandGolemancerTornado
+#emit
+
+#spectre Metadata/Monsters/MarAcolyte/MarAcolyteSanctumTrial
+#emit
+
+#spectre Metadata/Monsters/MarakethGuards/MarakethHeroGuard01___
+#emit
+
+#spectre Metadata/Monsters/MarakethGuards/MarakethHeroGuard02
+#emit
+
+#spectre Metadata/Monsters/TerracottaGuardians/TerracottaGuardianSceptreStatue
+#emit
+
+#spectre Metadata/Monsters/TerracottaGuardians/TerracottaGuardianSceptreStatueBridge
+#emit
+
+#spectre Metadata/Monsters/BoneCultists/BoneCultists_Savage/BoneCultistSavageLANDMARK
+#emit
+
+#spectre Metadata/Monsters/BoneCultists/BoneCultists_Beast/BoneCultistBeastRashidaLM
+#emit
+
+#spectre Metadata/Monsters/BoneCultists/BoneCultists_Beast/Runemarked/BoneCultistBeastRunemarked
+#emit
+
+#spectre Metadata/Monsters/SerpentClanMonster/SerpentClanCasterSanctumTrial
+#emit
+
+#spectre Metadata/Monsters/CaveDweller/CaveDwellerUndercroft
+#emit
+
+#spectre Metadata/Monsters/PlagueNymph/PlagueNymphSewer
+#emit
+
+#spectre Metadata/Monsters/TwilightOrderSoldiers/TwilightOrderOfficerCradle
+#emit
+
+#spectre Metadata/Monsters/TwilightOrderSoldiers/TwilightOrderAssassin
+#emit
+
+#spectre Metadata/Monsters/TwilightOrderSoldiers/TwilightOrderSoldierHarbourStationaryGuard
+#emit
+
+#spectre Metadata/Monsters/TwilightOrderSoldiers/TwilightOrderTorchSoldierPatrol
+#emit
+
+#spectre Metadata/Monsters/TwilightOrderSoldiers/TwilightOrderOfficerCradlePatrol
+#emit
+
+#spectre Metadata/Monsters/TwilightOrderSoldiers/TwilightOrderAssassinPatrolWET
+#emit
+
+#spectre Metadata/Monsters/TwilightOrderExcavationOverseer/TwilightOrderOverseer_
+#emit
+
+#spectre Metadata/Monsters/TwilightOrderExcavationOverseer/TwilightOrderOverseerDomes
+#emit
+
+#spectre Metadata/Monsters/WingedCreature/WingedCreatureUndercroft
+#emit
+
+#spectre Metadata/Monsters/TwilightOrder/TwilightOrderNighthawkAssassin/NighthawkAssassinSIEGE
+#emit
+
+#spectre Metadata/Monsters/VaalSavage/CannibalTribeStalker
+#emit
+
+#spectre Metadata/Monsters/VaalSavage/CannibalTribeGiant
+#emit
+
+#spectre Metadata/Monsters/VaalSavage/VaalSavageShamanWaterways
+#emit
+
+#spectre Metadata/Monsters/Doryani/Watcher/WatcherDoryanisDream
+#emit
+
+#spectre Metadata/Monsters/Doryani/Colossus/ColossusDoryanisDream
+#emit
+
+#spectre Metadata/Monsters/Doryani/DoryaniGuardian/DoryaniGuardianDoryanisDream
+#emit
+
+#spectre Metadata/Monsters/ZombieTreasureHunters/IllFatedExplorer2
+#emit
+
+#spectre Metadata/Monsters/ZombieTreasureHunters/IllFatedExplorerNoSpores1
+#emit
+
+#spectre Metadata/Monsters/NettleAnt/NettleAnt__
+#emit
+
+#spectre Metadata/Monsters/CrazedCannibalPicts/PictMaleAxeAxe
+#emit
+
+#spectre Metadata/Monsters/CrazedCannibalPicts/PictMaleAxeDagger
+#emit
+
+#spectre Metadata/Monsters/CrazedCannibalPicts/PictMaleAxeShield
+#emit
+
+#spectre Metadata/Monsters/VaalConstructs/Skitterbot/VaalConstructSkitterbotAncient_
+#emit
+
+#spectre Metadata/Monsters/VaalMonsters/Machinarium/VaalGuards/UndeadGuardSpear
+#emit
+
+#spectre Metadata/Monsters/VaalMonsters/ViperLegionnaire/ViperLegionnaireClaw_
+#emit
+
+#spectre Metadata/Monsters/VaalMonsters/ViperLegionnaire/ViperLegionnaireShield_
+#emit
+
+#spectre Metadata/Monsters/VaalMonsters/ViperLegionnaire/ViperLegionnaireShieldNapuatzi
+#emit
+
+#spectre Metadata/Monsters/VaalMonsters/Zealots/VaalZealotKnifestickBlood
+#emit
+
+#spectre Metadata/Monsters/VaalMonsters/Zealots/VaalZealotKnifestickChaos
+#emit
+
+#spectre Metadata/Monsters/VaalMonsters/Zealots/VaalZealotKnifestickCold
+#emit
+
+#spectre Metadata/Monsters/VaalMonsters/Zealots/VaalZealotKnifestickFire
+#emit
+
+#spectre Metadata/Monsters/VaalMonsters/Zealots/VaalZealotKnifestickLightning__
+#emit
+
+#spectre Metadata/Monsters/VaalMonsters/Zealots/VaalZealotSpearBlood
+#emit
+
+#spectre Metadata/Monsters/VaalMonsters/Zealots/VaalZealotSpearCold
+#emit
+
+#spectre Metadata/Monsters/VaalMonsters/Zealots/VaalZealotSpearFire
+#emit
+
+#spectre Metadata/Monsters/VaalMonsters/Living/VaalGuardSpearLiving
+#emit
+
+#spectre Metadata/Monsters/VaalMonsters/Living/VaalGoliathLivingCrystalThrower
+#emit
+
+#spectre Metadata/Monsters/GoldenOnes/GoldenOnesOneHandMace
+#emit
+
+#spectre Metadata/Monsters/BloodBathers/BloodBatherMace/BloodBatherMace
+#emit
+
+#spectre Metadata/Monsters/BloodBathers/BloodBatherFlail/BloodBatherFlail
+#emit
+
+#spectre Metadata/Monsters/BloodBathers/BloodBatherSpear/BloodBatherSpear
+#emit
+
+#spectre Metadata/Monsters/QueenOfFilth/QueenofFilfthMonster
+#emit
+
+#spectre Metadata/Monsters/RatMonster/RatMonsterPrisonMedium
+#emit
+
+#spectre Metadata/Monsters/RatMonster/RatMonsterPrisonSmall
+#emit
+
+#spectre Metadata/Monsters/Skeletons/Basic/PrisonSkeletonUnarmed
+#emit
+
+#spectre Metadata/Monsters/Goblins/GoblinShaman/GoblinShamanConqEncounter
+#emit
+
+#spectre Metadata/Monsters/KaruiSoulCaster/KaruiSpiritSummon
+#emit
+
+#spectre Metadata/Monsters/ParasiteMonsters/OctopusParasiteRareEncounter
+#emit
+
+#spectre Metadata/Monsters/AntCarrierMonster/attachments/AntRoach
+#emit
+
+#spectre Metadata/Monsters/AntCarrierMonster/AntCarrierLANDMARK__
+#emit
+
+#spectre Metadata/Monsters/Hags/CreepyHag
+#emit
+
+#spectre Metadata/Monsters/Urchins/SlumsUrchin
+#emit
+
+#spectre Metadata/Monsters/SkeletonProwler/HairySlumsProwler
+#emit
+
+#spectre Metadata/Monsters/RootedGuys/RootedGuy01/RootedGuy1____
+#emit
+
+#spectre Metadata/Monsters/MundaneMagi/BagLady
+#emit
+
+#spectre Metadata/Monsters/BansheeRemake/Screecher
+#emit
+
+#spectre Metadata/Monsters/RootedGuys/RootedGuy02/RootedGuy2_
+#emit
+
+#spectre Metadata/Monsters/RootedGuys/RootedGuy03/RootedGuy3
+#emit
+
+#spectre Metadata/Monsters/RootedGuys/RootedGuy04/RootedGuy4
+#emit
+
+#spectre Metadata/Monsters/RootedGuys/RootedGuy05/RootedGuy5
+#emit
+
+#spectre Metadata/Monsters/TumourMonsters/TumourStatue1
+#emit
+
+#spectre Metadata/Monsters/TumourMonsters/TumourStatue2
+#emit
+
+#spectre Metadata/Monsters/TumourMonsters/TumourStatue3_
+#emit
+
+#spectre Metadata/Monsters/TumourMonsters/Statue07/TumourStatue7Monster
+#emit
+
+#spectre Metadata/Monsters/TumourMonsters/Tentacles/TentacleSmall
+#emit
+
+#spectre Metadata/Monsters/TumourMonsters/Spiders/BabyTumourSpider
+#emit
+
+#spectre Metadata/Monsters/TumourMonsters/Spiders/BabyBabyTumourSpider
+#emit
+
+#spectre Metadata/Monsters/TumourMonsters/Spiders/TumourSpider
+#emit
+
+#spectre Metadata/Monsters/TumourMonsters/StatueSnake/TumourSnakeStatue
+#emit
+
+#spectre Metadata/Monsters/NavalZombieHarbourTeam
+#emit
+
+#spectre Metadata/Monsters/TwilightOrderBellBearer/TwilightOrderBellBearer
+#emit
+
+#spectre Metadata/Monsters/IceHermitSpider/IceHermitSpider
+#emit
+
+#spectre Metadata/Monsters/CarnivorousPlantEater/CarnivorousPlantEater_
+#emit
+
+#spectre Metadata/Monsters/PrimordialMonsters/PrimordialMonster3
+#emit
+
+#spectre Metadata/Monsters/PrimordialMonsters/PrimordialMothMonster
+#emit
+
+#spectre Metadata/Monsters/ScarecrowBeast/Runemarked/ScarecrowBeastRunemarked
+#emit
+
+#spectre Metadata/Monsters/PrimordialMonsters/PrimordialHound
+#emit
+
+#spectre Metadata/Monsters/RootedGuys/Cocoons3/Cocoons3
+#emit
+
+#spectre Metadata/Monsters/PrimordialMonsters/PrimordialMonster1VolatileFireFly
+#emit
+
+#spectre Metadata/Monsters/RootedGuys/Cocoons2/Cocoons2__
+#emit
+
+#spectre Metadata/Monsters/PlantWormMonster/PlantWormMedium
+#emit
+
+#spectre Metadata/Monsters/PlantWormMonster/PlantWormSmall
+#emit
+
+#spectre Metadata/Monsters/TwilightOrderExecratus/ExecratusExecutioner
+#emit
+
+#spectre Metadata/Monsters/FallenGods/FallenGodsBloater_
+#emit
+
+#spectre Metadata/Monsters/FallenGods/FallenGodsSplit
+#emit
+
+#spectre Metadata/Monsters/FallenGods/FallenGodsClubHand_
+#emit
+
+#spectre Metadata/Monsters/FallenGods/FallenGodsCrawler
+#emit
+
+#spectre Metadata/Monsters/FallenGods/FallenLunarisMonster
+#emit
+
+#spectre Metadata/Monsters/FallenGods/FallenSolarisMonster
+#emit
+
+#spectre Metadata/Monsters/GorillaDemon/GorillaDemon
+#emit
+
+#spectre Metadata/Monsters/FallenGods/FallenStag
+#emit
+
+#spectre Metadata/Monsters/GinsengBabies/GinsengBabyMedium
+#emit
+
+#spectre Metadata/Monsters/GinsengBabies/GinsengBabySmall
+#emit
+
+#spectre Metadata/Monsters/GinsengWhipPapa/GinsengWhipPapa
+#emit
+
+#spectre Metadata/Monsters/GinsengWhipPapa/GinsengWhipPapaRARE
+#emit
+
+#spectre Metadata/Monsters/RootSerpent/RootSerpent
+#emit
+
+#spectre Metadata/Monsters/CactusMonster/CactusMonster
+#emit
+
+#spectre Metadata/Monsters/WormsKing/WormsKing_
+#emit
+
+#spectre Metadata/Monsters/CockroachMan/CockroachMan
+#emit
+
+#spectre Metadata/Monsters/CreepingHuman/CreepingHuman
+#emit
+
+#spectre Metadata/Monsters/SewerMonsterOpossum/SewerOpossum
+#emit
+
+#spectre Metadata/Monsters/RatMonster/RatMonsterCistern
+#emit
+
+#spectre Metadata/Monsters/TheScientist2/Scientist2_
+#emit
+
+#spectre Metadata/Monsters/TheScientists3/Scientist3_
+#emit
+
+#spectre Metadata/Monsters/TheScientists5/Scientist5_
+#emit
+
+#spectre Metadata/Monsters/TheLieutenantBrute/LieutenantBrute_
+#emit
+
+#spectre Metadata/Monsters/TheLieutenantBrute/LieutenantBruteIndoor_
+#emit
+
+#spectre Metadata/Monsters/TheScientist1/Scientist1_
+#emit
+
+#spectre Metadata/Monsters/SoulGemMonster/SoulGemlingSpirit
+#emit
+
+#spectre Metadata/Monsters/SoulGemMonster/SoulGemlingHost
+#emit
+
+#spectre Metadata/Monsters/DemonFemaleRangeRemake/DemonicSpikeThrower
+#emit
+
+#spectre Metadata/Monsters/Dominatrix/Dominatrix
+#emit
+
+#spectre Metadata/Monsters/Dominatrix/DominatrixBlueflame
+#emit
+
+#spectre Metadata/Monsters/GimpDogman/GimpDogman
+#emit
+
+#spectre Metadata/Monsters/MamaMonster/Mama
+#emit
+
+#spectre Metadata/Monsters/MamaMonster/MamaBaby
+#emit
+
+#spectre Metadata/Monsters/CasterIncense/IncenseCaster
+#emit
+
+#spectre Metadata/Monsters/SlaveRider/Male/SlaveRiderMale
+#emit
+
+#spectre Metadata/Monsters/GladiatorPitbullRemake/GladiatorPitbull
+#emit
+
+#spectre Metadata/Monsters/GladiatorPitbullRemake/GladiatorPitbullRARE
+#emit
+
+#spectre Metadata/Monsters/GladiatorsUndead/GladiatorUndead01/GladiatorHorn__
+#emit
+
+#spectre Metadata/Monsters/GladiatorsUndead/GladiatorUndead02/GladiatorBolos_
+#emit
+
+#spectre Metadata/Monsters/GladiatorsUndead/GladiatorUndead03/GladiatorSpear
+#emit
+
+#spectre Metadata/Monsters/OrgeMinotaurBoss/GladiatorMinotaur
+#emit
+
+#spectre Metadata/Monsters/OrgeMinotaurBoss/GladiatorMinotaurRARE
+#emit
+
+#spectre Metadata/Monsters/TwilightOrderCultists/TwilightOrderJudge_
+#emit
+
+#spectre Metadata/Monsters/TwilightOrderCleric/TwilightOrderClericSquareLandmark
+#emit
+
+#spectre Metadata/Monsters/TwilightOrderExecratus/ExecratusSpearwoman/ExecratusSpear
+#emit
+
+#spectre Metadata/Monsters/TwilightOrderExecratus/ExecratusBlackPrince/ExecratusBlackPrinceSIEGE
+#emit
+
+#spectre Metadata/Monsters/TwilightOrder/TwilightOrderTenderizerTwin/TwilightOrderTenderizerTwinSIEGE
+#emit
+
+#spectre Metadata/Monsters/MarakethWarriors/MarakethWarriorClaws_
+#emit
+
+#spectre Metadata/Monsters/MarakethWarriors/MarakethWarriorSquare_LandmarkAlly
+#emit
+
+#spectre Metadata/Monsters/MarakethWarriors/MarakethWarriorBlade
+#emit
+
+#spectre Metadata/Monsters/DwarvenPipeCaster/DwarvenPipeBossSmokeClone
+#emit
+
+#spectre Metadata/Monsters/CerberusCreature/CerberusCreature
+#emit
+
+#spectre Metadata/Monsters/FarudinMiniboss/FarudinCorpseStriderEmergeLANDMARK_
+#emit
+
+#spectre Metadata/Monsters/DrudgeMiners/DrudgePickaxeMiner
+#emit
+
+#spectre Metadata/Monsters/DrudgeMiners/DrudgeMinerHammer
+#emit
+
+#spectre Metadata/Monsters/VaseMonster/VaseMonsterUndercroft
+#emit
+
+#spectre Metadata/Monsters/UndeadMarakethPriest/UndeadMarakethPriestSanctumTrial
+#emit
+
+#spectre Metadata/Monsters/Breach/BreachOverseerBoss/BreachBossSpider
+#emit
+
+#spectre Metadata/Monsters/LeagueRitual/DryadFaction/FungalZombie/DruidicFungusZombieTreeHollowSpectre
+#emit
+
+#spectre Metadata/Monsters/EtchedBeetles/MediumEtchedBeetleSummon
+#emit
+
+#spectre Metadata/Monsters/PrecursorDungeon/PrecursorCentipede
+#emit
+
+#spectre Metadata/Monsters/GemlingPetMiniboss/GemlingBossMinion
+#emit
+
+#spectre Metadata/Monsters/Pirates/Oriath/PirateBarrel
+#emit
+
+#spectre Metadata/Monsters/GoatmanGladiators/GoatmanGladiatorCleaver
+#emit
+
+#spectre Metadata/Monsters/GoatmanGladiators/GoatmanGladiatorFlail__
+#emit
+
+#spectre Metadata/Monsters/GoatmanGladiators/GoatmanGladiator1HMace
+#emit
+
+#spectre Metadata/Monsters/GoatmanGladiators/GoatmanGladiator2HMace
+#emit
+
+#spectre Metadata/Monsters/GoatmanGladiators/GoatmanGladiatorRARE
+#emit
+
+#spectre Metadata/Monsters/ChimeraCreature/ChimeraCreature
+#emit
+
+#spectre Metadata/Monsters/TongueCaster/TongueCaster
+#emit
+
+#spectre Metadata/Monsters/SlaveRider/Female/SlaveRiderFemaleA
+#emit
+
+#spectre Metadata/Monsters/SlaveRider/Female/SlaveRiderFemaleB
+#emit
+
+#spectre Metadata/Monsters/Painter/PainterRARE
+#emit
+
+#spectre Metadata/Monsters/KitavaCultistZombies/KitavaCultistZombie01
+#emit
+
+#spectre Metadata/Monsters/KitavaCultistZombies/KitavaCultistZombie02
+#emit
+
+#spectre Metadata/Monsters/KitavaCultistZombies/KitavaCultistZombie03Unarmed
+#emit
+
+#spectre Metadata/Monsters/GladiatorsLiving/WoundedGladiator/CassiusTheWounded
+#emit
+
+#spectre Metadata/Monsters/AsalasDevotedElite
+#emit
+
+#spectre Metadata/Monsters/AsalasSpiderServant
+#emit
+
+#spectre Metadata/Monsters/AsalasGuardEliteWorshipper
+#emit
+
+#spectre Metadata/Monsters/AsalaCentaur
+#emit
+
+#spectre Metadata/Monsters/ParasiteMonsters/BlightedParasiteMonster/BlightedParasite
+#emit
+
+#spectre Metadata/Monsters/TwilightOrder/TwilightOrderNighthawkAssassin/ProcessionAssassinRare
+#emit
+
+#spectre Metadata/Monsters/TwilightOrder/TwilightOrderCaster/TwilightOrderMessenger
+#emit
+
+#spectre Metadata/Monsters/TumourMonsters/Spiders/TumourSpiderBeast
+#emit
+
+#spectre Metadata/Monsters/TumourMonsters/Spiders/BabyTumourSpiderBeast
+#emit
+
+#spectre Metadata/Monsters/TheCountsEliteGuardCorrupted/MeleeVariantB/CorruptedEliteBloaterBeast
+#emit
+
+#spectre Metadata/Monsters/TheCountsEliteGuardCorrupted/VariantA/CorruptedEliteSpearBeast
+#emit
+
+#spectre Metadata/Monsters/TumourMonsters/Statue07/TumourStatue7_Beast
+#emit
+
+#spectre Metadata/Monsters/CyclopsSpiderBoss/CyclopsSpiderBeast
+#emit
+
+#spectre Metadata/Monsters/SpectacularDemonBeast
+#emit
+
+#spectre Metadata/Monsters/CreepingMouth
+#emit
+
+#spectre Metadata/Monsters/EtchedBeetles/MediumEtchedBeetleBeast
+#emit
+
+#spectre Metadata/Monsters/EtchedBeetles/SmallEtchedBeetleBeast
+#emit
+
+#spectre Metadata/Monsters/FleshEater
+#emit
+
+#spectre Metadata/Monsters/ParasiteHostMiniBoss/ParasiteHostBeast
+#emit
+
+#spectre Metadata/Monsters/KaruiHookDancer
+#emit
+
+#spectre Metadata/Monsters/BreachMoleRatMinion/BeastMoleRat
+#emit
+
+#spectre Metadata/Monsters/FragileAngel/FragileAngel
+#emit
+
+#spectre Metadata/Monsters/VirginMother/VirginMother
+#emit
+
+#spectre Metadata/Monsters/CountesHands/CountessHands1
+#emit
+
+#spectre Metadata/Monsters/CountesHands/CountessHands2
+#emit
+
+#spectre Metadata/Monsters/CountesHands/CountessHands3_
+#emit
+
+#spectre Metadata/Monsters/MartyrStatue/MartyrStatue
+#emit
+
+#spectre Metadata/Monsters/KaruiJadeSpearSpirit/KaruiJadeSpearSpiritFemale
+#emit
+
+#spectre Metadata/Monsters/KaruiJadeSpearSpirit/KaruiJadeSpiritMale
+#emit
+
+#spectre Metadata/Monsters/JadeWomanCaster/JadeWomanHalberd
+#emit
+
+#spectre Metadata/Monsters/LargeScorpionDemon/ScorpionDemon
+#emit
+
+#spectre Metadata/Monsters/CockroachMan/CockroachManRare
+#emit
+
+#spectre Metadata/Monsters/StatueSculptor/StatueSculptor
+#emit
+
+#spectre Metadata/Monsters/BrinerotShifters/Oriath/OriathPirateGhoulSword_
+#emit
+
+#spectre Metadata/Monsters/BrinerotShifters/Oriath/OriathPirateGhoulSpear_
+#emit
+
+#spectre Metadata/Monsters/RamGiant/Oriath/OriathPirateBehemoth_
+#emit
+
+#spectre Metadata/Monsters/Conquerors/Vampire/CourtesanConquerorsNonTroopBeyond
+#emit
+
+#spectre Metadata/Monsters/Conquerors/Vampire/WingedCreatureConquerorsNonTroopBeyond
+#emit
+
+#spectre Metadata/Monsters/Conquerors/Vampire/ChimeraEliteConquerorsNonTroopBeyond
+#emit
+
+#spectre Metadata/Monsters/Conquerors/Vampire/AssassinConquerorsRARE
+#emit
+
+#spectre Metadata/Monsters/BarrelHermitSpider/BarrelHermitSpider
+#emit
+
+#spectre Metadata/Monsters/BoneCultists/OgTheMangler/OgTheManglerLandmarkRare
+#emit
+
+#spectre Metadata/Monsters/CorruptedNeedleback/BeastNeedleback
+#emit
+
+#spectre Metadata/Monsters/EdgeOfCorruptionTadpole/BeastTadpole
+#emit
+
     return minions
 end

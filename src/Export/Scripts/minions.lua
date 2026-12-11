@@ -354,7 +354,10 @@ directiveTable.emit = function(state, args, out)
 	for _, mod in ipairs(modList) do
 		local modStats = ""
 		for i = 1, 6 do
-			if mod["Stat"..i] then
+			-- Some 1.0 monster mods carry a stat key with an empty value
+			-- array (e.g. define_timer on DominatrixMinion); skip those
+			-- rather than crashing the whole export.
+			if mod["Stat"..i] and mod["Stat"..i.."Value"] and mod["Stat"..i.."Value"][1] ~= nil then
 				modStats = ' [' .. mod["Stat"..i].Id .. ' = ' .. mod["Stat"..i.."Value"][1] .. ']'
 				if skillStatMap[mod["Stat"..i].Id] then
 					local newMod = skillStatMap[mod["Stat"..i].Id][1]

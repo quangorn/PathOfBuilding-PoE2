@@ -1638,4 +1638,4183 @@ statMap = {
 #flags attack projectile triggerable
 #mods
 #skillEnd
+
+-- Imported from game data by spectreSkills.lua
+
+#skill SpookyWraithProjectileColdTime
+#set SpookyWraithProjectileColdTime
+#flags projectile spell triggerable
+#mods
+#skillEnd
+
+#skill GraveyardSpookyGhostExplodeTime
+#set GraveyardSpookyGhostExplodeTime
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill GraveyardGhostDashToTargetFar
+#set GraveyardGhostDashToTargetFar
+#flags spell
+#mods
+#skillEnd
+
+#skill MPSSpookyWraithPortalNova
+#set MPSSpookyWraithPortalNova
+#flags projectile spell triggerable
+#mods
+#skillEnd
+
+#skill CGEFireWraithDashGround
+#set CGEFireWraithDashGround
+#flags area duration spell triggerable
+#mods
+#skillEnd
+
+#skill CGEFireWraithGeyser
+#set CGEFireWraithGeyser
+#flags area duration spell triggerable
+#mods
+#skillEnd
+
+#skill GTFireWraithGeyser
+#set GTFireWraithGeyser
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill TBFireWraithGeyser
+#set TBFireWraithGeyser
+#flags attack spell triggerable
+#mods
+#skillEnd
+
+#skill MPSSpookyGhostFireProj
+#set MPSSpookyGhostFireProj
+#flags projectile spell triggerable
+#mods
+#skillEnd
+
+#skill GSSpookyGhostFireProj
+#set GSSpookyGhostFireProj
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill MudBurrowerTrapAcidMortarSpraySpam
+#set MudBurrowerTrapAcidMortarSpraySpam
+#flags area projectile spell triggerable
+#mods
+#skillEnd
+
+#skill FungusZombieCausticOnDeathLarge
+#set FungusZombieCausticOnDeathLarge
+#flags area duration spell triggerable
+#mods
+#skillEnd
+
+#skill FungusZombieExplodeOnDeathLarge
+#set FungusZombieExplodeOnDeathLarge
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill GASandGolemSpikeSlam
+#set GASandGolemSpikeSlam
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill SandGolemSpikeSlamCreateSpike
+#set SandGolemSpikeSlamCreateSpike
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill GTSandGolemSpikeSlamSpikes
+#set GTSandGolemSpikeSlamSpikes
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill GASandGolemEmergeSlam
+#set GASandGolemEmergeSlam
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill UrchinLeapGeometryAttack
+#set UrchinLeapGeometryAttack
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill DTTUrchinKid
+#set DTTUrchinKid
+#flags spell
+#mods
+#skillEnd
+
+#skill WerewolfProwlerHowlEAS
+#set WerewolfProwlerHowlEAS
+#flags spell
+#mods
+#skillEnd
+
+#skill SSMWerewolfProwlerConquerorsSummonWolves
+#set SSMWerewolfProwlerConquerorsSummonWolves
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill GTWerewolfConquerorsSummonWolves
+#set GTWerewolfConquerorsSummonWolves
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill GSBaronWolfSummonDeathExplode
+#set GSBaronWolfSummonDeathExplode
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill EASGargoyleRunemarkedFlameBreath
+#set EASGargoyleRunemarkedFlameBreath
+#flags spell
+#mods
+#skillEnd
+
+#skill GSGargoyleRunemarkedFlameBreath
+#set GSGargoyleRunemarkedFlameBreath
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill MAASGargoyleRunemarkedSweep
+#set MAASGargoyleRunemarkedSweep
+#flags attack melee projectile
+#mods
+#skillEnd
+
+#skill GAGargoyleRunemarkedLacerate
+#set GAGargoyleRunemarkedLacerate
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill MPWInfectedMercenarySnipe
+#set MPWInfectedMercenarySnipe
+#flags attack projectile triggerable
+#mods
+#skillEnd
+
+#skill MPWInfectedMercenaryMinigun
+#set MPWInfectedMercenaryMinigun
+#flags attack projectile triggerable
+#mods
+#skillEnd
+
+#skill BurstShotArmourPiercingBoltMonster
+#set BurstShotArmourPiercingBoltMonster
+#flags area attack projectile
+#mods
+#skillEnd
+
+#skill BurstShotIncendiaryBoltMonster
+#set BurstShotIncendiaryBoltMonster
+#flags area attack projectile
+#mods
+#skillEnd
+
+#skill RapidShotIncendiaryBoltMonster
+#set RapidShotIncendiaryBoltMonster
+#flags attack projectile
+#mods
+#skillEnd
+
+#skill GAInfectedMercIncendiaryBoltImpact
+#set GAInfectedMercIncendiaryBoltImpact
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill MPWInfectedMercenarySnipeIncin
+#set MPWInfectedMercenarySnipeIncin
+#flags attack projectile triggerable
+#mods
+#skillEnd
+
+#skill DTTExecutionerMinionsJumpToArena
+#set DTTExecutionerMinionsJumpToArena
+#flags spell
+#mods
+#skillEnd
+
+#skill MPWInfectedMercIncendiaryBolt
+#set MPWInfectedMercIncendiaryBolt
+#flags attack projectile triggerable
+#mods
+#skillEnd
+
+#skill EASInfectedMercArenaTaunt
+#set EASInfectedMercArenaTaunt
+#flags spell
+#mods
+#skillEnd
+
+#skill ExecutionerMinionLeapSlam
+#set ExecutionerMinionLeapSlam
+#flags area attack melee
+#mods
+#skillEnd
+
+#skill GTInfectedMercIncendiaryBolt
+#set GTInfectedMercIncendiaryBolt
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill GCEInfectedMercIncendiaryBolt
+#set GCEInfectedMercIncendiaryBolt
+#flags area duration spell triggerable
+#mods
+#skillEnd
+
+#skill GTInfectedMercIncendiaryBoltPostFight
+#set GTInfectedMercIncendiaryBolt
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill WalkEmergeSanctumPortal
+#set WalkEmergeSanctumPortal
+#flags 
+#mods
+#skillEnd
+
+#skill MonsterSplitArrow
+#set MonsterSplitArrow
+#flags attack projectile triggerable
+#mods
+#skillEnd
+
+#skill MonsterBurningArrow
+#set MonsterBurningArrow
+#flags attack projectile triggerable
+#mods
+#skillEnd
+
+#skill MPWMonsterLightningArrow
+#set MPWMonsterLightningArrow
+#flags attack projectile triggerable
+#mods
+#skillEnd
+
+#skill GSMonsterLightningArrow
+#set GSMonsterLightningArrow
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill MPSBasicSkeletonProjectileCold
+#set MPSBasicSkeletonProjectileCold
+#flags projectile spell triggerable
+#mods
+#skillEnd
+
+#skill MPSBasicSkeletonProjectileFire
+#set MPSBasicSkeletonProjectileFire
+#flags projectile spell triggerable
+#mods
+#skillEnd
+
+#skill MPSBasicSkeletonProjectileLightning
+#set MPSBasicSkeletonProjectileLightning
+#flags projectile spell triggerable
+#mods
+#skillEnd
+
+#skill MASExtraAttackDistance4
+#set MASExtraAttackDistance4
+#flags attack melee projectile
+#mods
+#skillEnd
+
+#skill EmptyActionMutewindBanditLeap
+#set EmptyActionMutewindBanditLeap
+#flags attack
+#mods
+#skillEnd
+
+#skill EmptyActionMutewindBanditCombo
+#set EmptyActionMutewindBanditCombo
+#flags attack
+#mods
+#skillEnd
+
+#skill MutewindBanditWomanCombo1
+#set MutewindBanditWomanCombo1
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill MutewindBanditWomanCombo2
+#set MutewindBanditWomanCombo2
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill MutewindBanditWomanCombo3
+#set MutewindBanditWomanCombo3
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill WalkEmergeMutewind
+#set WalkEmergeMutewind
+#flags 
+#mods
+#skillEnd
+
+#skill GAMutewindWomanSpearStab2
+#set GAMutewindWomanSpearStab2
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill EASSpearFighterWomanRunemarkedBeamSpearThrow
+#set EASSpearFighterWomanRunemarkedBeamSpearThrow
+#flags spell
+#mods
+#skillEnd
+
+#skill SOSpearFighterWomanRunemarkedBeamSpear
+#set SOSpearFighterWomanRunemarkedBeamSpear
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill GASpearFighterWomanRunemarkedBeamSpearImpact
+#set GASpearFighterWomanRunemarkedBeamSpearImpact
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill GSSpearFighterWomanRunemarkedBeamSpearPulse
+#set GSSpearFighterWomanRunemarkedBeamSpearPulse
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill MeleeAtAnimationSpeedComboTEMP2
+#set MeleeAtAnimationSpeedComboTEMP
+#flags attack melee projectile
+#mods
+#skillEnd
+
+#skill JavelinThrow
+#set JavelinThrow
+#flags attack projectile triggerable
+#mods
+#skillEnd
+
+#skill FlankSpawnMarker
+#set FlankSpawnMarker
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill FlankTrigger80
+#set FlankTrigger80
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill FlankDestroyMarker
+#set FlankDestroyMarker
+#flags spell
+#mods
+#skillEnd
+
+#skill MASExtraAttackDistance30
+#set MASExtraAttackDistance30
+#flags attack melee projectile
+#mods
+#skillEnd
+
+#skill MASExtraAttackDistance60
+#set MASExtraAttackDistance60
+#flags attack melee projectile
+#mods
+#skillEnd
+
+#skill MPWMutewindGirlGhostSpear
+#set MPWMutewindGirlGhostSpear
+#flags attack projectile triggerable
+#mods
+#skillEnd
+
+#skill GAMutewindGirlSlam
+#set GAMutewindGirlSlam
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill DTTMutewindManDualSwordGrimLeapslam
+#set DTTMutewindManDualSwordGrimLeapslam
+#flags attack
+#mods
+#skillEnd
+
+#skill GAMutewindManDualSwordGrimLeapslamImpact
+#set GAMutewindManDualSwordGrimLeapslamImpact
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill MeleeAtAnimationSpeedComboTeleport
+#set MeleeAtAnimationSpeedComboTeleport
+#flags attack melee projectile
+#mods
+#skillEnd
+
+#skill DTTMutewindWomanDualDaggerGrimSmokeDash
+#set DTTMutewindWomanDualDaggerGrimSmokeDash
+#flags spell
+#mods
+#skillEnd
+
+#skill GTBlackStriderMassMortar
+#set GTBlackStriderMassMortar
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill EASBlackstriderRunemarkedTeleportStrike
+#set EASBlackstriderRunemarkedTeleportStrike
+#flags spell
+#mods
+#skillEnd
+
+#skill GABlackstriderRunemarkedTeleportStrike
+#set GABlackstriderRunemarkedTeleportStrike
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill MeleeSpiderWebAttach
+#set MeleeSpiderWebAttach
+#flags area attack projectile triggerable
+#mods
+#skillEnd
+
+#skill MeleeSpiderViperStrike
+#set MeleeSpiderViperStrike
+#flags attack melee projectile
+#mods
+#skillEnd
+
+#skill MAASSerpentClanEmerge
+#set MAASSerpentClanEmerge
+#flags attack melee projectile
+#mods
+#skillEnd
+
+#skill EAASaltGolemSlamRuckus
+#set EAASaltGolemSlamRuckus
+#flags attack
+#mods
+#skillEnd
+
+#skill SOSaltGolemGroundFissure
+#set SOSaltGolemGroundFissure
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill GASaltGolemEarthquakeSmallImpact
+#set GASaltGolemEarthquakeSmallImpact
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill GASaltGolemEarthquakeLargeImpact
+#set GASaltGolemEarthquakeLargeImpact
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill SSMSaltGolemSanctumRockWall
+#set SSMSaltGolemSanctumRockWall
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill GTSaltGolemSanctumRockWall
+#set GTSaltGolemSanctumRockWall
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill GTSaltGolemFallingRocks
+#set GT_Generic
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill GASaltGolemFallingRock
+#set GASaltGolemFallingRock
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill EAASaltGolemFallingRocks
+#set EAASaltGolemFallingRocks
+#flags attack
+#mods
+#skillEnd
+
+#skill SaltGolemWalkEmergeSanctumPortal
+#set SaltGolemWalkEmergeSanctumPortal
+#flags 
+#mods
+#skillEnd
+
+#skill RathbreakerCharge
+#set RathbreakerCharge
+#flags attack melee
+#mods
+#skillEnd
+
+#skill GARathbreakerChargeSlash
+#set GARathbreakerChargeSlash
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill EGHyenaDogpileBig
+#set EGHyenaDogpileBig
+#flags triggerable
+#mods
+#skillEnd
+
+#skill GTRathbreakerBossSpawnPack
+#set SSqwe_UseAnimLength
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill GARathbreakerSpearRain
+#set GARathbreakerSpearRain
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill GTRathbreakerSpearRainCascade
+#set GT_Generic
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill EAARathbreakerLacerateSlam
+#set EAARathbreakerLacerateSlam
+#flags attack
+#mods
+#skillEnd
+
+#skill GARathbreakerLacerateLeft
+#set GARathbreakerLacerate
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill GARathbreakerSlam
+#set GARathbreakerSlam
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill GARathbreakerLacerateRight
+#set GARathbreakerLacerate
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill MPSSandGolemancerProjectile
+#set MPSSandGolemancerProjectile
+#flags projectile spell triggerable
+#mods
+#skillEnd
+
+#skill EGGolemancerRevive
+#set EGGolemancerRevive
+#flags triggerable
+#mods
+#skillEnd
+
+#skill MDGolemancerTornado
+#set MDGolemancerTornado
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill GSGolemancerTornado
+#set GSGolemancerTornado
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill MarAcolyteSlam
+#set MarAcolyteSlam
+#flags attack
+#mods
+#skillEnd
+
+#skill MarAcolyteThrowFire
+#set MarAcolyteThrowFire
+#flags area attack projectile triggerable
+#mods
+#skillEnd
+
+#skill BoneCultistSavageBeastBuff
+#set BoneCultistSavageBeastBuff
+#flags triggerable
+#mods
+#skillEnd
+
+#skill GABoneCultistWhip
+#set GABoneCultistWhip
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill GABoneCultistWhipRashida
+#set GABoneCultistWhipRashida
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill EAS_EAA_Generic
+#set EAS_EAA_Generic
+#flags spell
+#mods
+#skillEnd
+
+#skill EASBoneCultistBeastRashidaMining
+#set EASBoneCultistBeastRashidaMining
+#flags spell
+#mods
+#skillEnd
+
+#skill DTTBoneCultistBeastRunemarkedLeapSlam
+#set DTTBoneCultistBeastRunemarkedLeapSlam
+#flags spell
+#mods
+#skillEnd
+
+#skill GABoneCultistBeastRunemarkedLeapSlamImpact
+#set GABoneCultistBeastRunemarkedLeapSlamImpact
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill DeceleratingProjectileSerpentClanSanctum
+#set DeceleratingProjectileSerpentClanSanctum
+#flags attack projectile spell triggerable
+#mods
+#skillEnd
+
+#skill GSSerpentClanSpellNova
+#set GSSerpentClanSpellNova
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill SSMSerpentClanVulnerability
+#set SSMSerpentClanVulnerability
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill CaveDwellerUndercroftEyeOfWinter
+#set CaveDwellerUndercroftEyeOfWinter
+#flags projectile spell triggerable
+#mods
+#skillEnd
+
+#skill GSUndercroftCaveDwellerSonicPulse
+#set GSUndercroftCaveDwellerSonicPulse
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill GSPlagueNymphLaserIce
+#set GSPlagueNymphLaserIce
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill MPSPlagueNymphRailGunIce
+#set MPSPlagueNymphRailGunIce
+#flags projectile spell triggerable
+#mods
+#skillEnd
+
+#skill GATwilightOfficerSmiteSpectre
+#set GATwilightOfficerSmite
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill EGTwilightOrderOfficerSmiteAura
+#set EGTwilightOrderOfficerSmiteAura
+#flags triggerable
+#mods
+#skillEnd
+
+#skill EGTwilightOrderOfficerWarcry
+#set EGTwilightOrderOfficerWarcry
+#flags triggerable
+#mods
+#skillEnd
+
+#skill EASTwilightOfficerFrozenLegion
+#set EASTwilightOfficerFrozenLegion
+#flags spell
+#mods
+#skillEnd
+
+#skill GATwilightOfficerFrozenLegionTriggered
+#set GATwilightOfficerFrozenLegionTriggered
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill TwilightDodgeLeft
+#set TwilightDodgeLeft
+#flags 
+#mods
+#skillEnd
+
+#skill TwilightDodgeRight
+#set TwilightDodgeRight
+#flags 
+#mods
+#skillEnd
+
+#skill TwilightDodgeBack
+#set TwilightDodgeBack
+#flags 
+#mods
+#skillEnd
+
+#skill TwilightTeleport
+#set TwilightTeleport
+#flags attack melee projectile
+#mods
+#skillEnd
+
+#skill MPWTwilightShurikenSpin
+#set MPWTwilightShurikenSpin
+#flags attack projectile triggerable
+#mods
+#skillEnd
+
+#skill MPWTwilightShurikenStraight
+#set MPWTwilightShurikenStraight
+#flags attack projectile triggerable
+#mods
+#skillEnd
+
+#skill GATwilightAssassinReave
+#set GATwilightAssassinReave
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill GATwilightAssassinTeleport
+#set GATwilightAssassinTeleport
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill GATwilightOrderAssassinCloneDamage
+#set GATwilightOrderAssassinCloneDamage
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill GATwilightOrderAssassinCloneAttack
+#set GATwilightOrderAssassinCloneAttack
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill GATwilightSoldierPierceTrigger
+#set GATwilightSoldierPierceTrigger
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill EASPatrolEndTurn
+#set EASPatrolEndTurn
+#flags spell
+#mods
+#skillEnd
+
+#skill MeleeAtAnimationSpeedFireTorch
+#set MeleeAtAnimationSpeedFireTorch
+#flags attack melee projectile
+#mods
+#skillEnd
+
+#skill GPSTwilightOrderOverseerRock
+#set GPSTwilightOrderOverseerRock
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill GTTwilightOverseerRockBlast
+#set GTTwilightOverseerRockBlast
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill GSTwilightOrderOverseerRockImpact
+#set GSTwilightOrderOverseerRockImpact
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill GSTwilightOverseerDomesStaffBlast
+#set GSTwilightOverseerDomesStaffBlast
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill GSTwilightOverseerHolyFireRain
+#set GSTwilightOverseerHolyFireRain
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill EASTwilightOverseerHolyFireRain
+#set EASTwilightOverseerHolyFireRain
+#flags spell
+#mods
+#skillEnd
+
+#skill MPSWingedCreatureUndercroftFrostbolt
+#set MPSWingedCreatureUndercroftFrostbolt
+#flags projectile spell triggerable
+#mods
+#skillEnd
+
+#skill GSWingedCreatureUndercroftFrostboltExplosion
+#set GSWingedCreatureUndercroftFrostboltExplosion
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill GACannibalGiantGroundSlam
+#set GACannibalGiantGroundSlam
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill CGECannibalGiantCausticGround
+#set CGECannibalGiantCausticGround
+#flags area duration spell triggerable
+#mods
+#skillEnd
+
+#skill MPSVaalSavageShamanFireball
+#set MPSVaalSavageShamanFireball
+#flags projectile spell triggerable
+#mods
+#skillEnd
+
+#skill GSVaalShamanFireballImpact
+#set GSVaalShamanFireballImpact
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill CarverShamanDetonateDead
+#set CarverShamanDetonateDead
+#flags area triggerable
+#mods
+#skillEnd
+
+#skill EGCarverShamanDD
+#set EGCarverShamanDD
+#flags triggerable
+#mods
+#skillEnd
+
+#skill WatcherToColossusShapeShift
+#set WatcherToColossusShapeShift
+#flags triggerable
+#mods
+#skillEnd
+
+#skill EGWatcherAlert
+#set EGWatcherAlert
+#flags triggerable
+#mods
+#skillEnd
+
+#skill GSWatcherEyeLaser
+#set GSWatcherEyeLaser
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill GADoryaniColossus
+#set GADoryaniColossus
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill GTDoryaniColossusEyeBeams
+#set GTDoryaniColossusEyeBeams
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill MAASDoryaniGuardianCleave
+#set MAASDoryaniGuardianCleave
+#flags attack melee projectile
+#mods
+#skillEnd
+
+#skill AzmeriPictMaleDetonateDead
+#set AzmeriPictMaleDetonateDead
+#flags area triggerable
+#mods
+#skillEnd
+
+#skill GPSVaalSkitterbot
+#set GPSVaalSkitterbot
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill EASSkitterbotTurnAround
+#set EASSkitterbotTurnAround
+#flags spell
+#mods
+#skillEnd
+
+#skill SkitterbotCorneredSuicideExplode
+#set SkitterbotCorneredSuicideExplode
+#flags area spell triggerable
+#mods
+#skillEnd
+
+#skill GAUndeadVaalGuardSpearSlam
+#set GAUndeadVaalGuardSpearSlam
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill MPAViperLegionnaireClawToss
+#set MPAViperLegionnaireClawToss
+#flags attack projectile triggerable
+#mods
+#skillEnd
+
+#skill EASViperLegionnaireTeleport
+#set EASViperLegionnaireTeleport
+#flags spell
+#mods
+#skillEnd
+
+#skill DTTViperLegionnaireWhirlingBlades
+#set DTTViperLegionnaireWhirlingBlades
+#flags spell
+#mods
+#skillEnd
+
+#skill GAViperLegionnaireWhirlingBlades
+#set GAViperLegionnaireWhirlingBlades
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill EASViperLegionnaireShieldTurnLeft
+#set EASViperLegionnaireShieldTurnLeft
+#flags spell
+#mods
+#skillEnd
+
+#skill EASViperLegionnaireShieldTurnRight
+#set EASViperLegionnaireShieldTurnRight
+#flags spell
+#mods
+#skillEnd
+
+#skill EASViperSkill5
+#set EASViperSkill5
+#flags spell
+#mods
+#skillEnd
+
+#skill GAViperNapuatziGuardsAtttack
+#set GAViperNapuatziGuardsAtttack
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill MAASViperNapuatziSoldierStep
+#set MAASViperNapuatziSoldierStep
+#flags attack melee projectile
+#mods
+#skillEnd
+
+#skill EAAViperNapuatziSoldierShove
+#set EAAViperNapuatziSoldierShove
+#flags attack
+#mods
+#skillEnd
+
+#skill GAViperNapuatziSoldierShove
+#set GAViperNapuatziSoldierShove
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill EAAViperLegionaireShieldFlinch
+#set EAAViperLegionaireShieldFlinch
+#flags attack
+#mods
+#skillEnd
+
+#skill EGViperNapuatziSoldierBadShove
+#set EGViperNapuatziSoldierBadShove
+#flags triggerable
+#mods
+#skillEnd
+
+#skill GAVaalZealotKnifeStickBloodSlash
+#set GAVaalZealotKnifeStickBloodSlash
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill GAVaalZealotKnifeStickChaosSlash
+#set GAVaalZealotKnifeStickChaosSlash
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill VaalZealotColdCleave
+#set VaalZealotColdCleave
+#flags attack melee projectile
+#mods
+#skillEnd
+
+#skill VaalZealotFireCleave
+#set VaalZealotFireCleave
+#flags attack melee projectile
+#mods
+#skillEnd
+
+#skill GAVaalZealotLightningSlam
+#set GAVaalZealotLightningSlam
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill MMSVaalZealotBloodMortar
+#set MMSVaalZealotBloodMortar
+#flags projectile spell triggerable
+#mods
+#skillEnd
+
+#skill CGEVaalZealotBloodGround
+#set CGEVaalZealotBloodGround
+#flags area duration spell triggerable
+#mods
+#skillEnd
+
+#skill MPSVaalZealotColdProjectile
+#set MPSVaalZealotColdProjectile
+#flags projectile spell triggerable
+#mods
+#skillEnd
+
+#skill VaalZealotColdEyeOfWinter
+#set VaalZealotColdEyeOfWinter
+#flags projectile spell triggerable
+#mods
+#skillEnd
+
+#skill GTVaalZealotSpearFireStorm
+#set GTVaalZealotSpearFireStorm
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill MPSVaalZealotFireProjectile
+#set MPSVaalZealotFireProjectile
+#flags projectile spell triggerable
+#mods
+#skillEnd
+
+#skill EDSVaalZealotFireStorm
+#set EDSVaalZealotFireStorm
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill DTTVaalGuardSpearLeap
+#set DTTVaalGuardSpearLeap
+#flags spell
+#mods
+#skillEnd
+
+#skill GAVaalGuardSpearLeapImpact
+#set GAVaalGuardSpearLeapImpact
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill GAVaalGoliathCrystalStomp
+#set GAVaalGoliathCrystalStomp
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill MPAVaalGoliathLivingCannisterCrystal
+#set MPAVaalGoliathLivingCannisterCrystal
+#flags attack projectile triggerable
+#mods
+#skillEnd
+
+#skill GSVaalGoliathCrystalExplosion
+#set GSVaalGoliathCrystalExplosion
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill EASBloodBatherFlameEnrage
+#set EASBloodBatherFlameEnrage
+#flags spell
+#mods
+#skillEnd
+
+#skill CGEBloodBatherFireGround
+#set CGEBloodBatherFireGround
+#flags area duration spell triggerable
+#mods
+#skillEnd
+
+#skill GABloodBatherMaceGroundSlam
+#set GABloodBatherMaceGroundSlam
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill GABloodBatherMaceGroundSlamFire
+#set GABloodBatherMaceGroundSlamFire
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill MPSBloodBatherFlailFireBall
+#set MPSBloodBatherFlailFireBall
+#flags projectile spell triggerable
+#mods
+#skillEnd
+
+#skill GSBloodBatherFlailProj
+#set GSBloodBatherFlailProj
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill GSBloodBatherFlailProjAir
+#set GSBloodBatherFlailProj
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill BloodBatherBlazingSpear
+#set BloodBatherBlazingSpear
+#flags attack projectile
+#mods
+#skillEnd
+
+#skill GASlumsFilfthMonsterSlam
+#set GASlumsFilfthMonsterSlam
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill GASlumsFilfthMonsterSlamMinor
+#set GASlumsFilfthMonsterSlamMinor
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill EAASlumsFilfthMonsterDoubleSlam
+#set EAASlumsFilfthMonsterDoubleSlam
+#flags attack
+#mods
+#skillEnd
+
+#skill EAASlumsFilfthMonsterRollSlam
+#set EAASlumsFilfthMonsterRollSlam
+#flags attack
+#mods
+#skillEnd
+
+#skill EAASlumsFilfthMonsterOverheadSlam
+#set EAASlumsFilfthMonsterOverheadSlam
+#flags attack
+#mods
+#skillEnd
+
+#skill MAASSlumsFilthCombo
+#set MAASSlumsFilthCombo
+#flags attack melee projectile
+#mods
+#skillEnd
+
+#skill PrisonSkeletonWalkEmerge
+#set PrisonSkeletonWalkEmerge
+#flags 
+#mods
+#skillEnd
+
+#skill SOGoblinVoltaxicStorm
+#set SOGoblinVoltaxicStorm
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill GSGoblinVoltaxicStorm
+#set GSGoblinVoltaxicStorm
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill GTGoblinVoltaxicStorm
+#set GTGoblinVoltaxicStorm
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill GTConqGoblinVoltaxicStormLesser
+#set GTConqGoblinVoltaxicStormLesser
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill GTConqGoblinVoltaxicStormGreater
+#set GTConqGoblinVoltaxicStormGreater
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill EASGoblinDance
+#set EAS_EAA_Generic
+#flags spell
+#mods
+#skillEnd
+
+#skill EASConqGoblinShamanGesture
+#set EASConqGoblinShamanGesture
+#flags spell
+#mods
+#skillEnd
+
+#skill EASConqGoblinShamanJumpDown
+#set EASConqGoblinShamanJumpDown
+#flags spell
+#mods
+#skillEnd
+
+#skill KaruiSpiritDodgeLeft
+#set KaruiSpiritDodgeLeft
+#flags 
+#mods
+#skillEnd
+
+#skill KaruiSpiritDodgeRight
+#set KaruiSpiritDodgeRight
+#flags 
+#mods
+#skillEnd
+
+#skill GAOctopusParasiteSpammableSlam
+#set GAOctopusParasiteSpammableSlam
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill GAOctopusParasiteInkSpray
+#set GAOctopusParasiteInkSpray
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill EASOctopusParasiteWaterBalls
+#set EASOctopusParasiteWaterBalls
+#flags spell
+#mods
+#skillEnd
+
+#skill DTTExpeditionCarrierAntPounce
+#set DTTExpeditionCarrierAntPounce
+#flags spell
+#mods
+#skillEnd
+
+#skill CGECarrierAntPounce
+#set CGECarrierAntPounce
+#flags area duration spell triggerable
+#mods
+#skillEnd
+
+#skill TCExpeditionAntCarrierCharge
+#set TCExpeditionAntCarrierCharge
+#flags attack melee
+#mods
+#skillEnd
+
+#skill GAAntCarrierCharge
+#set GAAntCarrierCharge
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill GAAntCarrierLeapImpact
+#set GAAntCarrierLeapImpact
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill GSCreepyHagProjectileChannel
+#set GSCreepyHagProjectileChannel
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill GSCreepyHagCurse
+#set GSCreepyHagCurse
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill MPSCreepyHagProjectile
+#set MPSCreepyHagProjectile
+#flags projectile spell triggerable
+#mods
+#skillEnd
+
+#skill EASCreepyHagTeleport
+#set EASCreepyHagTeleport
+#flags spell
+#mods
+#skillEnd
+
+#skill CGERootedSporeLightning
+#set CGERootedSporeLightning
+#flags area duration spell triggerable
+#mods
+#skillEnd
+
+#skill EASRootedStartSpores
+#set EASRootedStartSpores
+#flags spell
+#mods
+#skillEnd
+
+#skill CGERootedSporeLightningStun
+#set CGERootedSporeLightningStun
+#flags area duration spell triggerable
+#mods
+#skillEnd
+
+#skill GABagLadySlamChaos
+#set GABagLadySlamChaos
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill CGEBagLadyCausticGround
+#set CGEBagLadyCausticGround
+#flags area duration spell triggerable
+#mods
+#skillEnd
+
+#skill GABagLadySlamPhysical
+#set GABagLadySlamPhysical
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill GSScreecherScreech
+#set GSScreecherScreech
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill GTScreecherScreech
+#set GTScreecherScreech
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill GSRootedRootCascade
+#set GSRootedRootCascade
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill GTRootedRootCascade
+#set GTRootedRootCascade
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill GARootedScytheCleave
+#set GARootedScytheCleave
+#flags attack melee projectile
+#mods
+#skillEnd
+
+#skill GARootedWhip
+#set GARootedWhip
+#flags attack melee projectile
+#mods
+#skillEnd
+
+#skill GSRootedHeadPop
+#set GSRootedHeadPop
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill MPSRootedHeadSpike
+#set MPSRootedHeadSpike
+#flags attack projectile triggerable
+#mods
+#skillEnd
+
+#skill GTRootedGuyHeadExplode
+#set GTRootedGuyHeadExplode
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill GPSRootedGuy4Proj
+#set GPSRootedGuy4Proj
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill GTRootedSporeProjectilePlacement
+#set GTRootedSporeProjectilePlacement
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill SORootedSporeProjectileOrigin
+#set SORootedSporeProjectileOrigin
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill GSRootedSporeProjectileImpact
+#set GSRootedSporeProjectileImpact
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill GSRootedGuy4SporeProjectileCreateExplosion
+#set GSRootedGuy4SporeProjectileCreateExplosion
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill MPSRootedHeadProjectile
+#set MPSRootedHeadProjectile
+#flags projectile spell triggerable
+#mods
+#skillEnd
+
+#skill MPSRootedRootProjectile
+#set MPSRootedRootProjectile
+#flags projectile spell triggerable
+#mods
+#skillEnd
+
+#skill SSMRootedRootPrison
+#set SSMRootedRootPrison
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill EGRootedRevive
+#set EGRootedRevive
+#flags triggerable
+#mods
+#skillEnd
+
+#skill GTRootedRootPrisonLeft
+#set GTRootedRootPrisonLeft
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill GTRootedRootPrisonRight
+#set GTRootedRootPrisonRight
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill TBRootedRevive
+#set TBRootedRevive
+#flags attack spell triggerable
+#mods
+#skillEnd
+
+#skill EGRootedReviveDeath
+#set EGRootedReviveDeath
+#flags triggerable
+#mods
+#skillEnd
+
+#skill RSMRootedGuyRevive
+#set RSMRootedGuyRevive
+#flags area spell triggerable
+#mods
+#skillEnd
+
+#skill RootedGrowingGround
+#set RootedGrowingGround
+#flags area spell triggerable
+#mods
+#skillEnd
+
+#skill GSRootedHeadProjectileImpact
+#set GSRootedHeadProjectileImpact
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill MDRootedGuyFissure
+#set MDRootedGuyFissure
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill GSRootedGuyFissureDamage
+#set GSRootedGuyFissureDamage
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill GTRootedGuyPods
+#set GTRootedGuyPods
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill GSRootedGuyPodDamage
+#set GSRootedGuyPodDamage
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill MASTumourStatue2Flurry
+#set MASTumourStatue2Flurry
+#flags attack melee projectile
+#mods
+#skillEnd
+
+#skill MASTumourStatue3Puncture
+#set MASTumourStatue3Puncture
+#flags attack melee projectile
+#mods
+#skillEnd
+
+#skill MPWTumourStatueRailgun
+#set MPWTumourStatueRailgun
+#flags attack projectile triggerable
+#mods
+#skillEnd
+
+#skill TumourSpiderGooAttach
+#set TumourSpiderGooAttach
+#flags area attack projectile triggerable
+#mods
+#skillEnd
+
+#skill GSBabyTumourSpiderDeathExplode
+#set GSBabyTumourSpiderDeathExplode
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill DTTTumourSpiderLeap
+#set DTTTumourSpiderLeap
+#flags attack
+#mods
+#skillEnd
+
+#skill GATumourSpiderLeapImpact
+#set GATumourSpiderLeapImpact
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill GATumourSnakeSlam
+#set GATumourSnakeSlam
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill GATumourSnakeStatueStabLance
+#set GATumourSnakeStatueStabLance
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill MeleeAtAnimationSpeed3
+#set MeleeAtAnimationSpeed
+#flags attack melee projectile
+#mods
+#skillEnd
+
+#skill GABellBearerRingYourBell
+#set GABellBearerRingYourBell
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill MPSIceHermitSpiderProjectile
+#set MPSIceHermitSpiderProjectile
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill EASCarnivorousPlantPath
+#set EASCarnivorousPlantPath
+#flags spell
+#mods
+#skillEnd
+
+#skill EASCarnivorousPlantSummonVines
+#set EASCarnivorousPlantSummonVines
+#flags spell
+#mods
+#skillEnd
+
+#skill CarnivorousPlantOrbProjectileFire
+#set CarnivorousPlantOrbProjectileFire
+#flags 
+#mods
+#skillEnd
+
+#skill GSPrimordialBatScreech
+#set GSPrimordialBatScreech
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill DTTPrimordialBeast3LeapAttack
+#set DTTPrimordialBeast3LeapAttack
+#flags spell
+#mods
+#skillEnd
+
+#skill GAPrimordialMonster3Leap
+#set GAPrimordialMonster3Leap
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill SSMPrimordialMothFirefly
+#set SSMPrimordialMothFirefly
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill DTTScarecrowLeap
+#set DTTScarecrowLeap
+#flags attack
+#mods
+#skillEnd
+
+#skill EASScarecrowCrowStorm
+#set MeleeAtAnimationSpeed
+#flags attack melee projectile
+#mods
+#skillEnd
+
+#skill GAScarecrowLeapSlam
+#set GAScarecrowLeapSlam
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill GAScarecrowComboAttack1
+#set GAScarecrowComboAttack1
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill GAScarecrowComboAttack2
+#set GAScarecrowComboAttack2
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill GAScarecrowBeastBlade
+#set GAScarecrowBeastBlade
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill CrowScarecrowCrows
+#set CrowScarecrowCrows
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill GSScarecrowBeastRunemarkedBirdImpact
+#set GSScarecrowBeastRunemarkedBirdImpact
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill GTScarecrowBeastRunemarkedBirdStorm
+#set GTScarecrowBeastRunemarkedBirdStorm
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill EASScarecrowBeastRunemarkedBirdStorm
+#set EASScarecrowBeastRunemarkedBirdStorm
+#flags spell
+#mods
+#skillEnd
+
+#skill EASPrimordialHoundChargeUp
+#set EASPrimordialHoundChargeUp
+#flags spell
+#mods
+#skillEnd
+
+#skill GSPrimordialHoundNova
+#set GSPrimordialHoundNova
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill MPSCocoonLightningMortarCharged
+#set MPSCocoonLightningMortarCharged
+#flags projectile spell triggerable
+#mods
+#skillEnd
+
+#skill MPSCocoonLightningMortar
+#set MPSCocoonLightningMortar
+#flags projectile spell triggerable
+#mods
+#skillEnd
+
+#skill EASCocoonLightingCharge
+#set EASCocoonLightingCharge
+#flags spell
+#mods
+#skillEnd
+
+#skill TBCocoonLightningBeam
+#set TBCocoonLightningBeam
+#flags attack spell triggerable
+#mods
+#skillEnd
+
+#skill GSCocoonMortarImpact
+#set GSCocoonMortarImpact
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill GSCocoonMortarImpactAir
+#set GSCocoonMortarImpactAir
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill WalkEmergeFireFlyVolatile
+#set WalkEmergeFireFlyVolatile
+#flags 
+#mods
+#skillEnd
+
+#skill GSFireFlyVolatileExplosion
+#set GSFireFlyVolatileExplosion
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill GTCocoonCasterTendrils
+#set GTCocoonCasterTendrils
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill CGECocoonSporeRelease
+#set CGECocoonSporeRelease
+#flags area duration spell triggerable
+#mods
+#skillEnd
+
+#skill TBCocoonLightningTendrils
+#set TBCocoonLightningTendrils
+#flags attack spell triggerable
+#mods
+#skillEnd
+
+#skill EASCocoonSporeRelease
+#set EASCocoonSporeRelease
+#flags spell
+#mods
+#skillEnd
+
+#skill GSCocoonTendrilImpact
+#set GSCocoonTendrilImpact
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill GSPlantWormBouncingFire
+#set GSPlantWormBouncingFire
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill MASExtraAttackDistance12
+#set MASExtraAttackDistance12
+#flags attack melee projectile
+#mods
+#skillEnd
+
+#skill DTTExecratusExecutionerDash
+#set DTTExecratusExecutionerDash
+#flags spell
+#mods
+#skillEnd
+
+#skill DTTExecratusExecutionerDash2
+#set DTTExecratusExecutionerDash2
+#flags spell
+#mods
+#skillEnd
+
+#skill GAExecratusExecutionerDashSlam
+#set GAExecratusExecutionerDashSlam
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill MASExecratusCleave
+#set MASExecratusCleave
+#flags attack melee projectile
+#mods
+#skillEnd
+
+#skill MPSExecratusExecutionerHolyBlast
+#set MPSExecratusExecutionerHolyBlast
+#flags projectile spell triggerable
+#mods
+#skillEnd
+
+#skill ExecratusExecutionerMeleeCombo
+#set ExecratusExecutionerMeleeCombo
+#flags attack melee projectile
+#mods
+#skillEnd
+
+#skill EASFallenGodBlasphamy
+#set EASFallenGodBlasphamy
+#flags spell
+#mods
+#skillEnd
+
+#skill GAFallenGodHexblastSlam
+#set GAFallenGodHexblastSlam
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill GAFallenGodHexblastSlamChaos
+#set GAFallenGodHexblastSlamChaos
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill EASFallenGodSplitLeft
+#set EASFallenGodSplitLeft
+#flags spell
+#mods
+#skillEnd
+
+#skill EASFallenGodSplitRight
+#set EASFallenGodSplitRight
+#flags spell
+#mods
+#skillEnd
+
+#skill GAFallenGodGrowthSlam
+#set GAFallenGodGrowthSlam
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill MPSFallenCrawlerFireProjectile
+#set MPSFallenCrawlerFireProjectile
+#flags projectile spell triggerable
+#mods
+#skillEnd
+
+#skill SGLFallenFireGroundLaser
+#set SGLFallenFireGroundLaser
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill GAFallenLunarisWalk
+#set GAFallenLunarisWalk
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill CGEFallenFireBeam
+#set CGEFallenFireBeam
+#flags area duration spell triggerable
+#mods
+#skillEnd
+
+#skill MPSSolarisMonsterVomit
+#set MPSSolarisMonsterVomit
+#flags projectile spell triggerable
+#mods
+#skillEnd
+
+#skill GSFallenSolarisVomitImpact
+#set GSFallenSolarisVomitImpact
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill GAGorillaDemonSunder
+#set GAGorillaDemonSunder
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill GAGorillaDemonLeapImpact
+#set GAGorillaDemonLeapImpact
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill DTTGorillaDemonLeapSlam
+#set DTTGorillaDemonLeapSlam
+#flags spell
+#mods
+#skillEnd
+
+#skill EASGorillaDemonBuff
+#set EASGorillaDemonBuff
+#flags spell
+#mods
+#skillEnd
+
+#skill TCFallenStag
+#set TCFallenStag
+#flags attack melee
+#mods
+#skillEnd
+
+#skill GAFallenGodStagChargeImpact
+#set GAFallenGodStagChargeImpact
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill GAFallenStagTentacles
+#set GAFallenStagTentacles
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill WalkEmergeGinseng
+#set WalkEmergeGinseng
+#flags 
+#mods
+#skillEnd
+
+#skill MPWGinsengSpine
+#set MPWGinsengSpine
+#flags attack projectile triggerable
+#mods
+#skillEnd
+
+#skill MPWGinsengPod
+#set MPWGinsengPod
+#flags attack projectile triggerable
+#mods
+#skillEnd
+
+#skill GTGinsengSpine
+#set GTGinsengSpine
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill GinsengTurnAttack
+#set GinsengTurnAttack
+#flags attack melee projectile
+#mods
+#skillEnd
+
+#skill RootSerpentForwardSlam
+#set RootSerpentForwardSlam
+#flags attack melee projectile
+#mods
+#skillEnd
+
+#skill EASLeftTurn180
+#set EASLeftTurn180
+#flags spell
+#mods
+#skillEnd
+
+#skill RootSerpentButtSlam
+#set RootSerpentButtSlam
+#flags attack melee projectile
+#mods
+#skillEnd
+
+#skill GTCactusMonsterProjFront
+#set MPWCactusSpikeShots
+#flags attack projectile triggerable
+#mods
+#skillEnd
+
+#skill GTCactusMonsterProjLeft
+#set MPWCactusSpikeShots
+#flags attack projectile triggerable
+#mods
+#skillEnd
+
+#skill GTCactusMonsterProjRight
+#set MPWCactusSpikeShots
+#flags attack projectile triggerable
+#mods
+#skillEnd
+
+#skill GPACactusSpikeShots
+#set GPACactusSpikeShots
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill MPWCactusSpikeShots
+#set MPWCactusSpikeShots
+#flags attack projectile triggerable
+#mods
+#skillEnd
+
+#skill MPSWormsMaggotSpray
+#set MPSWormsMaggotSpray
+#flags projectile spell triggerable
+#mods
+#skillEnd
+
+#skill CGEWormsMaggotPool
+#set CGEWormsMaggotPool
+#flags area duration spell triggerable
+#mods
+#skillEnd
+
+#skill GSWormsMaggotSprayImpact
+#set GSWormsMaggotSprayImpact
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill TCCockroachManCharge
+#set TCCockroachManCharge
+#flags attack melee
+#mods
+#skillEnd
+
+#skill GSCockroachManBugRelease
+#set GSCockroachManBugRelease
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill CGECreepingHumanVomit
+#set CGECreepingHumanVomit
+#flags area duration spell triggerable
+#mods
+#skillEnd
+
+#skill MPWCreepingHumanVomit
+#set MPWCreepingHumanVomit
+#flags attack projectile triggerable
+#mods
+#skillEnd
+
+#skill GTCreepingHumanVomit
+#set GTCreepingHumanVomit
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill WalkEmergeRat
+#set WalkEmergeRat
+#flags 
+#mods
+#skillEnd
+
+#skill GAGemlingSwordsmanCleave
+#set GAGemlingSwordsmanCleave
+#flags attack melee projectile
+#mods
+#skillEnd
+
+#skill GAGemlingSwordsmanPuncture
+#set GAGemlingSwordsmanPuncture
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill GAGemlingSwordsmanSwordSlash
+#set GAGemlingSwordsmanSwordSlash
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill GAGemlingSwordsmanCleave2
+#set GAGemlingSwordsmanCleave2
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill DTTScientist3Engage
+#set DTTScientist3Engage
+#flags attack
+#mods
+#skillEnd
+
+#skill DTTScientist3Disengage
+#set DTTScientist3Disengage
+#flags 
+#mods
+#skillEnd
+
+#skill GAScientist3Dash
+#set GAScientist3Dash
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill MPWScientist3IceSpear
+#set MPWScientist3IceSpear
+#flags attack projectile triggerable
+#mods
+#skillEnd
+
+#skill GSScientist3LightningSpearNova
+#set GSScientist3LightningSpearNova
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill MeleeAtAnimationSpeedColdCombo35
+#set MeleeAtAnimationSpeedColdCombo35
+#flags attack melee projectile
+#mods
+#skillEnd
+
+#skill GSScientist5ShieldBurst
+#set GSScientist5ShieldBurst
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill GAScientist5SwordBurst
+#set GAScientist5SwordBurst
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill EASScientist5ShieldBuff
+#set EAS_EAA_Generic
+#flags spell
+#mods
+#skillEnd
+
+#skill LieutenantBruteShieldCrushMain
+#set LieutenantBruteShieldCrushMain
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill LieutenantBruteShieldCrushSecondaryLeft
+#set LieutenantBruteShieldCrushSecondary
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill LieutenantBruteShieldCrushSecondaryRight
+#set LieutenantBruteShieldCrushSecondary
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill TCLieutenantBruteCharge
+#set TCLieutenantBruteCharge
+#flags attack melee
+#mods
+#skillEnd
+
+#skill GTLieutenantBruteChargeSlam
+#set GT_Generic
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill GALieutenantBruteSunder
+#set GALieutenantBruteSunder
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill GALieutenantBruteShieldCrushLong
+#set GALieutenantBruteShieldCrushLong
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill EASLieutenantBruteShieldCrushMain
+#set EASLieutenantBruteShieldCrushMain
+#flags spell
+#mods
+#skillEnd
+
+#skill LieutenantBruteShieldCrushIndoorMain
+#set LieutenantBruteShieldCrushIndoorMain
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill LieutenantBruteShieldCrushIndoorSecondaryLeft
+#set LieutenantBruteShieldCrushIndoorSecondaryLeft
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill LieutenantBruteShieldCrushIndoorSecondaryRight
+#set LieutenantBruteShieldCrushIndoorSecondaryRight
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill GALieutenantBruteIndoorShieldCrushLong
+#set GALieutenantBruteIndoorShieldCrushLong
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill GALieutenantBruteIndoorSunder
+#set GALieutenantBruteIndoorSunder
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill EASLieutenantBruteShieldCrushIndoorMain
+#set EASLieutenantBruteShieldCrushIndoorMain
+#flags spell
+#mods
+#skillEnd
+
+#skill MPSScientist1FlaskProj
+#set MPSScientist1FlaskProj
+#flags projectile spell triggerable
+#mods
+#skillEnd
+
+#skill Scientist1Spark
+#set Scientist1Spark
+#flags duration projectile spell triggerable
+#mods
+#skillEnd
+
+#skill GSScientist1LightningNova
+#set GSScientist1LightningNova
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill SSMScientist1OrbOfStorms
+#set SSMScientist1OrbOfStorms
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill MDSoulGemlingBeam
+#set MDSoulGemlingBeam
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill EASSoulGemlingBeam
+#set EAS_EAA_Generic
+#flags spell
+#mods
+#skillEnd
+
+#skill GSSoulGemlingLightningClap
+#set GSSoulGemlingLightningClap
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill MPWDemonFemaleRemakeSpike
+#set MPWDemonFemaleRemakeSpike
+#flags attack projectile triggerable
+#mods
+#skillEnd
+
+#skill GSDemonicSpikerBarrage
+#set GSDemonicSpikerBarrage
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill BlueflameMeleeCombo
+#set BlueflameMeleeCombo
+#flags attack melee projectile
+#mods
+#skillEnd
+
+#skill MPSBlueflameDoubleProj
+#set MPSBlueflameDoubleProj
+#flags projectile spell triggerable
+#mods
+#skillEnd
+
+#skill GSBlueflameNova
+#set GSBlueflameNova
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill DATTGimpDogmanLeapSlam
+#set DATTGimpDogmanLeapSlam
+#flags spell
+#mods
+#skillEnd
+
+#skill GAMamaBabyBurst
+#set GAMamaBabyBurst
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill MPWOverheadBabyToss
+#set MPWOverheadBabyToss
+#flags attack projectile triggerable
+#mods
+#skillEnd
+
+#skill MPWBabyBowling
+#set MPWBabyBowling
+#flags area attack projectile
+#mods
+#skillEnd
+
+#skill GAMamaBabyBurstThrown
+#set GAMamaBabyBurstThrown
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill GAMamaBabySlam
+#set GAMamaBabySlam
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill GSMamaBabyExplode
+#set GSMamaBabyExplode
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill MPSIncenseCasterFireball
+#set MPSIncenseCasterFireball
+#flags projectile spell triggerable
+#mods
+#skillEnd
+
+#skill GSIncenseCasterIncenseWave
+#set GSIncenseCasterIncenseWave
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill EASIncenseCasterBurst
+#set EASIncenseCasterBurst
+#flags spell
+#mods
+#skillEnd
+
+#skill GAIncenseCasterSlam
+#set GAIncenseCasterSlam
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill MAASSlaveRiderMaleStab
+#set MAASSlaveRiderMaleStab
+#flags attack melee projectile
+#mods
+#skillEnd
+
+#skill TCGladiatorPitbull
+#set TCGladiatorPitbull
+#flags attack melee
+#mods
+#skillEnd
+
+#skill GAGladiatorPitbullComboSlam
+#set GAGladiatorPitbullComboSlam
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill GladiatorPitbullHeadbutt
+#set GladiatorPitbullHeadbutt
+#flags attack melee projectile
+#mods
+#skillEnd
+
+#skill GladiatorPitbullComboAttack
+#set GladiatorPitbullComboAttack
+#flags attack melee projectile
+#mods
+#skillEnd
+
+#skill EASGladiatorPitbullSandToss
+#set EASGladiatorPitbullSandToss
+#flags spell
+#mods
+#skillEnd
+
+#skill EGGladiatorPitbullSandToss
+#set EGGladiatorPitbullSandToss
+#flags triggerable
+#mods
+#skillEnd
+
+#skill GAGladiatorPitbullLungeSlam
+#set GAGladiatorPitbullLungeSlam
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill GAGladiatorPitbullSandToss
+#set GAGladiatorPitbullSandToss
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill GAPitbullDashDamage
+#set GAPitbullDashDamage
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill EGGladiatorFireBuffAllies
+#set EGGladiatorFireBuffAllies
+#flags triggerable
+#mods
+#skillEnd
+
+#skill GSGladiatorFireHorn
+#set GSGladiatorFireHorn
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill EASGladiatorHornBlow
+#set EASGladiatorHornBlow
+#flags spell
+#mods
+#skillEnd
+
+#skill MAASUndeadGladiatorFireHorn
+#set MAASUndeadGladiatorFireHorn
+#flags attack melee projectile
+#mods
+#skillEnd
+
+#skill MPWGladiatorBoloThrowDagger
+#set MPWGladiatorBoloThrowDagger
+#flags attack projectile triggerable
+#mods
+#skillEnd
+
+#skill MASExtraAttackDistance9
+#set MASExtraAttackDistance9
+#flags attack melee projectile
+#mods
+#skillEnd
+
+#skill EAAGladiatorMinotaurTearEarth
+#set EAAGladiatorMinotaurTearEarth
+#flags attack
+#mods
+#skillEnd
+
+#skill GAGladiatorMinotaurTearEarthOne
+#set GAGladiatorMinotaurTearEarthOne
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill GAGladiatorMinotaurTearEarthTwo
+#set GAGladiatorMinotaurTearEarthTwo
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill GAGladiatorMinotaurTearEarthCircle
+#set GAGladiatorMinotaurTearEarthCircle
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill GAGladiatorMinotaurLeapSlam
+#set GAGladiatorMinotaurLeapSlam
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill DTTMinotaurGladiatorLeapSlam
+#set DTTMinotaurGladiatorLeapSlam
+#flags attack
+#mods
+#skillEnd
+
+#skill EAAGladiatorMinotaurTearEarthRare
+#set EAAGladiatorMinotaurTearEarthRare
+#flags attack
+#mods
+#skillEnd
+
+#skill GAMinotaurRareDonutSlam
+#set GAMinotaurRareDonutSlam
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill GAMinotaurRareDonutInner
+#set GAMinotaurRareDonutInner
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill GSTwilightOrderJudgeHolyHammer
+#set GSTwilightOrderJudgeHolyHammer
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill GSTwilightOrderJudgeLightningWarp
+#set GSTwilightOrderJudgeLightningWarp
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill TwilightOrderJudgeCorruptedLightningWarp
+#set TwilightOrderJudgeCorruptedLightningWarp
+#flags area spell triggerable
+#mods
+#skillEnd
+
+#skill EDSTwilightClericDelayedBlastSpam
+#set EDSTwilightClericDelayedBlastSpam
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill EDSTwilightClericDelayedBlastCorrupted
+#set EDSTwilightClericDelayedBlastCorrupted
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill SOTwilightOrderClericBubbleBarrier
+#set SOTwilightOrderClericBubbleBarrier
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill GTLandmarkClericDelayedBlasts
+#set GTLandmarkClericDelayedBlasts
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill DATTExecratusSpearLeapSlam
+#set DATTExecratusSpearLeapSlam
+#flags attack
+#mods
+#skillEnd
+
+#skill GAExecratusSpearLeapSlamImpact
+#set GAExecratusSpearLeapSlamImpact
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill MPWExecratusBlackPrinceLacerate1
+#set MPWExecratusBlackPrinceLacerate1
+#flags attack projectile triggerable
+#mods
+#skillEnd
+
+#skill MPWExecratusBlackPrinceLacerate2
+#set MPWExecratusBlackPrinceLacerate2
+#flags attack projectile triggerable
+#mods
+#skillEnd
+
+#skill MPWExecratusBlackPrinceLacerate3
+#set MPWExecratusBlackPrinceLacerate3
+#flags attack projectile triggerable
+#mods
+#skillEnd
+
+#skill EAAExecratusBlackPrinceLacerate
+#set EAAExecratusBlackPrinceLacerate
+#flags attack
+#mods
+#skillEnd
+
+#skill DTTExecratusBlackPrinceDash1
+#set DTTExecratusBlackPrinceDash1
+#flags spell
+#mods
+#skillEnd
+
+#skill GAExecratusBlackPrinceDashDMG
+#set GAExecratusBlackPrinceDashDMG
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill MPWMarakethWarriorBowAttack
+#set MPWMarakethWarriorBowAttack
+#flags attack projectile triggerable
+#mods
+#skillEnd
+
+#skill EmptyActionMutewindWomanDodgeLeft
+#set EmptyActionMutewindWomanDodgeLeft
+#flags attack
+#mods
+#skillEnd
+
+#skill EmptyActionMutewindWomanDodgeRight
+#set EmptyActionMutewindWomanDodgeRight
+#flags attack
+#mods
+#skillEnd
+
+#skill MutewindWomanWhirlingBlades
+#set MutewindWomanWhirlingBlades
+#flags attack melee
+#mods
+#skillEnd
+
+#skill EmptyActionMutewindWomanDodgeLeftIdle
+#set EmptyActionMutewindWomanDodgeLeft
+#flags attack
+#mods
+#skillEnd
+
+#skill EmptyActionMutewindWomanDodgeRightIdle
+#set EmptyActionMutewindWomanDodgeRight
+#flags attack
+#mods
+#skillEnd
+
+#skill GSDwarvenCloneDetonate
+#set GSDwarvenCloneDetonate
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill CTS1DwarvenBossCloneLeft
+#set CTS1DwarvenBossCloneLeft
+#flags spell
+#mods
+#skillEnd
+
+#skill CTS1DwarvenBossCloneRight
+#set CTS1DwarvenBossCloneRight
+#flags spell
+#mods
+#skillEnd
+
+#skill EASCerberusDash
+#set EASCerberusDash
+#flags attack
+#mods
+#skillEnd
+
+#skill CerberusCreatureMeleeCombo
+#set CerberusCreatureMeleeCombo
+#flags attack melee projectile
+#mods
+#skillEnd
+
+#skill GACerberusDoubleHowl
+#set GACerberusDoubleHowl
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill GACerberusCreatureLeapDamage
+#set GACerberusCreatureLeapDamage
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill EAAAbyssCorpseStrideSlams
+#set EAAAbyssCorpseStrideSlams
+#flags attack
+#mods
+#skillEnd
+
+#skill GACorpseStrideSlams
+#set GACorpseStrideSlams
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill GACorpseStrideSlamsPB
+#set GACorpseStrideSlams
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill GTCorpseStriderLighting
+#set GTCorpseStriderLighting
+#flags spell
+#mods
+#skillEnd
+
+#skill GSCorpseStriderLighting
+#set GSCorpseStriderLighting
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill EASVaseMonsterUndercroftSummonSwarm
+#set EASVaseMonsterUndercroftSummonSwarm
+#flags spell
+#mods
+#skillEnd
+
+#skill MMSVaseMonsterUndercroftSummonSwarm
+#set MMSVaseMonsterUndercroftSummonSwarm
+#flags area projectile spell triggerable
+#mods
+#skillEnd
+
+#skill MDVaseMonsterUndercroftSummonSwarm
+#set MDVaseMonsterUndercroftSummonSwarm
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill MarakethUndeadPriestRollingMagma
+#set MarakethUndeadPriestRollingMagma
+#flags area projectile spell triggerable
+#mods
+#skillEnd
+
+#skill MeleeAtAnimationSpeed40Dist
+#set MeleeAtAnimationSpeed40Dist
+#flags attack melee projectile
+#mods
+#skillEnd
+
+#skill MPSUndeadMarakethPriestMagmaOrb
+#set MPSUndeadMarakethPriestMagmaOrb
+#flags projectile spell triggerable
+#mods
+#skillEnd
+
+#skill GSUndeadMarakethPriestMagmaOrbImpact
+#set GSUndeadMarakethPriestMagmaOrbImpact
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill EDSMarakethPriestSanctumFlameBlast
+#set EDSMarakethPriestSanctumFlameBlast
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill SSMRagingFireSpiritsSanctum
+#set SSMRagingFireSpiritsSanctum
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill GTRagingFireSpiritsSanctum
+#set GTRagingFireSpiritsSanctum
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill MPWBreachBossSpiderWeb
+#set MPWBreachBossSpiderWeb
+#flags attack projectile triggerable
+#mods
+#skillEnd
+
+#skill MAASBreachBossSpiderLeapAttack
+#set MAASBreachBossSpiderLeapAttack
+#flags attack melee projectile
+#mods
+#skillEnd
+
+#skill MPSDruidicFungusZombieTreeHollowProjectile
+#set MPSDruidicFungusZombieTreeHollowProjectile
+#flags projectile spell triggerable
+#mods
+#skillEnd
+
+#skill GSDruidicFungusZombieTreeHollowProjectileImpact
+#set GSDruidicFungusZombieTreeHollowProjectileImpact
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill MPSDruidicFungusZombieTreeHollowBarrage
+#set MPSDruidicFungusZombieTreeHollowBarrage
+#flags projectile spell triggerable
+#mods
+#skillEnd
+
+#skill GSVolatileScarabExplode
+#set GSVolatileScarabExplode
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill CGEVolatileScarabExplode
+#set CGEVolatileScarabExplode
+#flags area duration spell triggerable
+#mods
+#skillEnd
+
+#skill GSPrecursorCentipedeDefibulate
+#set GSPrecursorCentipedeDefibulate
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill GAGemlingBossEmpoweringWarcry
+#set GAGemlingBossEmpoweringWarcry
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill MDGemlingBossWhirlingBladeEmpowered
+#set MDGemlingBossWhirlingBladeEmpowered
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill MDGemlingBossWhirlingBlade
+#set MDGemlingBossWhirlingBlade
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill TCGemlingBossBloodHunt
+#set TCGemlingBossBloodHunt
+#flags attack melee
+#mods
+#skillEnd
+
+#skill TCGemlingBossBloodHuntEmpowered
+#set TCGemlingBossBloodHuntEmpowered
+#flags attack melee
+#mods
+#skillEnd
+
+#skill GemlingBossGemBlastCombo
+#set GemlingBossGemBlastCombo
+#flags attack melee projectile
+#mods
+#skillEnd
+
+#skill GemlingBossGemBlastComboEmpowered
+#set GemlingBossGemBlastComboEmpowered
+#flags attack melee projectile
+#mods
+#skillEnd
+
+#skill GPGemlingBossPorcupineNova
+#set GPGemlingBossPorcupineNova
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill GPGemlingBossPorcupineNovaEmpowered
+#set GPGemlingBossPorcupineNovaEmpowered
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill MPWGemlingBossPorcupineSkyFall
+#set MPWGemlingBossPorcupineSkyFall
+#flags attack projectile triggerable
+#mods
+#skillEnd
+
+#skill GAGemlingBossSlipAttackLeft
+#set GAGemlingBossSlipAttackLeft
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill GAGemlingBossSlipAttackRight
+#set GAGemlingBossSlipAttackRight
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill GAGemlingBossGemBlastSlam
+#set GAGemlingBossGemBlastSlam
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill GSGemlingBossGemBlast
+#set GSGemlingBossGemBlast
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill GAWhirlingBladeTickDamage
+#set GAWhirlingBladeTickDamage
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill GAWhirlingBladeTickDamage2
+#set GAWhirlingBladeTickDamage2
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill CGEGemlingBossBloodTrail
+#set CGEGemlingBossBloodTrail
+#flags area duration spell triggerable
+#mods
+#skillEnd
+
+#skill GSGemlingBossGemBreath
+#set GSGemlingBossGemBreath
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill GSGemlingBossBloodPool
+#set GSGemlingBossBloodPool
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill GPGemlingBossWhirlingBladeEmpoweredNova
+#set GPGemlingBossWhirlingBladeEmpoweredNova
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill TCGemlingBossBloodHuntEmpoweredBounce
+#set TCGemlingBossBloodHuntEmpoweredBounce
+#flags attack melee
+#mods
+#skillEnd
+
+#skill TCGemlingBossBloodHuntEmpoweredCrash
+#set TCGemlingBossBloodHuntEmpoweredCrash
+#flags attack melee
+#mods
+#skillEnd
+
+#skill GSGemlingBossPorcupineSkyFallImpact
+#set GSGemlingBossPorcupineSkyFallImpact
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill GAWhirlingBladeTickDamageWide
+#set GAWhirlingBladeTickDamageWide
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill GAGemlingBossMeleeSlam
+#set GAGemlingBossMeleeSlam
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill MPAPirateBarrelTossOriath
+#set MPAPirateBarrelTossOriath
+#flags attack projectile triggerable
+#mods
+#skillEnd
+
+#skill EASPirateBarrelPickup
+#set EAS_EAA_Generic
+#flags spell
+#mods
+#skillEnd
+
+#skill EASPirateBarrelBurn
+#set EAS_EAA_Generic
+#flags spell
+#mods
+#skillEnd
+
+#skill GAPirateBarrelTossImpact
+#set GAPirateBarrelTossImpact
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill DATTGoatmanGladiatorLeapSlam
+#set DATTGoatmanGladiatorLeapSlam
+#flags attack
+#mods
+#skillEnd
+
+#skill GAGoatmanGladiatorLeapSlam
+#set GAGoatmanGladiatorLeapSlam
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill MAASGoatmanRareCleave
+#set MAASGoatmanRareCleave
+#flags attack melee projectile
+#mods
+#skillEnd
+
+#skill MAASGoatmanRareLacerate
+#set MAASGoatmanRareLacerate
+#flags attack melee projectile
+#mods
+#skillEnd
+
+#skill GAGoatmanRareLacerate
+#set GAGoatmanRareLacerate
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill DTTChimeraCreatureFlameLeap
+#set DTTChimeraCreatureFlameLeap
+#flags spell
+#mods
+#skillEnd
+
+#skill MPSChimeraCreatureFlakCannon
+#set MPSChimeraCreatureFlakCannon
+#flags projectile spell triggerable
+#mods
+#skillEnd
+
+#skill GSChimeraCreatureFlameLeapCone
+#set GSChimeraCreatureFlameLeapCone
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill GSChimeraCreatureFlakCannonExplosion
+#set GSChimeraCreatureFlakCannonExplosion
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill GAChimeraDownwardFlamebreath
+#set GAChimeraDownwardFlamebreath
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill GSChimeraDownwardFlamebreathNova
+#set GSChimeraDownwardFlamebreathNova
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill GSChimeraCreatureTailExplosion
+#set GSChimeraCreatureTailExplosion
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill MPSChimeraCreatureTailExplosion
+#set MPSChimeraCreatureTailExplosion
+#flags projectile spell triggerable
+#mods
+#skillEnd
+
+#skill GSChimeraCreatureTailExplosionImpact
+#set GSChimeraCreatureTailExplosionImpact
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill GSChimeraCreatureTailExplosionImpactTerrain
+#set GSChimeraCreatureTailExplosionImpactTerrain
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill TriggerIgniteOilGroundChimeraCreature
+#set TriggerIgniteOilGroundChimeraCreature
+#flags area duration spell triggerable
+#mods
+#skillEnd
+
+#skill GSChimeraCreatureGasExplode
+#set GSChimeraCreatureGasExplode
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill MPSTongueCasterProj
+#set MPSTongueCasterProj
+#flags projectile spell triggerable
+#mods
+#skillEnd
+
+#skill GSTongueCasterCrossSlashBlood
+#set GSTongueCasterCrossSlashBlood
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill GSTongueCasterCrossSlashLightning
+#set GSTongueCasterCrossSlashLightning
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill MAASSlaveRiderFemaleAStab
+#set MAASSlaveRiderFemaleAStab
+#flags attack melee projectile
+#mods
+#skillEnd
+
+#skill MAASSlaveRiderFemaleBStab
+#set MAASSlaveRiderFemaleBStab
+#flags attack melee projectile
+#mods
+#skillEnd
+
+#skill MPSPainterTriElementProjectile
+#set MPSPainterTriElementProjectile
+#flags projectile spell triggerable
+#mods
+#skillEnd
+
+#skill MPSPainterTriggerProjectileCold
+#set MPSPainterTriggerProjectileCold
+#flags projectile spell triggerable
+#mods
+#skillEnd
+
+#skill MPSPainterTriggerProjectileFire
+#set MPSPainterTriggerProjectileFire
+#flags projectile spell triggerable
+#mods
+#skillEnd
+
+#skill MPSPainterBasicProjectileLightning
+#set MPSPainterBasicProjectileLightning
+#flags projectile spell triggerable
+#mods
+#skillEnd
+
+#skill MPSPainterBasicProjectileCold
+#set MPSPainterBasicProjectileCold
+#flags projectile spell triggerable
+#mods
+#skillEnd
+
+#skill MPSPainterBasicProjectileFire
+#set MPSPainterBasicProjectileFire
+#flags projectile spell triggerable
+#mods
+#skillEnd
+
+#skill GSPainterTriSlam
+#set GSPainterTriSlam
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill GTPainterTriSlamFirstCascade
+#set GTPainterTriSlamFirstCascade
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill GSPainterTriSlamFirstCascade
+#set GSPainterTriSlamFirstCascade
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill GTPainterTriSlamSecondCascade
+#set GTPainterTriSlamSecondCascade
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill GSPainterTriSlamSecondCascade
+#set GSPainterTriSlamSecondCascade
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill GTPainterTriSlamThirdCascade
+#set GTPainterTriSlamThirdCascade
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill GSPainterFireProjExplode
+#set GSPainterFireProjExplode
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill GSPainterColdProjExplode
+#set GSPainterColdProjExplode
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill GSPainterLightningProjExplode
+#set GSPainterLightningProjExplode
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill EGPainterChangeGround
+#set EGPainterChangeGround
+#flags triggerable
+#mods
+#skillEnd
+
+#skill EASPainterTriSlam
+#set EASPainterTriSlam
+#flags spell
+#mods
+#skillEnd
+
+#skill SGLAsalasDevotedIceBeam
+#set SGLAsalasDevotedIceBeam
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill GAAsalasDevotedGroundStab
+#set GAAsalasDevotedGroundStab
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill EAAAsalasDevotedStabFlurry
+#set EAAAsalasDevotedStabFlurry
+#flags attack
+#mods
+#skillEnd
+
+#skill CGEAsalasDevotedIceGround
+#set CGEAsalasDevotedIceGround
+#flags area duration spell triggerable
+#mods
+#skillEnd
+
+#skill DTTAsalasSpiderServentSkyStab
+#set DTTAsalasSpiderServentSkyStab
+#flags attack melee projectile
+#mods
+#skillEnd
+
+#skill GAAsalasSpiderServentSkyStabForward
+#set GAAsalasSpiderServentSkyStabForward
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill MAASAsalasSpiderServent
+#set MAASAsalasSpiderServent
+#flags attack melee projectile
+#mods
+#skillEnd
+
+#skill EASAsalasSpiderServentWaterForm
+#set EASAsalasSpiderServentWaterForm
+#flags spell
+#mods
+#skillEnd
+
+#skill GSAsalasSpiderServentWaterFormExplode
+#set GSAsalasSpiderServentWaterFormExplode
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill MPSAsalasEliteGuardWorshipperIceSpike
+#set MPSAsalasEliteGuardWorshipperIceSpike
+#flags projectile spell triggerable
+#mods
+#skillEnd
+
+#skill GSAsalasEliteGuardWorshipperIceSpikeExplode
+#set GSAsalasEliteGuardWorshipperIceSpikeExplode
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill GSAsalasEliteGuardWorshipperIceSpikeSmallExplode
+#set GSAsalasEliteGuardWorshipperIceSpikeSmallExplode
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill GPSAsalasEliteGuardWorshipperIceSpikeSmall
+#set GPSAsalasEliteGuardWorshipperIceSpikeSmall
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill GSAsalasEliteGuardWorshipperIceSpikeSmallExplodeGround
+#set GSAsalasEliteGuardWorshipperIceSpikeSmallExplodeGround
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill GTAsalasGuardEliteIceSpikeBarrage
+#set GTAsalasGuardEliteIceSpikeBarrage
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill GAAsalaCentaurLacerate
+#set GAAsalaCentaurLacerate
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill EASBlightedParasiteEmerge
+#set EASBlightedParasiteEmerge
+#flags spell
+#mods
+#skillEnd
+
+#skill MPSBlightedParasiteBlightProjectile
+#set MPSBlightedParasiteBlightProjectile
+#flags projectile spell triggerable
+#mods
+#skillEnd
+
+#skill GABlightedParasiteGroundSlam
+#set GABlightedParasiteGroundSlam
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill GSBlightedParasiteBlightProjectileImpact
+#set GSBlightedParasiteBlightProjectileImpact
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill GSBlightedParasiteNova
+#set GSBlightedParasiteNova
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill MAASProcessionAssassinTeleportAttack
+#set MAASProcessionAssassinTeleportAttack
+#flags attack melee projectile
+#mods
+#skillEnd
+
+#skill MAASProcessionAssassinTeleportSlam
+#set MAASProcessionAssassinTeleportSlam
+#flags attack melee projectile
+#mods
+#skillEnd
+
+#skill EAAProcessionAssassinDaggerSpin
+#set EAAProcessionAssassinDaggerSpin
+#flags attack
+#mods
+#skillEnd
+
+#skill GAProcessionAssassinDaggerExplode
+#set GAProcessionAssassinDaggerExplode
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill GAProcessionAssassinTeleportSlam
+#set GAProcessionAssassinTeleportSlam
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill GPAProcessionAssassinDaggerBarrage
+#set GPAProcessionAssassinDaggerBarrage
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill MPAProcessionAssassinDaggerExplode
+#set MPAProcessionAssassinDaggerExplode
+#flags attack projectile triggerable
+#mods
+#skillEnd
+
+#skill SGLTwilightOrderMessengerLaser
+#set SGLTwilightOrderMessengerLaser
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill GSMessengerStaffSlam
+#set GSMessengerStaffSlam
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill MDMessengerBirdStorm
+#set MDMessengerBirdStorm
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill GABeastTumourSpiderLeap
+#set GABeastTumourSpiderLeap
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill GSTumourSpiderBeastDeathExplode
+#set GSTumourSpiderBeastDeathExplode
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill GACorruptedBloaterBeastHandCannon
+#set GACorruptedBloaterBeastHandCannon
+#flags attack projectile triggerable
+#mods
+#skillEnd
+
+#skill MAASCountGuardSpearCombo
+#set MAASCountGuardSpearCombo
+#flags attack melee projectile
+#mods
+#skillEnd
+
+#skill DTTCountsGuardSpearLeap
+#set DTTCountsGuardSpearLeap
+#flags spell
+#mods
+#skillEnd
+
+#skill GACountsGuardLeapAttack1
+#set GACountsGuardLeapAttack1
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill GACountsGuardLeapAttack2
+#set GACountsGuardLeapAttack2
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill MAASLeapAttack
+#set MAASLeapAttack
+#flags attack melee projectile
+#mods
+#skillEnd
+
+#skill GTTumourMonsterBeastChestBurst
+#set GTTumourMonsterBeastChestBurst
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill MPSTumourStatueBeastBloodMortar
+#set MPSTumourStatueBeastBloodMortar
+#flags projectile spell triggerable
+#mods
+#skillEnd
+
+#skill GSTumourStatueBeastMortarImpact
+#set GSTumourStatueBeastMortarImpact
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill DTTCyclopsSpiderBeast
+#set DTTCyclopsSpiderBeast
+#flags attack
+#mods
+#skillEnd
+
+#skill GACyclopsSpiderBeastLeap
+#set GACyclopsSpiderBeastLeap
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill GACyclopsSpiderBeastSlam
+#set GACyclopsSpiderBeastSlam
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill GACyclopsSpiderBeastUpheaval
+#set GACyclopsSpiderBeastUpheaval
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill EAACyclopsSpiderBeastUpheaval
+#set EAACyclopsSpiderBeastUpheaval
+#flags attack
+#mods
+#skillEnd
+
+#skill MAASSpectacularDemonBeastSweepSlam
+#set MAASSpectacularDemonBeastSweepSlam
+#flags attack melee projectile
+#mods
+#skillEnd
+
+#skill GASpectacularDemonBeastSlam
+#set GASpectacularDemonBeastSlam
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill EASSpectacularDemonBeastEyeBlast
+#set EASSpectacularDemonBeastEyeBlast
+#flags spell
+#mods
+#skillEnd
+
+#skill GSSpectacularDemonBeastEyeBlastAoE
+#set GSSpectacularDemonBeastEyeBlastAoE
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill MPWCreepyMoutVomitProj
+#set MPWCreepyMoutVomitProj
+#flags attack projectile triggerable
+#mods
+#skillEnd
+
+#skill GACreepyMoutVomitImpact
+#set GACreepyMoutVomitImpact
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill GAEtchedBeetleBeastSunder
+#set GAEtchedBeetleBeastSunder
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill MAASFleshEaterBloodyChomp
+#set MAASFleshEaterBloodyChomp
+#flags attack melee projectile
+#mods
+#skillEnd
+
+#skill MDParasiteBlob
+#set MDParasiteBlob
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill GAParasiteHostBeastSlam
+#set GAParasiteHostBeastSlam
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill MAASHookDancerCombo
+#set MAASHookDancerCombo
+#flags attack melee projectile
+#mods
+#skillEnd
+
+#skill MPSBeastMoleRatSpitProj
+#set MPSBeastMoleRatSpitProj
+#flags projectile spell triggerable
+#mods
+#skillEnd
+
+#skill DTTFragileAngelSlam
+#set DTTFragileAngelSlam
+#flags attack
+#mods
+#skillEnd
+
+#skill GAFragileAngelLungeStab
+#set GAFragileAngelLungeStab
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill GAFragileAngelLungeSlam
+#set GAFragileAngelLungeSlam
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill MPSVirginMotherBasicProjectile
+#set MPSVirginMotherBasicProjectile
+#flags projectile spell triggerable
+#mods
+#skillEnd
+
+#skill GSVirginMotherGlassGroundExplode
+#set GSVirginMotherGlassGroundExplode
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill VirginMotherTeleport
+#set VirginMotherTeleport
+#flags attack melee projectile
+#mods
+#skillEnd
+
+#skill GACountessHands1SpearSlam
+#set GACountessHands1SpearSlam
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill MAASCountessHands2Combo
+#set MAASCountessHands2Combo
+#flags attack melee projectile
+#mods
+#skillEnd
+
+#skill MPWCountessHands2DaggerThrow
+#set MPWCountessHands2DaggerThrow
+#flags attack projectile triggerable
+#mods
+#skillEnd
+
+#skill GACountessHands3FlailSlam
+#set GACountessHands3FlailSlam
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill EAAMartyrStatueCyclone
+#set EAAMartyrStatueCyclone
+#flags attack
+#mods
+#skillEnd
+
+#skill GAMartyrStatueCyclone
+#set GAMartyrStatueCyclone
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill EASMartyrStatueSwordFlurry
+#set EASMartyrStatueSwordFlurry
+#flags spell
+#mods
+#skillEnd
+
+#skill GSMartyrStatueSwordExplode
+#set GSMartyrStatueSwordExplode
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill MPWKaruiJadeSpearThrow
+#set MPWKaruiJadeSpearThrow
+#flags attack projectile triggerable
+#mods
+#skillEnd
+
+#skill GAJadeWomanHalberdStab
+#set GAJadeWomanHalberdStab
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill GAJadeWomanFlipSlam
+#set GAJadeWomanFlipSlam
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill GAScorpionDemonTailSlam
+#set GAScorpionDemonTailSlam
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill EAASculptorFissureSlam
+#set EAASculptorFissureSlam
+#flags attack
+#mods
+#skillEnd
+
+#skill SOSculptorFissureEndRock
+#set SOSculptorFissureEndRock
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill GASculptorFissureFire
+#set GASculptorFissureFire
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill GASculptorFissurePhys
+#set GASculptorFissurePhys
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill GASculptorEndRockExplode
+#set GASculptorEndRockExplode
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill GASculptorRockStrike
+#set GASculptorRockStrike
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill GASculptorEndRockFire
+#set GASculptorEndRockFire
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill SOSculptorRockStrike
+#set SOSculptorRockStrike
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill GASculptorFissureSlam
+#set GASculptorFissureSlam
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill MAASOriathPirateCleave
+#set MAASOriathPirateCleave
+#flags attack melee projectile
+#mods
+#skillEnd
+
+#skill GAPirateBehemothSlam
+#set GAPirateBehemothSlam
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill LivingBloodGroundSmall
+#set LivingBloodGroundSmall
+#flags area duration spell triggerable
+#mods
+#skillEnd
+
+#skill CourtesanBloodBurstBeam
+#set CourtesanBloodBurstBeam
+#flags spell
+#mods
+#skillEnd
+
+#skill CourtesanBloodSpearAreaOfEffect
+#set CourtesanBloodSpearAreaOfEffect
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill CourtesanBloodSpearEmptyAction
+#set CourtesanBloodSpearEmptyAction
+#flags spell
+#mods
+#skillEnd
+
+#skill CourtesanBloodSpear
+#set CourtesanBloodSpear
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill CourtesanBloodSpear2
+#set CourtesanBloodSpear2
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill CourtesanBloodSpear3
+#set CourtesanBloodSpear3
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill EASCourtesanConquerorsBloodRain
+#set EASCourtesanConquerorsBloodRain
+#flags spell
+#mods
+#skillEnd
+
+#skill GPSWingedCreatureBallLightning
+#set GPSWingedCreatureBallLightning
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill GSWingedCreatureBallLightning
+#set GSWingedCreatureBallLightning
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill EASWingedCreatureConquerorsStorm
+#set EASWingedCreatureConquerorsStorm
+#flags spell
+#mods
+#skillEnd
+
+#skill GAVampireChimeraEliteEmergeSlam
+#set GAVampireChimeraEliteEmergeSlam
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill GAChimeraBossGroundslam
+#set GAChimeraBossGroundslam
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill DTTChimeraBossLeap
+#set DTTChimeraBossLeap
+#flags spell
+#mods
+#skillEnd
+
+#skill MPSChimeraWetlandsBossLightningBreath
+#set MPSChimeraWetlandsBossLightningBreath
+#flags projectile spell triggerable
+#mods
+#skillEnd
+
+#skill MPSChimeraWetlandsBossChaosSpray
+#set MPSChimeraWetlandsBossChaosSpray
+#flags projectile spell triggerable
+#mods
+#skillEnd
+
+#skill GSChimeraWetlandsBossFrostBreath
+#set GSChimeraWetlandsBossFrostBreath
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill GSChimeraWetlandsBossFireSpray
+#set GSChimeraWetlandsBossFireSpray
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill MPSChimeraWetlandsBossFireball
+#set MPSChimeraWetlandsBossFireball
+#flags projectile spell triggerable
+#mods
+#skillEnd
+
+#skill EASChimeraWetlandsBossDragonBreath
+#set EASChimeraWetlandsBossDragonBreath
+#flags spell
+#mods
+#skillEnd
+
+#skill EAAChimeraBossForwardDash180
+#set EAAChimeraBossForwardDash180
+#flags attack
+#mods
+#skillEnd
+
+#skill EAAChimeraBossWindBlast180
+#set EAAChimeraBossWindBlast180
+#flags attack
+#mods
+#skillEnd
+
+#skill EAAChimeraBossDodgeBackwards
+#set EAAChimeraBossDodgeBackwards
+#flags attack
+#mods
+#skillEnd
+
+#skill GAChimeraBossLeapImpact
+#set GAChimeraBossLeapImpact
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill GSChimeraBossLightningBreath
+#set GSChimeraBossLightningBreath
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill GSChimeraBossLightningOrbArc
+#set GSChimeraBossLightningOrbArc
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill GSChimeraBossLightningOrbExplosion
+#set GSChimeraBossLightningOrbExplosion
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill CGEChimeraBossLightningBreath
+#set CGEChimeraBossLightningBreath
+#flags area duration spell triggerable
+#mods
+#skillEnd
+
+#skill GSChimeraWetlandsBossChaosSprayImpact
+#set GSChimeraWetlandsBossChaosSprayImpact
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill CGEChimeraBossPoisonSpray
+#set CGEChimeraBossPoisonSpray
+#flags area duration spell triggerable
+#mods
+#skillEnd
+
+#skill GSChimeraWetlandsBossFrostBreathImpact
+#set GSChimeraWetlandsBossFrostBreathImpact
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill CGEChimeraBossFireSpray
+#set CGEChimeraBossFireSpray
+#flags area duration spell triggerable
+#mods
+#skillEnd
+
+#skill GSChimeraWetlandsBossFireballImpactGround
+#set GSChimeraWetlandsBossFireballImpactGround
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill GSChimeraWetlandsBossFireballImpactWall
+#set GSChimeraWetlandsBossFireballImpactWall
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill GSChimeraBossDragonBreath
+#set GSChimeraBossDragonBreath
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill EDSChimeraBossFrozenHalfpipe
+#set EDSChimeraBossFrozenHalfpipe
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill GAChimeraBossWindBlast
+#set GAChimeraBossWindBlast
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill EASVampireAssassinConquerorsBatPhaseOut
+#set EASVampireAssassinConquerorsBatPhaseOut
+#flags spell
+#mods
+#skillEnd
+
+#skill MAASVampireAssassinConquerorsBatPhaseIn
+#set MAASVampireAssassinConquerorsBatPhaseIn
+#flags attack melee projectile
+#mods
+#skillEnd
+
+#skill GAVampireAssassinConquerorsBloodWave
+#set GAVampireAssassinConquerorsBloodWave
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill GAVampireAssassinConquerorsBloodTwirl
+#set GAVampireAssassinConquerorsBloodTwirl
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill MAASVampireAssassinConquerorsTeleportCleave
+#set MAASVampireAssassinConquerorsTeleportCleave
+#flags attack melee projectile
+#mods
+#skillEnd
+
+#skill GAVampireAssassinConquerorsTeleportCleave
+#set GAVampireAssassinConquerorsTeleportCleave
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill GTVampireAssassinConquerorsSpinBats
+#set GTVampireAssassinConquerorsSpinBats
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill MDVampireAssassinConquerorsBatSwarm
+#set MDVampireAssassinConquerorsBatSwarm
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill GTVampireAssassinConquerorsBatPillars
+#set GTVampireAssassinConquerorsBatPillars
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill GSVampireAssassinConquerorsBatPillarUp
+#set GSVampireAssassinConquerorsBatPillarUp
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill GSVampireAssassinConquerorsBatPillarDown
+#set GSVampireAssassinConquerorsBatPillarDown
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill GTVampireAssassinConquerorsBatPillarDown
+#set GTVampireAssassinConquerorsBatPillarDown
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill GTVampireAssassinConquerorsBloodTwirl
+#set GTVampireAssassinConquerorsBloodTwirl
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill MPSBarrelHermitSpiderProj
+#set MPSBarrelHermitSpiderProj
+#flags projectile spell triggerable
+#mods
+#skillEnd
+
+#skill GSOgTheBonewallFlameJets
+#set GSOgTheBonewallFlameJets
+#flags spell triggerable
+#mods
+#skillEnd
+
+#skill CGEOgTheBonewallFlameChargeGround
+#set CGEOgTheBonewallFlameChargeGround
+#flags area duration spell triggerable
+#mods
+#skillEnd
+
+#skill TCOgTheBonewallFlameCharge
+#set TCOgTheBonewallFlameCharge
+#flags attack melee
+#mods
+#skillEnd
+
+#skill GAOgTheManglerChargeSlam
+#set GAOgTheManglerChargeSlam
+#flags attack triggerable
+#mods
+#skillEnd
+
+#skill MPANeedlebackBeastNova
+#set MPANeedlebackBeastNova
+#flags attack projectile triggerable
+#mods
+#skillEnd
+
 end
