@@ -299,6 +299,10 @@ Compare against a baseline before treating them as a symptom.
 - None in calc/runtime code. (The former CalcPerform "Selfless Remnants" routing hack
   was removed when upstream #2613 implemented remnant-to-minion buffs properly in
   `22163e4f8`; do not re-add it.)
+- `src/Modules/Data.lua` `unarmedWeaponData[3]/[4]`: Duelist/Shadow unarmed entries
+  (1.0 classes absent from 0.5 game data; values from `Characters.datc64`
+  MinDamage/MaxDamage). Without them an unarmed Duelist/Shadow build crashes in
+  `CalcSetup.lua` `copyTable(nil)`. (Upstream added the same in #2699.)
 - Export tooling only, all in `src/Export/Tree/`: `nvtt.lua` tries a shipped
   `texconv.exe` (DirectXTex) in `src/Export/ggpk/` for DDS->PNG before falling back
   to `nvtt_export.exe`; `gimpbatch/gimp_batch.lua` resolves `gimp-console-3.exe`
@@ -319,7 +323,8 @@ The suite runs from `src/` with `HeadlessWrapper.lua` as the busted helper
 ## Where new agent skills go
 
 - Reusable scripts: `tools/pob/` (`fetch.py`, `probe.lua`, `summary.py`,
-  `party.py`/`party.lua`/`party_dump.lua`, `fields.lua`, `boot.lua`, `pob.sh`).
+  `party.py`/`party.lua`/`party_dump.lua`, `fields.lua`, `boot.lua`, `pob.sh`,
+  `export_ggg_tree.lua` — headless runner for the GGG-JSON tree exporter).
   Saved support builds live in `tools/pob/supports/` (see "Party support analysis").
 - Longer-form notes for agents: `docs/agents/<topic>.md`, linked from here.
 - Skills that only make sense for one task: keep them next to that task and
