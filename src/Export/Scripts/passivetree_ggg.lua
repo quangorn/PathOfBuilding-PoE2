@@ -271,6 +271,17 @@ for id, node in pairsSortByKey(data.nodes) do
 	}
 	nodeData["stringId"] = nodeData.name
 
+	-- Anoint recipe: JSON lists full liquid names (LiquidEnvy,
+	-- ConcentratedLiquidSuffering, ...); the runtime (NotableDBControl)
+	-- filters by short emotion names. Without this, no node is
+	-- anointable in the 1.0 tree.
+	if node.recipe then
+		nodeData.recipe = { }
+		for _, liquid in ipairs(node.recipe) do
+			table.insert(nodeData.recipe, (liquid:gsub("^Concentrated", ""):gsub("^Diluted", ""):gsub("^Potent", ""):gsub("^Liquid", "")))
+		end
+	end
+
 	-- Fix background for ascendancyStart
 	if node.ascendancyId then
 		if not node.isJewelSocket then

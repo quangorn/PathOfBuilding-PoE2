@@ -26190,6 +26190,11 @@ return {
 			name="Fast Acting Toxins",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Paranoia",
+				[2]="Greed",
+				[3]="Isolation"
+			},
 			skill=55,
 			stats={
 				[1]="Damaging Ailments deal damage 12% faster"
@@ -26328,6 +26333,11 @@ return {
 			name="Efficient Killing",
 			orbit=7,
 			orbitIndex=4,
+			recipe={
+				[1]="Envy",
+				[2]="Guilt",
+				[3]="Paranoia"
+			},
 			skill=94,
 			stats={
 				[1]="15% increased Mana Regeneration Rate",
@@ -26424,6 +26434,11 @@ return {
 			name="Insightfulness",
 			orbit=7,
 			orbitIndex=13,
+			recipe={
+				[1]="Guilt",
+				[2]="Disgust",
+				[3]="Fear"
+			},
 			skill=116,
 			stats={
 				[1]="18% increased maximum Energy Shield",
@@ -26449,6 +26464,11 @@ return {
 			name="Blackfire Brew",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Disgust",
+				[2]="Ire",
+				[3]="Ire"
+			},
 			skill=143,
 			stats={
 				[1]="13% increased Fire Damage",
@@ -26615,6 +26635,11 @@ return {
 			name="Toxic Sludge",
 			orbit=3,
 			orbitIndex=13,
+			recipe={
+				[1]="Suffering",
+				[2]="Guilt",
+				[3]="Disgust"
+			},
 			skill=261,
 			stats={
 				[1]="40% increased Duration of Poisons you inflict against Slowed Enemies"
@@ -26809,6 +26834,11 @@ return {
 			name="Storm Swell",
 			orbit=3,
 			orbitIndex=15,
+			recipe={
+				[1]="Envy",
+				[2]="Suffering",
+				[3]="Suffering"
+			},
 			skill=336,
 			stats={
 				[1]="Damage Penetrates 15% Cold Resistance",
@@ -26829,6 +26859,11 @@ return {
 			name="Invocated Limit",
 			orbit=1,
 			orbitIndex=6,
+			recipe={
+				[1]="Isolation",
+				[2]="Ire",
+				[3]="Greed"
+			},
 			skill=338,
 			stats={
 				[1]="Invocated skills have 30% increased Maximum Energy"
@@ -26913,6 +26948,11 @@ return {
 			name="Heatproof",
 			orbit=7,
 			orbitIndex=6,
+			recipe={
+				[1]="Disgust",
+				[2]="Disgust",
+				[3]="Greed"
+			},
 			skill=372,
 			stats={
 				[1]="10% increased Armour",
@@ -27396,6 +27436,11 @@ return {
 			name="Rivers of Blood",
 			orbit=4,
 			orbitIndex=42,
+			recipe={
+				[1]="Despair",
+				[2]="Suffering",
+				[3]="Despair"
+			},
 			skill=665,
 			stats={
 				[1]="Enemies you kill on Blood Ground have a 10% chance to explode, dealing a tenth of their maximum Life as Physical Damage"
@@ -27471,6 +27516,11 @@ return {
 			name="Bond of the Ape",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Despair",
+				[2]="Paranoia",
+				[3]="Isolation"
+			},
 			skill=712,
 			stats={
 				[1]="12% increased Area of Effect",
@@ -27544,6 +27594,11 @@ return {
 			name="Tribal Fury",
 			orbit=2,
 			orbitIndex=22,
+			recipe={
+				[1]="Isolation",
+				[2]="Ire",
+				[3]="Isolation"
+			},
 			skill=750,
 			stats={
 				[1]="Strikes deal Splash Damage"
@@ -27834,6 +27889,11 @@ return {
 			name="Natural Immunity",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Greed",
+				[2]="Suffering",
+				[3]="Paranoia"
+			},
 			skill=934,
 			stats={
 				[1]="+2 to Stun Threshold per Strength",
@@ -28030,6 +28090,11 @@ return {
 			name="Shockwaves",
 			orbit=3,
 			orbitIndex=7,
+			recipe={
+				[1]="Greed",
+				[2]="Paranoia",
+				[3]="Ire"
+			},
 			skill=1087,
 			stats={
 				[1]="25% increased Area of Effect if you've Stunned an Enemy with a Two Handed Melee Weapon Recently"
@@ -28071,6 +28136,11 @@ return {
 			name="Lust for Power",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Isolation",
+				[2]="Guilt",
+				[3]="Guilt"
+			},
 			skill=1104,
 			stats={
 				[1]="20% chance when you gain a Power Charge to gain an additional Power Charge"
@@ -28227,6 +28297,11 @@ return {
 			name="Devastation",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Paranoia",
+				[2]="Envy",
+				[3]="Despair"
+			},
 			skill=1155,
 			stats={
 				[1]="30% Surpassing Chance to create an additional Fissure"
@@ -28246,6 +28321,11 @@ return {
 			name="Urgent Call",
 			orbit=7,
 			orbitIndex=16,
+			recipe={
+				[1]="Fear",
+				[2]="Isolation",
+				[3]="Suffering"
+			},
 			skill=1169,
 			stats={
 				[1]="Recover 2% of maximum Life and Mana when you use a Warcry",
@@ -28574,6 +28654,11 @@ return {
 			name="Unbending",
 			orbit=7,
 			orbitIndex=10,
+			recipe={
+				[1]="Fear",
+				[2]="Despair",
+				[3]="Paranoia"
+			},
 			skill=1352,
 			stats={
 				[1]="3% increased maximum Life",
@@ -28594,6 +28679,11 @@ return {
 			name="Mechanical Genius",
 			orbit=3,
 			orbitIndex=12,
+			recipe={
+				[1]="Despair",
+				[2]="Despair",
+				[3]="Envy"
+			},
 			skill=1403,
 			stats={
 				[1]="10% increased Life Regeneration rate per Hazard Triggered in the past 8 seconds, up to 30%",
@@ -28627,6 +28717,11 @@ return {
 			name="Dizzying Sweep",
 			orbit=7,
 			orbitIndex=20,
+			recipe={
+				[1]="Despair",
+				[2]="Envy",
+				[3]="Despair"
+			},
 			skill=1420,
 			stats={
 				[1]="20% increased Attack Area Damage",
@@ -28738,6 +28833,11 @@ return {
 			name="Bond of the Cat",
 			orbit=2,
 			orbitIndex=8,
+			recipe={
+				[1]="Envy",
+				[2]="Ire",
+				[3]="Ire"
+			},
 			skill=1448,
 			stats={
 				[1]="Companions have 20% increased Movement Speed",
@@ -28772,6 +28872,11 @@ return {
 			name="Clawed Hammer",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Envy",
+				[2]="Greed",
+				[3]="Despair"
+			},
 			skill=1466,
 			stats={
 				[1]="15% Surpassing Chance to create an additional Fissure",
@@ -28859,6 +28964,11 @@ return {
 			name="Draiocht Cleansing",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Despair",
+				[2]="Ire",
+				[3]="Suffering"
+			},
 			skill=1502,
 			stats={
 				[1]="Channelling Skills deal 20% increased Damage",
@@ -28875,6 +28985,11 @@ return {
 			name="Remnant Attraction",
 			orbit=2,
 			orbitIndex=20,
+			recipe={
+				[1]="Despair",
+				[2]="Disgust",
+				[3]="Isolation"
+			},
 			skill=1506,
 			stats={
 				[1]="10% chance to create an additional Remnant",
@@ -28944,6 +29059,11 @@ return {
 			name="Spiral into Depression",
 			orbit=2,
 			orbitIndex=20,
+			recipe={
+				[1]="Envy",
+				[2]="Despair",
+				[3]="Suffering"
+			},
 			skill=1546,
 			stats={
 				[1]="3% increased Movement Speed",
@@ -29035,6 +29155,11 @@ return {
 			name="Spring Forest",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Ire",
+				[2]="Paranoia",
+				[3]="Envy"
+			},
 			skill=1594,
 			stats={
 				[1]="Mana Flasks gain 0.25 charges per Second",
@@ -29073,6 +29198,11 @@ return {
 			name="Storm Driven",
 			orbit=2,
 			orbitIndex=18,
+			recipe={
+				[1]="Ire",
+				[2]="Ire",
+				[3]="Isolation"
+			},
 			skill=1603,
 			stats={
 				[1]="15% of Elemental Damage taken Recouped as Energy Shield"
@@ -29340,6 +29470,11 @@ return {
 			name="Illuminated Crown",
 			orbit=4,
 			orbitIndex=60,
+			recipe={
+				[1]="Suffering",
+				[2]="Paranoia",
+				[3]="Suffering"
+			},
 			skill=1823,
 			stats={
 				[1]="20% increased Light Radius",
@@ -29474,6 +29609,11 @@ return {
 			name="Knight of Tarcus",
 			orbit=4,
 			orbitIndex=52,
+			recipe={
+				[1]="Disgust",
+				[2]="Isolation",
+				[3]="Fear"
+			},
 			skill=1861,
 			stats={
 				[1]="+20% of Armour also applies to Elemental Damage",
@@ -29804,6 +29944,11 @@ return {
 			name="Wellspring",
 			orbit=4,
 			orbitIndex=68,
+			recipe={
+				[1]="Disgust",
+				[2]="Greed",
+				[3]="Guilt"
+			},
 			skill=2021,
 			stats={
 				[1]="40% increased Mana Recovery from Flasks",
@@ -29926,6 +30071,11 @@ return {
 			name="Martial Artistry",
 			orbit=3,
 			orbitIndex=13,
+			recipe={
+				[1]="Isolation",
+				[2]="Ire",
+				[3]="Fear"
+			},
 			skill=2113,
 			stats={
 				[1]="25% increased Accuracy Rating with Quarterstaves",
@@ -29983,6 +30133,11 @@ return {
 			name="Toxic Tolerance",
 			orbit=3,
 			orbitIndex=0,
+			recipe={
+				[1]="Suffering",
+				[2]="Fear",
+				[3]="Isolation"
+			},
 			skill=2134,
 			stats={
 				[1]="Immune to Poison"
@@ -30002,6 +30157,11 @@ return {
 			name="Spiral into Insanity",
 			orbit=2,
 			orbitIndex=12,
+			recipe={
+				[1]="Greed",
+				[2]="Isolation",
+				[3]="Envy"
+			},
 			skill=2138,
 			stats={
 				[1]="29% increased Chaos Damage",
@@ -30080,6 +30240,11 @@ return {
 			name="Apostle of Decay",
 			orbit=2,
 			orbitIndex=2,
+			recipe={
+				[1]="Paranoia",
+				[2]="Greed",
+				[3]="Despair"
+			},
 			skill=2226,
 			stats={
 				[1]="10% reduced maximum Energy Shield",
@@ -30165,6 +30330,11 @@ return {
 			name="Turn the Clock Forward",
 			orbit=3,
 			orbitIndex=8,
+			recipe={
+				[1]="Despair",
+				[2]="Fear",
+				[3]="Guilt"
+			},
 			skill=2335,
 			stats={
 				[1]="20% increased Spell Damage",
@@ -30203,6 +30373,11 @@ return {
 			name="Dimensional Weakspot",
 			orbit=7,
 			orbitIndex=6,
+			recipe={
+				[1]="Greed",
+				[2]="Suffering",
+				[3]="Isolation"
+			},
 			skill=2344,
 			stats={
 				[1]="Hits have 15% chance to treat Enemy Monster Elemental Resistance values as inverted"
@@ -30285,6 +30460,11 @@ return {
 			name="Blade Flurry",
 			orbit=3,
 			orbitIndex=9,
+			recipe={
+				[1]="Envy",
+				[2]="Envy",
+				[3]="Despair"
+			},
 			skill=2394,
 			stats={
 				[1]="8% increased Attack Speed while Dual Wielding"
@@ -30300,6 +30480,11 @@ return {
 			name="Last Stand",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Paranoia",
+				[2]="Fear",
+				[3]="Fear"
+			},
 			skill=2397,
 			stats={
 				[1]="25% increased Attack Damage if you have been Heavy Stunned Recently",
@@ -30499,6 +30684,11 @@ return {
 			name="Sundering",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Disgust",
+				[2]="Paranoia",
+				[3]="Ire"
+			},
 			skill=2511,
 			stats={
 				[1]="Critical Hits Break 25% increased Armour",
@@ -30589,6 +30779,11 @@ return {
 			name="Ancestral Alacrity",
 			orbit=2,
 			orbitIndex=14,
+			recipe={
+				[1]="Suffering",
+				[2]="Paranoia",
+				[3]="Guilt"
+			},
 			skill=2575,
 			stats={
 				[1]="30% increased Totem Placement speed",
@@ -30728,6 +30923,11 @@ return {
 			name="Skullcrusher",
 			orbit=4,
 			orbitIndex=69,
+			recipe={
+				[1]="Ire",
+				[2]="Isolation",
+				[3]="Ire"
+			},
 			skill=2645,
 			stats={
 				[1]="20% more Damage against Heavy Stunned Enemies with Maces"
@@ -30871,6 +31071,11 @@ return {
 			name="The Noble Wolf",
 			orbit=1,
 			orbitIndex=3,
+			recipe={
+				[1]="Fear",
+				[2]="Greed",
+				[3]="Guilt"
+			},
 			skill=2745,
 			stats={
 				[1]="25% increased Magnitude of Ailments you inflict against Marked Enemies",
@@ -30939,6 +31144,11 @@ return {
 			name="Engineered Blaze",
 			orbit=3,
 			orbitIndex=3,
+			recipe={
+				[1]="Ire",
+				[2]="Despair",
+				[3]="Isolation"
+			},
 			skill=2814,
 			stats={
 				[1]="4% increased Area of Effect for Attacks per Enemy you've Ignited in the past 8 seconds, up to 40%"
@@ -30987,6 +31197,11 @@ return {
 			name="Tolerant Equipment",
 			orbit=5,
 			orbitIndex=36,
+			recipe={
+				[1]="Guilt",
+				[2]="Isolation",
+				[3]="Fear"
+			},
 			skill=2843,
 			stats={
 				[1]="15% increased Armour and Evasion Rating",
@@ -31075,6 +31290,11 @@ return {
 			name="Perpetual Freeze",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Guilt",
+				[2]="Ire",
+				[3]="Isolation"
+			},
 			skill=2863,
 			stats={
 				[1]="20% increased Freeze Buildup",
@@ -31244,6 +31464,11 @@ return {
 			name="Eternal Agony",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Suffering",
+				[2]="Greed",
+				[3]="Disgust"
+			},
 			skill=2967,
 			stats={
 				[1]="Enemies Pinned by you deal 25% reduced Damage",
@@ -31327,6 +31552,11 @@ return {
 			name="Final Barrage",
 			orbit=6,
 			orbitIndex=22,
+			recipe={
+				[1]="Isolation",
+				[2]="Despair",
+				[3]="Disgust"
+			},
 			skill=2999,
 			stats={
 				[1]="20% increased Cast Speed when on Low Life",
@@ -31665,6 +31895,11 @@ return {
 			name="Revenge",
 			orbit=3,
 			orbitIndex=18,
+			recipe={
+				[1]="Ire",
+				[2]="Disgust",
+				[3]="Isolation"
+			},
 			skill=3188,
 			stats={
 				[1]="Gain Physical Thorns damage equal to 10% of Item Armour on Equipped Body Armour"
@@ -31748,6 +31983,11 @@ return {
 			name="Melding",
 			orbit=7,
 			orbitIndex=9,
+			recipe={
+				[1]="Guilt",
+				[2]="Envy",
+				[3]="Suffering"
+			},
 			skill=3215,
 			stats={
 				[1]="40% increased maximum Energy Shield",
@@ -32022,6 +32262,11 @@ return {
 			name="Spirit of the Wolf",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Paranoia",
+				[2]="Suffering",
+				[3]="Suffering"
+			},
 			skill=3348,
 			stats={
 				[1]="Damage Penetrates 12% of Enemy Elemental Resistances while Shapeshifted",
@@ -32432,6 +32677,11 @@ return {
 			name="Void",
 			orbit=3,
 			orbitIndex=12,
+			recipe={
+				[1]="Isolation",
+				[2]="Ire",
+				[3]="Disgust"
+			},
 			skill=3492,
 			stats={
 				[1]="29% increased Chaos Damage",
@@ -32522,6 +32772,11 @@ return {
 			name="Raw Mana",
 			orbit=3,
 			orbitIndex=16,
+			recipe={
+				[1]="Suffering",
+				[2]="Ire",
+				[3]="Isolation"
+			},
 			skill=3567,
 			stats={
 				[1]="8% increased maximum Mana",
@@ -32604,6 +32859,11 @@ return {
 			name="Battle Dance",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Disgust",
+				[2]="Envy",
+				[3]="Envy"
+			},
 			skill=3608,
 			stats={
 				[1]="35% increased Attack Damage while moving",
@@ -32730,6 +32990,11 @@ return {
 			},
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Ferocity",
+				[2]="Fear",
+				[3]="Isolation"
+			},
 			skill=3663,
 			stats={
 				[1]="The next Fire Spell you cast yourself after using a Warcry is Ancestrally Boosted"
@@ -32820,6 +33085,11 @@ return {
 			name="Dynamism",
 			orbit=7,
 			orbitIndex=4,
+			recipe={
+				[1]="Isolation",
+				[2]="Greed",
+				[3]="Ire"
+			},
 			skill=3688,
 			stats={
 				[1]="40% increased Damage if you've Triggered a Skill Recently",
@@ -32840,6 +33110,11 @@ return {
 			name="Spike Pit",
 			orbit=2,
 			orbitIndex=11,
+			recipe={
+				[1]="Isolation",
+				[2]="Isolation",
+				[3]="Greed"
+			},
 			skill=3698,
 			stats={
 				[1]="Enemies in Jagged Ground you create take 10% increased Damage"
@@ -33191,6 +33466,11 @@ return {
 			name="Eldritch Will",
 			orbit=4,
 			orbitIndex=30,
+			recipe={
+				[1]="Isolation",
+				[2]="Guilt",
+				[3]="Isolation"
+			},
 			skill=3894,
 			stats={
 				[1]="Add 15% of maximum Energy Shield to your Stun Threshold",
@@ -33262,6 +33542,11 @@ return {
 			name="Fate Finding",
 			orbit=7,
 			orbitIndex=18,
+			recipe={
+				[1]="Fear",
+				[2]="Despair",
+				[3]="Greed"
+			},
 			skill=3921,
 			stats={
 				[1]="20% increased Reservation Efficiency of Herald Skills"
@@ -33355,6 +33640,11 @@ return {
 			name="Forces of Nature",
 			orbit=2,
 			orbitIndex=15,
+			recipe={
+				[1]="Suffering",
+				[2]="Isolation",
+				[3]="Ire"
+			},
 			skill=3985,
 			stats={
 				[1]="Attack Damage Penetrates 15% of Enemy Elemental Resistances"
@@ -33518,6 +33808,11 @@ return {
 			name="Icebreaker",
 			orbit=3,
 			orbitIndex=15,
+			recipe={
+				[1]="Ire",
+				[2]="Paranoia",
+				[3]="Fear"
+			},
 			skill=4031,
 			stats={
 				[1]="Add 50% of maximum Energy Shield to your Freeze Threshold"
@@ -33681,6 +33976,11 @@ return {
 			name="Left Ventricle",
 			orbit=7,
 			orbitIndex=20,
+			recipe={
+				[1]="Fear",
+				[2]="Envy",
+				[3]="Suffering"
+			},
 			skill=4091,
 			stats={
 				[1]="20% increased speed of Recoup Effects"
@@ -33921,6 +34221,11 @@ return {
 			name="Versatile Arms",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Ire",
+				[2]="Isolation",
+				[3]="Envy"
+			},
 			skill=4238,
 			stats={
 				[1]="6% increased Attack Speed with One Handed Melee Weapons",
@@ -33996,6 +34301,11 @@ return {
 			name="Adverse Growth",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Ire",
+				[2]="Paranoia",
+				[3]="Disgust"
+			},
 			skill=4295,
 			stats={
 				[1]="20% reduced Life Regeneration rate",
@@ -34098,6 +34408,11 @@ return {
 			name="Guided Hand",
 			orbit=3,
 			orbitIndex=19,
+			recipe={
+				[1]="Fear",
+				[2]="Envy",
+				[3]="Envy"
+			},
 			skill=4331,
 			stats={
 				[1]="The next Attack you use within 4 seconds after Heavy Stunning a Rare or Unique Enemy is Ancestrally Boosted",
@@ -34256,6 +34571,11 @@ return {
 			name="Blighted Blade",
 			orbit=2,
 			orbitIndex=7,
+			recipe={
+				[1]="Suffering",
+				[2]="Ire",
+				[3]="Suffering"
+			},
 			skill=4423,
 			stats={
 				[1]="50% chance to Wither on Hit for 4 seconds with Ambushing Dagger Skills"
@@ -34289,6 +34609,11 @@ return {
 			name="Pin their Motivation",
 			orbit=7,
 			orbitIndex=12,
+			recipe={
+				[1]="Greed",
+				[2]="Despair",
+				[3]="Despair"
+			},
 			skill=4447,
 			stats={
 				[1]="20% increased Pin Duration",
@@ -34466,6 +34791,11 @@ return {
 			name="Piercing Shot",
 			orbit=3,
 			orbitIndex=13,
+			recipe={
+				[1]="Disgust",
+				[2]="Guilt",
+				[3]="Disgust"
+			},
 			skill=4534,
 			stats={
 				[1]="50% chance to Pierce an Enemy"
@@ -34499,6 +34829,11 @@ return {
 			name="Distilled Power",
 			orbit=7,
 			orbitIndex=8,
+			recipe={
+				[1]="Greed",
+				[2]="Guilt",
+				[3]="Despair"
+			},
 			skill=4544,
 			stats={
 				[1]="25% increased Mana Cost Efficiency of Attacks if you've\nused a Mana Flask in the past 8 seconds",
@@ -34519,6 +34854,11 @@ return {
 			name="Unnatural Resilience",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Isolation",
+				[2]="Isolation",
+				[3]="Isolation"
+			},
 			skill=4547,
 			stats={
 				[1]="+3% to all Elemental Resistances",
@@ -34593,6 +34933,11 @@ return {
 			name="Unbothering Cold",
 			orbit=2,
 			orbitIndex=4,
+			recipe={
+				[1]="Fear",
+				[2]="Isolation",
+				[3]="Paranoia"
+			},
 			skill=4579,
 			stats={
 				[1]="+10% to Cold Resistance",
@@ -34684,6 +35029,11 @@ return {
 			name="Climate Change",
 			orbit=7,
 			orbitIndex=0,
+			recipe={
+				[1]="Greed",
+				[2]="Isolation",
+				[3]="Despair"
+			},
 			skill=4627,
 			stats={
 				[1]="Gain 25% of Cold Damage as Extra Fire Damage against Frozen targets",
@@ -34708,6 +35058,11 @@ return {
 			name="Inspiring Leader",
 			orbit=3,
 			orbitIndex=4,
+			recipe={
+				[1]="Paranoia",
+				[2]="Greed",
+				[3]="Greed"
+			},
 			skill=4661,
 			stats={
 				[1]="Banners also grant +25% to all Elemental Resistances for affected targets"
@@ -34798,6 +35153,11 @@ return {
 			name="Hulking Smash",
 			orbit=2,
 			orbitIndex=16,
+			recipe={
+				[1]="Disgust",
+				[2]="Guilt",
+				[3]="Guilt"
+			},
 			skill=4673,
 			stats={
 				[1]="30% increased Stun Buildup",
@@ -34852,6 +35212,11 @@ return {
 			name="Near Sighted",
 			orbit=2,
 			orbitIndex=19,
+			recipe={
+				[1]="Ire",
+				[2]="Envy",
+				[3]="Paranoia"
+			},
 			skill=4709,
 			stats={
 				[1]="Projectiles have 50% increased Critical Damage Bonus against Enemies within 2m",
@@ -34868,6 +35233,11 @@ return {
 			name="Afterimage",
 			orbit=3,
 			orbitIndex=18,
+			recipe={
+				[1]="Guilt",
+				[2]="Greed",
+				[3]="Disgust"
+			},
 			skill=4716,
 			stats={
 				[1]="60% increased Evasion Rating if you have Hit an Enemy Recently",
@@ -35056,6 +35426,11 @@ return {
 			name="Crypt Keeper",
 			orbit=1,
 			orbitIndex=6,
+			recipe={
+				[1]="Isolation",
+				[2]="Disgust",
+				[3]="Greed"
+			},
 			skill=4810,
 			stats={
 				[1]="Every 3 seconds, Consume a Corpse in your Presence to gain 1 Defiler"
@@ -35275,6 +35650,11 @@ return {
 			name="Deep Chalice",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Ire",
+				[2]="Ire",
+				[3]="Guilt"
+			},
 			skill=4914,
 			stats={
 				[1]="+8% to Cold Resistance",
@@ -35318,6 +35698,11 @@ return {
 			name="Dependable Ward",
 			orbit=2,
 			orbitIndex=0,
+			recipe={
+				[1]="Ire",
+				[2]="Fear",
+				[3]="Envy"
+			},
 			skill=4931,
 			stats={
 				[1]="+8% to Chaos Resistance",
@@ -35365,6 +35750,11 @@ return {
 			name="Heavy Frost",
 			orbit=7,
 			orbitIndex=2,
+			recipe={
+				[1]="Despair",
+				[2]="Fear",
+				[3]="Paranoia"
+			},
 			skill=4959,
 			stats={
 				[1]="20% increased Freeze Buildup",
@@ -35426,6 +35816,11 @@ return {
 			name="Flip the Script",
 			orbit=7,
 			orbitIndex=8,
+			recipe={
+				[1]="Ire",
+				[2]="Disgust",
+				[3]="Ire"
+			},
 			skill=4985,
 			stats={
 				[1]="Recover 50% of maximum Life when you Heavy Stun a Rare or Unique Enemy"
@@ -35469,6 +35864,11 @@ return {
 			name="Seeing Stars",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Ire",
+				[2]="Guilt",
+				[3]="Paranoia"
+			},
 			skill=5009,
 			stats={
 				[1]="20% increased Stun Buildup",
@@ -35732,6 +36132,11 @@ return {
 			name="Bond of the Wolf",
 			orbit=3,
 			orbitIndex=6,
+			recipe={
+				[1]="Paranoia",
+				[2]="Paranoia",
+				[3]="Envy"
+			},
 			skill=5191,
 			stats={
 				[1]="6% increased Attack Speed",
@@ -35748,6 +36153,11 @@ return {
 			name="Dissimulation",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Isolation",
+				[2]="Paranoia",
+				[3]="Suffering"
+			},
 			skill=5207,
 			stats={
 				[1]="15% increased Light Radius",
@@ -35769,6 +36179,11 @@ return {
 			name="Escape Strategy",
 			orbit=3,
 			orbitIndex=19,
+			recipe={
+				[1]="Despair",
+				[2]="Paranoia",
+				[3]="Despair"
+			},
 			skill=5227,
 			stats={
 				[1]="100% increased Evasion Rating if you have been Hit Recently",
@@ -35815,6 +36230,11 @@ return {
 			name="Echoing Frost",
 			orbit=7,
 			orbitIndex=20,
+			recipe={
+				[1]="Suffering",
+				[2]="Guilt",
+				[3]="Greed"
+			},
 			skill=5257,
 			stats={
 				[1]="30% increased Elemental Damage if you've Chilled an Enemy Recently"
@@ -35834,6 +36254,11 @@ return {
 			name="Shredding Force",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Guilt",
+				[2]="Isolation",
+				[3]="Greed"
+			},
 			skill=5284,
 			stats={
 				[1]="10% increased Critical Damage Bonus for each Enemy you've Pinned in the past 8 seconds"
@@ -35956,6 +36381,11 @@ return {
 			name="Crystallised Immunities",
 			orbit=2,
 			orbitIndex=8,
+			recipe={
+				[1]="Isolation",
+				[2]="Isolation",
+				[3]="Suffering"
+			},
 			skill=5332,
 			stats={
 				[1]="Gain immunity to an Elemental Ailment if you have more socketed Support Gems of one colour than any other:\nRed: Ignite\nGreen: Shock\nBlue: Chill"
@@ -35975,6 +36405,11 @@ return {
 			name="Shimmering Mirage",
 			orbit=7,
 			orbitIndex=7,
+			recipe={
+				[1]="Envy",
+				[2]="Despair",
+				[3]="Fear"
+			},
 			skill=5335,
 			stats={
 				[1]="Add 30% of maximum Energy Shield to your Ailment Threshold",
@@ -36102,6 +36537,11 @@ return {
 			name="Channelled Heritage",
 			orbit=3,
 			orbitIndex=15,
+			recipe={
+				[1]="Envy",
+				[2]="Envy",
+				[3]="Fear"
+			},
 			skill=5410,
 			stats={
 				[1]="30% increased Area of Effect of Ancestrally Boosted Attacks"
@@ -36256,6 +36696,11 @@ return {
 			name="Kitava's Voracity",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Disgust",
+				[2]="Suffering",
+				[3]="Suffering"
+			},
 			skill=5580,
 			stats={
 				[1]="Enemies Cannot Leech Life From you while you have a Totem",
@@ -36280,6 +36725,11 @@ return {
 			name="Decrepifying Curse",
 			orbit=2,
 			orbitIndex=12,
+			recipe={
+				[1]="Isolation",
+				[2]="Envy",
+				[3]="Despair"
+			},
 			skill=5594,
 			stats={
 				[1]="20% increased duration of Ailments you inflict against Cursed enemies"
@@ -36299,6 +36749,11 @@ return {
 			name="Behemoth",
 			orbit=2,
 			orbitIndex=8,
+			recipe={
+				[1]="Fear",
+				[2]="Isolation",
+				[3]="Greed"
+			},
 			skill=5642,
 			stats={
 				[1]="3% increased maximum Life",
@@ -36343,6 +36798,11 @@ return {
 			name="Hinekora's Protection",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Envy",
+				[2]="Paranoia",
+				[3]="Fear"
+			},
 			skill=5660,
 			stats={
 				[1]="+10% to Chaos Resistance while you have a Totem",
@@ -36359,6 +36819,11 @@ return {
 			name="Endurance",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Guilt",
+				[2]="Isolation",
+				[3]="Envy"
+			},
 			skill=5663,
 			stats={
 				[1]="+1 to Maximum Endurance Charges"
@@ -36387,6 +36852,11 @@ return {
 			name="Chillproof",
 			orbit=2,
 			orbitIndex=14,
+			recipe={
+				[1]="Paranoia",
+				[2]="Disgust",
+				[3]="Disgust"
+			},
 			skill=5686,
 			stats={
 				[1]="10% increased Armour",
@@ -36498,6 +36968,11 @@ return {
 			name="Echoing Thunder",
 			orbit=7,
 			orbitIndex=4,
+			recipe={
+				[1]="Despair",
+				[2]="Suffering",
+				[3]="Ire"
+			},
 			skill=5703,
 			stats={
 				[1]="30% increased Elemental Damage if you've Shocked an Enemy Recently"
@@ -36599,6 +37074,11 @@ return {
 			name="Ancient Aegis",
 			orbit=7,
 			orbitIndex=4,
+			recipe={
+				[1]="Despair",
+				[2]="Paranoia",
+				[3]="Envy"
+			},
 			skill=5728,
 			stats={
 				[1]="60% increased Armour from Equipped Body Armour",
@@ -36712,6 +37192,11 @@ return {
 			name="Forager",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Ire",
+				[2]="Paranoia",
+				[3]="Guilt"
+			},
 			skill=5780,
 			stats={
 				[1]="50% increased Accuracy Rating if you've used a Life Flask in the past 8 seconds",
@@ -36771,6 +37256,11 @@ return {
 			name="Stand and Deliver",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Disgust",
+				[2]="Greed",
+				[3]="Isolation"
+			},
 			skill=5802,
 			stats={
 				[1]="Projectiles have 25% increased Critical Damage Bonus against Enemies within 2m",
@@ -37249,6 +37739,11 @@ return {
 			name="Core of the Guardian",
 			orbit=4,
 			orbitIndex=48,
+			recipe={
+				[1]="Paranoia",
+				[2]="Greed",
+				[3]="Fear"
+			},
 			skill=6133,
 			stats={
 				[1]="20% reduced maximum Energy Shield",
@@ -37304,6 +37799,11 @@ return {
 			name="Power Shots",
 			orbit=4,
 			orbitIndex=35,
+			recipe={
+				[1]="Paranoia",
+				[2]="Isolation",
+				[3]="Suffering"
+			},
 			skill=6178,
 			stats={
 				[1]="15% reduced Attack Speed with Crossbows",
@@ -37342,6 +37842,11 @@ return {
 			name="Rapier",
 			orbit=3,
 			orbitIndex=2,
+			recipe={
+				[1]="Fear",
+				[2]="Ire",
+				[3]="Disgust"
+			},
 			skill=6229,
 			stats={
 				[1]="30% increased Critical Damage Bonus with One Handed Melee Weapons",
@@ -37478,6 +37983,11 @@ return {
 			name="Stand Ground",
 			orbit=2,
 			orbitIndex=4,
+			recipe={
+				[1]="Greed",
+				[2]="Paranoia",
+				[3]="Guilt"
+			},
 			skill=6304,
 			stats={
 				[1]="Regenerate 1% of maximum Life per second while affected by any Damaging Ailment",
@@ -37594,6 +38104,11 @@ return {
 			name="Vial of Blood",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Paranoia",
+				[2]="Despair",
+				[3]="Greed"
+			},
 			skill=6475,
 			stats={
 				[1]="30% increased amount of Life Leeched if you've used a Life Flask in the past 8 seconds"
@@ -37662,6 +38177,11 @@ return {
 			name="Cacophony",
 			orbit=4,
 			orbitIndex=5,
+			recipe={
+				[1]="Isolation",
+				[2]="Guilt",
+				[3]="Fear"
+			},
 			skill=6514,
 			stats={
 				[1]="40% increased Damage with Warcries",
@@ -37760,6 +38280,11 @@ return {
 			name="Burning Strikes",
 			orbit=4,
 			orbitIndex=59,
+			recipe={
+				[1]="Envy",
+				[2]="Disgust",
+				[3]="Isolation"
+			},
 			skill=6544,
 			stats={
 				[1]="Gain 12% of Physical Damage as Extra Fire Damage"
@@ -37859,6 +38384,11 @@ return {
 			name="Aggravation",
 			orbit=3,
 			orbitIndex=17,
+			recipe={
+				[1]="Despair",
+				[2]="Suffering",
+				[3]="Envy"
+			},
 			skill=6655,
 			stats={
 				[1]="Attack Hits Aggravate any Bleeding on targets which is older than 4 seconds"
@@ -37892,6 +38422,11 @@ return {
 			name="Ancestral Blockade",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Envy",
+				[2]="Guilt",
+				[3]="Despair"
+			},
 			skill=6681,
 			stats={
 				[1]="8% of Damage from Hits is taken from your nearest Totem's Life before you",
@@ -38681,6 +39216,11 @@ return {
 			name="Reusable Ammunition",
 			orbit=4,
 			orbitIndex=19,
+			recipe={
+				[1]="Paranoia",
+				[2]="Isolation",
+				[3]="Despair"
+			},
 			skill=7062,
 			stats={
 				[1]="Bolts fired by Crossbow Attacks have 30% chance to not\nexpend Ammunition if you've Reloaded Recently"
@@ -38833,6 +39373,11 @@ return {
 			name="Dangerous Blossom",
 			orbit=6,
 			orbitIndex=63,
+			recipe={
+				[1]="Paranoia",
+				[2]="Envy",
+				[3]="Isolation"
+			},
 			skill=7128,
 			stats={
 				[1]="Gain 10% of Damage as Extra Physical Damage"
@@ -38856,6 +39401,11 @@ return {
 			name="Stimulants",
 			orbit=5,
 			orbitIndex=45,
+			recipe={
+				[1]="Despair",
+				[2]="Greed",
+				[3]="Greed"
+			},
 			skill=7163,
 			stats={
 				[1]="10% increased Attack Speed if you've used a Flask in the past 8 seconds"
@@ -39038,6 +39588,11 @@ return {
 			name="Electrocuting Exposure",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Fear",
+				[2]="Fear",
+				[3]="Ire"
+			},
 			skill=7275,
 			stats={
 				[1]="Gain 25% of Physical Damage as Extra Lightning Damage against Electrocuted Enemies"
@@ -39084,6 +39639,11 @@ return {
 			name="Echoing Pulse",
 			orbit=7,
 			orbitIndex=8,
+			recipe={
+				[1]="Fear",
+				[2]="Envy",
+				[3]="Ire"
+			},
 			skill=7302,
 			stats={
 				[1]="Echoed Spells have 25% increased Area of Effect"
@@ -39116,6 +39676,11 @@ return {
 			name="Abasement",
 			orbit=7,
 			orbitIndex=23,
+			recipe={
+				[1]="Paranoia",
+				[2]="Despair",
+				[3]="Fear"
+			},
 			skill=7338,
 			stats={
 				[1]="20% increased Stun Recovery",
@@ -39136,6 +39701,11 @@ return {
 			name="Ignore Pain",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Despair",
+				[2]="Fear",
+				[3]="Suffering"
+			},
 			skill=7341,
 			stats={
 				[1]="Gain 3 Rage when Hit by an Enemy",
@@ -39276,6 +39846,11 @@ return {
 			name="Retaliation",
 			orbit=3,
 			orbitIndex=10,
+			recipe={
+				[1]="Ire",
+				[2]="Fear",
+				[3]="Suffering"
+			},
 			skill=7395,
 			stats={
 				[1]="75% increased Thorns damage if you've Blocked Recently"
@@ -39377,6 +39952,11 @@ return {
 			name="Splinters",
 			orbit=7,
 			orbitIndex=18,
+			recipe={
+				[1]="Envy",
+				[2]="Paranoia",
+				[3]="Despair"
+			},
 			skill=7449,
 			stats={
 				[1]="30% increased Stun Buildup",
@@ -39517,6 +40097,11 @@ return {
 			name="Encompassing Domain",
 			orbit=2,
 			orbitIndex=4,
+			recipe={
+				[1]="Fear",
+				[2]="Disgust",
+				[3]="Envy"
+			},
 			skill=7542,
 			stats={
 				[1]="10% increased Area Damage",
@@ -39633,6 +40218,11 @@ return {
 			name="Rapid Strike",
 			orbit=3,
 			orbitIndex=8,
+			recipe={
+				[1]="Ire",
+				[2]="Fear",
+				[3]="Fear"
+			},
 			skill=7604,
 			stats={
 				[1]="+30 to Accuracy Rating",
@@ -39732,6 +40322,11 @@ return {
 			name="Pierce the Heart",
 			orbit=6,
 			orbitIndex=21,
+			recipe={
+				[1]="Despair",
+				[2]="Isolation",
+				[3]="Paranoia"
+			},
 			skill=7651,
 			stats={
 				[1]="Arrows Pierce an additional Target"
@@ -39751,6 +40346,11 @@ return {
 			name="Crushing Fear",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Guilt",
+				[2]="Despair",
+				[3]="Paranoia"
+			},
 			skill=7668,
 			stats={
 				[1]="10% increased effect of Intimidate",
@@ -39775,6 +40375,11 @@ return {
 			name="Crypt Acolyte",
 			orbit=2,
 			orbitIndex=20,
+			recipe={
+				[1]="Guilt",
+				[2]="Paranoia",
+				[3]="Envy"
+			},
 			skill=7706,
 			stats={
 				[1]="+12% to Chaos Resistance",
@@ -39931,6 +40536,11 @@ return {
 			name="Breaking Point",
 			orbit=4,
 			orbitIndex=18,
+			recipe={
+				[1]="Fear",
+				[2]="Paranoia",
+				[3]="Fear"
+			},
 			skill=7777,
 			stats={
 				[1]="10% increased Duration of Elemental Ailments on Enemies",
@@ -39947,6 +40557,11 @@ return {
 			name="Touch of the Grave",
 			orbit=3,
 			orbitIndex=0,
+			recipe={
+				[1]="Greed",
+				[2]="Suffering",
+				[3]="Guilt"
+			},
 			skill=7782,
 			stats={
 				[1]="Physical Spell Critical Hits build Pin"
@@ -39986,6 +40601,11 @@ return {
 			name="Wild Storm",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Isolation",
+				[2]="Fear",
+				[3]="Isolation"
+			},
 			skill=7809,
 			stats={
 				[1]="Gain 4% of Damage as Extra Lightning Damage",
@@ -40003,6 +40623,11 @@ return {
 			name="The Fabled Stag",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Despair",
+				[2]="Paranoia",
+				[3]="Fear"
+			},
 			skill=7847,
 			stats={
 				[1]="40% increased Endurance, Frenzy and Power Charge Duration",
@@ -40537,6 +41162,11 @@ return {
 			name="Endless Circuit",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Isolation",
+				[2]="Despair",
+				[3]="Despair"
+			},
 			skill=8273,
 			stats={
 				[1]="25% chance on Consuming a Shock on an Enemy to reapply it"
@@ -40679,6 +41309,11 @@ return {
 			name="Empowering Remains",
 			orbit=7,
 			orbitIndex=0,
+			recipe={
+				[1]="Envy",
+				[2]="Ire",
+				[3]="Fear"
+			},
 			skill=8397,
 			stats={
 				[1]="40% increased Spell Damage if a Minion has been killed Recently"
@@ -40913,6 +41548,11 @@ return {
 			name="Ruin",
 			orbit=7,
 			orbitIndex=7,
+			recipe={
+				[1]="Greed",
+				[2]="Despair",
+				[3]="Suffering"
+			},
 			skill=8483,
 			stats={
 				[1]="35% increased Spell Area Damage",
@@ -41057,6 +41697,11 @@ return {
 			name="Planned Departure",
 			orbit=3,
 			orbitIndex=11,
+			recipe={
+				[1]="Despair",
+				[2]="Guilt",
+				[3]="Guilt"
+			},
 			skill=8531,
 			stats={
 				[1]="35% increased Critical Damage Bonus against Enemies that have exited your Presence Recently"
@@ -41149,6 +41794,11 @@ return {
 			name="Burning Nature",
 			orbit=4,
 			orbitIndex=54,
+			recipe={
+				[1]="Greed",
+				[2]="Isolation",
+				[3]="Greed"
+			},
 			skill=8554,
 			stats={
 				[1]="25% increased Fire Damage",
@@ -41341,6 +41991,11 @@ return {
 			name="Lavianga's Brew",
 			orbit=7,
 			orbitIndex=12,
+			recipe={
+				[1]="Fear",
+				[2]="Isolation",
+				[3]="Ire"
+			},
 			skill=8607,
 			stats={
 				[1]="30% increased Mana Cost Efficiency of Attacks if you've\nused a Mana Flask in the past 8 seconds"
@@ -41510,6 +42165,11 @@ return {
 			name="Reverberation",
 			orbit=3,
 			orbitIndex=14,
+			recipe={
+				[1]="Paranoia",
+				[2]="Guilt",
+				[3]="Fear"
+			},
 			skill=8660,
 			stats={
 				[1]="Spell Skills have 15% increased Area of Effect"
@@ -41673,6 +42333,11 @@ return {
 			name="Empowering Infusions",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Suffering",
+				[2]="Envy",
+				[3]="Guilt"
+			},
 			skill=8782,
 			stats={
 				[1]="35% increased Spell Damage if you have consumed an Elemental Infusion Recently"
@@ -41724,6 +42389,11 @@ return {
 			name="Sturdy Ally",
 			orbit=3,
 			orbitIndex=7,
+			recipe={
+				[1]="Fear",
+				[2]="Greed",
+				[3]="Despair"
+			},
 			skill=8791,
 			stats={
 				[1]="Companions gain your Strength",
@@ -41762,6 +42432,11 @@ return {
 			name="Multitasking",
 			orbit=2,
 			orbitIndex=0,
+			recipe={
+				[1]="Paranoia",
+				[2]="Disgust",
+				[3]="Fear"
+			},
 			skill=8810,
 			stats={
 				[1]="15% increased Skill Effect Duration",
@@ -41808,6 +42483,11 @@ return {
 			name="Readied Recovery",
 			orbit=7,
 			orbitIndex=11,
+			recipe={
+				[1]="Suffering",
+				[2]="Isolation",
+				[3]="Suffering"
+			},
 			skill=8827,
 			stats={
 				[1]="20% increased Damage while Leeching Life",
@@ -41828,6 +42508,11 @@ return {
 			name="Tempered Mind",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Isolation",
+				[2]="Despair",
+				[3]="Paranoia"
+			},
 			skill=8831,
 			stats={
 				[1]="15% increased effect of Fully Broken Armour",
@@ -41962,6 +42647,11 @@ return {
 			name="Unforgiving",
 			orbit=4,
 			orbitIndex=54,
+			recipe={
+				[1]="Isolation",
+				[2]="Greed",
+				[3]="Greed"
+			},
 			skill=8881,
 			stats={
 				[1]="+4 to Maximum Rage",
@@ -41978,6 +42668,11 @@ return {
 			name="Agile Sprinter",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Paranoia",
+				[2]="Fear",
+				[3]="Ire"
+			},
 			skill=8896,
 			stats={
 				[1]="100% increased Evasion Rating while Sprinting"
@@ -41993,6 +42688,11 @@ return {
 			name="Death from Afar",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Isolation",
+				[2]="Fear",
+				[3]="Guilt"
+			},
 			skill=8904,
 			stats={
 				[1]="Projectiles have 25% increased Critical Damage Bonus against Enemies further than 6m",
@@ -42028,6 +42728,11 @@ return {
 			name="Bashing Beast",
 			orbit=1,
 			orbitIndex=8,
+			recipe={
+				[1]="Despair",
+				[2]="Paranoia",
+				[3]="Disgust"
+			},
 			skill=8916,
 			stats={
 				[1]="Enemies you Heavy Stun while Shapeshifted are Intimidated for 6 seconds"
@@ -42065,6 +42770,11 @@ return {
 			name="Right Hand of Darkness",
 			orbit=4,
 			orbitIndex=44,
+			recipe={
+				[1]="Envy",
+				[2]="Isolation",
+				[3]="Suffering"
+			},
 			skill=8957,
 			stats={
 				[1]="Spells Gain 5% of Damage as extra Chaos Damage",
@@ -42192,6 +42902,11 @@ return {
 			name="Return to Nature",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Fear",
+				[2]="Guilt",
+				[3]="Ire"
+			},
 			skill=9009,
 			stats={
 				[1]="25% increased Damage if you've Killed Recently",
@@ -42231,6 +42946,11 @@ return {
 			name="Giantslayer",
 			orbit=1,
 			orbitIndex=11,
+			recipe={
+				[1]="Despair",
+				[2]="Isolation",
+				[3]="Despair"
+			},
 			skill=9020,
 			stats={
 				[1]="30% increased Damage with Hits against Rare and Unique Enemies",
@@ -42558,6 +43278,11 @@ return {
 			name="Escalation",
 			orbit=7,
 			orbitIndex=17,
+			recipe={
+				[1]="Isolation",
+				[2]="Greed",
+				[3]="Guilt"
+			},
 			skill=9187,
 			stats={
 				[1]="25% increased Warcry Speed",
@@ -42647,6 +43372,11 @@ return {
 			name="Mental Perseverance",
 			orbit=1,
 			orbitIndex=0,
+			recipe={
+				[1]="Ire",
+				[2]="Disgust",
+				[3]="Greed"
+			},
 			skill=9226,
 			stats={
 				[1]="10% of Damage is taken from Mana before Life",
@@ -42667,6 +43397,11 @@ return {
 			name="Focused Thrust",
 			orbit=2,
 			orbitIndex=4,
+			recipe={
+				[1]="Fear",
+				[2]="Ire",
+				[3]="Greed"
+			},
 			skill=9227,
 			stats={
 				[1]="75% increased Melee Damage with Spears while Surrounded",
@@ -42742,6 +43477,11 @@ return {
 			name="Coagulation",
 			orbit=4,
 			orbitIndex=60,
+			recipe={
+				[1]="Suffering",
+				[2]="Guilt",
+				[3]="Fear"
+			},
 			skill=9290,
 			stats={
 				[1]="Increases and reductions to Magnitude of Bleeding also apply to Blood Ground damage over time",
@@ -42787,6 +43527,11 @@ return {
 			name="Craving Slaughter",
 			orbit=2,
 			orbitIndex=23,
+			recipe={
+				[1]="Ire",
+				[2]="Despair",
+				[3]="Fear"
+			},
 			skill=9323,
 			stats={
 				[1]="+15 maximum Rage if you've used a Skill that Requires Glory in the past 20 seconds"
@@ -42820,6 +43565,11 @@ return {
 			name="Spirit of the Bear",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Greed",
+				[2]="Envy",
+				[3]="Despair"
+			},
 			skill=9328,
 			stats={
 				[1]="50% increased Damage against Immobilised Enemies while Shapeshifted",
@@ -42959,6 +43709,11 @@ return {
 			name="Piercing Ice",
 			orbit=2,
 			orbitIndex=20,
+			recipe={
+				[1]="Isolation",
+				[2]="Guilt",
+				[3]="Disgust"
+			},
 			skill=9421,
 			stats={
 				[1]="Damage Penetrates 15% Cold Resistance",
@@ -43038,6 +43793,11 @@ return {
 			name="One with the Storm",
 			orbit=6,
 			orbitIndex=39,
+			recipe={
+				[1]="Isolation",
+				[2]="Suffering",
+				[3]="Disgust"
+			},
 			skill=9444,
 			stats={
 				[1]="Quarterstaff Skills that consume Power Charges count as consuming an additional Power Charge"
@@ -43074,6 +43834,11 @@ return {
 			name="Catapult",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Envy",
+				[2]="Disgust",
+				[3]="Guilt"
+			},
 			skill=9472,
 			stats={
 				[1]="15% increased Projectile Speed",
@@ -43212,6 +43977,11 @@ return {
 			name="Brinerot Ferocity",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Suffering",
+				[2]="Ire",
+				[3]="Fear"
+			},
 			skill=9535,
 			stats={
 				[1]="4% increased Attack Speed",
@@ -43373,6 +44143,11 @@ return {
 			name="Mending Deflection",
 			orbit=2,
 			orbitIndex=18,
+			recipe={
+				[1]="Despair",
+				[2]="Envy",
+				[3]="Fear"
+			},
 			skill=9652,
 			stats={
 				[1]="20% faster start of Energy Shield Recharge when not on Full Life",
@@ -43479,6 +44254,11 @@ return {
 			name="Insulated Treads",
 			orbit=4,
 			orbitIndex=42,
+			recipe={
+				[1]="Ire",
+				[2]="Ire",
+				[3]="Ire"
+			},
 			skill=9736,
 			stats={
 				[1]="Gain Ailment Threshold equal to the lowest of Evasion and Armour on your Boots",
@@ -43701,6 +44481,11 @@ return {
 			name="Knight of Izaro",
 			orbit=4,
 			orbitIndex=42,
+			recipe={
+				[1]="Fear",
+				[2]="Isolation",
+				[3]="Disgust"
+			},
 			skill=9863,
 			stats={
 				[1]="+12% of Armour also applies to Elemental Damage",
@@ -43741,6 +44526,11 @@ return {
 			name="Heartstopping Presence",
 			orbit=3,
 			orbitIndex=4,
+			recipe={
+				[1]="Isolation",
+				[2]="Ire",
+				[3]="Suffering"
+			},
 			skill=9896,
 			stats={
 				[1]="Enemies in your Presence have 75% reduced Life Regeneration rate"
@@ -43760,6 +44550,11 @@ return {
 			name="Price of Freedom",
 			orbit=2,
 			orbitIndex=8,
+			recipe={
+				[1]="Envy",
+				[2]="Fear",
+				[3]="Ire"
+			},
 			skill=9908,
 			stats={
 				[1]="15% increased Cost Efficiency of Attacks",
@@ -43798,6 +44593,11 @@ return {
 			name="Embracing Frost",
 			orbit=4,
 			orbitIndex=36,
+			recipe={
+				[1]="Fear",
+				[2]="Fear",
+				[3]="Guilt"
+			},
 			skill=9928,
 			stats={
 				[1]="+1% to Maximum Cold Resistance",
@@ -43844,6 +44644,11 @@ return {
 			name="Feel the Earth",
 			orbit=4,
 			orbitIndex=69,
+			recipe={
+				[1]="Paranoia",
+				[2]="Suffering",
+				[3]="Disgust"
+			},
 			skill=9968,
 			stats={
 				[1]="40% increased Elemental Ailment Threshold",
@@ -44012,6 +44817,11 @@ return {
 			name="Repulsion",
 			orbit=2,
 			orbitIndex=4,
+			recipe={
+				[1]="Disgust",
+				[2]="Paranoia",
+				[3]="Despair"
+			},
 			skill=10029,
 			stats={
 				[1]="Area Skills have 20% chance to Knock Enemies Back on Hit",
@@ -44065,6 +44875,11 @@ return {
 			name="Greatsword",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Guilt",
+				[2]="Disgust",
+				[3]="Envy"
+			},
 			skill=10048,
 			stats={
 				[1]="+30% to Critical Damage Bonus with Two Handed Melee Weapons",
@@ -44374,6 +45189,11 @@ return {
 			},
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Contempt",
+				[2]="Envy",
+				[3]="Despair"
+			},
 			skill=10169,
 			stats={
 				[1]="50% increased Armour while Bleeding",
@@ -44424,6 +45244,11 @@ return {
 			name="Short Temper",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Disgust",
+				[2]="Guilt",
+				[3]="Ire"
+			},
 			skill=10201,
 			stats={
 				[1]="Gain 5 Rage on Melee Hit if you've spent a Frenzy Charge Recently"
@@ -44555,6 +45380,11 @@ return {
 			name="Javelin",
 			orbit=6,
 			orbitIndex=48,
+			recipe={
+				[1]="Greed",
+				[2]="Despair",
+				[3]="Disgust"
+			},
 			skill=10265,
 			stats={
 				[1]="40% increased Critical Damage Bonus with Spears"
@@ -44666,6 +45496,11 @@ return {
 			name="Overzealous",
 			orbit=5,
 			orbitIndex=30,
+			recipe={
+				[1]="Fear",
+				[2]="Despair",
+				[3]="Isolation"
+			},
 			skill=10295,
 			stats={
 				[1]="16% increased Cast Speed",
@@ -44735,6 +45570,11 @@ return {
 			name="Easy Going",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Suffering",
+				[2]="Paranoia",
+				[3]="Isolation"
+			},
 			skill=10315,
 			stats={
 				[1]="25% increased Reservation Efficiency of Companion Skills"
@@ -44954,6 +45794,11 @@ return {
 			name="Sudden Escalation",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Disgust",
+				[2]="Paranoia",
+				[3]="Fear"
+			},
 			skill=10398,
 			stats={
 				[1]="8% increased Cast Speed if you've dealt a Critical Hit Recently",
@@ -44998,6 +45843,11 @@ return {
 			name="Exposed to the Inferno",
 			orbit=1,
 			orbitIndex=7,
+			recipe={
+				[1]="Isolation",
+				[2]="Envy",
+				[3]="Disgust"
+			},
 			skill=10423,
 			stats={
 				[1]="Damage Penetrates 18% Fire Resistance",
@@ -45158,6 +46008,11 @@ return {
 			name="Necromantic Ward",
 			orbit=2,
 			orbitIndex=0,
+			recipe={
+				[1]="Guilt",
+				[2]="Envy",
+				[3]="Fear"
+			},
 			skill=10499,
 			stats={
 				[1]="20% increased Life Regeneration rate",
@@ -45183,6 +46038,11 @@ return {
 			name="Mighty Tower",
 			orbit=4,
 			orbitIndex=12,
+			recipe={
+				[1]="Paranoia",
+				[2]="Paranoia",
+				[3]="Despair"
+			},
 			skill=10500,
 			stats={
 				[1]="3% increased Damage with Shield Skills per 2% Chance to Block Attack Damage"
@@ -45366,6 +46226,11 @@ return {
 			name="Reaving",
 			orbit=4,
 			orbitIndex=51,
+			recipe={
+				[1]="Despair",
+				[2]="Ire",
+				[3]="Envy"
+			},
 			skill=10602,
 			stats={
 				[1]="8% increased Attack Speed with One Handed Weapons",
@@ -45386,6 +46251,11 @@ return {
 			name="Embodiment of Frost",
 			orbit=2,
 			orbitIndex=5,
+			recipe={
+				[1]="Paranoia",
+				[2]="Isolation",
+				[3]="Ire"
+			},
 			skill=10612,
 			stats={
 				[1]="Immune to Freeze and Chill while affected by an Archon Buff"
@@ -45542,6 +46412,11 @@ return {
 			name="Defensive Stance",
 			orbit=4,
 			orbitIndex=0,
+			recipe={
+				[1]="Disgust",
+				[2]="Fear",
+				[3]="Isolation"
+			},
 			skill=10681,
 			stats={
 				[1]="+4% to maximum Block chance"
@@ -45612,6 +46487,11 @@ return {
 			name="Emboldening Casts",
 			orbit=3,
 			orbitIndex=11,
+			recipe={
+				[1]="Greed",
+				[2]="Disgust",
+				[3]="Disgust"
+			},
 			skill=10727,
 			stats={
 				[1]="12% increased Attack Damage for each different Non-Instant Spell you've used in the past 8 seconds"
@@ -45719,6 +46599,11 @@ return {
 			name="Bloodthirsty",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Disgust",
+				[2]="Disgust",
+				[3]="Fear"
+			},
 			skill=10772,
 			stats={
 				[1]="20% increased amount of Life Leeched",
@@ -45740,6 +46625,11 @@ return {
 			name="Unyielding",
 			orbit=2,
 			orbitIndex=0,
+			recipe={
+				[1]="Disgust",
+				[2]="Envy",
+				[3]="Disgust"
+			},
 			skill=10774,
 			stats={
 				[1]="15% increased Attack Speed if you've been Hit Recently",
@@ -45854,6 +46744,11 @@ return {
 			name="Bestial Rage",
 			orbit=3,
 			orbitIndex=12,
+			recipe={
+				[1]="Ire",
+				[2]="Disgust",
+				[3]="Fear"
+			},
 			skill=10873,
 			stats={
 				[1]="Gain 1 Rage on Melee Hit",
@@ -46004,6 +46899,11 @@ return {
 			name="Strong Chin",
 			orbit=4,
 			orbitIndex=30,
+			recipe={
+				[1]="Paranoia",
+				[2]="Ire",
+				[3]="Guilt"
+			},
 			skill=10998,
 			stats={
 				[1]="Gain Stun Threshold equal to the lowest of Evasion and Armour on your Helmet",
@@ -46279,6 +47179,11 @@ return {
 			},
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Melancholy",
+				[2]="Ferocity",
+				[3]="Contempt"
+			},
 			sinister=true,
 			skill=11184,
 			stats={
@@ -46691,6 +47596,11 @@ return {
 			name="Volcanic Skin",
 			orbit=5,
 			orbitIndex=2,
+			recipe={
+				[1]="Suffering",
+				[2]="Isolation",
+				[3]="Paranoia"
+			},
 			skill=11366,
 			stats={
 				[1]="Gain 8% of Damage as Extra Fire Damage",
@@ -46711,6 +47621,11 @@ return {
 			name="Necrotic Touch",
 			orbit=1,
 			orbitIndex=10,
+			recipe={
+				[1]="Despair",
+				[2]="Despair",
+				[3]="Suffering"
+			},
 			skill=11376,
 			stats={
 				[1]="Enemies your Undead Minions Critically Hit have 75% reduced Life Regeneration Rate for 4 seconds"
@@ -46730,6 +47645,11 @@ return {
 			name="Molten Being",
 			orbit=5,
 			orbitIndex=8,
+			recipe={
+				[1]="Guilt",
+				[2]="Isolation",
+				[3]="Disgust"
+			},
 			skill=11392,
 			stats={
 				[1]="Gain 5% of Damage as Extra Fire Damage",
@@ -47000,6 +47920,11 @@ return {
 			name="Sniper",
 			orbit=5,
 			orbitIndex=30,
+			recipe={
+				[1]="Isolation",
+				[2]="Suffering",
+				[3]="Despair"
+			},
 			skill=11526,
 			stats={
 				[1]="Arrows gain Critical Damage Bonus as they travel farther, up to\n50% increased Critical Damage Bonus after 7 metres"
@@ -47052,6 +47977,11 @@ return {
 			name="Spreading Shocks",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Guilt",
+				[2]="Disgust",
+				[3]="Disgust"
+			},
 			skill=11578,
 			stats={
 				[1]="Shocking Hits have a 50% chance to also Shock enemies in a 1.5 metre radius"
@@ -47226,6 +48156,11 @@ return {
 			name="Glaciated",
 			orbit=7,
 			orbitIndex=10,
+			recipe={
+				[1]="Greed",
+				[2]="Despair",
+				[3]="Greed"
+			},
 			skill=11645,
 			stats={
 				[1]="Fragment Skills have 10% increased Area of Effect per second of Detonation Time"
@@ -47586,6 +48521,11 @@ return {
 			name="The Spring Hare",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Disgust",
+				[2]="Despair",
+				[3]="Isolation"
+			},
 			skill=11774,
 			stats={
 				[1]="20% chance for Damage of Enemies Hitting you to be Unlucky",
@@ -47759,6 +48699,11 @@ return {
 			name="Heavy Ammunition",
 			orbit=7,
 			orbitIndex=8,
+			recipe={
+				[1]="Guilt",
+				[2]="Greed",
+				[3]="Greed"
+			},
 			skill=11826,
 			stats={
 				[1]="5% reduced Attack Speed",
@@ -47798,6 +48743,11 @@ return {
 			name="Dreamcatcher",
 			orbit=7,
 			orbitIndex=6,
+			recipe={
+				[1]="Disgust",
+				[2]="Suffering",
+				[3]="Fear"
+			},
 			skill=11838,
 			stats={
 				[1]="25% increased Spell Damage while on Full Energy Shield",
@@ -47930,6 +48880,11 @@ return {
 			name="Mauling Stuns",
 			orbit=7,
 			orbitIndex=23,
+			recipe={
+				[1]="Paranoia",
+				[2]="Guilt",
+				[3]="Suffering"
+			},
 			skill=11886,
 			stats={
 				[1]="40% increased Stun Buildup against enemies within 2 metres",
@@ -48480,6 +49435,11 @@ return {
 			name="Arsonist",
 			orbit=3,
 			orbitIndex=12,
+			recipe={
+				[1]="Isolation",
+				[2]="Greed",
+				[3]="Despair"
+			},
 			skill=12245,
 			stats={
 				[1]="Ignites you inflict deal Damage 18% faster"
@@ -48709,6 +49669,11 @@ return {
 			name="Flash Storm",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Paranoia",
+				[2]="Ire",
+				[3]="Isolation"
+			},
 			skill=12337,
 			stats={
 				[1]="30% increased chance to Shock",
@@ -48774,6 +49739,11 @@ return {
 			name="Temporal Mastery",
 			orbit=1,
 			orbitIndex=0,
+			recipe={
+				[1]="Paranoia",
+				[2]="Fear",
+				[3]="Disgust"
+			},
 			skill=12412,
 			stats={
 				[1]="16% increased Cooldown Recovery Rate"
@@ -49121,6 +50091,11 @@ return {
 			name="Harness the Elements",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Disgust",
+				[2]="Disgust",
+				[3]="Isolation"
+			},
 			skill=12611,
 			stats={
 				[1]="20% increased Damage for each type of Elemental Ailment on Enemy"
@@ -49140,6 +50115,11 @@ return {
 			name="Asceticism",
 			orbit=7,
 			orbitIndex=16,
+			recipe={
+				[1]="Isolation",
+				[2]="Ire",
+				[3]="Guilt"
+			},
 			skill=12661,
 			stats={
 				[1]="Stun Threshold is based on 30% of your Energy Shield instead of Life"
@@ -49190,6 +50170,11 @@ return {
 			name="Vale Shelter",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Greed",
+				[2]="Disgust",
+				[3]="Despair"
+			},
 			skill=12750,
 			stats={
 				[1]="Charms gain 0.2 charges per Second"
@@ -49385,6 +50370,11 @@ return {
 			name="Adaptable Assault",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Envy",
+				[2]="Guilt",
+				[3]="Envy"
+			},
 			skill=12822,
 			stats={
 				[1]="+0.4 metres to Melee Strike Range if you've dealt a Projectile Attack Hit in the past eight seconds",
@@ -49564,6 +50554,11 @@ return {
 			name="Sitting Duck",
 			orbit=7,
 			orbitIndex=20,
+			recipe={
+				[1]="Despair",
+				[2]="Despair",
+				[3]="Guilt"
+			},
 			skill=12906,
 			stats={
 				[1]="40% increased Attack Damage against Maimed Enemies",
@@ -49670,6 +50665,11 @@ return {
 			name="Lone Warrior",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Suffering",
+				[2]="Paranoia",
+				[3]="Disgust"
+			},
 			skill=12964,
 			stats={
 				[1]="Aura Skills have 14% increased Magnitudes",
@@ -49712,6 +50712,11 @@ return {
 			name="Warm the Heart",
 			orbit=4,
 			orbitIndex=21,
+			recipe={
+				[1]="Ire",
+				[2]="Suffering",
+				[3]="Fear"
+			},
 			skill=12998,
 			stats={
 				[1]="60% increased Freeze Threshold",
@@ -50494,6 +51499,11 @@ return {
 			name="Shadow Dancing",
 			orbit=4,
 			orbitIndex=60,
+			recipe={
+				[1]="Despair",
+				[2]="Guilt",
+				[3]="Despair"
+			},
 			skill=13457,
 			stats={
 				[1]="40% faster start of Energy Shield Recharge if you've been Stunned Recently",
@@ -50568,6 +51578,11 @@ return {
 			name="Punctured Lung",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Fear",
+				[2]="Guilt",
+				[3]="Greed"
+			},
 			skill=13482,
 			stats={
 				[1]="Enemies you Fully Armour Break cannot Regenerate Life",
@@ -50588,6 +51603,11 @@ return {
 			name="Unbreakable",
 			orbit=3,
 			orbitIndex=5,
+			recipe={
+				[1]="Ire",
+				[2]="Isolation",
+				[3]="Fear"
+			},
 			skill=13489,
 			stats={
 				[1]="15% increased Armour",
@@ -50667,6 +51687,11 @@ return {
 			name="Stormwalker",
 			orbit=7,
 			orbitIndex=12,
+			recipe={
+				[1]="Suffering",
+				[2]="Greed",
+				[3]="Fear"
+			},
 			skill=13515,
 			stats={
 				[1]="Gain 15% of Damage as Extra Lightning Damage while on Shocked Ground",
@@ -50691,6 +51716,11 @@ return {
 			name="Everlasting Glory",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Disgust",
+				[2]="Ire",
+				[3]="Suffering"
+			},
 			skill=13524,
 			stats={
 				[1]="Skills have a 15% chance to not consume Glory"
@@ -50728,6 +51758,11 @@ return {
 			name="Loose Flesh",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Ire",
+				[2]="Fear",
+				[3]="Greed"
+			},
 			skill=13542,
 			stats={
 				[1]="20% of Elemental Damage taken Recouped as Life"
@@ -50896,6 +51931,11 @@ return {
 			name="Rhythm of Ice",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Guilt",
+				[2]="Ire",
+				[3]="Guilt"
+			},
 			skill=13693,
 			stats={
 				[1]="20% increased Cold Damage",
@@ -50961,6 +52001,11 @@ return {
 			name="Curved Weapon",
 			orbit=4,
 			orbitIndex=40,
+			recipe={
+				[1]="Greed",
+				[2]="Fear",
+				[3]="Greed"
+			},
 			skill=13708,
 			stats={
 				[1]="15% increased Accuracy Rating",
@@ -51024,6 +52069,11 @@ return {
 			name="Silent Steps",
 			orbit=4,
 			orbitIndex=54,
+			recipe={
+				[1]="Disgust",
+				[2]="Suffering",
+				[3]="Envy"
+			},
 			skill=13724,
 			stats={
 				[1]="40% increased Critical Damage Bonus with Ambushing Skills",
@@ -51040,6 +52090,11 @@ return {
 			name="Lightning Quick",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Fear",
+				[2]="Fear",
+				[3]="Isolation"
+			},
 			skill=13738,
 			stats={
 				[1]="14% increased Lightning Damage",
@@ -51224,6 +52279,11 @@ return {
 			},
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Melancholy",
+				[2]="Suffering",
+				[3]="Despair"
+			},
 			skill=13844,
 			stats={
 				[1]="1% increased Chaos Damage over Time per 1% Capped Chaos Resistance"
@@ -51386,6 +52446,11 @@ return {
 			name="Precise Point",
 			orbit=5,
 			orbitIndex=10,
+			recipe={
+				[1]="Guilt",
+				[2]="Envy",
+				[3]="Despair"
+			},
 			skill=13895,
 			stats={
 				[1]="25% increased Damage with Spears",
@@ -51520,6 +52585,11 @@ return {
 			name="Split the Earth",
 			orbit=4,
 			orbitIndex=33,
+			recipe={
+				[1]="Isolation",
+				[2]="Paranoia",
+				[3]="Disgust"
+			},
 			skill=13980,
 			stats={
 				[1]="20% Surpassing chance for Mace Slam Skills you use yourself to cause an Aftershock"
@@ -51903,6 +52973,11 @@ return {
 			name="Hidden Hand",
 			orbit=2,
 			orbitIndex=3,
+			recipe={
+				[1]="Paranoia",
+				[2]="Ire",
+				[3]="Suffering"
+			},
 			skill=14258,
 			stats={
 				[1]="35% Surpassing Chance to gain a Puppet Master stack whenever you use a Command Skill"
@@ -51971,6 +53046,11 @@ return {
 			name="Pyromancer",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Guilt",
+				[2]="Guilt",
+				[3]="Guilt"
+			},
 			skill=14265,
 			stats={
 				[1]="20% increased Fire Damage",
@@ -52058,6 +53138,11 @@ return {
 			name="Sacrificial Blood",
 			orbit=2,
 			orbitIndex=14,
+			recipe={
+				[1]="Envy",
+				[2]="Greed",
+				[3]="Suffering"
+			},
 			skill=14294,
 			stats={
 				[1]="15% increased Life Cost of Skills",
@@ -52096,6 +53181,11 @@ return {
 			name="Arcane Blossom",
 			orbit=7,
 			orbitIndex=3,
+			recipe={
+				[1]="Envy",
+				[2]="Despair",
+				[3]="Despair"
+			},
 			skill=14324,
 			stats={
 				[1]="15% increased Mana Recovery rate"
@@ -52206,6 +53296,11 @@ return {
 			name="Deterioration",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Paranoia",
+				[2]="Paranoia",
+				[3]="Isolation"
+			},
 			skill=14343,
 			stats={
 				[1]="Damaging Ailments Cannot Be inflicted on you while you already have one",
@@ -52262,6 +53357,11 @@ return {
 			name="Fuel the Fight",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Fear",
+				[2]="Despair",
+				[3]="Guilt"
+			},
 			skill=14383,
 			stats={
 				[1]="30% increased amount of Mana Leeched",
@@ -52739,6 +53839,11 @@ return {
 			},
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Contempt",
+				[2]="Isolation",
+				[3]="Isolation"
+			},
 			skill=14559,
 			stats={
 				[1]="When you create a Shade consume all your Power Charges to create an additional Shade per Power Charge consumed",
@@ -52848,6 +53953,11 @@ return {
 			name="Specialised Shots",
 			orbit=3,
 			orbitIndex=6,
+			recipe={
+				[1]="Guilt",
+				[2]="Guilt",
+				[3]="Suffering"
+			},
 			skill=14602,
 			stats={
 				[1]="15% increased Bolt Speed",
@@ -53185,6 +54295,11 @@ return {
 			name="Warlord Leader",
 			orbit=2,
 			orbitIndex=6,
+			recipe={
+				[1]="Fear",
+				[2]="Fear",
+				[3]="Paranoia"
+			},
 			skill=14761,
 			stats={
 				[1]="Allies in your Presence deal 40% increased Damage",
@@ -53227,6 +54342,11 @@ return {
 			name="Bravado",
 			orbit=7,
 			orbitIndex=21,
+			recipe={
+				[1]="Suffering",
+				[2]="Guilt",
+				[3]="Despair"
+			},
 			skill=14777,
 			stats={
 				[1]="100% increased Stun Threshold during Empowered Attacks",
@@ -53285,6 +54405,11 @@ return {
 			name="Necrolyte",
 			orbit=2,
 			orbitIndex=22,
+			recipe={
+				[1]="Fear",
+				[2]="Fear",
+				[3]="Fear"
+			},
 			skill=14799,
 			stats={
 				[1]="Enemies you Kill inflict 20% of their Decay on another enemy within 3 metres"
@@ -53317,6 +54442,11 @@ return {
 			name="Grandstanding",
 			orbit=2,
 			orbitIndex=22,
+			recipe={
+				[1]="Paranoia",
+				[2]="Ire",
+				[3]="Envy"
+			},
 			skill=14865,
 			stats={
 				[1]="20% increased effect of Intimidate",
@@ -53428,6 +54558,11 @@ return {
 			name="Spiral into Mania",
 			orbit=2,
 			orbitIndex=4,
+			recipe={
+				[1]="Ire",
+				[2]="Envy",
+				[3]="Suffering"
+			},
 			skill=14934,
 			stats={
 				[1]="10% increased Cast Speed",
@@ -53452,6 +54587,11 @@ return {
 			name="Growing Swarm",
 			orbit=3,
 			orbitIndex=16,
+			recipe={
+				[1]="Guilt",
+				[2]="Paranoia",
+				[3]="Fear"
+			},
 			skill=14945,
 			stats={
 				[1]="Minions have 20% increased Area of Effect",
@@ -53596,6 +54736,11 @@ return {
 			name="Consistent Intake",
 			orbit=7,
 			orbitIndex=5,
+			recipe={
+				[1]="Guilt",
+				[2]="Greed",
+				[3]="Ire"
+			},
 			skill=15030,
 			stats={
 				[1]="15% increased Parried Debuff Magnitude",
@@ -53641,6 +54786,11 @@ return {
 			name="Power Conduction",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Guilt",
+				[2]="Suffering",
+				[3]="Suffering"
+			},
 			skill=15083,
 			stats={
 				[1]="25% increased Shock Duration",
@@ -53669,6 +54819,11 @@ return {
 			name="Boundless Growth",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Fear",
+				[2]="Paranoia",
+				[3]="Greed"
+			},
 			skill=15114,
 			stats={
 				[1]="Plants have a 20% chance to immediately Overgrow"
@@ -53904,6 +55059,11 @@ return {
 			name="Might of the Ossuary",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Fear",
+				[2]="Disgust",
+				[3]="Suffering"
+			},
 			skill=15287,
 			stats={
 				[1]="Hits ignore Physical Damage Reduction of Pinned Enemy Monsters"
@@ -54023,6 +55183,11 @@ return {
 			name="Hale Heart",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Despair",
+				[2]="Paranoia",
+				[3]="Greed"
+			},
 			skill=15374,
 			stats={
 				[1]="15% increased Life Recovery rate"
@@ -54124,6 +55289,11 @@ return {
 			name="Perpetual Motion",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Greed",
+				[2]="Disgust",
+				[3]="Paranoia"
+			},
 			skill=15435,
 			stats={
 				[1]="50% chance to Avoid being Stunned while Channelling",
@@ -54152,6 +55322,11 @@ return {
 			name="Endured Suffering",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Greed",
+				[2]="Guilt",
+				[3]="Fear"
+			},
 			skill=15443,
 			stats={
 				[1]="12% of Physical Damage taken Recouped as Life",
@@ -54348,6 +55523,11 @@ return {
 			name="Thrill of the Fight",
 			orbit=4,
 			orbitIndex=32,
+			recipe={
+				[1]="Despair",
+				[2]="Envy",
+				[3]="Suffering"
+			},
 			skill=15606,
 			stats={
 				[1]="Consuming Glory grants you 3% increased Attack damage per Glory consumed for 6 seconds, up to 60%"
@@ -54363,6 +55543,11 @@ return {
 			name="Heavy Drinker",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Envy",
+				[2]="Envy",
+				[3]="Envy"
+			},
 			skill=15617,
 			stats={
 				[1]="30% increased Life Recovery from Flasks",
@@ -54525,6 +55710,11 @@ return {
 			name="Shedding Skin",
 			orbit=3,
 			orbitIndex=10,
+			recipe={
+				[1]="Envy",
+				[2]="Ire",
+				[3]="Paranoia"
+			},
 			skill=15644,
 			stats={
 				[1]="40% increased Elemental Ailment Threshold",
@@ -54664,6 +55854,11 @@ return {
 			name="Conjurer's Cocktail",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Fear",
+				[2]="Paranoia",
+				[3]="Despair"
+			},
 			skill=15740,
 			stats={
 				[1]="30% chance to gain a random Elemental Infusion when you use a Mana Flask"
@@ -54855,6 +56050,11 @@ return {
 			name="Bhatair's Storm",
 			orbit=2,
 			orbitIndex=16,
+			recipe={
+				[1]="Guilt",
+				[2]="Fear",
+				[3]="Isolation"
+			},
 			skill=15825,
 			stats={
 				[1]="+12% of Armour also applies to Elemental Damage",
@@ -54877,6 +56077,11 @@ return {
 			name="Siphon",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Paranoia",
+				[2]="Envy",
+				[3]="Guilt"
+			},
 			skill=15829,
 			stats={
 				[1]="Recover 2% of maximum Mana on Kill",
@@ -55184,6 +56389,11 @@ return {
 			name="Building Toxins",
 			orbit=2,
 			orbitIndex=5,
+			recipe={
+				[1]="Greed",
+				[2]="Isolation",
+				[3]="Isolation"
+			},
 			skill=15986,
 			stats={
 				[1]="20% reduced Poison Duration",
@@ -55204,6 +56414,11 @@ return {
 			name="Embodiment of Lightning",
 			orbit=2,
 			orbitIndex=19,
+			recipe={
+				[1]="Isolation",
+				[2]="Paranoia",
+				[3]="Ire"
+			},
 			skill=15991,
 			stats={
 				[1]="Immune to Shock while affected by an Archon Buff"
@@ -55448,6 +56663,11 @@ return {
 			name="Deep Freeze",
 			orbit=3,
 			orbitIndex=10,
+			recipe={
+				[1]="Disgust",
+				[2]="Isolation",
+				[3]="Ire"
+			},
 			skill=16142,
 			stats={
 				[1]="20% increased Freeze Buildup",
@@ -55468,6 +56688,11 @@ return {
 			name="Inspiring Ally",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Ire",
+				[2]="Suffering",
+				[3]="Despair"
+			},
 			skill=16150,
 			stats={
 				[1]="Increases and Reductions to Companion Damage also apply to you"
@@ -55628,6 +56853,11 @@ return {
 			name="Ether Flow",
 			orbit=3,
 			orbitIndex=8,
+			recipe={
+				[1]="Envy",
+				[2]="Greed",
+				[3]="Envy"
+			},
 			skill=16256,
 			stats={
 				[1]="25% reduced Mana Regeneration Rate while stationary",
@@ -55710,6 +56940,11 @@ return {
 			name="A Thirst for More",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Despair",
+				[2]="Greed",
+				[3]="Paranoia"
+			},
 			skill=16330,
 			stats={
 				[1]="Recover 3% of maximum Life on Kill if you have used a Life Flask in the past 8 seconds"
@@ -56028,6 +57263,11 @@ return {
 			name="Mental Alacrity",
 			orbit=2,
 			orbitIndex=0,
+			recipe={
+				[1]="Fear",
+				[2]="Envy",
+				[3]="Paranoia"
+			},
 			skill=16466,
 			stats={
 				[1]="5% increased Cast Speed",
@@ -56185,6 +57425,11 @@ return {
 			name="Lingering Whispers",
 			orbit=7,
 			orbitIndex=12,
+			recipe={
+				[1]="Isolation",
+				[2]="Despair",
+				[3]="Envy"
+			},
 			skill=16499,
 			stats={
 				[1]="40% increased Curse Duration",
@@ -56340,6 +57585,11 @@ return {
 			name="Jack of all Trades",
 			orbit=5,
 			orbitIndex=24,
+			recipe={
+				[1]="Greed",
+				[2]="Fear",
+				[3]="Envy"
+			},
 			skill=16618,
 			stats={
 				[1]="2% increased Damage per 5 of your lowest Attribute"
@@ -56381,6 +57631,11 @@ return {
 			name="Impact Area",
 			orbit=2,
 			orbitIndex=20,
+			recipe={
+				[1]="Paranoia",
+				[2]="Envy",
+				[3]="Disgust"
+			},
 			skill=16626,
 			stats={
 				[1]="12% increased Area of Effect if you have Stunned an Enemy Recently",
@@ -56662,6 +57917,11 @@ return {
 			name="Efficient Casting",
 			orbit=7,
 			orbitIndex=0,
+			recipe={
+				[1]="Greed",
+				[2]="Paranoia",
+				[3]="Envy"
+			},
 			skill=16790,
 			stats={
 				[1]="15% increased Mana Regeneration Rate",
@@ -56690,6 +57950,11 @@ return {
 			name="Heart of the Brave",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Guilt",
+				[2]="Fear",
+				[3]="Fear"
+			},
 			skill=16820,
 			stats={
 				[1]="30% increased Armour if you have been Hit Recently",
@@ -56827,6 +58092,11 @@ return {
 			name="Arcane Nature",
 			orbit=7,
 			orbitIndex=1,
+			recipe={
+				[1]="Guilt",
+				[2]="Isolation",
+				[3]="Ire"
+			},
 			skill=16940,
 			stats={
 				[1]="12% increased Area of Effect while you have Arcane Surge",
@@ -56879,6 +58149,11 @@ return {
 			name="For Justice",
 			orbit=3,
 			orbitIndex=12,
+			recipe={
+				[1]="Suffering",
+				[2]="Suffering",
+				[3]="Paranoia"
+			},
 			skill=16981,
 			stats={
 				[1]="Boosted Skills have a 50% chance to Intimidate on hit",
@@ -56957,6 +58232,11 @@ return {
 			name="Blade Catcher",
 			orbit=2,
 			orbitIndex=12,
+			recipe={
+				[1]="Fear",
+				[2]="Envy",
+				[3]="Guilt"
+			},
 			skill=17029,
 			stats={
 				[1]="Defend with 200% of Armour against Critical Hits",
@@ -57315,6 +58595,11 @@ return {
 			name="General's Bindings",
 			orbit=3,
 			orbitIndex=8,
+			recipe={
+				[1]="Paranoia",
+				[2]="Fear",
+				[3]="Envy"
+			},
 			skill=17150,
 			stats={
 				[1]="Gain 8% of Evasion Rating as extra Armour"
@@ -57374,6 +58659,11 @@ return {
 			name="Silent Guardian",
 			orbit=3,
 			orbitIndex=9,
+			recipe={
+				[1]="Fear",
+				[2]="Greed",
+				[3]="Disgust"
+			},
 			skill=17229,
 			stats={
 				[1]="20% increased Elemental Ailment Threshold",
@@ -57483,6 +58773,11 @@ return {
 			name="Spell Haste",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Ire",
+				[2]="Guilt",
+				[3]="Isolation"
+			},
 			skill=17254,
 			stats={
 				[1]="15% increased Evasion Rating",
@@ -57525,6 +58820,11 @@ return {
 			name="Piercing Claw",
 			orbit=3,
 			orbitIndex=2,
+			recipe={
+				[1]="Greed",
+				[2]="Ire",
+				[3]="Despair"
+			},
 			skill=17260,
 			stats={
 				[1]="Damage Penetrates 15% of Enemy Elemental Resistances while Shapeshifted"
@@ -57617,6 +58917,11 @@ return {
 			name="Utility Ordnance",
 			orbit=7,
 			orbitIndex=6,
+			recipe={
+				[1]="Disgust",
+				[2]="Despair",
+				[3]="Envy"
+			},
 			skill=17303,
 			stats={
 				[1]="40% increased Cooldown Recovery Rate for Grenade Skills",
@@ -57659,6 +58964,11 @@ return {
 			name="Perforation",
 			orbit=2,
 			orbitIndex=23,
+			recipe={
+				[1]="Greed",
+				[2]="Greed",
+				[3]="Suffering"
+			},
 			skill=17330,
 			stats={
 				[1]="20% chance for Bleeding to be Aggravated when Inflicted against Enemies on Jagged Ground",
@@ -57679,6 +58989,11 @@ return {
 			name="Adrenaline Rush",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Disgust",
+				[2]="Ire",
+				[3]="Fear"
+			},
 			skill=17340,
 			stats={
 				[1]="4% increased Movement Speed if you've Killed Recently",
@@ -57809,6 +59124,11 @@ return {
 			name="Reaching Strike",
 			orbit=3,
 			orbitIndex=4,
+			recipe={
+				[1]="Isolation",
+				[2]="Paranoia",
+				[3]="Guilt"
+			},
 			skill=17372,
 			stats={
 				[1]="25% increased Melee Damage",
@@ -58103,6 +59423,11 @@ return {
 			name="Moment of Truth",
 			orbit=7,
 			orbitIndex=2,
+			recipe={
+				[1]="Ire",
+				[2]="Suffering",
+				[3]="Disgust"
+			},
 			skill=17548,
 			stats={
 				[1]="40% increased Critical Damage Bonus if you haven't dealt a Critical Hit Recently"
@@ -58212,6 +59537,11 @@ return {
 			name="Brother in Arms",
 			orbit=3,
 			orbitIndex=19,
+			recipe={
+				[1]="Ire",
+				[2]="Greed",
+				[3]="Suffering"
+			},
 			skill=17600,
 			stats={
 				[1]="Leeching Life from your Hits causes your Companion to also Leech the same amount of Life"
@@ -58322,6 +59652,11 @@ return {
 			name="Decisive Retreat",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Envy",
+				[2]="Envy",
+				[3]="Ire"
+			},
 			skill=17664,
 			stats={
 				[1]="35% increased Critical Damage Bonus against Enemies that have exited your Presence Recently"
@@ -58454,6 +59789,11 @@ return {
 			},
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Contempt",
+				[2]="Suffering",
+				[3]="Suffering"
+			},
 			skill=17696,
 			stats={
 				[1]="Grants 2 additional Skill Slots"
@@ -58598,6 +59938,11 @@ return {
 			name="Gelid Fangs",
 			orbit=7,
 			orbitIndex=10,
+			recipe={
+				[1]="Disgust",
+				[2]="Envy",
+				[3]="Suffering"
+			},
 			skill=17725,
 			stats={
 				[1]="Fragment Skills have 35% increased Freeze Buildup",
@@ -58728,6 +60073,11 @@ return {
 			name="Vengeance",
 			orbit=2,
 			orbitIndex=19,
+			recipe={
+				[1]="Guilt",
+				[2]="Fear",
+				[3]="Envy"
+			},
 			skill=17762,
 			stats={
 				[1]="10% of Thorns Damage Leeched as Life"
@@ -58849,6 +60199,11 @@ return {
 			name="Tactical Retreat",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Paranoia",
+				[2]="Disgust",
+				[3]="Despair"
+			},
 			skill=17825,
 			stats={
 				[1]="+0.5 metres to Dodge Roll distance while Surrounded",
@@ -58869,6 +60224,11 @@ return {
 			name="Escape Velocity",
 			orbit=4,
 			orbitIndex=0,
+			recipe={
+				[1]="Greed",
+				[2]="Disgust",
+				[3]="Suffering"
+			},
 			skill=17854,
 			stats={
 				[1]="3% increased Movement Speed",
@@ -58931,6 +60291,11 @@ return {
 			name="Volatile Grenades",
 			orbit=7,
 			orbitIndex=0,
+			recipe={
+				[1]="Paranoia",
+				[2]="Ire",
+				[3]="Despair"
+			},
 			skill=17882,
 			stats={
 				[1]="25% reduced Grenade Detonation Time"
@@ -59077,6 +60442,11 @@ return {
 			name="Careful Consideration",
 			orbit=3,
 			orbitIndex=7,
+			recipe={
+				[1]="Paranoia",
+				[2]="Paranoia",
+				[3]="Greed"
+			},
 			skill=17955,
 			stats={
 				[1]="30% reduced Evasion Rating if you have been Hit Recently",
@@ -59294,6 +60664,11 @@ return {
 			name="Breath of Ice",
 			orbit=4,
 			orbitIndex=54,
+			recipe={
+				[1]="Suffering",
+				[2]="Disgust",
+				[3]="Suffering"
+			},
 			skill=18086,
 			stats={
 				[1]="Damage Penetrates 15% Cold Resistance",
@@ -59395,6 +60770,11 @@ return {
 			name="Tempered Defences",
 			orbit=2,
 			orbitIndex=6,
+			recipe={
+				[1]="Fear",
+				[2]="Guilt",
+				[3]="Envy"
+			},
 			skill=18157,
 			stats={
 				[1]="25% increased Armour",
@@ -59673,6 +61053,11 @@ return {
 			name="Bleeding Out",
 			orbit=4,
 			orbitIndex=54,
+			recipe={
+				[1]="Despair",
+				[2]="Suffering",
+				[3]="Fear"
+			},
 			skill=18308,
 			stats={
 				[1]="Bleeding you inflict deals damage 10% faster",
@@ -59786,6 +61171,11 @@ return {
 			name="Torturer's Thrill",
 			orbit=3,
 			orbitIndex=0,
+			recipe={
+				[1]="Envy",
+				[2]="Fear",
+				[3]="Isolation"
+			},
 			skill=18357,
 			stats={
 				[1]="4% increased Impale Magnitude per Impale you have extracted in the past 8 seconds, up to 40%"
@@ -59871,6 +61261,11 @@ return {
 			name="Savoured Blood",
 			orbit=3,
 			orbitIndex=5,
+			recipe={
+				[1]="Despair",
+				[2]="Ire",
+				[3]="Ire"
+			},
 			skill=18397,
 			stats={
 				[1]="35% increased amount of Life Leeched",
@@ -59940,6 +61335,11 @@ return {
 			name="Tawhoa's Cultivation",
 			orbit=7,
 			orbitIndex=18,
+			recipe={
+				[1]="Envy",
+				[2]="Fear",
+				[3]="Paranoia"
+			},
 			skill=18419,
 			stats={
 				[1]="Regenerate 1% of maximum Life per second while you have a Totem",
@@ -60158,6 +61558,11 @@ return {
 			name="Lasting Trauma",
 			orbit=7,
 			orbitIndex=12,
+			recipe={
+				[1]="Suffering",
+				[2]="Paranoia",
+				[3]="Envy"
+			},
 			skill=18496,
 			stats={
 				[1]="5% reduced Attack Speed",
@@ -60183,6 +61588,11 @@ return {
 			name="Crushing Verdict",
 			orbit=7,
 			orbitIndex=16,
+			recipe={
+				[1]="Envy",
+				[2]="Suffering",
+				[3]="Ire"
+			},
 			skill=18505,
 			stats={
 				[1]="5% reduced Attack Speed",
@@ -61016,6 +62426,11 @@ return {
 			name="Ruinic Helm",
 			orbit=2,
 			orbitIndex=14,
+			recipe={
+				[1]="Paranoia",
+				[2]="Isolation",
+				[3]="Fear"
+			},
 			skill=18959,
 			stats={
 				[1]="+1 to Maximum Energy Shield per 8 Item Armour on Equipped Helmet"
@@ -61234,6 +62649,11 @@ return {
 			name="Arcane Intensity",
 			orbit=1,
 			orbitIndex=0,
+			recipe={
+				[1]="Disgust",
+				[2]="Fear",
+				[3]="Despair"
+			},
 			skill=19044,
 			stats={
 				[1]="3% increased Spell Damage per 100 maximum Mana"
@@ -61348,6 +62768,11 @@ return {
 			name="Potent Incantation",
 			orbit=1,
 			orbitIndex=8,
+			recipe={
+				[1]="Paranoia",
+				[2]="Paranoia",
+				[3]="Disgust"
+			},
 			skill=19125,
 			stats={
 				[1]="30% increased Spell Damage",
@@ -61394,6 +62819,11 @@ return {
 			name="Immaterial",
 			orbit=2,
 			orbitIndex=10,
+			recipe={
+				[1]="Ire",
+				[2]="Disgust",
+				[3]="Envy"
+			},
 			skill=19156,
 			stats={
 				[1]="50% increased Evasion Rating if Energy Shield Recharge has started in the past 2 seconds",
@@ -61457,6 +62887,11 @@ return {
 			name="Strike True",
 			orbit=6,
 			orbitIndex=40,
+			recipe={
+				[1]="Disgust",
+				[2]="Envy",
+				[3]="Paranoia"
+			},
 			skill=19183,
 			stats={
 				[1]="10% increased Area of Effect for Attacks",
@@ -61477,6 +62912,11 @@ return {
 			name="Grounded Chalice",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Guilt",
+				[2]="Ire",
+				[3]="Greed"
+			},
 			skill=19195,
 			stats={
 				[1]="+8% to Lightning Resistance",
@@ -61544,6 +62984,11 @@ return {
 			name="Deceptive Coin",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Fear",
+				[2]="Isolation",
+				[3]="Despair"
+			},
 			skill=19206,
 			stats={
 				[1]="+1 to Shade Limit",
@@ -61602,6 +63047,11 @@ return {
 			name="Projectile Bulwark",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Ire",
+				[2]="Fear",
+				[3]="Despair"
+			},
 			skill=19236,
 			stats={
 				[1]="30% increased Armour",
@@ -61697,6 +63147,11 @@ return {
 			name="Valako's Tempest",
 			orbit=6,
 			orbitIndex=0,
+			recipe={
+				[1]="Fear",
+				[2]="Disgust",
+				[3]="Isolation"
+			},
 			skill=19249,
 			stats={
 				[1]="Gain 10% of Damage as Extra Lightning Damage while you have a Totem",
@@ -61787,6 +63242,11 @@ return {
 			name="Precision Salvo",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Despair",
+				[2]="Envy",
+				[3]="Envy"
+			},
 			skill=19337,
 			stats={
 				[1]="8% increased Projectile Speed",
@@ -61910,6 +63370,11 @@ return {
 			name="Sweeping Flame",
 			orbit=2,
 			orbitIndex=0,
+			recipe={
+				[1]="Guilt",
+				[2]="Disgust",
+				[3]="Guilt"
+			},
 			skill=19391,
 			stats={
 				[1]="Damage Penetrates 15% Fire Resistance",
@@ -61976,6 +63441,11 @@ return {
 			name="Prolonged Assault",
 			orbit=2,
 			orbitIndex=8,
+			recipe={
+				[1]="Guilt",
+				[2]="Despair",
+				[3]="Suffering"
+			},
 			skill=19442,
 			stats={
 				[1]="16% increased Attack Damage",
@@ -62093,6 +63563,11 @@ return {
 			name="Favourable Odds",
 			orbit=2,
 			orbitIndex=4,
+			recipe={
+				[1]="Despair",
+				[2]="Greed",
+				[3]="Disgust"
+			},
 			skill=19546,
 			stats={
 				[1]="40% increased Ailment and Stun Threshold while Surrounded",
@@ -62178,6 +63653,11 @@ return {
 			name="Left Hand of Darkness",
 			orbit=4,
 			orbitIndex=29,
+			recipe={
+				[1]="Isolation",
+				[2]="Suffering",
+				[3]="Envy"
+			},
 			skill=19644,
 			stats={
 				[1]="Attacks Gain 5% of Damage as extra Chaos Damage",
@@ -62218,6 +63698,11 @@ return {
 			name="Cremation",
 			orbit=4,
 			orbitIndex=66,
+			recipe={
+				[1]="Isolation",
+				[2]="Disgust",
+				[3]="Isolation"
+			},
 			skill=19715,
 			stats={
 				[1]="Gain 6% of Elemental Damage as Extra Fire Damage",
@@ -62234,6 +63719,11 @@ return {
 			name="Thin Ice",
 			orbit=7,
 			orbitIndex=10,
+			recipe={
+				[1]="Suffering",
+				[2]="Ire",
+				[3]="Greed"
+			},
 			skill=19722,
 			stats={
 				[1]="20% increased Freeze Buildup",
@@ -62590,6 +64080,11 @@ return {
 			name="Endless Blizzard",
 			orbit=4,
 			orbitIndex=6,
+			recipe={
+				[1]="Isolation",
+				[2]="Suffering",
+				[3]="Fear"
+			},
 			skill=19955,
 			stats={
 				[1]="+1 to Level of all Cold Skills"
@@ -62665,6 +64160,11 @@ return {
 			name="Unleash Fire",
 			orbit=7,
 			orbitIndex=16,
+			recipe={
+				[1]="Disgust",
+				[2]="Guilt",
+				[3]="Greed"
+			},
 			skill=20008,
 			stats={
 				[1]="Projectiles deal 75% increased Damage against Heavy Stunned Enemies"
@@ -62738,6 +64238,11 @@ return {
 			name="Erraticism",
 			orbit=2,
 			orbitIndex=0,
+			recipe={
+				[1]="Despair",
+				[2]="Greed",
+				[3]="Guilt"
+			},
 			skill=20032,
 			stats={
 				[1]="16% increased Cast Speed if you've dealt a Critical Hit Recently",
@@ -62983,6 +64488,11 @@ return {
 			name="Splitting Ground",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Suffering",
+				[2]="Suffering",
+				[3]="Isolation"
+			},
 			skill=20251,
 			stats={
 				[1]="20% Surpassing Chance to create an additional Fissure",
@@ -63007,6 +64517,11 @@ return {
 			name="Frozen Claw",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Suffering",
+				[2]="Envy",
+				[3]="Ire"
+			},
 			skill=20289,
 			stats={
 				[1]="Gain 8% of Damage as Extra Cold Damage while Shapeshifted"
@@ -63106,6 +64621,11 @@ return {
 			name="Regenerative Flesh",
 			orbit=2,
 			orbitIndex=22,
+			recipe={
+				[1]="Greed",
+				[2]="Disgust",
+				[3]="Greed"
+			},
 			skill=20388,
 			stats={
 				[1]="8% of Damage taken Recouped as Life",
@@ -63181,6 +64701,11 @@ return {
 			name="Authority",
 			orbit=7,
 			orbitIndex=11,
+			recipe={
+				[1]="Greed",
+				[2]="Envy",
+				[3]="Suffering"
+			},
 			skill=20397,
 			stats={
 				[1]="10% increased Cooldown Recovery Rate",
@@ -63209,6 +64734,11 @@ return {
 			name="Reprisal",
 			orbit=4,
 			orbitIndex=31,
+			recipe={
+				[1]="Ire",
+				[2]="Despair",
+				[3]="Despair"
+			},
 			skill=20414,
 			stats={
 				[1]="25% increased Parried Debuff Magnitude"
@@ -63224,6 +64754,11 @@ return {
 			name="Grit",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Suffering",
+				[2]="Disgust",
+				[3]="Envy"
+			},
 			skill=20416,
 			stats={
 				[1]="20% chance when you gain an Endurance Charge to gain an additional Endurance Charge"
@@ -63327,6 +64862,11 @@ return {
 			},
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Ferocity",
+				[2]="Isolation",
+				[3]="Disgust"
+			},
 			skill=20495,
 			stats={
 				[1]="Withered also causes enemies to deal 1% reduced Damage"
@@ -63420,6 +64960,11 @@ return {
 			name="Cremating Cries",
 			orbit=3,
 			orbitIndex=14,
+			recipe={
+				[1]="Despair",
+				[2]="Suffering",
+				[3]="Paranoia"
+			},
 			skill=20511,
 			stats={
 				[1]="Empowered Attacks Gain 15% of Physical Damage as Extra Fire damage"
@@ -63457,6 +65002,11 @@ return {
 			name="Among the Hordes",
 			orbit=2,
 			orbitIndex=20,
+			recipe={
+				[1]="Suffering",
+				[2]="Greed",
+				[3]="Suffering"
+			},
 			skill=20558,
 			stats={
 				[1]="3% increased Movement Speed",
@@ -63605,6 +65155,11 @@ return {
 			name="Oath of the Brotherhood",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Paranoia",
+				[2]="Suffering",
+				[3]="Guilt"
+			},
 			skill=20677,
 			stats={
 				[1]="Collect all Remnants in your Presence when Stealth breaks",
@@ -63626,6 +65181,11 @@ return {
 			},
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Ferocity",
+				[2]="Isolation",
+				[3]="Despair"
+			},
 			skill=20686,
 			stats={
 				[1]="+5% to Quality of all Skills",
@@ -63942,6 +65502,11 @@ return {
 			name="Full Counter",
 			orbit=3,
 			orbitIndex=18,
+			recipe={
+				[1]="Guilt",
+				[2]="Guilt",
+				[3]="Greed"
+			},
 			skill=20827,
 			stats={
 				[1]="20% increased Parry Hit Area of Effect",
@@ -64191,6 +65756,11 @@ return {
 			name="Blinding Strike",
 			orbit=7,
 			orbitIndex=8,
+			recipe={
+				[1]="Envy",
+				[2]="Fear",
+				[3]="Envy"
+			},
 			skill=20916,
 			stats={
 				[1]="10% increased Stun Buildup",
@@ -64549,6 +66119,11 @@ return {
 			name="Fleshcrafting",
 			orbit=7,
 			orbitIndex=12,
+			recipe={
+				[1]="Isolation",
+				[2]="Greed",
+				[3]="Fear"
+			},
 			skill=21164,
 			stats={
 				[1]="Minions gain 15% of their maximum Life as Extra maximum Energy Shield",
@@ -64609,6 +66184,11 @@ return {
 			name="Explosive Impact",
 			orbit=3,
 			orbitIndex=8,
+			recipe={
+				[1]="Greed",
+				[2]="Disgust",
+				[3]="Fear"
+			},
 			skill=21206,
 			stats={
 				[1]="15% increased Area of Effect",
@@ -64640,6 +66220,11 @@ return {
 			name="Cirel of Tarth's Light",
 			orbit=7,
 			orbitIndex=10,
+			recipe={
+				[1]="Isolation",
+				[2]="Ire",
+				[3]="Paranoia"
+			},
 			skill=21213,
 			stats={
 				[1]="+10% of Armour also applies to Elemental Damage",
@@ -64749,6 +66334,11 @@ return {
 			},
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Melancholy",
+				[2]="Isolation",
+				[3]="Disgust"
+			},
 			skill=21251,
 			stats={
 				[1]="25% Chance to revive a random Permanent Minion whenever you use a Command Skill",
@@ -65044,6 +66634,11 @@ return {
 			name="The Quick Fox",
 			orbit=2,
 			orbitIndex=12,
+			recipe={
+				[1]="Isolation",
+				[2]="Despair",
+				[3]="Suffering"
+			},
 			skill=21349,
 			stats={
 				[1]="3% increased Movement Speed",
@@ -65098,6 +66693,11 @@ return {
 			name="Preemptive Strike",
 			orbit=7,
 			orbitIndex=9,
+			recipe={
+				[1]="Guilt",
+				[2]="Disgust",
+				[3]="Greed"
+			},
 			skill=21380,
 			stats={
 				[1]="Opening Blows have 45% increased Critical Damage Bonus"
@@ -65291,6 +66891,11 @@ return {
 			name="Breakage",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Fear",
+				[2]="Envy",
+				[3]="Greed"
+			},
 			skill=21453,
 			stats={
 				[1]="Break 60% increased Armour",
@@ -65382,6 +66987,11 @@ return {
 			name="Fervour",
 			orbit=2,
 			orbitIndex=16,
+			recipe={
+				[1]="Fear",
+				[2]="Guilt",
+				[3]="Isolation"
+			},
 			skill=21537,
 			stats={
 				[1]="+1 to Maximum Frenzy Charges"
@@ -65789,6 +67399,11 @@ return {
 			name="Impending Doom",
 			orbit=7,
 			orbitIndex=6,
+			recipe={
+				[1]="Envy",
+				[2]="Isolation",
+				[3]="Ire"
+			},
 			skill=21748,
 			stats={
 				[1]="40% faster Curse Activation",
@@ -65919,6 +67534,11 @@ return {
 			name="Pack Encouragement",
 			orbit=7,
 			orbitIndex=11,
+			recipe={
+				[1]="Isolation",
+				[2]="Disgust",
+				[3]="Despair"
+			},
 			skill=21784,
 			stats={
 				[1]="5% increased Attack Damage for each Minion in your Presence, up to a maximum of 80%"
@@ -66006,6 +67626,11 @@ return {
 			name="Blade Capacitor",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Disgust",
+				[2]="Ire",
+				[3]="Greed"
+			},
 			skill=21816,
 			stats={
 				[1]="35% increased Lightning Damage while at least 5 Buried Blades are in your Presence"
@@ -66065,6 +67690,11 @@ return {
 			name="Whispers from the Dark",
 			orbit=2,
 			orbitIndex=12,
+			recipe={
+				[1]="Despair",
+				[2]="Despair",
+				[3]="Isolation"
+			},
 			skill=21877,
 			stats={
 				[1]="Enemies within 2 metres of your Shades are Haunted"
@@ -66887,6 +68517,11 @@ return {
 			name="Fearful Paralysis",
 			orbit=2,
 			orbitIndex=1,
+			recipe={
+				[1]="Disgust",
+				[2]="Fear",
+				[3]="Ire"
+			},
 			skill=22532,
 			stats={
 				[1]="Enemies are Intimidated for 4 seconds when you Immobilise them"
@@ -67138,6 +68773,11 @@ return {
 			name="Irreparable",
 			orbit=7,
 			orbitIndex=4,
+			recipe={
+				[1]="Guilt",
+				[2]="Despair",
+				[3]="Disgust"
+			},
 			skill=22626,
 			stats={
 				[1]="100% increased Armour Break Duration"
@@ -67291,6 +68931,11 @@ return {
 			},
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Melancholy",
+				[2]="Suffering",
+				[3]="Suffering"
+			},
 			skill=22726,
 			stats={
 				[1]="Fully Broken Armour you inflict also increases Cold and Lightning Damage Taken from Hits"
@@ -67388,6 +69033,11 @@ return {
 			name="The Wild Cat",
 			orbit=2,
 			orbitIndex=0,
+			recipe={
+				[1]="Disgust",
+				[2]="Fear",
+				[3]="Guilt"
+			},
 			skill=22811,
 			stats={
 				[1]="Gain Deflection Rating equal to 12% of Evasion Rating",
@@ -67413,6 +69063,11 @@ return {
 			name="Barbed Head",
 			orbit=3,
 			orbitIndex=18,
+			recipe={
+				[1]="Greed",
+				[2]="Ire",
+				[3]="Paranoia"
+			},
 			skill=22817,
 			stats={
 				[1]="Bleeding you inflict deals damage 12% faster"
@@ -67484,6 +69139,11 @@ return {
 			name="Tainted Strike",
 			orbit=3,
 			orbitIndex=21,
+			recipe={
+				[1]="Ire",
+				[2]="Despair",
+				[3]="Greed"
+			},
 			skill=22864,
 			stats={
 				[1]="30% increased Critical Damage Bonus against Bleeding Enemies",
@@ -67682,6 +69342,11 @@ return {
 			name="Vigilance",
 			orbit=3,
 			orbitIndex=1,
+			recipe={
+				[1]="Guilt",
+				[2]="Envy",
+				[3]="Guilt"
+			},
 			skill=22967,
 			stats={
 				[1]="12% increased Block chance",
@@ -67890,6 +69555,11 @@ return {
 			name="Holy Protector",
 			orbit=3,
 			orbitIndex=16,
+			recipe={
+				[1]="Disgust",
+				[2]="Despair",
+				[3]="Suffering"
+			},
 			skill=23078,
 			stats={
 				[1]="Minions have 25% increased maximum Life",
@@ -68062,6 +69732,11 @@ return {
 			name="Trick Shot",
 			orbit=3,
 			orbitIndex=23,
+			recipe={
+				[1]="Suffering",
+				[2]="Isolation",
+				[3]="Guilt"
+			},
 			skill=23221,
 			stats={
 				[1]="Projectiles have 15% chance to Chain an additional time from terrain"
@@ -68077,6 +69752,11 @@ return {
 			name="Initiative",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Greed",
+				[2]="Ire",
+				[3]="Envy"
+			},
 			skill=23227,
 			stats={
 				[1]="Skills used while Readied Gain 5% of Damage as Extra Physical Damage",
@@ -68101,6 +69781,11 @@ return {
 			name="Bounty Hunter",
 			orbit=7,
 			orbitIndex=3,
+			recipe={
+				[1]="Despair",
+				[2]="Suffering",
+				[3]="Guilt"
+			},
 			skill=23244,
 			stats={
 				[1]="Recover 1% of maximum Life on Kill",
@@ -68363,6 +70048,11 @@ return {
 			name="Slippery Ice",
 			orbit=3,
 			orbitIndex=9,
+			recipe={
+				[1]="Despair",
+				[2]="Disgust",
+				[3]="Greed"
+			},
 			skill=23362,
 			stats={
 				[1]="25% reduced Effect of Chill on you",
@@ -68579,6 +70269,11 @@ return {
 			name="Chilled to the Bone",
 			orbit=4,
 			orbitIndex=54,
+			recipe={
+				[1]="Suffering",
+				[2]="Despair",
+				[3]="Despair"
+			},
 			skill=23427,
 			stats={
 				[1]="20% increased Chill Duration on Enemies",
@@ -68717,6 +70412,11 @@ return {
 			name="Champion of Theopolis",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Envy",
+				[2]="Despair",
+				[3]="Isolation"
+			},
 			skill=23537,
 			stats={
 				[1]="Gain Champion of Theopolis for 8 seconds when you enter a Blood Stance"
@@ -68732,6 +70432,11 @@ return {
 			name="Tawhoa's Overgrowth",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Isolation",
+				[2]="Guilt",
+				[3]="Suffering"
+			},
 			skill=23557,
 			stats={
 				[1]="Your Melee Totems can be Overgrown\n\nSkills used by Overgrown Totems have:\nFissures Branch an additional time\nStrikes deal Splash Damage\nSlams have 25% chance to cause an additional Aftershock"
@@ -68856,6 +70561,11 @@ return {
 			name="Self Immolation",
 			orbit=4,
 			orbitIndex=0,
+			recipe={
+				[1]="Suffering",
+				[2]="Despair",
+				[3]="Fear"
+			},
 			skill=23630,
 			stats={
 				[1]="Ignites you cause are reflected back to you",
@@ -68938,6 +70648,11 @@ return {
 			name="Emergency Cork",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Despair",
+				[2]="Greed",
+				[3]="Ire"
+			},
 			skill=23685,
 			stats={
 				[1]="Remove Corrupted Blood from you when you use a Life Flask",
@@ -69093,6 +70808,11 @@ return {
 			name="Spray and Pray",
 			orbit=4,
 			orbitIndex=38,
+			recipe={
+				[1]="Fear",
+				[2]="Greed",
+				[3]="Suffering"
+			},
 			skill=23736,
 			stats={
 				[1]="20% reduced Accuracy Rating while moving",
@@ -69131,6 +70851,11 @@ return {
 			name="Madness in the Bones",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Ire",
+				[2]="Paranoia",
+				[3]="Suffering"
+			},
 			skill=23738,
 			stats={
 				[1]="Gain 8% of Physical Damage as extra Chaos Damage"
@@ -69146,6 +70871,11 @@ return {
 			name="Alternating Current",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Ire",
+				[2]="Ire",
+				[3]="Suffering"
+			},
 			skill=23764,
 			stats={
 				[1]="25% increased Mana Regeneration Rate if you have Shocked an Enemy Recently",
@@ -69373,6 +71103,11 @@ return {
 			name="Ice Storm",
 			orbit=7,
 			orbitIndex=4,
+			recipe={
+				[1]="Paranoia",
+				[2]="Isolation",
+				[3]="Disgust"
+			},
 			skill=23907,
 			stats={
 				[1]="Gain 6% of Cold damage as Extra Lightning damage",
@@ -69468,6 +71203,11 @@ return {
 			name="Hinekora's Fury",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Envy",
+				[2]="Isolation",
+				[3]="Fear"
+			},
 			skill=23935,
 			stats={
 				[1]="Enemies killed by your Melee Totems have a 10% chance to Explode, dealing 25% of their maximum Life as Fire Damage"
@@ -69487,6 +71227,11 @@ return {
 			name="Glazed Flesh",
 			orbit=7,
 			orbitIndex=12,
+			recipe={
+				[1]="Isolation",
+				[2]="Fear",
+				[3]="Fear"
+			},
 			skill=23939,
 			stats={
 				[1]="4% of Damage Taken Recouped as Life, Mana and Energy Shield"
@@ -69510,6 +71255,11 @@ return {
 			name="Fortified Aegis",
 			orbit=7,
 			orbitIndex=20,
+			recipe={
+				[1]="Isolation",
+				[2]="Envy",
+				[3]="Ire"
+			},
 			skill=23940,
 			stats={
 				[1]="100% increased Armour, Evasion and Energy Shield from Equipped Shield"
@@ -69710,6 +71460,11 @@ return {
 			name="Immortal Infamy",
 			orbit=5,
 			orbitIndex=21,
+			recipe={
+				[1]="Envy",
+				[2]="Suffering",
+				[3]="Fear"
+			},
 			skill=24062,
 			stats={
 				[1]="6% increased Life Recovery rate",
@@ -69749,6 +71504,11 @@ return {
 			name="Everlasting Infusions",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Guilt",
+				[2]="Suffering",
+				[3]="Despair"
+			},
 			skill=24087,
 			stats={
 				[1]="Skills have 10% chance to not remove Elemental Infusions but still count as consuming them"
@@ -69768,6 +71528,11 @@ return {
 			name="Mental Toughness",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Envy",
+				[2]="Fear",
+				[3]="Greed"
+			},
 			skill=24120,
 			stats={
 				[1]="18% increased Mana Regeneration Rate",
@@ -69966,6 +71731,11 @@ return {
 			name="Time Manipulation",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Fear",
+				[2]="Despair",
+				[3]="Envy"
+			},
 			skill=24240,
 			stats={
 				[1]="Debuffs you inflict have 10% increased Slow Magnitude",
@@ -70183,6 +71953,11 @@ return {
 			name="Viridi's Will",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Ire",
+				[2]="Paranoia",
+				[3]="Despair"
+			},
 			skill=24344,
 			stats={
 				[1]="Skills that have consumed a Frenzy Charge Gain 15% of Damage as Extra Lightning Damage"
@@ -70246,6 +72021,11 @@ return {
 			name="Dekhara Swiftness",
 			orbit=7,
 			orbitIndex=3,
+			recipe={
+				[1]="Paranoia",
+				[2]="Greed",
+				[3]="Envy"
+			},
 			skill=24387,
 			stats={
 				[1]="3% increased Attack Speed",
@@ -70333,6 +72113,11 @@ return {
 			name="Ngamahu's Scorching",
 			orbit=7,
 			orbitIndex=22,
+			recipe={
+				[1]="Despair",
+				[2]="Greed",
+				[3]="Despair"
+			},
 			skill=24438,
 			stats={
 				[1]="Totems have 20% additional Physical Damage Reduction",
@@ -70410,6 +72195,11 @@ return {
 			name="Direct Approach",
 			orbit=3,
 			orbitIndex=17,
+			recipe={
+				[1]="Disgust",
+				[2]="Paranoia",
+				[3]="Paranoia"
+			},
 			skill=24483,
 			stats={
 				[1]="40% increased Critical Damage Bonus against Unique Enemies"
@@ -70429,6 +72219,11 @@ return {
 			name="Invocated Echoes",
 			orbit=4,
 			orbitIndex=0,
+			recipe={
+				[1]="Guilt",
+				[2]="Greed",
+				[3]="Isolation"
+			},
 			skill=24491,
 			stats={
 				[1]="Invocated Spells have 40% chance to consume half as much Energy"
@@ -70511,6 +72306,11 @@ return {
 			name="Fulmination",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Suffering",
+				[2]="Suffering",
+				[3]="Greed"
+			},
 			skill=24630,
 			stats={
 				[1]="80% increased Flammability Magnitude",
@@ -70606,6 +72406,11 @@ return {
 			name="Breath of Fire",
 			orbit=4,
 			orbitIndex=30,
+			recipe={
+				[1]="Fear",
+				[2]="Ire",
+				[3]="Isolation"
+			},
 			skill=24655,
 			stats={
 				[1]="Damage Penetrates 15% Fire Resistance",
@@ -70669,6 +72474,11 @@ return {
 			name="Brain Freeze",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Greed",
+				[2]="Ire",
+				[3]="Suffering"
+			},
 			skill=24721,
 			stats={
 				[1]="20% increased Cold Damage",
@@ -70689,6 +72499,11 @@ return {
 			name="Knight of Chitus",
 			orbit=4,
 			orbitIndex=32,
+			recipe={
+				[1]="Isolation",
+				[2]="Fear",
+				[3]="Envy"
+			},
 			skill=24736,
 			stats={
 				[1]="Gain Deflection Rating equal to 12% of Evasion Rating",
@@ -70728,6 +72543,11 @@ return {
 			name="Combat Prowess",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Ire",
+				[2]="Greed",
+				[3]="Envy"
+			},
 			skill=24753,
 			stats={
 				[1]="12% increased Skill Speed if you've consumed a Frenzy Charge in the past 8 seconds"
@@ -70747,6 +72567,11 @@ return {
 			name="Infusing Power",
 			orbit=7,
 			orbitIndex=17,
+			recipe={
+				[1]="Fear",
+				[2]="Paranoia",
+				[3]="Suffering"
+			},
 			skill=24764,
 			stats={
 				[1]="10% chance when collecting an Elemental Infusion to gain an\nadditional Elemental Infusion of the same type"
@@ -70774,6 +72599,11 @@ return {
 			name="Paranoia",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Guilt",
+				[2]="Ire",
+				[3]="Suffering"
+			},
 			skill=24766,
 			stats={
 				[1]="50% increased Surrounded Area of Effect"
@@ -71669,6 +73499,11 @@ return {
 			name="Waning Hindrances",
 			orbit=3,
 			orbitIndex=3,
+			recipe={
+				[1]="Greed",
+				[2]="Suffering",
+				[3]="Fear"
+			},
 			skill=25211,
 			stats={
 				[1]="Debuffs on you expire 25% faster"
@@ -71939,6 +73774,11 @@ return {
 			name="Resolute Reach",
 			orbit=2,
 			orbitIndex=10,
+			recipe={
+				[1]="Ire",
+				[2]="Disgust",
+				[3]="Despair"
+			},
 			skill=25361,
 			stats={
 				[1]="3% reduced Movement Speed",
@@ -71959,6 +73799,11 @@ return {
 			name="Chakra of Impact",
 			orbit=2,
 			orbitIndex=12,
+			recipe={
+				[1]="Greed",
+				[2]="Greed",
+				[3]="Despair"
+			},
 			skill=25362,
 			stats={
 				[1]="20% increased Attack Damage",
@@ -72156,6 +74001,11 @@ return {
 			name="Beef",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Fear",
+				[2]="Disgust",
+				[3]="Fear"
+			},
 			skill=25482,
 			stats={
 				[1]="+25 to Strength"
@@ -72193,6 +74043,11 @@ return {
 			name="Overwhelm",
 			orbit=6,
 			orbitIndex=45,
+			recipe={
+				[1]="Despair",
+				[2]="Fear",
+				[3]="Envy"
+			},
 			skill=25513,
 			stats={
 				[1]="15% increased Stun Buildup",
@@ -72442,6 +74297,11 @@ return {
 			name="Sand in the Eyes",
 			orbit=1,
 			orbitIndex=5,
+			recipe={
+				[1]="Despair",
+				[2]="Despair",
+				[3]="Despair"
+			},
 			skill=25619,
 			stats={
 				[1]="9% increased Attack Speed",
@@ -72462,6 +74322,11 @@ return {
 			name="Meat Recycling",
 			orbit=7,
 			orbitIndex=16,
+			recipe={
+				[1]="Paranoia",
+				[2]="Despair",
+				[3]="Guilt"
+			},
 			skill=25620,
 			stats={
 				[1]="15% chance to not destroy Corpses when Consuming them"
@@ -72611,6 +74476,11 @@ return {
 			name="Thrill of Battle",
 			orbit=2,
 			orbitIndex=5,
+			recipe={
+				[1]="Guilt",
+				[2]="Suffering",
+				[3]="Ire"
+			},
 			skill=25711,
 			stats={
 				[1]="20% increased Attack Speed while Surrounded"
@@ -72671,6 +74541,11 @@ return {
 			name="Blazing Arms",
 			orbit=7,
 			orbitIndex=6,
+			recipe={
+				[1]="Suffering",
+				[2]="Envy",
+				[3]="Despair"
+			},
 			skill=25753,
 			stats={
 				[1]="16% increased Fire Damage",
@@ -72810,6 +74685,11 @@ return {
 			name="Rongokurai's Grace",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Fear",
+				[2]="Disgust",
+				[3]="Despair"
+			},
 			skill=25823,
 			stats={
 				[1]="50% more Armour from Equipped Boots while you have a Totem",
@@ -73048,6 +74928,11 @@ return {
 			name="Tenfold Attacks",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Greed",
+				[2]="Fear",
+				[3]="Guilt"
+			},
 			skill=25971,
 			stats={
 				[1]="4% increased Attack Speed",
@@ -73181,6 +75066,11 @@ return {
 			name="Bolstering Yell",
 			orbit=2,
 			orbitIndex=4,
+			recipe={
+				[1]="Suffering",
+				[2]="Disgust",
+				[3]="Paranoia"
+			},
 			skill=26070,
 			stats={
 				[1]="Empowered Attacks deal 30% increased Damage",
@@ -73295,6 +75185,11 @@ return {
 			name="Spirit of the Wyvern",
 			orbit=4,
 			orbitIndex=51,
+			recipe={
+				[1]="Ire",
+				[2]="Suffering",
+				[3]="Greed"
+			},
 			skill=26104,
 			stats={
 				[1]="20% increased Accuracy Rating while Shapeshifted",
@@ -73323,6 +75218,11 @@ return {
 			name="Kite Runner",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Ire",
+				[2]="Isolation",
+				[3]="Despair"
+			},
 			skill=26107,
 			stats={
 				[1]="3% increased Movement Speed",
@@ -73468,6 +75368,11 @@ return {
 			},
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Contempt",
+				[2]="Suffering",
+				[3]="Isolation"
+			},
 			skill=26214,
 			stats={
 				[1]="66% less effect of Archon Buffs on you",
@@ -73547,6 +75452,11 @@ return {
 			name="Giants Bellow",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Envy",
+				[2]="Despair",
+				[3]="Greed"
+			},
 			skill=26278,
 			stats={
 				[1]="15% increased Warcry Duration",
@@ -73588,6 +75498,11 @@ return {
 			name="Electrifying Nature",
 			orbit=4,
 			orbitIndex=28,
+			recipe={
+				[1]="Envy",
+				[2]="Greed",
+				[3]="Paranoia"
+			},
 			skill=26291,
 			stats={
 				[1]="25% increased Lightning Damage",
@@ -73721,6 +75636,11 @@ return {
 			name="Harsh Winter",
 			orbit=7,
 			orbitIndex=18,
+			recipe={
+				[1]="Fear",
+				[2]="Despair",
+				[3]="Ire"
+			},
 			skill=26331,
 			stats={
 				[1]="8% increased Cast Speed with Cold Skills",
@@ -73745,6 +75665,11 @@ return {
 			name="Ancestral Artifice",
 			orbit=1,
 			orbitIndex=0,
+			recipe={
+				[1]="Suffering",
+				[2]="Suffering",
+				[3]="Suffering"
+			},
 			skill=26339,
 			stats={
 				[1]="+1 to maximum number of Summoned Totems which use Melee Attacks",
@@ -73765,6 +75690,11 @@ return {
 			name="Primed to Explode",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Suffering",
+				[2]="Disgust",
+				[3]="Disgust"
+			},
 			skill=26356,
 			stats={
 				[1]="Detonator skills have 40% increased Area of Effect",
@@ -73789,6 +75719,11 @@ return {
 			name="Weary Traveller",
 			orbit=7,
 			orbitIndex=3,
+			recipe={
+				[1]="Paranoia",
+				[2]="Guilt",
+				[3]="Guilt"
+			},
 			skill=26363,
 			stats={
 				[1]="25% increased Life Recovery from Flasks",
@@ -73960,6 +75895,11 @@ return {
 			name="Refocus",
 			orbit=2,
 			orbitIndex=0,
+			recipe={
+				[1]="Paranoia",
+				[2]="Suffering",
+				[3]="Ire"
+			},
 			skill=26447,
 			stats={
 				[1]="20% increased Mana Regeneration Rate",
@@ -73997,6 +75937,11 @@ return {
 			name="Steadfast Resolve",
 			orbit=4,
 			orbitIndex=60,
+			recipe={
+				[1]="Guilt",
+				[2]="Isolation",
+				[3]="Paranoia"
+			},
 			skill=26479,
 			stats={
 				[1]="You cannot be Light Stunned if you've been Stunned Recently"
@@ -74030,6 +75975,11 @@ return {
 			name="Cold Nature",
 			orbit=4,
 			orbitIndex=5,
+			recipe={
+				[1]="Envy",
+				[2]="Fear",
+				[3]="Guilt"
+			},
 			skill=26518,
 			stats={
 				[1]="25% increased Cold Damage",
@@ -74117,6 +76067,11 @@ return {
 			name="Bone Spike",
 			orbit=4,
 			orbitIndex=12,
+			recipe={
+				[1]="Fear",
+				[2]="Despair",
+				[3]="Fear"
+			},
 			skill=26563,
 			stats={
 				[1]="Bone Spells remove 1 Defiler if able to gain 30% increased Critical Hit Chance"
@@ -74710,6 +76665,11 @@ return {
 			name="Archon of Undeath",
 			orbit=3,
 			orbitIndex=21,
+			recipe={
+				[1]="Guilt",
+				[2]="Suffering",
+				[3]="Isolation"
+			},
 			skill=26926,
 			stats={
 				[1]="15% chance to gain Archon of Undeath when you use a Command skill"
@@ -74864,6 +76824,11 @@ return {
 			name="Lust for Sacrifice",
 			orbit=7,
 			orbitIndex=6,
+			recipe={
+				[1]="Disgust",
+				[2]="Suffering",
+				[3]="Paranoia"
+			},
 			skill=27009,
 			stats={
 				[1]="50% increased Minion Damage while you have at least two different active Offerings"
@@ -74920,6 +76885,11 @@ return {
 			name="Ancestral Boon",
 			orbit=2,
 			orbitIndex=2,
+			recipe={
+				[1]="Envy",
+				[2]="Greed",
+				[3]="Ire"
+			},
 			skill=27049,
 			stats={
 				[1]="+30 to maximum Mana",
@@ -75111,6 +77081,11 @@ return {
 			name="Mass Hysteria",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Disgust",
+				[2]="Disgust",
+				[3]="Envy"
+			},
 			skill=27108,
 			stats={
 				[1]="Allies in your Presence have 6% increased Attack Speed",
@@ -75147,6 +77122,11 @@ return {
 			name="The Power Within",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Envy",
+				[2]="Paranoia",
+				[3]="Suffering"
+			},
 			skill=27176,
 			stats={
 				[1]="40% increased Critical Damage Bonus if you've gained a Power Charge Recently"
@@ -75283,6 +77263,11 @@ return {
 			name="Heavy Blade",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Greed",
+				[2]="Isolation",
+				[3]="Disgust"
+			},
 			skill=27290,
 			stats={
 				[1]="Sword Skills have 3% increased Area of Effect per Enemy killed Recently, up to a maximum of 30%"
@@ -75363,6 +77348,11 @@ return {
 			name="Vulgar Methods",
 			orbit=7,
 			orbitIndex=16,
+			recipe={
+				[1]="Ire",
+				[2]="Guilt",
+				[3]="Despair"
+			},
 			skill=27303,
 			stats={
 				[1]="10% reduced maximum Mana",
@@ -75450,6 +77440,11 @@ return {
 			name="Aspiring Genius",
 			orbit=7,
 			orbitIndex=23,
+			recipe={
+				[1]="Suffering",
+				[2]="Greed",
+				[3]="Greed"
+			},
 			skill=27388,
 			stats={
 				[1]="20% increased Mana Regeneration Rate",
@@ -75504,6 +77499,11 @@ return {
 			name="Prospero's Pact",
 			orbit=6,
 			orbitIndex=54,
+			recipe={
+				[1]="Isolation",
+				[2]="Envy",
+				[3]="Envy"
+			},
 			skill=27417,
 			stats={
 				[1]="Traps Triggered by breaking Stealth grant bonuses to the skills they Trigger based on order Triggered:\nFirst Trap: 11% chance for Damage with Hits to be Lucky\nSecond Trap: 33% chance for Damage with Hits to be Lucky\nThird Trap: 66% chance for Damage with Hits to be Lucky"
@@ -75565,6 +77565,11 @@ return {
 			name="Archon of the Storm",
 			orbit=3,
 			orbitIndex=21,
+			recipe={
+				[1]="Fear",
+				[2]="Isolation",
+				[3]="Guilt"
+			},
 			skill=27434,
 			stats={
 				[1]="Gain Elemental Archon after spending 100% of your Maximum Mana"
@@ -75643,6 +77648,11 @@ return {
 			name="Heavy Buffer",
 			orbit=4,
 			orbitIndex=24,
+			recipe={
+				[1]="Greed",
+				[2]="Paranoia",
+				[3]="Isolation"
+			},
 			skill=27491,
 			stats={
 				[1]="40% increased maximum Energy Shield",
@@ -75775,6 +77785,11 @@ return {
 			name="Material Solidification",
 			orbit=7,
 			orbitIndex=4,
+			recipe={
+				[1]="Envy",
+				[2]="Envy",
+				[3]="Isolation"
+			},
 			skill=27513,
 			stats={
 				[1]="Gain 8% of Damage as Extra Physical Damage",
@@ -75896,6 +77911,11 @@ return {
 			name="Touch the Arcane",
 			orbit=5,
 			orbitIndex=54,
+			recipe={
+				[1]="Despair",
+				[2]="Isolation",
+				[3]="Suffering"
+			},
 			skill=27626,
 			stats={
 				[1]="40% increased effect of Arcane Surge on you"
@@ -76044,6 +78064,11 @@ return {
 			name="Greatest Defence",
 			orbit=3,
 			orbitIndex=4,
+			recipe={
+				[1]="Suffering",
+				[2]="Fear",
+				[3]="Disgust"
+			},
 			skill=27687,
 			stats={
 				[1]="4% increased Attack Damage per 75 Item Armour and Evasion on Equipped Shield"
@@ -76064,6 +78089,11 @@ return {
 			},
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Melancholy",
+				[2]="Envy",
+				[3]="Fear"
+			},
 			skill=27704,
 			stats={
 				[1]="10% increased Attack Speed",
@@ -76217,6 +78247,11 @@ return {
 			name="Counterstancing",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Guilt",
+				[2]="Guilt",
+				[3]="Fear"
+			},
 			skill=27761,
 			stats={
 				[1]="Successfully Parrying a Melee Hit grants 40% increased damage to your next Projectile Attack",
@@ -76261,6 +78296,11 @@ return {
 			},
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Contempt",
+				[2]="Isolation",
+				[3]="Despair"
+			},
 			skill=27779,
 			stats={
 				[1]="Grant Elemental Archon to your Minions for 5 seconds when they Revive"
@@ -76377,6 +78417,11 @@ return {
 			name="General Electric",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Isolation",
+				[2]="Suffering",
+				[3]="Greed"
+			},
 			skill=27875,
 			stats={
 				[1]="40% increased chance to Shock",
@@ -76446,6 +78491,11 @@ return {
 			name="Polished Iron",
 			orbit=2,
 			orbitIndex=0,
+			recipe={
+				[1]="Paranoia",
+				[2]="Guilt",
+				[3]="Despair"
+			},
 			skill=27950,
 			stats={
 				[1]="25% increased Armour",
@@ -76685,6 +78735,11 @@ return {
 			name="Coming Calamity",
 			orbit=3,
 			orbitIndex=12,
+			recipe={
+				[1]="Disgust",
+				[2]="Isolation",
+				[3]="Suffering"
+			},
 			skill=28044,
 			stats={
 				[1]="40% increased Cold Damage while affected by Herald of Ice",
@@ -77016,6 +79071,11 @@ return {
 			name="Potent Port",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Paranoia",
+				[2]="Envy",
+				[3]="Ire"
+			},
 			skill=28195,
 			stats={
 				[1]="40% increased Mana Recovery from Flasks",
@@ -77235,6 +79295,11 @@ return {
 			name="Desensitisation",
 			orbit=3,
 			orbitIndex=4,
+			recipe={
+				[1]="Envy",
+				[2]="Suffering",
+				[3]="Greed"
+			},
 			skill=28267,
 			stats={
 				[1]="25% increased Critical Damage Bonus",
@@ -77277,6 +79342,11 @@ return {
 			name="Autumn Forest",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Greed",
+				[2]="Guilt",
+				[3]="Envy"
+			},
 			skill=28272,
 			stats={
 				[1]="Life Flasks gain 0.25 charges per Second",
@@ -77351,6 +79421,11 @@ return {
 			name="Hoarfrost",
 			orbit=3,
 			orbitIndex=22,
+			recipe={
+				[1]="Guilt",
+				[2]="Despair",
+				[3]="Ire"
+			},
 			skill=28329,
 			stats={
 				[1]="Fragment Skills fire 3 additional Projectiles if no Fragments have been triggered Recently",
@@ -77442,6 +79517,11 @@ return {
 			name="Invigorating Hate",
 			orbit=3,
 			orbitIndex=22,
+			recipe={
+				[1]="Envy",
+				[2]="Disgust",
+				[3]="Despair"
+			},
 			skill=28408,
 			stats={
 				[1]="Consume all Rage when Shapeshifting to Human form to recover 1% of maximum life per Rage Consumed"
@@ -77527,6 +79607,11 @@ return {
 			name="Frantic Swings",
 			orbit=7,
 			orbitIndex=15,
+			recipe={
+				[1]="Disgust",
+				[2]="Despair",
+				[3]="Despair"
+			},
 			skill=28441,
 			stats={
 				[1]="20% increased Blind Effect",
@@ -77647,6 +79732,11 @@ return {
 			name="Total Incineration",
 			orbit=7,
 			orbitIndex=1,
+			recipe={
+				[1]="Guilt",
+				[2]="Isolation",
+				[3]="Suffering"
+			},
 			skill=28482,
 			stats={
 				[1]="10% increased Ignite Duration on Enemies",
@@ -77788,6 +79878,11 @@ return {
 			name="The Molten One's Gift",
 			orbit=1,
 			orbitIndex=1,
+			recipe={
+				[1]="Guilt",
+				[2]="Suffering",
+				[3]="Greed"
+			},
 			skill=28542,
 			stats={
 				[1]="+10% to Fire Resistance",
@@ -77949,6 +80044,11 @@ return {
 			name="Roaring Cries",
 			orbit=2,
 			orbitIndex=6,
+			recipe={
+				[1]="Suffering",
+				[2]="Despair",
+				[3]="Greed"
+			},
 			skill=28613,
 			stats={
 				[1]="Warcries have a minimum of 10 Power"
@@ -78395,6 +80495,11 @@ return {
 			name="Primal Rage",
 			orbit=3,
 			orbitIndex=2,
+			recipe={
+				[1]="Suffering",
+				[2]="Guilt",
+				[3]="Paranoia"
+			},
 			skill=28892,
 			stats={
 				[1]="+12 to maximum Rage while Shapeshifted"
@@ -78483,6 +80588,11 @@ return {
 			name="Chakra of Rhythm",
 			orbit=2,
 			orbitIndex=0,
+			recipe={
+				[1]="Guilt",
+				[2]="Greed",
+				[3]="Despair"
+			},
 			skill=28963,
 			stats={
 				[1]="6% increased Attack Speed",
@@ -78503,6 +80613,11 @@ return {
 			name="Pure Power",
 			orbit=6,
 			orbitIndex=0,
+			recipe={
+				[1]="Suffering",
+				[2]="Guilt",
+				[3]="Suffering"
+			},
 			skill=28975,
 			stats={
 				[1]="10% more Maximum Lightning Damage"
@@ -79097,6 +81212,11 @@ return {
 			name="Strong Brew",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Ire",
+				[2]="Envy",
+				[3]="Greed"
+			},
 			skill=29274,
 			stats={
 				[1]="30% increased Life Recovery from Flasks",
@@ -79139,6 +81259,11 @@ return {
 			name="Deadly Invocations",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Isolation",
+				[2]="Ire",
+				[3]="Envy"
+			},
 			skill=29288,
 			stats={
 				[1]="Invocation Spells have 50% increased Critical Damage Bonus"
@@ -79158,6 +81283,11 @@ return {
 			name="Chakra of Thought",
 			orbit=1,
 			orbitIndex=1,
+			recipe={
+				[1]="Fear",
+				[2]="Disgust",
+				[3]="Guilt"
+			},
 			skill=29306,
 			stats={
 				[1]="8% of Damage is taken from Mana before Life",
@@ -79404,6 +81534,11 @@ return {
 			name="Sudden Infuriation",
 			orbit=5,
 			orbitIndex=60,
+			recipe={
+				[1]="Fear",
+				[2]="Suffering",
+				[3]="Isolation"
+			},
 			skill=29372,
 			stats={
 				[1]="4% chance that if you would gain Rage on Hit, you instead gain up to your maximum Rage"
@@ -79694,6 +81829,11 @@ return {
 			name="Cluster Bombs",
 			orbit=3,
 			orbitIndex=3,
+			recipe={
+				[1]="Suffering",
+				[2]="Isolation",
+				[3]="Disgust"
+			},
 			skill=29514,
 			stats={
 				[1]="50% increased Grenade Detonation Time",
@@ -79773,6 +81913,11 @@ return {
 			name="First Approach",
 			orbit=7,
 			orbitIndex=8,
+			recipe={
+				[1]="Paranoia",
+				[2]="Ire",
+				[3]="Fear"
+			},
 			skill=29527,
 			stats={
 				[1]="Cannot be Blinded while on Full Life",
@@ -79793,6 +81938,11 @@ return {
 			name="Solaris' Wrath",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Ire",
+				[2]="Despair",
+				[3]="Paranoia"
+			},
 			skill=29530,
 			stats={
 				[1]="Skills that have consumed a Frenzy Charge Gain 15% of Damage as Extra Fire Damage"
@@ -80041,6 +82191,11 @@ return {
 			name="Catalytic Trigger",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Suffering",
+				[2]="Disgust",
+				[3]="Fear"
+			},
 			skill=29726,
 			stats={
 				[1]="10% chance per Ailment on Enemies you kill to gain a Cooldown use of your Traps"
@@ -80064,6 +82219,11 @@ return {
 			name="Guttural Roar",
 			orbit=3,
 			orbitIndex=1,
+			recipe={
+				[1]="Paranoia",
+				[2]="Ire",
+				[3]="Disgust"
+			},
 			skill=29762,
 			stats={
 				[1]="25% increased Warcry Speed",
@@ -80134,6 +82294,11 @@ return {
 			name="Shocking Limit",
 			orbit=7,
 			orbitIndex=15,
+			recipe={
+				[1]="Paranoia",
+				[2]="Envy",
+				[3]="Fear"
+			},
 			skill=29800,
 			stats={
 				[1]="+1 to maximum Lightning Infusions"
@@ -80196,6 +82361,11 @@ return {
 			name="Fortified Flask",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Guilt",
+				[2]="Ire",
+				[3]="Envy"
+			},
 			skill=29875,
 			stats={
 				[1]="20% of Damage is taken from Mana before Life if you've\nused a Mana Flask in the past 8 seconds"
@@ -80215,6 +82385,11 @@ return {
 			name="Surging Beast",
 			orbit=1,
 			orbitIndex=8,
+			recipe={
+				[1]="Disgust",
+				[2]="Ire",
+				[3]="Disgust"
+			},
 			skill=29881,
 			stats={
 				[1]="Gain Arcane Surge when you Shapeshift to Human form after\nbeing Shapeshifted for at least 8 seconds"
@@ -80238,6 +82413,11 @@ return {
 			name="Finish Them",
 			orbit=7,
 			orbitIndex=21,
+			recipe={
+				[1]="Suffering",
+				[2]="Despair",
+				[3]="Guilt"
+			},
 			skill=29899,
 			stats={
 				[1]="40% increased Culling Strike Threshold against Immobilised Enemies"
@@ -80705,6 +82885,11 @@ return {
 			name="Wrapped Quiver",
 			orbit=7,
 			orbitIndex=15,
+			recipe={
+				[1]="Greed",
+				[2]="Suffering",
+				[3]="Envy"
+			},
 			skill=30132,
 			stats={
 				[1]="20% increased bonuses gained from Equipped Quiver"
@@ -81031,6 +83216,11 @@ return {
 			name="Master Fletching",
 			orbit=7,
 			orbitIndex=0,
+			recipe={
+				[1]="Fear",
+				[2]="Despair",
+				[3]="Disgust"
+			},
 			skill=30341,
 			stats={
 				[1]="20% increased bonuses gained from Equipped Quiver"
@@ -81134,6 +83324,11 @@ return {
 			name="Succour",
 			orbit=2,
 			orbitIndex=3,
+			recipe={
+				[1]="Disgust",
+				[2]="Despair",
+				[3]="Guilt"
+			},
 			skill=30392,
 			stats={
 				[1]="40% increased Life Regeneration rate if you've used a Life Flask in the past 8 seconds"
@@ -81174,6 +83369,11 @@ return {
 			name="Shattering Claws",
 			orbit=1,
 			orbitIndex=2,
+			recipe={
+				[1]="Fear",
+				[2]="Paranoia",
+				[3]="Envy"
+			},
 			skill=30395,
 			stats={
 				[1]="Fragments have a 20% chance to Detonate a second time"
@@ -81193,6 +83393,11 @@ return {
 			name="Efficient Contraptions",
 			orbit=7,
 			orbitIndex=16,
+			recipe={
+				[1]="Fear",
+				[2]="Paranoia",
+				[3]="Guilt"
+			},
 			skill=30408,
 			stats={
 				[1]="Hazards have 15% Surpassing Chance to Rearm"
@@ -81208,6 +83413,11 @@ return {
 			name="High Alert",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Ire",
+				[2]="Ire",
+				[3]="Greed"
+			},
 			skill=30456,
 			stats={
 				[1]="25% increased Stun Threshold while on Full Life",
@@ -81354,6 +83564,11 @@ return {
 			name="Dead can Dance",
 			orbit=5,
 			orbitIndex=61,
+			recipe={
+				[1]="Despair",
+				[2]="Fear",
+				[3]="Ire"
+			},
 			skill=30523,
 			stats={
 				[1]="Minions have 25% increased maximum Life",
@@ -81392,6 +83607,11 @@ return {
 			name="Electrified Claw",
 			orbit=7,
 			orbitIndex=23,
+			recipe={
+				[1]="Guilt",
+				[2]="Fear",
+				[3]="Suffering"
+			},
 			skill=30546,
 			stats={
 				[1]="Gain 8% of Damage as Extra Lightning Damage while Shapeshifted"
@@ -81487,6 +83707,11 @@ return {
 			name="Inner Faith",
 			orbit=2,
 			orbitIndex=4,
+			recipe={
+				[1]="Envy",
+				[2]="Greed",
+				[3]="Isolation"
+			},
 			skill=30562,
 			stats={
 				[1]="20% increased Evasion Rating",
@@ -81759,6 +83984,11 @@ return {
 			name="Entropic Incarnation",
 			orbit=2,
 			orbitIndex=2,
+			recipe={
+				[1]="Suffering",
+				[2]="Suffering",
+				[3]="Envy"
+			},
 			skill=30720,
 			stats={
 				[1]="Minions have +13% to Chaos Resistance",
@@ -82456,6 +84686,11 @@ return {
 			name="Lifelong Friend",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Despair",
+				[2]="Despair",
+				[3]="Ire"
+			},
 			skill=31129,
 			stats={
 				[1]="Minions Revive 35% faster if all your Minions are Companions"
@@ -82507,6 +84742,11 @@ return {
 			name="Falcon Technique",
 			orbit=5,
 			orbitIndex=51,
+			recipe={
+				[1]="Suffering",
+				[2]="Suffering",
+				[3]="Despair"
+			},
 			skill=31172,
 			stats={
 				[1]="1% increased Attack Speed per 20 Dexterity, up to a maximum of 12%"
@@ -82526,6 +84766,11 @@ return {
 			name="Grip of Evil",
 			orbit=2,
 			orbitIndex=22,
+			recipe={
+				[1]="Isolation",
+				[2]="Despair",
+				[3]="Ire"
+			},
 			skill=31175,
 			stats={
 				[1]="Minions have 40% increased Critical Damage Bonus"
@@ -82545,6 +84790,11 @@ return {
 			name="Unexpected Finesse",
 			orbit=4,
 			orbitIndex=12,
+			recipe={
+				[1]="Despair",
+				[2]="Greed",
+				[3]="Isolation"
+			},
 			skill=31189,
 			stats={
 				[1]="20% increased Attack Damage",
@@ -82797,6 +85047,11 @@ return {
 			name="Slow Burn",
 			orbit=2,
 			orbitIndex=18,
+			recipe={
+				[1]="Guilt",
+				[2]="Suffering",
+				[3]="Paranoia"
+			},
 			skill=31326,
 			stats={
 				[1]="20% increased Ignite Magnitude",
@@ -82839,6 +85094,11 @@ return {
 			name="Avalanche",
 			orbit=3,
 			orbitIndex=20,
+			recipe={
+				[1]="Envy",
+				[2]="Disgust",
+				[3]="Ire"
+			},
 			skill=31356,
 			stats={
 				[1]="Fragment Skills have 30% reduced Detonation Time",
@@ -82855,6 +85115,11 @@ return {
 			name="Primal Protection",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Guilt",
+				[2]="Greed",
+				[3]="Paranoia"
+			},
 			skill=31364,
 			stats={
 				[1]="40% increased Charm Effect Duration",
@@ -82920,6 +85185,11 @@ return {
 			name="Vocal Empowerment",
 			orbit=4,
 			orbitIndex=63,
+			recipe={
+				[1]="Isolation",
+				[2]="Isolation",
+				[3]="Despair"
+			},
 			skill=31373,
 			stats={
 				[1]="Warcries Empower an additional Attack"
@@ -83001,6 +85271,11 @@ return {
 			name="Catalysis",
 			orbit=2,
 			orbitIndex=8,
+			recipe={
+				[1]="Isolation",
+				[2]="Isolation",
+				[3]="Paranoia"
+			},
 			skill=31433,
 			stats={
 				[1]="20% increased Elemental Damage with Attacks",
@@ -83314,6 +85589,11 @@ return {
 			name="Iron Slippers",
 			orbit=2,
 			orbitIndex=0,
+			recipe={
+				[1]="Isolation",
+				[2]="Envy",
+				[3]="Guilt"
+			},
 			skill=31724,
 			stats={
 				[1]="+2 to Armour per 1 Item Energy Shield on Equipped Boots",
@@ -83348,6 +85628,11 @@ return {
 			name="Lockdown",
 			orbit=4,
 			orbitIndex=48,
+			recipe={
+				[1]="Guilt",
+				[2]="Despair",
+				[3]="Despair"
+			},
 			skill=31745,
 			stats={
 				[1]="60% increased Damage against Immobilised Enemies"
@@ -83389,6 +85674,11 @@ return {
 			name="Vivisection",
 			orbit=4,
 			orbitIndex=0,
+			recipe={
+				[1]="Disgust",
+				[2]="Fear",
+				[3]="Paranoia"
+			},
 			skill=31755,
 			stats={
 				[1]="You can apply +5 Maximum Impales on targets"
@@ -83503,6 +85793,11 @@ return {
 			name="Resurging Archon",
 			orbit=7,
 			orbitIndex=1,
+			recipe={
+				[1]="Envy",
+				[2]="Isolation",
+				[3]="Disgust"
+			},
 			skill=31773,
 			stats={
 				[1]="Archon recovery period expires 25% faster"
@@ -83607,6 +85902,11 @@ return {
 			name="Long Distance Relationship",
 			orbit=3,
 			orbitIndex=21,
+			recipe={
+				[1]="Guilt",
+				[2]="Envy",
+				[3]="Paranoia"
+			},
 			skill=31826,
 			stats={
 				[1]="30% increased Presence Area of Effect",
@@ -83839,6 +86139,11 @@ return {
 			name="Warding Fetish",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Fear",
+				[2]="Suffering",
+				[3]="Envy"
+			},
 			skill=31925,
 			stats={
 				[1]="30% increased Damage per Curse on you",
@@ -83972,6 +86277,11 @@ return {
 			name="Voll's Protection",
 			orbit=3,
 			orbitIndex=16,
+			recipe={
+				[1]="Isolation",
+				[2]="Paranoia",
+				[3]="Despair"
+			},
 			skill=31955,
 			stats={
 				[1]="+15% of Armour also applies to Elemental Damage",
@@ -84110,6 +86420,11 @@ return {
 			name="Primal Growth",
 			orbit=7,
 			orbitIndex=2,
+			recipe={
+				[1]="Envy",
+				[2]="Fear",
+				[3]="Fear"
+			},
 			skill=32071,
 			stats={
 				[1]="15% increased Area of Effect if you've Killed Recently",
@@ -84144,6 +86459,11 @@ return {
 			name="Congelation",
 			orbit=1,
 			orbitIndex=2,
+			recipe={
+				[1]="Guilt",
+				[2]="Paranoia",
+				[3]="Despair"
+			},
 			skill=32094,
 			stats={
 				[1]="Fragment Skills deal 50% increased Damage",
@@ -84195,6 +86515,11 @@ return {
 			name="Flow of Time",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Disgust",
+				[2]="Fear",
+				[3]="Suffering"
+			},
 			skill=32128,
 			stats={
 				[1]="Buffs on you expire 10% slower",
@@ -84248,6 +86573,11 @@ return {
 			name="Crystalline Resistance",
 			orbit=4,
 			orbitIndex=60,
+			recipe={
+				[1]="Isolation",
+				[2]="Fear",
+				[3]="Despair"
+			},
 			skill=32151,
 			stats={
 				[1]="+1% to all Maximum Elemental Resistances if you have at\nleast 5 Red, Green and Blue Support Gems Socketed"
@@ -84506,6 +86836,11 @@ return {
 			name="Frazzled",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Despair",
+				[2]="Disgust",
+				[3]="Paranoia"
+			},
 			skill=32301,
 			stats={
 				[1]="15% increased Mana Regeneration Rate",
@@ -84635,6 +86970,11 @@ return {
 			name="Swift Claw",
 			orbit=3,
 			orbitIndex=23,
+			recipe={
+				[1]="Suffering",
+				[2]="Fear",
+				[3]="Despair"
+			},
 			skill=32353,
 			stats={
 				[1]="8% increased Skill Speed while Shapeshifted"
@@ -84654,6 +86994,11 @@ return {
 			name="Defiance",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Envy",
+				[2]="Guilt",
+				[3]="Ire"
+			},
 			skill=32354,
 			stats={
 				[1]="20% increased Armour and Evasion Rating",
@@ -84868,6 +87213,11 @@ return {
 			name="Shockproof",
 			orbit=2,
 			orbitIndex=2,
+			recipe={
+				[1]="Disgust",
+				[2]="Greed",
+				[3]="Disgust"
+			},
 			skill=32448,
 			stats={
 				[1]="10% increased Armour",
@@ -84950,6 +87300,11 @@ return {
 			name="Cut to the Bone",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Despair",
+				[2]="Envy",
+				[3]="Isolation"
+			},
 			skill=32507,
 			stats={
 				[1]="25% increased Critical Spell Damage Bonus",
@@ -85034,6 +87389,11 @@ return {
 			name="Unhindered",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Suffering",
+				[2]="Paranoia",
+				[3]="Paranoia"
+			},
 			skill=32543,
 			stats={
 				[1]="20% reduced Slowing Potency of Debuffs on You",
@@ -85348,6 +87708,11 @@ return {
 			name="Hunting Companion",
 			orbit=7,
 			orbitIndex=18,
+			recipe={
+				[1]="Guilt",
+				[2]="Envy",
+				[3]="Ire"
+			},
 			skill=32655,
 			stats={
 				[1]="20% increased Culling Strike Threshold",
@@ -85378,6 +87743,11 @@ return {
 			name="Chakra of Breathing",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Fear",
+				[2]="Suffering",
+				[3]="Guilt"
+			},
 			skill=32664,
 			stats={
 				[1]="20% faster start of Energy Shield Recharge when not on Full Life",
@@ -85623,6 +87993,11 @@ return {
 			name="Distracted Target",
 			orbit=7,
 			orbitIndex=11,
+			recipe={
+				[1]="Despair",
+				[2]="Disgust",
+				[3]="Despair"
+			},
 			skill=32721,
 			stats={
 				[1]="20% increased Damage with Hits against Blinded Enemies",
@@ -85792,6 +88167,11 @@ return {
 			name="Captivating Companionship",
 			orbit=3,
 			orbitIndex=1,
+			recipe={
+				[1]="Isolation",
+				[2]="Guilt",
+				[3]="Greed"
+			},
 			skill=32799,
 			stats={
 				[1]="5% of Damage from Hits is taken from your Damageable Companion's Life before you",
@@ -85960,6 +88340,11 @@ return {
 			name="Dread Engineer's Concoction",
 			orbit=3,
 			orbitIndex=9,
+			recipe={
+				[1]="Suffering",
+				[2]="Greed",
+				[3]="Guilt"
+			},
 			skill=32858,
 			stats={
 				[1]="35% increased Magnitude of Ignite against Poisoned enemies"
@@ -86123,6 +88508,11 @@ return {
 			name="Ichlotl's Inferno",
 			orbit=7,
 			orbitIndex=21,
+			recipe={
+				[1]="Envy",
+				[2]="Suffering",
+				[3]="Paranoia"
+			},
 			skill=32932,
 			stats={
 				[1]="Every Rage also grants 1% increased Fire Damage"
@@ -86169,6 +88559,11 @@ return {
 			name="Preservation",
 			orbit=3,
 			orbitIndex=17,
+			recipe={
+				[1]="Disgust",
+				[2]="Suffering",
+				[3]="Ire"
+			},
 			skill=32951,
 			stats={
 				[1]="25% increased Skill Effect Duration"
@@ -86215,6 +88610,11 @@ return {
 			name="Gem Enthusiast",
 			orbit=4,
 			orbitIndex=48,
+			recipe={
+				[1]="Isolation",
+				[2]="Greed",
+				[3]="Suffering"
+			},
 			skill=32976,
 			stats={
 				[1]="5% increased Maximum Life if you have at least 10 Red Support Gems Socketed",
@@ -86232,6 +88632,11 @@ return {
 			name="Blademaster",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Envy",
+				[2]="Greed",
+				[3]="Disgust"
+			},
 			skill=32979,
 			stats={
 				[1]="+3 to Buried Blade Limit"
@@ -86320,6 +88725,11 @@ return {
 			name="Back in Action",
 			orbit=2,
 			orbitIndex=12,
+			recipe={
+				[1]="Ire",
+				[2]="Guilt",
+				[3]="Greed"
+			},
 			skill=33059,
 			stats={
 				[1]="80% increased Stun Recovery"
@@ -86379,6 +88789,11 @@ return {
 			name="Effervescent",
 			orbit=7,
 			orbitIndex=16,
+			recipe={
+				[1]="Suffering",
+				[2]="Isolation",
+				[3]="Envy"
+			},
 			skill=33093,
 			stats={
 				[1]="4% increased Cast Speed for each different Spell you've Cast in the last eight seconds"
@@ -86398,6 +88813,11 @@ return {
 			name="Hunter's Talisman",
 			orbit=4,
 			orbitIndex=27,
+			recipe={
+				[1]="Paranoia",
+				[2]="Paranoia",
+				[3]="Paranoia"
+			},
 			skill=33099,
 			stats={
 				[1]="+1 Charm Slot"
@@ -86602,6 +89022,11 @@ return {
 			name="Slicing Stance",
 			orbit=3,
 			orbitIndex=9,
+			recipe={
+				[1]="Disgust",
+				[2]="Despair",
+				[3]="Paranoia"
+			},
 			skill=33216,
 			stats={
 				[1]="Skills used while Readied have 40% increased Bleeding Magnitude"
@@ -86665,6 +89090,11 @@ return {
 			name="Bone Armour",
 			orbit=4,
 			orbitIndex=60,
+			recipe={
+				[1]="Ire",
+				[2]="Isolation",
+				[3]="Paranoia"
+			},
 			skill=33229,
 			stats={
 				[1]="Take -150 Physical Damage from Hits while you have Defiler",
@@ -86685,6 +89115,11 @@ return {
 			name="Lord of Horrors",
 			orbit=5,
 			orbitIndex=71,
+			recipe={
+				[1]="Isolation",
+				[2]="Isolation",
+				[3]="Ire"
+			},
 			skill=33240,
 			stats={
 				[1]="12% increased Reservation Efficiency of Minion Skills"
@@ -87001,6 +89436,11 @@ return {
 			name="Reverberating Parry",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Guilt",
+				[2]="Paranoia",
+				[3]="Paranoia"
+			},
 			skill=33400,
 			stats={
 				[1]="15% increased Parried Debuff Magnitude",
@@ -87280,6 +89720,11 @@ return {
 			name="Quick Fingers",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Envy",
+				[2]="Suffering",
+				[3]="Envy"
+			},
 			skill=33542,
 			stats={
 				[1]="Bow Attacks have +24% Surpassing chance to fire an additional Projectile"
@@ -87377,6 +89822,11 @@ return {
 			name="Unspoken Bond",
 			orbit=3,
 			orbitIndex=7,
+			recipe={
+				[1]="Greed",
+				[2]="Despair",
+				[3]="Envy"
+			},
 			skill=33585,
 			stats={
 				[1]="Companions have +30% to Chaos Resistance",
@@ -87644,6 +90094,11 @@ return {
 			name="Focused Channel",
 			orbit=7,
 			orbitIndex=5,
+			recipe={
+				[1]="Despair",
+				[2]="Despair",
+				[3]="Fear"
+			},
 			skill=33730,
 			stats={
 				[1]="50% increased Stun Threshold while Channelling",
@@ -87702,6 +90157,11 @@ return {
 			name="Instilled Venom",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Fear",
+				[2]="Despair",
+				[3]="Suffering"
+			},
 			skill=33755,
 			stats={
 				[1]="15% increased Poison Duration",
@@ -87894,6 +90354,11 @@ return {
 			name="Flurry",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Ire",
+				[2]="Greed",
+				[3]="Ire"
+			},
 			skill=33852,
 			stats={
 				[1]="20% increased Cold Damage",
@@ -87970,6 +90435,11 @@ return {
 			name="Full Salvo",
 			orbit=4,
 			orbitIndex=7,
+			recipe={
+				[1]="Ire",
+				[2]="Isolation",
+				[3]="Greed"
+			},
 			skill=33887,
 			stats={
 				[1]="25% increased Damage with Crossbows for each type of Ammunition fired in the past 10 seconds"
@@ -88002,6 +90472,11 @@ return {
 			name="Stripped Defences",
 			orbit=2,
 			orbitIndex=6,
+			recipe={
+				[1]="Disgust",
+				[2]="Isolation",
+				[3]="Disgust"
+			},
 			skill=33922,
 			stats={
 				[1]="Exposure you inflict lowers Resistances by an additional 5%"
@@ -88106,6 +90581,11 @@ return {
 			name="Unstoppable Barrier",
 			orbit=2,
 			orbitIndex=12,
+			recipe={
+				[1]="Fear",
+				[2]="Paranoia",
+				[3]="Ire"
+			},
 			skill=33978,
 			stats={
 				[1]="10% increased Block chance",
@@ -88906,6 +91386,11 @@ return {
 			name="Conservative Casting",
 			orbit=2,
 			orbitIndex=20,
+			recipe={
+				[1]="Disgust",
+				[2]="Disgust",
+				[3]="Ire"
+			},
 			skill=34300,
 			stats={
 				[1]="20% increased Mana Regeneration Rate",
@@ -88949,6 +91434,11 @@ return {
 			name="Personal Touch",
 			orbit=3,
 			orbitIndex=19,
+			recipe={
+				[1]="Disgust",
+				[2]="Despair",
+				[3]="Ire"
+			},
 			skill=34308,
 			stats={
 				[1]="20% increased Attack Damage",
@@ -88995,6 +91485,11 @@ return {
 			name="One with the River",
 			orbit=6,
 			orbitIndex=3,
+			recipe={
+				[1]="Guilt",
+				[2]="Paranoia",
+				[3]="Isolation"
+			},
 			skill=34316,
 			stats={
 				[1]="30% increased Magnitude of Daze",
@@ -89034,6 +91529,11 @@ return {
 			name="Spectral Ward",
 			orbit=4,
 			orbitIndex=0,
+			recipe={
+				[1]="Envy",
+				[2]="Fear",
+				[3]="Suffering"
+			},
 			skill=34324,
 			stats={
 				[1]="+1 to Maximum Energy Shield per 12 Item Evasion on Equipped Body Armour"
@@ -89094,6 +91594,11 @@ return {
 			name="Mass Rejuvenation",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Ire",
+				[2]="Paranoia",
+				[3]="Greed"
+			},
 			skill=34340,
 			stats={
 				[1]="Allies in your Presence Regenerate 1% of your Maximum Life per second",
@@ -89307,6 +91812,11 @@ return {
 			name="Spaghettification",
 			orbit=2,
 			orbitIndex=8,
+			recipe={
+				[1]="Isolation",
+				[2]="Despair",
+				[3]="Fear"
+			},
 			skill=34473,
 			stats={
 				[1]="3% increased Movement Speed",
@@ -89333,6 +91843,11 @@ return {
 			name="Bond of the Viper",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Ire",
+				[2]="Ire",
+				[3]="Disgust"
+			},
 			skill=34478,
 			stats={
 				[1]="16% increased Skill Effect Duration",
@@ -89510,6 +92025,11 @@ return {
 			name="Hallowed",
 			orbit=7,
 			orbitIndex=4,
+			recipe={
+				[1]="Despair",
+				[2]="Disgust",
+				[3]="Disgust"
+			},
 			skill=34531,
 			stats={
 				[1]="Add 20% of maximum Energy Shield to your Stun Threshold",
@@ -89530,6 +92050,11 @@ return {
 			name="Energising Deflection",
 			orbit=1,
 			orbitIndex=3,
+			recipe={
+				[1]="Paranoia",
+				[2]="Greed",
+				[3]="Suffering"
+			},
 			skill=34541,
 			stats={
 				[1]="12% faster start of Energy Shield Recharge",
@@ -89546,6 +92071,11 @@ return {
 			name="The Frenzied Bear",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Envy",
+				[2]="Guilt",
+				[3]="Fear"
+			},
 			skill=34543,
 			stats={
 				[1]="25% increased Damage if you've consumed a Frenzy Charge in the past 8 seconds",
@@ -89580,6 +92110,11 @@ return {
 			name="Emboldening Lead",
 			orbit=7,
 			orbitIndex=20,
+			recipe={
+				[1]="Ire",
+				[2]="Envy",
+				[3]="Fear"
+			},
 			skill=34553,
 			stats={
 				[1]="Minions deal 30% increased Damage if you've Hit Recently"
@@ -89665,6 +92200,11 @@ return {
 			name="Conall the Hunted",
 			orbit=3,
 			orbitIndex=23,
+			recipe={
+				[1]="Despair",
+				[2]="Envy",
+				[3]="Paranoia"
+			},
 			skill=34617,
 			stats={
 				[1]="+15% of Armour also applies to Elemental Damage",
@@ -90219,6 +92759,11 @@ return {
 			name="Staunch Deflection",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Guilt",
+				[2]="Despair",
+				[3]="Fear"
+			},
 			skill=34908,
 			stats={
 				[1]="Gain Deflection Rating equal to 8% of Evasion Rating",
@@ -90396,6 +92941,11 @@ return {
 			name="In the Thick of It",
 			orbit=2,
 			orbitIndex=17,
+			recipe={
+				[1]="Disgust",
+				[2]="Despair",
+				[3]="Greed"
+			},
 			skill=35028,
 			stats={
 				[1]="Regenerate 2.5% of maximum Life per second while Surrounded"
@@ -90411,6 +92961,11 @@ return {
 			name="Chakra of Life",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Fear",
+				[2]="Isolation",
+				[3]="Fear"
+			},
 			skill=35031,
 			stats={
 				[1]="3% increased maximum Life",
@@ -90470,6 +93025,11 @@ return {
 			},
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Ferocity",
+				[2]="Isolation",
+				[3]="Suffering"
+			},
 			skill=35046,
 			stats={
 				[1]="Final Echo of Cascadable Spells also Cascades to either side of the targeted Area along a random axis"
@@ -90654,6 +93214,11 @@ return {
 			name="Ruination",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Suffering",
+				[2]="Envy",
+				[3]="Greed"
+			},
 			skill=35220,
 			stats={
 				[1]="30% Surpassing Chance for Fissures to Branch an additional time"
@@ -90883,6 +93448,11 @@ return {
 			name="Burnout",
 			orbit=3,
 			orbitIndex=0,
+			recipe={
+				[1]="Isolation",
+				[2]="Greed",
+				[3]="Paranoia"
+			},
 			skill=35324,
 			stats={
 				[1]="Ignites you inflict deal Damage 15% faster"
@@ -90902,6 +93472,11 @@ return {
 			name="Conjurer's Catalyst",
 			orbit=2,
 			orbitIndex=8,
+			recipe={
+				[1]="Ire",
+				[2]="Disgust",
+				[3]="Guilt"
+			},
 			skill=35356,
 			stats={
 				[1]="30% increased Spell Damage while wielding a Martial Weapon",
@@ -90940,6 +93515,11 @@ return {
 			name="Investing Energies",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Ire",
+				[2]="Ire",
+				[3]="Envy"
+			},
 			skill=35369,
 			stats={
 				[1]="35% increased Mana Regeneration Rate while stationary"
@@ -91069,6 +93649,11 @@ return {
 			name="Wyvern's Breath",
 			orbit=3,
 			orbitIndex=13,
+			recipe={
+				[1]="Guilt",
+				[2]="Disgust",
+				[3]="Paranoia"
+			},
 			skill=35417,
 			stats={
 				[1]="40% increased Elemental Ailment Application if you have Shapeshifted to an Animal form Recently"
@@ -91161,6 +93746,11 @@ return {
 			name="Far Sighted",
 			orbit=2,
 			orbitIndex=1,
+			recipe={
+				[1]="Guilt",
+				[2]="Ire",
+				[3]="Fear"
+			},
 			skill=35477,
 			stats={
 				[1]="30% reduced penalty to Accuracy Rating at range"
@@ -91264,6 +93854,11 @@ return {
 			name="At your Command",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Suffering",
+				[2]="Despair",
+				[3]="Envy"
+			},
 			skill=35560,
 			stats={
 				[1]="Minions deal 10% increased Damage with Command Skills for each different type of Persistent Minion in your Presence"
@@ -91287,6 +93882,11 @@ return {
 			name="Turn the Clock Back",
 			orbit=3,
 			orbitIndex=0,
+			recipe={
+				[1]="Fear",
+				[2]="Fear",
+				[3]="Despair"
+			},
 			skill=35564,
 			stats={
 				[1]="15% increased Spell Damage",
@@ -91307,6 +93907,11 @@ return {
 			name="Near at Hand",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Paranoia",
+				[2]="Isolation",
+				[3]="Paranoia"
+			},
 			skill=35581,
 			stats={
 				[1]="16% reduced Skill Effect Duration",
@@ -91373,6 +93978,11 @@ return {
 			name="Cold Coat",
 			orbit=7,
 			orbitIndex=15,
+			recipe={
+				[1]="Envy",
+				[2]="Despair",
+				[3]="Envy"
+			},
 			skill=35618,
 			stats={
 				[1]="25% increased Freeze Buildup",
@@ -91654,6 +94264,11 @@ return {
 			name="Crushing Judgement",
 			orbit=7,
 			orbitIndex=23,
+			recipe={
+				[1]="Greed",
+				[2]="Isolation",
+				[3]="Ire"
+			},
 			skill=35739,
 			stats={
 				[1]="25% increased Armour Break Duration",
@@ -91674,6 +94289,11 @@ return {
 			name="Saqawal's Hide",
 			orbit=4,
 			orbitIndex=36,
+			recipe={
+				[1]="Disgust",
+				[2]="Fear",
+				[3]="Disgust"
+			},
 			skill=35743,
 			stats={
 				[1]="+5% to Lightning Resistance",
@@ -91795,6 +94415,11 @@ return {
 			name="Blood of Rage",
 			orbit=2,
 			orbitIndex=4,
+			recipe={
+				[1]="Isolation",
+				[2]="Despair",
+				[3]="Isolation"
+			},
 			skill=35792,
 			stats={
 				[1]="Gain 8 Rage when you use a Life Flask"
@@ -91838,6 +94463,11 @@ return {
 			name="Reinvigoration",
 			orbit=1,
 			orbitIndex=6,
+			recipe={
+				[1]="Disgust",
+				[2]="Envy",
+				[3]="Ire"
+			},
 			skill=35809,
 			stats={
 				[1]="5% increased Skill Speed",
@@ -91887,6 +94517,11 @@ return {
 			name="Thickened Arteries",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Envy",
+				[2]="Guilt",
+				[3]="Greed"
+			},
 			skill=35849,
 			stats={
 				[1]="Regenerate 0.5% of maximum Life per second",
@@ -91911,6 +94546,11 @@ return {
 			name="Fortifying Blood",
 			orbit=2,
 			orbitIndex=3,
+			recipe={
+				[1]="Greed",
+				[2]="Paranoia",
+				[3]="Fear"
+			},
 			skill=35855,
 			stats={
 				[1]="15% increased amount of Life Leeched",
@@ -91970,6 +94610,11 @@ return {
 			name="Admonisher",
 			orbit=2,
 			orbitIndex=20,
+			recipe={
+				[1]="Disgust",
+				[2]="Suffering",
+				[3]="Disgust"
+			},
 			skill=35876,
 			stats={
 				[1]="25% increased Warcry Speed",
@@ -92138,6 +94783,11 @@ return {
 			name="One For All",
 			orbit=7,
 			orbitIndex=19,
+			recipe={
+				[1]="Disgust",
+				[2]="Paranoia",
+				[3]="Suffering"
+			},
 			skill=35918,
 			stats={
 				[1]="40% increased Presence Area of Effect",
@@ -92227,6 +94877,11 @@ return {
 			name="Heart Tissue",
 			orbit=7,
 			orbitIndex=4,
+			recipe={
+				[1]="Paranoia",
+				[2]="Despair",
+				[3]="Ire"
+			},
 			skill=35966,
 			stats={
 				[1]="Regenerate 0.5% of maximum Life per second if you have been Hit Recently",
@@ -92437,6 +95092,11 @@ return {
 			name="Infused Edge",
 			orbit=3,
 			orbitIndex=0,
+			recipe={
+				[1]="Paranoia",
+				[2]="Disgust",
+				[3]="Greed"
+			},
 			skill=36085,
 			stats={
 				[1]="15% increased Poison Duration",
@@ -92478,6 +95138,11 @@ return {
 			name="Molten Claw",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Suffering",
+				[2]="Greed",
+				[3]="Paranoia"
+			},
 			skill=36100,
 			stats={
 				[1]="Gain 8% of Damage as Extra Fire Damage while Shapeshifted"
@@ -92963,6 +95628,11 @@ return {
 			name="Explosive Empowerment",
 			orbit=3,
 			orbitIndex=22,
+			recipe={
+				[1]="Paranoia",
+				[2]="Suffering",
+				[3]="Despair"
+			},
 			skill=36333,
 			stats={
 				[1]="Empowered Attacks deal 20% increased Damage",
@@ -92983,6 +95653,11 @@ return {
 			name="Cull the Hordes",
 			orbit=2,
 			orbitIndex=10,
+			recipe={
+				[1]="Despair",
+				[2]="Guilt",
+				[3]="Suffering"
+			},
 			skill=36341,
 			stats={
 				[1]="40% increased Culling Strike Threshold against Rare or Unique Enemies"
@@ -93034,6 +95709,11 @@ return {
 			name="Electrocution",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Paranoia",
+				[2]="Suffering",
+				[3]="Greed"
+			},
 			skill=36364,
 			stats={
 				[1]="Enemies you Electrocute have 20% increased Damage taken"
@@ -93362,6 +96042,11 @@ return {
 			name="Vile Mending",
 			orbit=2,
 			orbitIndex=4,
+			recipe={
+				[1]="Greed",
+				[2]="Fear",
+				[3]="Fear"
+			},
 			skill=36507,
 			stats={
 				[1]="Minions have 20% increased maximum Life",
@@ -93556,6 +96241,11 @@ return {
 			name="Convalescence",
 			orbit=2,
 			orbitIndex=21,
+			recipe={
+				[1]="Disgust",
+				[2]="Suffering",
+				[3]="Greed"
+			},
 			skill=36623,
 			stats={
 				[1]="10% reduced Energy Shield Recharge Rate",
@@ -93621,6 +96311,11 @@ return {
 			name="Non Lethal",
 			orbit=2,
 			orbitIndex=4,
+			recipe={
+				[1]="Greed",
+				[2]="Greed",
+				[3]="Greed"
+			},
 			skill=36630,
 			stats={
 				[1]="10% chance for Attacks to Maim on Hit against Bleeding Enemies",
@@ -93960,6 +96655,11 @@ return {
 			name="Veil Beyond Death",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Suffering",
+				[2]="Disgust",
+				[3]="Isolation"
+			},
 			skill=36776,
 			stats={
 				[1]="Your Shades are Spectral"
@@ -94063,6 +96763,11 @@ return {
 			name="Spiked Shield",
 			orbit=2,
 			orbitIndex=16,
+			recipe={
+				[1]="Fear",
+				[2]="Suffering",
+				[3]="Fear"
+			},
 			skill=36808,
 			stats={
 				[1]="2% increased Attack Damage per 75 Item Armour and Evasion on Equipped Shield",
@@ -94200,6 +96905,11 @@ return {
 			name="Concussive Attack",
 			orbit=7,
 			orbitIndex=0,
+			recipe={
+				[1]="Disgust",
+				[2]="Greed",
+				[3]="Greed"
+			},
 			skill=36931,
 			stats={
 				[1]="15% increased Stun Buildup",
@@ -94216,6 +96926,11 @@ return {
 			name="Marked for Death",
 			orbit=3,
 			orbitIndex=9,
+			recipe={
+				[1]="Isolation",
+				[2]="Suffering",
+				[3]="Guilt"
+			},
 			skill=36976,
 			stats={
 				[1]="Culling Strike against Enemies you Mark"
@@ -94516,6 +97231,11 @@ return {
 			name="Shield Expertise",
 			orbit=2,
 			orbitIndex=8,
+			recipe={
+				[1]="Disgust",
+				[2]="Greed",
+				[3]="Fear"
+			},
 			skill=37244,
 			stats={
 				[1]="12% increased Block chance",
@@ -94625,6 +97345,11 @@ return {
 			name="Nourishing Ally",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Ire",
+				[2]="Fear",
+				[3]="Guilt"
+			},
 			skill=37266,
 			stats={
 				[1]="Companions have 20% increased maximum Life",
@@ -94645,6 +97370,11 @@ return {
 			name="Battle Trance",
 			orbit=2,
 			orbitIndex=14,
+			recipe={
+				[1]="Isolation",
+				[2]="Disgust",
+				[3]="Fear"
+			},
 			skill=37276,
 			stats={
 				[1]="+8 to Maximum Rage"
@@ -94697,6 +97427,11 @@ return {
 			name="Kept at Bay",
 			orbit=3,
 			orbitIndex=20,
+			recipe={
+				[1]="Guilt",
+				[2]="Paranoia",
+				[3]="Suffering"
+			},
 			skill=37302,
 			stats={
 				[1]="Attacks used by Ballistas have 10% increased Attack Speed",
@@ -94845,6 +97580,11 @@ return {
 			name="Staunching",
 			orbit=2,
 			orbitIndex=13,
+			recipe={
+				[1]="Envy",
+				[2]="Despair",
+				[3]="Disgust"
+			},
 			skill=37408,
 			stats={
 				[1]="Life Flasks gain 0.25 charges per Second",
@@ -94993,6 +97733,11 @@ return {
 			name="Whirling Assault",
 			orbit=3,
 			orbitIndex=1,
+			recipe={
+				[1]="Envy",
+				[2]="Disgust",
+				[3]="Greed"
+			},
 			skill=37514,
 			stats={
 				[1]="8% increased Attack Speed with Quarterstaves",
@@ -95068,6 +97813,11 @@ return {
 			name="Full Recovery",
 			orbit=2,
 			orbitIndex=16,
+			recipe={
+				[1]="Despair",
+				[2]="Envy",
+				[3]="Guilt"
+			},
 			skill=37543,
 			stats={
 				[1]="15% increased Life Regeneration rate",
@@ -95321,6 +98071,11 @@ return {
 			name="Rhythm of Fire",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Guilt",
+				[2]="Guilt",
+				[3]="Ire"
+			},
 			skill=37619,
 			stats={
 				[1]="20% increased Fire Damage",
@@ -95444,6 +98199,11 @@ return {
 			name="Devastating Devices",
 			orbit=6,
 			orbitIndex=36,
+			recipe={
+				[1]="Isolation",
+				[2]="Guilt",
+				[3]="Despair"
+			},
 			skill=37688,
 			stats={
 				[1]="Traps Triggered by breaking Stealth gain bonuses based on order Triggered:\nFirst Trap: +10% Surpassing chance to Rearm\nSecond Trap: +20% Surpassing chance to Rearm\nThird Trap: +40% Surpassing chance to Rearm"
@@ -95563,6 +98323,11 @@ return {
 			name="Shuriken ",
 			orbit=3,
 			orbitIndex=6,
+			recipe={
+				[1]="Paranoia",
+				[2]="Paranoia",
+				[3]="Fear"
+			},
 			skill=37742,
 			stats={
 				[1]="You can apply +2 Maximum Impales on targets",
@@ -95755,6 +98520,11 @@ return {
 			name="Branching Bolts",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Suffering",
+				[2]="Disgust",
+				[3]="Ire"
+			},
 			skill=37806,
 			stats={
 				[1]="60% chance for Lightning Skills to Chain an additional time"
@@ -95797,6 +98567,11 @@ return {
 			},
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Contempt",
+				[2]="Fear",
+				[3]="Despair"
+			},
 			skill=37846,
 			stats={
 				[1]="Blind enemies 3 metres in front of you every 0.25 seconds while Blocking",
@@ -95839,6 +98614,11 @@ return {
 			name="Presence Present",
 			orbit=7,
 			orbitIndex=4,
+			recipe={
+				[1]="Ire",
+				[2]="Fear",
+				[3]="Isolation"
+			},
 			skill=37872,
 			stats={
 				[1]="Allies in your Presence have +100 to Accuracy Rating",
@@ -96014,6 +98794,11 @@ return {
 			},
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Contempt",
+				[2]="Fear",
+				[3]="Suffering"
+			},
 			skill=37967,
 			stats={
 				[1]="Enemies standing on Chilled Ground take 25% increased Fire Damage",
@@ -96221,6 +99006,11 @@ return {
 			name="Deafening Cries",
 			orbit=3,
 			orbitIndex=13,
+			recipe={
+				[1]="Disgust",
+				[2]="Guilt",
+				[3]="Paranoia"
+			},
 			skill=38053,
 			stats={
 				[1]="25% increased Warcry Cooldown Recovery Rate",
@@ -96360,6 +99150,11 @@ return {
 			name="Pliable Flesh",
 			orbit=2,
 			orbitIndex=6,
+			recipe={
+				[1]="Greed",
+				[2]="Disgust",
+				[3]="Isolation"
+			},
 			skill=38111,
 			stats={
 				[1]="8% of Damage taken Recouped as Life",
@@ -96719,6 +99514,11 @@ return {
 			name="Biting Frost",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Guilt",
+				[2]="Isolation",
+				[3]="Guilt"
+			},
 			skill=38329,
 			stats={
 				[1]="20% reduced Freeze Duration on Enemies",
@@ -96753,6 +99553,11 @@ return {
 			name="Stupefy",
 			orbit=7,
 			orbitIndex=20,
+			recipe={
+				[1]="Paranoia",
+				[2]="Despair",
+				[3]="Paranoia"
+			},
 			skill=38342,
 			stats={
 				[1]="40% increased Damage against Dazed Enemies"
@@ -96891,6 +99696,11 @@ return {
 			name="Apocalypse",
 			orbit=7,
 			orbitIndex=22,
+			recipe={
+				[1]="Suffering",
+				[2]="Paranoia",
+				[3]="Greed"
+			},
 			skill=38398,
 			stats={
 				[1]="30% reduced Damage",
@@ -96977,6 +99787,11 @@ return {
 			name="Disorientation",
 			orbit=2,
 			orbitIndex=16,
+			recipe={
+				[1]="Disgust",
+				[2]="Paranoia",
+				[3]="Disgust"
+			},
 			skill=38459,
 			stats={
 				[1]="25% increased Blind Effect",
@@ -97082,6 +99897,11 @@ return {
 			name="Close Confines",
 			orbit=2,
 			orbitIndex=20,
+			recipe={
+				[1]="Ire",
+				[2]="Paranoia",
+				[3]="Ire"
+			},
 			skill=38479,
 			stats={
 				[1]="50% chance for Projectiles to Pierce Enemies within 3m distance of you"
@@ -97151,6 +99971,11 @@ return {
 			name="Thirst for Power",
 			orbit=2,
 			orbitIndex=20,
+			recipe={
+				[1]="Envy",
+				[2]="Ire",
+				[3]="Despair"
+			},
 			skill=38532,
 			stats={
 				[1]="25% chance when you gain a Power Charge to gain an additional Power Charge"
@@ -97174,6 +99999,11 @@ return {
 			name="Stormcharged",
 			orbit=4,
 			orbitIndex=66,
+			recipe={
+				[1]="Fear",
+				[2]="Fear",
+				[3]="Envy"
+			},
 			skill=38535,
 			stats={
 				[1]="Damage Penetrates 8% of Enemy Elemental Resistances",
@@ -97266,6 +100096,11 @@ return {
 			name="Demolitionist",
 			orbit=7,
 			orbitIndex=10,
+			recipe={
+				[1]="Ire",
+				[2]="Suffering",
+				[3]="Envy"
+			},
 			skill=38570,
 			stats={
 				[1]="Gain 4% of Damage as Extra Fire Damage for\nevery different Grenade fired in the past 8 seconds"
@@ -97367,6 +100202,11 @@ return {
 			name="Psychic Fragmentation",
 			orbit=3,
 			orbitIndex=20,
+			recipe={
+				[1]="Paranoia",
+				[2]="Disgust",
+				[3]="Isolation"
+			},
 			skill=38614,
 			stats={
 				[1]="12% chance for Spell Skills to fire 2 additional Projectiles"
@@ -97398,6 +100238,11 @@ return {
 			name="Escalating Toxins",
 			orbit=2,
 			orbitIndex=19,
+			recipe={
+				[1]="Despair",
+				[2]="Isolation",
+				[3]="Disgust"
+			},
 			skill=38628,
 			stats={
 				[1]="10% increased Poison Duration for each Poison you have inflicted Recently, up to a maximum of 100%"
@@ -98123,6 +100968,11 @@ return {
 			name="Unerring Impact",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Greed",
+				[2]="Disgust",
+				[3]="Ire"
+			},
 			skill=38888,
 			stats={
 				[1]="20% increased Accuracy Rating with Melee Weapons",
@@ -98147,6 +100997,11 @@ return {
 			name="Crystal Elixir",
 			orbit=2,
 			orbitIndex=7,
+			recipe={
+				[1]="Fear",
+				[2]="Suffering",
+				[3]="Greed"
+			},
 			skill=38895,
 			stats={
 				[1]="50% increased Elemental Damage with Attack Skills if you've used a Flask in the past 8 seconds"
@@ -98224,6 +101079,11 @@ return {
 			name="Infused Limits",
 			orbit=7,
 			orbitIndex=21,
+			recipe={
+				[1]="Greed",
+				[2]="Isolation",
+				[3]="Paranoia"
+			},
 			skill=38965,
 			stats={
 				[1]="+1 to maximum number of Elemental Infusions"
@@ -98270,6 +101130,11 @@ return {
 			name="Finesse",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Fear",
+				[2]="Suffering",
+				[3]="Disgust"
+			},
 			skill=38969,
 			stats={
 				[1]="10% increased Accuracy Rating",
@@ -98316,6 +101181,11 @@ return {
 			name="Restless Dead",
 			orbit=3,
 			orbitIndex=8,
+			recipe={
+				[1]="Despair",
+				[2]="Fear",
+				[3]="Disgust"
+			},
 			skill=38972,
 			stats={
 				[1]="Minions Revive 25% faster"
@@ -98410,6 +101280,11 @@ return {
 			name="Exploit",
 			orbit=2,
 			orbitIndex=4,
+			recipe={
+				[1]="Disgust",
+				[2]="Envy",
+				[3]="Isolation"
+			},
 			skill=39050,
 			stats={
 				[1]="25% increased Damage with Hits against Enemies affected by Elemental Ailments",
@@ -98426,6 +101301,11 @@ return {
 			name="Blood Rush",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Guilt",
+				[2]="Fear",
+				[3]="Disgust"
+			},
 			skill=39083,
 			stats={
 				[1]="6% increased Skill Speed",
@@ -98913,6 +101793,11 @@ return {
 			name="Breaking Blows",
 			orbit=3,
 			orbitIndex=21,
+			recipe={
+				[1]="Disgust",
+				[2]="Disgust",
+				[3]="Disgust"
+			},
 			skill=39347,
 			stats={
 				[1]="30% increased Stun Buildup",
@@ -99256,6 +102141,11 @@ return {
 			name="Ingenuity",
 			orbit=5,
 			orbitIndex=0,
+			recipe={
+				[1]="Ire",
+				[2]="Isolation",
+				[3]="Suffering"
+			},
 			skill=39567,
 			stats={
 				[1]="+25 to Intelligence"
@@ -99276,6 +102166,11 @@ return {
 			},
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Ferocity",
+				[2]="Despair",
+				[3]="Isolation"
+			},
 			skill=39568,
 			stats={
 				[1]="Charms applied to you have 100% increased Effect per empty Charm slot"
@@ -99768,6 +102663,11 @@ return {
 			name="Staggering Palm",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Guilt",
+				[2]="Isolation",
+				[3]="Despair"
+			},
 			skill=39881,
 			stats={
 				[1]="25% increased Knockback Distance",
@@ -99789,6 +102689,11 @@ return {
 			name="Searing Heat",
 			orbit=2,
 			orbitIndex=12,
+			recipe={
+				[1]="Despair",
+				[2]="Suffering",
+				[3]="Disgust"
+			},
 			skill=39884,
 			stats={
 				[1]="100% increased Flammability Magnitude",
@@ -99877,6 +102782,11 @@ return {
 			name="Frantic Reach",
 			orbit=2,
 			orbitIndex=4,
+			recipe={
+				[1]="Disgust",
+				[2]="Despair",
+				[3]="Fear"
+			},
 			skill=39911,
 			stats={
 				[1]="20% reduced Accuracy Rating",
@@ -100017,6 +102927,11 @@ return {
 			name="Chronomancy",
 			orbit=7,
 			orbitIndex=7,
+			recipe={
+				[1]="Despair",
+				[2]="Fear",
+				[3]="Despair"
+			},
 			skill=39990,
 			stats={
 				[1]="20% increased Skill Effect Duration",
@@ -100157,6 +103072,11 @@ return {
 			name="Drenched",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Isolation",
+				[2]="Suffering",
+				[3]="Ire"
+			},
 			skill=40073,
 			stats={
 				[1]="Gain 5% of Lightning damage as Extra Cold damage",
@@ -100232,6 +103152,11 @@ return {
 			name="Spiked Armour",
 			orbit=7,
 			orbitIndex=4,
+			recipe={
+				[1]="Despair",
+				[2]="Guilt",
+				[3]="Disgust"
+			},
 			skill=40117,
 			stats={
 				[1]="Thorns Damage has 50% chance to ignore Enemy Armour"
@@ -100269,6 +103194,11 @@ return {
 			name="Deep Trance",
 			orbit=2,
 			orbitIndex=4,
+			recipe={
+				[1]="Fear",
+				[2]="Ire",
+				[3]="Despair"
+			},
 			skill=40166,
 			stats={
 				[1]="8% increased Attack Speed",
@@ -100351,6 +103281,11 @@ return {
 			name="Taste for Blood",
 			orbit=1,
 			orbitIndex=1,
+			recipe={
+				[1]="Envy",
+				[2]="Ire",
+				[3]="Greed"
+			},
 			skill=40213,
 			stats={
 				[1]="Gain 20 Life per enemy killed",
@@ -100385,6 +103320,11 @@ return {
 			name="Frenetic",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Ire",
+				[2]="Suffering",
+				[3]="Guilt"
+			},
 			skill=40270,
 			stats={
 				[1]="35% increased Damage if you've consumed a Frenzy Charge in the past 8 seconds"
@@ -100435,6 +103375,11 @@ return {
 			name="Nimble Strength",
 			orbit=1,
 			orbitIndex=2,
+			recipe={
+				[1]="Greed",
+				[2]="Despair",
+				[3]="Isolation"
+			},
 			skill=40292,
 			stats={
 				[1]="10% increased Attack Damage",
@@ -100534,6 +103479,11 @@ return {
 			name="Resolution",
 			orbit=3,
 			orbitIndex=21,
+			recipe={
+				[1]="Envy",
+				[2]="Disgust",
+				[3]="Envy"
+			},
 			skill=40325,
 			stats={
 				[1]="25% increased Stun Threshold",
@@ -100634,6 +103584,11 @@ return {
 			name="Master of Hexes",
 			orbit=7,
 			orbitIndex=0,
+			recipe={
+				[1]="Suffering",
+				[2]="Fear",
+				[3]="Suffering"
+			},
 			skill=40345,
 			stats={
 				[1]="25% reduced Curse Duration",
@@ -100712,6 +103667,11 @@ return {
 			name="Energise",
 			orbit=5,
 			orbitIndex=6,
+			recipe={
+				[1]="Isolation",
+				[2]="Guilt",
+				[3]="Paranoia"
+			},
 			skill=40399,
 			stats={
 				[1]="25% chance for Trigger skills to refund half of Energy Spent"
@@ -100801,6 +103761,11 @@ return {
 			name="Harmonic Generator",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Paranoia",
+				[2]="Fear",
+				[3]="Despair"
+			},
 			skill=40480,
 			stats={
 				[1]="40% increased Power Charge Duration",
@@ -101007,6 +103972,11 @@ return {
 			name="Lead by Example",
 			orbit=2,
 			orbitIndex=2,
+			recipe={
+				[1]="Disgust",
+				[2]="Envy",
+				[3]="Despair"
+			},
 			skill=40687,
 			stats={
 				[1]="30% increased Presence Area of Effect",
@@ -101221,6 +104191,11 @@ return {
 			name="Sigil of Ice",
 			orbit=4,
 			orbitIndex=21,
+			recipe={
+				[1]="Suffering",
+				[2]="Disgust",
+				[3]="Guilt"
+			},
 			skill=40803,
 			stats={
 				[1]="30% increased Damage with Hits against Chilled Enemies"
@@ -101258,6 +104233,11 @@ return {
 			name="Vastiri Storm",
 			orbit=7,
 			orbitIndex=0,
+			recipe={
+				[1]="Paranoia",
+				[2]="Guilt",
+				[3]="Envy"
+			},
 			skill=40904,
 			stats={
 				[1]="Sand Disks have 20% increased Area of Effect",
@@ -101323,6 +104303,11 @@ return {
 			name="Despoliation",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Greed",
+				[2]="Paranoia",
+				[3]="Despair"
+			},
 			skill=40926,
 			stats={
 				[1]="Fissures created by Empowered Attacks create Jagged Ground with a radius of 2 metres at the end of the Fissures"
@@ -101378,6 +104363,11 @@ return {
 			name="Empowering Remnants",
 			orbit=2,
 			orbitIndex=6,
+			recipe={
+				[1]="Guilt",
+				[2]="Fear",
+				[3]="Paranoia"
+			},
 			skill=40985,
 			stats={
 				[1]="15% chance for Remnants you create to grant their effects twice"
@@ -101393,6 +104383,11 @@ return {
 			name="Exposed to the Storm",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Envy",
+				[2]="Isolation",
+				[3]="Despair"
+			},
 			skill=40990,
 			stats={
 				[1]="Damage Penetrates 18% Lightning Resistance",
@@ -101661,6 +104656,11 @@ return {
 			name="Utmost Offering",
 			orbit=2,
 			orbitIndex=23,
+			recipe={
+				[1]="Paranoia",
+				[2]="Fear",
+				[3]="Greed"
+			},
 			skill=41033,
 			stats={
 				[1]="Offerings cannot be damaged if they have been created Recently"
@@ -102146,6 +105146,11 @@ return {
 			name="Invigorating Archon",
 			orbit=7,
 			orbitIndex=11,
+			recipe={
+				[1]="Envy",
+				[2]="Isolation",
+				[3]="Paranoia"
+			},
 			skill=41394,
 			stats={
 				[1]="Archon Buffs also grant +20% to all Elemental Resistances",
@@ -102327,6 +105332,11 @@ return {
 			name="Heavy Weaponry",
 			orbit=7,
 			orbitIndex=9,
+			recipe={
+				[1]="Paranoia",
+				[2]="Disgust",
+				[3]="Envy"
+			},
 			skill=41512,
 			stats={
 				[1]="15% increased Melee Damage",
@@ -102423,6 +105433,11 @@ return {
 			name="Maiming Strike",
 			orbit=7,
 			orbitIndex=2,
+			recipe={
+				[1]="Despair",
+				[2]="Isolation",
+				[3]="Ire"
+			},
 			skill=41580,
 			stats={
 				[1]="25% increased Attack Damage",
@@ -102447,6 +105462,11 @@ return {
 			name="Festering Wounds",
 			orbit=3,
 			orbitIndex=12,
+			recipe={
+				[1]="Suffering",
+				[2]="Fear",
+				[3]="Fear"
+			},
 			skill=41601,
 			stats={
 				[1]="20% increased Poison Duration",
@@ -102524,6 +105544,11 @@ return {
 			name="Bear's Roar",
 			orbit=3,
 			orbitIndex=5,
+			recipe={
+				[1]="Paranoia",
+				[2]="Envy",
+				[3]="Greed"
+			},
 			skill=41620,
 			stats={
 				[1]="40% increased Stun buildup if you have Shapeshifted to an Animal form Recently"
@@ -102827,6 +105852,11 @@ return {
 			name="Evocational Practitioner",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Paranoia",
+				[2]="Envy",
+				[3]="Suffering"
+			},
 			skill=41753,
 			stats={
 				[1]="5% increased Spirit Reservation Efficiency of Skills",
@@ -102935,6 +105965,11 @@ return {
 			name="Shatter Palm",
 			orbit=3,
 			orbitIndex=0,
+			recipe={
+				[1]="Greed",
+				[2]="Despair",
+				[3]="Paranoia"
+			},
 			skill=41811,
 			stats={
 				[1]="30% increased Critical Damage Bonus",
@@ -103085,6 +106120,11 @@ return {
 			name="Gravedigger",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Ire",
+				[2]="Fear",
+				[3]="Disgust"
+			},
 			skill=41905,
 			stats={
 				[1]="Minions Revive 15% faster",
@@ -103105,6 +106145,11 @@ return {
 			name="Hide of the Bear",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Suffering",
+				[2]="Envy",
+				[3]="Disgust"
+			},
 			skill=41935,
 			stats={
 				[1]="25% increased Stun Threshold while Shapeshifted",
@@ -103160,6 +106205,11 @@ return {
 			name="Glaciation",
 			orbit=4,
 			orbitIndex=18,
+			recipe={
+				[1]="Paranoia",
+				[2]="Guilt",
+				[3]="Isolation"
+			},
 			skill=41972,
 			stats={
 				[1]="Gain 6% of Elemental Damage as Extra Cold Damage",
@@ -103254,6 +106304,11 @@ return {
 			name="Escalating Mayhem",
 			orbit=7,
 			orbitIndex=4,
+			recipe={
+				[1]="Isolation",
+				[2]="Guilt",
+				[3]="Ire"
+			},
 			skill=42032,
 			stats={
 				[1]="10% increased Damage for each Hazard triggered in the last 8 seconds, up to 50%"
@@ -103294,6 +106349,11 @@ return {
 			name="Off-Balancing Retort",
 			orbit=4,
 			orbitIndex=17,
+			recipe={
+				[1]="Greed",
+				[2]="Fear",
+				[3]="Suffering"
+			},
 			skill=42036,
 			stats={
 				[1]="30% increased Parried Debuff Duration"
@@ -103317,6 +106377,11 @@ return {
 			name="Archon of the Blizzard",
 			orbit=3,
 			orbitIndex=3,
+			recipe={
+				[1]="Isolation",
+				[2]="Fear",
+				[3]="Ire"
+			},
 			skill=42045,
 			stats={
 				[1]="Gain Elemental Archon when your Energy Shield Recharge begins"
@@ -103372,6 +106437,11 @@ return {
 			name="Surging Currents",
 			orbit=2,
 			orbitIndex=17,
+			recipe={
+				[1]="Fear",
+				[2]="Envy",
+				[3]="Isolation"
+			},
 			skill=42065,
 			stats={
 				[1]="Damage Penetrates 15% Lightning Resistance",
@@ -103392,6 +106462,11 @@ return {
 			name="Saqawal's Guidance",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Guilt",
+				[2]="Envy",
+				[3]="Isolation"
+			},
 			skill=42070,
 			stats={
 				[1]="20% increased Elemental Damage with Attacks",
@@ -103435,6 +106510,11 @@ return {
 			name="Essence Infusion",
 			orbit=2,
 			orbitIndex=11,
+			recipe={
+				[1]="Envy",
+				[2]="Envy",
+				[3]="Greed"
+			},
 			skill=42077,
 			stats={
 				[1]="12% faster start of Energy Shield Recharge",
@@ -103477,6 +106557,11 @@ return {
 			name="Enduring Deflection",
 			orbit=3,
 			orbitIndex=0,
+			recipe={
+				[1]="Suffering",
+				[2]="Greed",
+				[3]="Despair"
+			},
 			skill=42103,
 			stats={
 				[1]="20% increased Evasion Rating",
@@ -103670,6 +106755,11 @@ return {
 			name="Blurred Motion",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Despair",
+				[2]="Paranoia",
+				[3]="Ire"
+			},
 			skill=42177,
 			stats={
 				[1]="5% increased Attack Speed",
@@ -103726,6 +106816,11 @@ return {
 			name="Efficient Inscriptions",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Paranoia",
+				[2]="Isolation",
+				[3]="Greed"
+			},
 			skill=42245,
 			stats={
 				[1]="Meta Skills have 20% increased Reservation Efficiency"
@@ -103888,6 +106983,11 @@ return {
 			name="Split Shot",
 			orbit=4,
 			orbitIndex=54,
+			recipe={
+				[1]="Ire",
+				[2]="Fear",
+				[3]="Paranoia"
+			},
 			skill=42302,
 			stats={
 				[1]="Projectiles have 75% chance for an additional Projectile when Forking"
@@ -103921,6 +107021,11 @@ return {
 			name="Chakra of Sight",
 			orbit=3,
 			orbitIndex=6,
+			recipe={
+				[1]="Despair",
+				[2]="Despair",
+				[3]="Disgust"
+			},
 			skill=42347,
 			stats={
 				[1]="30% increased Light Radius",
@@ -103986,6 +107091,11 @@ return {
 			name="Quick Sand",
 			orbit=1,
 			orbitIndex=11,
+			recipe={
+				[1]="Ire",
+				[2]="Guilt",
+				[3]="Ire"
+			},
 			skill=42354,
 			stats={
 				[1]="15% increased Sand Disk Travel Distance",
@@ -104080,6 +107190,11 @@ return {
 			name="Overheating Blow",
 			orbit=4,
 			orbitIndex=4,
+			recipe={
+				[1]="Disgust",
+				[2]="Suffering",
+				[3]="Guilt"
+			},
 			skill=42390,
 			stats={
 				[1]="Gain 25% of Physical Damage as Extra Fire Damage against Heavy Stunned Enemies"
@@ -104472,6 +107587,11 @@ return {
 			name="Commanding Rage",
 			orbit=2,
 			orbitIndex=10,
+			recipe={
+				[1]="Disgust",
+				[2]="Guilt",
+				[3]="Suffering"
+			},
 			skill=42660,
 			stats={
 				[1]="Every five Rage also grants you 2% increased Minion Attack Speed",
@@ -104526,6 +107646,11 @@ return {
 			name="Practised Hunter",
 			orbit=5,
 			orbitIndex=60,
+			recipe={
+				[1]="Envy",
+				[2]="Fear",
+				[3]="Despair"
+			},
 			skill=42714,
 			stats={
 				[1]="30% increased Damage if you've killed a Bleeding Enemy Recently"
@@ -104645,6 +107770,11 @@ return {
 			name="Chakra of Stability",
 			orbit=1,
 			orbitIndex=4,
+			recipe={
+				[1]="Greed",
+				[2]="Fear",
+				[3]="Paranoia"
+			},
 			skill=42760,
 			stats={
 				[1]="30% increased Stun Recovery",
@@ -104824,6 +107954,11 @@ return {
 			name="Tides of Change",
 			orbit=7,
 			orbitIndex=19,
+			recipe={
+				[1]="Paranoia",
+				[2]="Suffering",
+				[3]="Fear"
+			},
 			skill=42813,
 			stats={
 				[1]="25% increased Skill Effect Duration"
@@ -104973,6 +108108,11 @@ return {
 			name="Low Tolerance",
 			orbit=7,
 			orbitIndex=12,
+			recipe={
+				[1]="Suffering",
+				[2]="Greed",
+				[3]="Isolation"
+			},
 			skill=42959,
 			stats={
 				[1]="60% increased Magnitude of Poison you inflict on targets that are not Poisoned"
@@ -105030,6 +108170,11 @@ return {
 			name="Cruel Methods",
 			orbit=4,
 			orbitIndex=40,
+			recipe={
+				[1]="Suffering",
+				[2]="Envy",
+				[3]="Paranoia"
+			},
 			skill=42981,
 			stats={
 				[1]="Break 40% increased Armour",
@@ -105232,6 +108377,11 @@ return {
 			name="Acceleration",
 			orbit=2,
 			orbitIndex=20,
+			recipe={
+				[1]="Fear",
+				[2]="Envy",
+				[3]="Disgust"
+			},
 			skill=43082,
 			stats={
 				[1]="3% increased Movement Speed",
@@ -105260,6 +108410,11 @@ return {
 			name="Agonising Calamity",
 			orbit=3,
 			orbitIndex=8,
+			recipe={
+				[1]="Disgust",
+				[2]="Suffering",
+				[3]="Isolation"
+			},
 			skill=43088,
 			stats={
 				[1]="40% increased Chaos Damage while affected by Herald of Plague",
@@ -105276,6 +108431,11 @@ return {
 			name="Electrotherapy",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Suffering",
+				[2]="Ire",
+				[3]="Guilt"
+			},
 			skill=43090,
 			stats={
 				[1]="30% increased Electrocute Buildup",
@@ -105391,6 +108551,11 @@ return {
 			name="Stormbreaker",
 			orbit=4,
 			orbitIndex=0,
+			recipe={
+				[1]="Isolation",
+				[2]="Despair",
+				[3]="Guilt"
+			},
 			skill=43139,
 			stats={
 				[1]="20% increased Damage for each type of Elemental Ailment on Enemy"
@@ -105606,6 +108771,11 @@ return {
 			name="Adaptive Skin",
 			orbit=7,
 			orbitIndex=6,
+			recipe={
+				[1]="Disgust",
+				[2]="Isolation",
+				[3]="Guilt"
+			},
 			skill=43250,
 			stats={
 				[1]="+1% to Maximum Resistances of each Elemental Damage Type you have been Hit with Recently"
@@ -105799,6 +108969,11 @@ return {
 			name="Champion of Sarn",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Isolation",
+				[2]="Despair",
+				[3]="Greed"
+			},
 			skill=43370,
 			stats={
 				[1]="Gain Champion of Sarn for 8 seconds when you enter a Sand Stance"
@@ -105893,6 +109068,11 @@ return {
 			name="Tasalio's Torrent",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Suffering",
+				[2]="Paranoia",
+				[3]="Ire"
+			},
 			skill=43396,
 			stats={
 				[1]="50% reduced duration of Chill inflicted on you while you have a Totem",
@@ -105937,6 +109117,11 @@ return {
 			name="Emboldened Avatar",
 			orbit=2,
 			orbitIndex=23,
+			recipe={
+				[1]="Suffering",
+				[2]="Disgust",
+				[3]="Greed"
+			},
 			skill=43423,
 			stats={
 				[1]="50% increased Flammability Magnitude",
@@ -106319,6 +109504,11 @@ return {
 			name="Flare",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Disgust",
+				[2]="Disgust",
+				[3]="Despair"
+			},
 			skill=43584,
 			stats={
 				[1]="Gain 15% of Damage as Extra Fire Damage if you've consumed an Endurance Charge in the past 8 seconds"
@@ -106392,6 +109582,11 @@ return {
 			name="Energising Archon",
 			orbit=7,
 			orbitIndex=15,
+			recipe={
+				[1]="Isolation",
+				[2]="Paranoia",
+				[3]="Envy"
+			},
 			skill=43633,
 			stats={
 				[1]="20% faster start of Energy Shield Recharge while affected by an Archon Buff",
@@ -106470,6 +109665,11 @@ return {
 			name="Crippling Toxins",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Envy",
+				[2]="Isolation",
+				[3]="Envy"
+			},
 			skill=43677,
 			stats={
 				[1]="25% chance for Attacks to Maim on Hit against Poisoned Enemies",
@@ -106535,6 +109735,11 @@ return {
 			name="Thornhide",
 			orbit=2,
 			orbitIndex=18,
+			recipe={
+				[1]="Ire",
+				[2]="Greed",
+				[3]="Fear"
+			},
 			skill=43711,
 			stats={
 				[1]="+6% to Thorns Critical Hit Chance"
@@ -106718,6 +109923,11 @@ return {
 			name="Rallying Icon",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Greed",
+				[2]="Despair",
+				[3]="Guilt"
+			},
 			skill=43791,
 			stats={
 				[1]="When a Banner expires, recover 15% of the Glory required for that Banner"
@@ -106754,6 +109964,11 @@ return {
 			name="Advanced Munitions",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Guilt",
+				[2]="Fear",
+				[3]="Greed"
+			},
 			skill=43829,
 			stats={
 				[1]="25% increased chance to inflict Ailments with Projectiles"
@@ -106840,6 +110055,11 @@ return {
 			name="All For One",
 			orbit=7,
 			orbitIndex=7,
+			recipe={
+				[1]="Paranoia",
+				[2]="Disgust",
+				[3]="Suffering"
+			},
 			skill=43854,
 			stats={
 				[1]="20% reduced Presence Area of Effect",
@@ -107009,6 +110229,11 @@ return {
 			name="Melting Flames",
 			orbit=3,
 			orbitIndex=6,
+			recipe={
+				[1]="Fear",
+				[2]="Paranoia",
+				[3]="Paranoia"
+			},
 			skill=43939,
 			stats={
 				[1]="Enemies Ignited by you permanently take 1% increased Fire Damage for each second they have ever been Ignited by you, up to a maximum of 10%"
@@ -107083,6 +110308,11 @@ return {
 			name="Casting Cascade",
 			orbit=6,
 			orbitIndex=38,
+			recipe={
+				[1]="Fear",
+				[2]="Greed",
+				[3]="Isolation"
+			},
 			skill=44005,
 			stats={
 				[1]="15% reduced Spell Damage",
@@ -107454,6 +110684,11 @@ return {
 			name="Hastening Barrier",
 			orbit=2,
 			orbitIndex=7,
+			recipe={
+				[1]="Paranoia",
+				[2]="Greed",
+				[3]="Paranoia"
+			},
 			skill=44293,
 			stats={
 				[1]="5% increased Cast Speed",
@@ -107499,6 +110734,11 @@ return {
 			name="Enhanced Barrier",
 			orbit=4,
 			orbitIndex=0,
+			recipe={
+				[1]="Isolation",
+				[2]="Paranoia",
+				[3]="Isolation"
+			},
 			skill=44299,
 			stats={
 				[1]="25% increased maximum Energy Shield",
@@ -107562,6 +110802,11 @@ return {
 			name="Substitution",
 			orbit=2,
 			orbitIndex=22,
+			recipe={
+				[1]="Guilt",
+				[2]="Paranoia",
+				[3]="Greed"
+			},
 			skill=44322,
 			stats={
 				[1]="You Recoup 10% of damage taken by your Shades as Life",
@@ -107578,6 +110823,11 @@ return {
 			name="Coated Arms",
 			orbit=3,
 			orbitIndex=2,
+			recipe={
+				[1]="Fear",
+				[2]="Greed",
+				[3]="Paranoia"
+			},
 			skill=44330,
 			stats={
 				[1]="25% increased Damage with One Handed Weapons",
@@ -107806,6 +111056,11 @@ return {
 			name="Wither Away",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Guilt",
+				[2]="Guilt",
+				[3]="Isolation"
+			},
 			skill=44373,
 			stats={
 				[1]="Unwithered enemies are Withered for 8 seconds when they enter your Presence",
@@ -107919,6 +111174,11 @@ return {
 			name="For Battle",
 			orbit=3,
 			orbitIndex=8,
+			recipe={
+				[1]="Isolation",
+				[2]="Paranoia",
+				[3]="Fear"
+			},
 			skill=44424,
 			stats={
 				[1]="Gain Onslaught for 8 seconds on Killing Blow with Boosted Skills"
@@ -108348,6 +111608,11 @@ return {
 			name="Lightning Rod",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Suffering",
+				[2]="Isolation",
+				[3]="Isolation"
+			},
 			skill=44566,
 			stats={
 				[1]="30% chance for Lightning Damage with Hits to be Lucky"
@@ -108367,6 +111632,11 @@ return {
 			name="Disciplined Training",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Paranoia",
+				[2]="Disgust",
+				[3]="Guilt"
+			},
 			skill=44573,
 			stats={
 				[1]="10% increased Skill Effect Duration",
@@ -108749,6 +112019,11 @@ return {
 			name="One With Flame",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Greed",
+				[2]="Greed",
+				[3]="Isolation"
+			},
 			skill=44753,
 			stats={
 				[1]="50% reduced Magnitude of Ignite on you"
@@ -108768,6 +112043,11 @@ return {
 			name="Marked Agility",
 			orbit=3,
 			orbitIndex=15,
+			recipe={
+				[1]="Despair",
+				[2]="Disgust",
+				[3]="Suffering"
+			},
 			skill=44756,
 			stats={
 				[1]="60% increased Mana Cost Efficiency of Marks",
@@ -108788,6 +112068,11 @@ return {
 			name="Momentum",
 			orbit=3,
 			orbitIndex=21,
+			recipe={
+				[1]="Envy",
+				[2]="Guilt",
+				[3]="Suffering"
+			},
 			skill=44765,
 			stats={
 				[1]="Ignore all Movement Penalties from Armour",
@@ -109114,6 +112399,11 @@ return {
 			name="Eye for Trouble",
 			orbit=3,
 			orbitIndex=6,
+			recipe={
+				[1]="Envy",
+				[2]="Ire",
+				[3]="Envy"
+			},
 			skill=44914,
 			stats={
 				[1]="30% increased Damage against High Alert Enemies",
@@ -109134,6 +112424,11 @@ return {
 			name="Self Mortification",
 			orbit=7,
 			orbitIndex=0,
+			recipe={
+				[1]="Ire",
+				[2]="Envy",
+				[3]="Envy"
+			},
 			skill=44917,
 			stats={
 				[1]="Add 20% of maximum Energy Shield to your Stun Threshold",
@@ -109215,6 +112510,11 @@ return {
 			name="Made to Last",
 			orbit=3,
 			orbitIndex=11,
+			recipe={
+				[1]="Suffering",
+				[2]="Fear",
+				[3]="Guilt"
+			},
 			skill=44952,
 			stats={
 				[1]="30% increased Armour",
@@ -109231,6 +112531,11 @@ return {
 			name="Hail",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Disgust",
+				[2]="Fear",
+				[3]="Greed"
+			},
 			skill=44974,
 			stats={
 				[1]="Empowered Attacks Gain 16% of Damage as Extra Cold Damage"
@@ -109298,6 +112603,11 @@ return {
 			name="Press the Advantage",
 			orbit=7,
 			orbitIndex=4,
+			recipe={
+				[1]="Despair",
+				[2]="Guilt",
+				[3]="Ire"
+			},
 			skill=45013,
 			stats={
 				[1]="20% increased Area of Effect if you've Stunned an Enemy with a Two Handed Melee Weapon Recently"
@@ -109484,6 +112794,11 @@ return {
 			name="Strike True",
 			orbit=2,
 			orbitIndex=4,
+			recipe={
+				[1]="Paranoia",
+				[2]="Envy",
+				[3]="Envy"
+			},
 			skill=45177,
 			stats={
 				[1]="20% increased Accuracy Rating",
@@ -109676,6 +112991,11 @@ return {
 			name="Refills",
 			orbit=2,
 			orbitIndex=16,
+			recipe={
+				[1]="Greed",
+				[2]="Ire",
+				[3]="Isolation"
+			},
 			skill=45244,
 			stats={
 				[1]="Life Flasks gain 0.33 charges per Second"
@@ -109839,6 +113159,11 @@ return {
 			name="Delayed Danger",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Despair",
+				[2]="Ire",
+				[3]="Disgust"
+			},
 			skill=45329,
 			stats={
 				[1]="30% increased Hazard Duration"
@@ -109988,6 +113313,11 @@ return {
 			name="The Raging Ox",
 			orbit=2,
 			orbitIndex=12,
+			recipe={
+				[1]="Suffering",
+				[2]="Ire",
+				[3]="Disgust"
+			},
 			skill=45370,
 			stats={
 				[1]="Hits against you have 30% reduced Critical Damage Bonus",
@@ -110234,6 +113564,11 @@ return {
 			name="Cross Strike",
 			orbit=3,
 			orbitIndex=15,
+			recipe={
+				[1]="Guilt",
+				[2]="Greed",
+				[3]="Envy"
+			},
 			skill=45488,
 			stats={
 				[1]="20% increased Accuracy Rating while Dual Wielding",
@@ -110457,6 +113792,11 @@ return {
 			name="Lay Siege",
 			orbit=4,
 			orbitIndex=42,
+			recipe={
+				[1]="Fear",
+				[2]="Envy",
+				[3]="Fear"
+			},
 			skill=45599,
 			stats={
 				[1]="1% increased Damage per 1% Chance to Block"
@@ -110516,6 +113856,11 @@ return {
 			name="Defensive Reflexes",
 			orbit=2,
 			orbitIndex=12,
+			recipe={
+				[1]="Greed",
+				[2]="Ire",
+				[3]="Ire"
+			},
 			skill=45612,
 			stats={
 				[1]="12% increased Block chance",
@@ -110555,6 +113900,11 @@ return {
 			name="Mind Eraser",
 			orbit=7,
 			orbitIndex=19,
+			recipe={
+				[1]="Fear",
+				[2]="Ire",
+				[3]="Paranoia"
+			},
 			skill=45632,
 			stats={
 				[1]="20% increased Mana Regeneration Rate",
@@ -110653,6 +114003,11 @@ return {
 			name="Savouring",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Disgust",
+				[2]="Ire",
+				[3]="Isolation"
+			},
 			skill=45713,
 			stats={
 				[1]="20% increased Flask Effect Duration",
@@ -110688,6 +114043,11 @@ return {
 			name="Colossal Shield",
 			orbit=2,
 			orbitIndex=0,
+			recipe={
+				[1]="Disgust",
+				[2]="Disgust",
+				[3]="Suffering"
+			},
 			skill=45751,
 			stats={
 				[1]="3% reduced Movement Speed",
@@ -110727,6 +114087,11 @@ return {
 			name="Straight Shot",
 			orbit=2,
 			orbitIndex=12,
+			recipe={
+				[1]="Envy",
+				[2]="Paranoia",
+				[3]="Isolation"
+			},
 			skill=45777,
 			stats={
 				[1]="Projectiles deal 15% increased Damage with Hits for each time they have Pierced"
@@ -110787,6 +114152,11 @@ return {
 			name="Proliferating Weeds",
 			orbit=5,
 			orbitIndex=48,
+			recipe={
+				[1]="Suffering",
+				[2]="Ire",
+				[3]="Paranoia"
+			},
 			skill=45874,
 			stats={
 				[1]="Fissure Skills have +1 to Limit"
@@ -111174,6 +114544,11 @@ return {
 			name="Sigil of Lightning",
 			orbit=4,
 			orbitIndex=44,
+			recipe={
+				[1]="Paranoia",
+				[2]="Suffering",
+				[3]="Paranoia"
+			},
 			skill=46024,
 			stats={
 				[1]="30% increased Damage with Hits against Shocked Enemies"
@@ -111259,6 +114634,11 @@ return {
 			name="Voracious",
 			orbit=7,
 			orbitIndex=2,
+			recipe={
+				[1]="Greed",
+				[2]="Isolation",
+				[3]="Suffering"
+			},
 			skill=46060,
 			stats={
 				[1]="15% increased Attack Speed while Leeching"
@@ -111410,6 +114790,11 @@ return {
 			name="Arcane Remnants",
 			orbit=7,
 			orbitIndex=10,
+			recipe={
+				[1]="Despair",
+				[2]="Guilt",
+				[3]="Envy"
+			},
 			skill=46124,
 			stats={
 				[1]="Regenerate 2% of maximum Mana per second if you have collected a Remnant Recently"
@@ -111501,6 +114886,11 @@ return {
 			name="Intense Dose",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Fear",
+				[2]="Fear",
+				[3]="Disgust"
+			},
 			skill=46182,
 			stats={
 				[1]="20% increased chance to inflict Ailments",
@@ -111551,6 +114941,11 @@ return {
 			name="Arcane Alchemy",
 			orbit=2,
 			orbitIndex=2,
+			recipe={
+				[1]="Envy",
+				[2]="Greed",
+				[3]="Greed"
+			},
 			skill=46224,
 			stats={
 				[1]="Mana Flasks gain 0.25 charges per Second",
@@ -111608,6 +115003,11 @@ return {
 			name="Short Shot",
 			orbit=1,
 			orbitIndex=4,
+			recipe={
+				[1]="Suffering",
+				[2]="Guilt",
+				[3]="Envy"
+			},
 			skill=46296,
 			stats={
 				[1]="10% reduced Projectile Speed",
@@ -111776,6 +115176,11 @@ return {
 			name="Gigantic Following",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Envy",
+				[2]="Guilt",
+				[3]="Isolation"
+			},
 			skill=46365,
 			stats={
 				[1]="Your Minions are Gigantic",
@@ -111818,6 +115223,11 @@ return {
 			name="Wide Barrier",
 			orbit=4,
 			orbitIndex=24,
+			recipe={
+				[1]="Envy",
+				[2]="Isolation",
+				[3]="Isolation"
+			},
 			skill=46384,
 			stats={
 				[1]="20% reduced Armour",
@@ -112046,6 +115456,11 @@ return {
 			name="Guts",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Suffering",
+				[2]="Ire",
+				[3]="Ire"
+			},
 			skill=46499,
 			stats={
 				[1]="30% increased Endurance Charge Duration",
@@ -112199,6 +115614,11 @@ return {
 			name="Spirit of Daresso",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Suffering",
+				[2]="Envy",
+				[3]="Isolation"
+			},
 			skill=46565,
 			stats={
 				[1]="Sword Skills used from Ready Stance have 20% chance to be Echoed"
@@ -112456,6 +115876,11 @@ return {
 			name="Inherited Strength ",
 			orbit=3,
 			orbitIndex=8,
+			recipe={
+				[1]="Envy",
+				[2]="Suffering",
+				[3]="Despair"
+			},
 			skill=46683,
 			stats={
 				[1]="Warcries have 15% chance to Empower 3 additional Attacks"
@@ -112493,6 +115918,11 @@ return {
 			name="Efficient Alchemy",
 			orbit=2,
 			orbitIndex=12,
+			recipe={
+				[1]="Fear",
+				[2]="Ire",
+				[3]="Guilt"
+			},
 			skill=46692,
 			stats={
 				[1]="20% increased Flask and Charm Charges gained",
@@ -112513,6 +115943,11 @@ return {
 			name="Impair",
 			orbit=4,
 			orbitIndex=64,
+			recipe={
+				[1]="Envy",
+				[2]="Suffering",
+				[3]="Disgust"
+			},
 			skill=46696,
 			stats={
 				[1]="25% increased Damage with One Handed Weapons",
@@ -112811,6 +116246,11 @@ return {
 			name="Arcane Mixtures",
 			orbit=7,
 			orbitIndex=23,
+			recipe={
+				[1]="Paranoia",
+				[2]="Paranoia",
+				[3]="Guilt"
+			},
 			skill=46972,
 			stats={
 				[1]="10% increased Cast Speed if you've used a Mana Flask in the past 8 seconds",
@@ -112949,6 +116389,11 @@ return {
 			name="Sic 'Em",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Paranoia",
+				[2]="Greed",
+				[3]="Disgust"
+			},
 			skill=47088,
 			stats={
 				[1]="Companions deal 60% increased damage against Immobilised enemies"
@@ -113419,6 +116864,11 @@ return {
 			name="Inescapable Cold",
 			orbit=4,
 			orbitIndex=66,
+			recipe={
+				[1]="Ire",
+				[2]="Paranoia",
+				[3]="Isolation"
+			},
 			skill=47270,
 			stats={
 				[1]="40% increased Freeze Buildup",
@@ -113500,6 +116950,11 @@ return {
 			name="Goring",
 			orbit=7,
 			orbitIndex=19,
+			recipe={
+				[1]="Ire",
+				[2]="Isolation",
+				[3]="Isolation"
+			},
 			skill=47316,
 			stats={
 				[1]="3% increased maximum Life",
@@ -113558,6 +117013,11 @@ return {
 			name="Colossal Weapon",
 			orbit=4,
 			orbitIndex=50,
+			recipe={
+				[1]="Fear",
+				[2]="Greed",
+				[3]="Ire"
+			},
 			skill=47363,
 			stats={
 				[1]="12% increased Area of Effect for Attacks",
@@ -113633,6 +117093,11 @@ return {
 			name="Stormkeeper",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Ire",
+				[2]="Guilt",
+				[3]="Guilt"
+			},
 			skill=47387,
 			stats={
 				[1]="20% increased Lightning Damage",
@@ -113658,6 +117123,11 @@ return {
 			name="Warding Potions",
 			orbit=2,
 			orbitIndex=9,
+			recipe={
+				[1]="Greed",
+				[2]="Envy",
+				[3]="Paranoia"
+			},
 			skill=47418,
 			stats={
 				[1]="10% reduced Flask Charges used from Mana Flasks",
@@ -113682,6 +117152,11 @@ return {
 			name="Expendable Army",
 			orbit=1,
 			orbitIndex=9,
+			recipe={
+				[1]="Ire",
+				[2]="Greed",
+				[3]="Isolation"
+			},
 			skill=47420,
 			stats={
 				[1]="Temporary Minion Skills have +2 to Limit of Minions summoned",
@@ -113720,6 +117195,11 @@ return {
 			name="Stigmata",
 			orbit=7,
 			orbitIndex=12,
+			recipe={
+				[1]="Disgust",
+				[2]="Guilt",
+				[3]="Fear"
+			},
 			skill=47441,
 			stats={
 				[1]="Offerings have 30% increased Maximum Life",
@@ -113781,6 +117261,11 @@ return {
 			name="For Honour",
 			orbit=3,
 			orbitIndex=16,
+			recipe={
+				[1]="Envy",
+				[2]="Ire",
+				[3]="Isolation"
+			},
 			skill=47490,
 			stats={
 				[1]="Skills gain 1 Glory when you use a Boosted Skill"
@@ -113796,6 +117281,11 @@ return {
 			name="Dizzying Hits",
 			orbit=7,
 			orbitIndex=8,
+			recipe={
+				[1]="Ire",
+				[2]="Despair",
+				[3]="Envy"
+			},
 			skill=47514,
 			stats={
 				[1]="35% increased Daze Duration",
@@ -113878,6 +117368,11 @@ return {
 			name="Multi Shot",
 			orbit=8,
 			orbitIndex=54,
+			recipe={
+				[1]="Ire",
+				[2]="Isolation",
+				[3]="Disgust"
+			},
 			skill=47560,
 			stats={
 				[1]="+24% Surpassing chance to fire an additional Projectile"
@@ -113893,6 +117388,11 @@ return {
 			name="A Debt to Darkness",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Greed",
+				[2]="Guilt",
+				[3]="Suffering"
+			},
 			skill=47569,
 			stats={
 				[1]="+5 to Maximum Darkness",
@@ -114006,6 +117506,11 @@ return {
 			name="Overload",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Paranoia",
+				[2]="Isolation",
+				[3]="Envy"
+			},
 			skill=47635,
 			stats={
 				[1]="Damage Penetrates 10% Lightning Resistance if on Low Mana",
@@ -114271,6 +117776,11 @@ return {
 			name="Bond of the Mamba",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Ire",
+				[2]="Greed",
+				[3]="Disgust"
+			},
 			skill=47853,
 			stats={
 				[1]="Gain 4% of Physical Damage as extra Chaos Damage",
@@ -114495,6 +118005,11 @@ return {
 			name="Careful Planning",
 			orbit=3,
 			orbitIndex=20,
+			recipe={
+				[1]="Ire",
+				[2]="Ire",
+				[3]="Fear"
+			},
 			skill=47994,
 			stats={
 				[1]="Traps Triggered by breaking Stealth grant bonuses to the skills they Trigger based on order Triggered:\nFirst Trap: 50% increased Damage\nSecond Trap: 50% increased Immobilisation Buildup\nThird Trap: 50% increased Magnitude of Non-Damaging Ailments"
@@ -114514,6 +118029,11 @@ return {
 			name="Devastation",
 			orbit=7,
 			orbitIndex=9,
+			recipe={
+				[1]="Ire",
+				[2]="Ire",
+				[3]="Despair"
+			},
 			skill=48006,
 			stats={
 				[1]="15% increased Attack Area Damage",
@@ -114547,6 +118067,11 @@ return {
 			name="Honourless",
 			orbit=5,
 			orbitIndex=63,
+			recipe={
+				[1]="Ire",
+				[2]="Guilt",
+				[3]="Fear"
+			},
 			skill=48014,
 			stats={
 				[1]="25% increased Armour if you've Hit an Enemy with a Melee Attack Recently",
@@ -114651,6 +118176,11 @@ return {
 			name="Forcewave",
 			orbit=2,
 			orbitIndex=12,
+			recipe={
+				[1]="Greed",
+				[2]="Paranoia",
+				[3]="Paranoia"
+			},
 			skill=48103,
 			stats={
 				[1]="20% increased Stun Buildup",
@@ -114880,6 +118410,11 @@ return {
 			name="Headshot",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Fear",
+				[2]="Ire",
+				[3]="Suffering"
+			},
 			skill=48215,
 			stats={
 				[1]="30% increased Accuracy Rating",
@@ -114900,6 +118435,11 @@ return {
 			name="Quick Recovery",
 			orbit=3,
 			orbitIndex=15,
+			recipe={
+				[1]="Despair",
+				[2]="Suffering",
+				[3]="Greed"
+			},
 			skill=48240,
 			stats={
 				[1]="40% increased Stun Recovery",
@@ -115136,6 +118676,11 @@ return {
 			name="Hefty Unit",
 			orbit=2,
 			orbitIndex=1,
+			recipe={
+				[1]="Ire",
+				[2]="Disgust",
+				[3]="Suffering"
+			},
 			skill=48418,
 			stats={
 				[1]="+3 to Stun Threshold per Strength"
@@ -115225,6 +118770,11 @@ return {
 			name="Blood Transfusion",
 			orbit=2,
 			orbitIndex=10,
+			recipe={
+				[1]="Paranoia",
+				[2]="Paranoia",
+				[3]="Suffering"
+			},
 			skill=48524,
 			stats={
 				[1]="25% increased Life Regeneration rate",
@@ -115443,6 +118993,11 @@ return {
 			name="Bringer of Order",
 			orbit=3,
 			orbitIndex=2,
+			recipe={
+				[1]="Envy",
+				[2]="Fear",
+				[3]="Disgust"
+			},
 			skill=48565,
 			stats={
 				[1]="20% increased Damage",
@@ -115512,6 +119067,11 @@ return {
 			name="Exploit the Elements",
 			orbit=6,
 			orbitIndex=0,
+			recipe={
+				[1]="Greed",
+				[2]="Fear",
+				[3]="Isolation"
+			},
 			skill=48581,
 			stats={
 				[1]="24% increased Damage with Hits against Enemies affected by Elemental Ailments",
@@ -115690,6 +119250,11 @@ return {
 			name="Hunter",
 			orbit=7,
 			orbitIndex=18,
+			recipe={
+				[1]="Fear",
+				[2]="Guilt",
+				[3]="Disgust"
+			},
 			skill=48617,
 			stats={
 				[1]="50% increased damage against Demons",
@@ -115824,6 +119389,11 @@ return {
 			name="Insulating Hide",
 			orbit=2,
 			orbitIndex=22,
+			recipe={
+				[1]="Guilt",
+				[2]="Greed",
+				[3]="Suffering"
+			},
 			skill=48649,
 			stats={
 				[1]="20% faster start of Energy Shield Recharge while Shapeshifted",
@@ -115840,6 +119410,11 @@ return {
 			name="Shattering",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Greed",
+				[2]="Fear",
+				[3]="Despair"
+			},
 			skill=48658,
 			stats={
 				[1]="30% increased Freeze Buildup",
@@ -115951,6 +119526,11 @@ return {
 			name="Frostwalker",
 			orbit=7,
 			orbitIndex=6,
+			recipe={
+				[1]="Paranoia",
+				[2]="Fear",
+				[3]="Suffering"
+			},
 			skill=48699,
 			stats={
 				[1]="Gain 15% of Damage as Extra Cold Damage while on Chilled Ground",
@@ -115994,6 +119574,11 @@ return {
 			name="The Howling Primate",
 			orbit=3,
 			orbitIndex=4,
+			recipe={
+				[1]="Guilt",
+				[2]="Despair",
+				[3]="Greed"
+			},
 			skill=48734,
 			stats={
 				[1]="15% increased Presence Area of Effect",
@@ -116175,6 +119760,11 @@ return {
 			name="Taut Flesh",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Disgust",
+				[2]="Ire",
+				[3]="Paranoia"
+			},
 			skill=48774,
 			stats={
 				[1]="20% of Physical Damage taken Recouped as Life"
@@ -116385,6 +119975,11 @@ return {
 			name="Blessing of the Moon",
 			orbit=7,
 			orbitIndex=0,
+			recipe={
+				[1]="Fear",
+				[2]="Guilt",
+				[3]="Despair"
+			},
 			skill=48925,
 			stats={
 				[1]="8% increased Skill Effect Duration per Enemy you've Frozen in the past 8 seconds, up to 40%"
@@ -116438,6 +120033,11 @@ return {
 			name="Altered Brain Chemistry",
 			orbit=2,
 			orbitIndex=15,
+			recipe={
+				[1]="Ire",
+				[2]="Envy",
+				[3]="Guilt"
+			},
 			skill=48974,
 			stats={
 				[1]="40% increased Mana Recovery from Flasks",
@@ -116565,6 +120165,11 @@ return {
 			name="Armed Force",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Envy",
+				[2]="Paranoia",
+				[3]="Guilt"
+			},
 			skill=49088,
 			stats={
 				[1]="Minions deal 30% increased Physical Damage"
@@ -116829,6 +120434,11 @@ return {
 			name="Blood of the Wolf",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Isolation",
+				[2]="Ire",
+				[3]="Despair"
+			},
 			skill=49214,
 			stats={
 				[1]="15% increased amount of Life Leeched while Shapeshifted",
@@ -117114,6 +120724,11 @@ return {
 			name="First Principle of the Hollow",
 			orbit=3,
 			orbitIndex=4,
+			recipe={
+				[1]="Paranoia",
+				[2]="Despair",
+				[3]="Disgust"
+			},
 			skill=49356,
 			stats={
 				[1]="20% increased Evasion Rating",
@@ -117439,6 +121054,11 @@ return {
 			name="Vampiric Embrace",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Ire",
+				[2]="Despair",
+				[3]="Ire"
+			},
 			skill=49467,
 			stats={
 				[1]="You have Onslaught while at maximum Satiated"
@@ -117673,6 +121293,11 @@ return {
 			name="Prolonged Fury",
 			orbit=7,
 			orbitIndex=14,
+			recipe={
+				[1]="Ire",
+				[2]="Greed",
+				[3]="Despair"
+			},
 			skill=49550,
 			stats={
 				[1]="Inherent loss of Rage is 25% slower"
@@ -117729,6 +121354,11 @@ return {
 			name="Deadly Flourish",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Envy",
+				[2]="Ire",
+				[3]="Guilt"
+			},
 			skill=49618,
 			stats={
 				[1]="Skills used while Readied have 50% increased Critical Damage Bonus"
@@ -117850,6 +121480,11 @@ return {
 			name="Perfectly Placed Knife",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Fear",
+				[2]="Paranoia",
+				[3]="Isolation"
+			},
 			skill=49661,
 			stats={
 				[1]="30% increased Attack Damage against Bleeding Enemies",
@@ -117985,6 +121620,11 @@ return {
 			name="Shattered Crystal",
 			orbit=7,
 			orbitIndex=5,
+			recipe={
+				[1]="Suffering",
+				[2]="Fear",
+				[3]="Ire"
+			},
 			skill=49740,
 			stats={
 				[1]="60% reduced Ice Crystal Life"
@@ -118055,6 +121695,11 @@ return {
 			name="Blade Transistor",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Greed",
+				[2]="Ire",
+				[3]="Disgust"
+			},
 			skill=49770,
 			stats={
 				[1]="2% increased Magnitude of Shock you inflict per Buried Blade in your Presence"
@@ -118368,6 +122013,11 @@ return {
 			name="Spellblade",
 			orbit=5,
 			orbitIndex=57,
+			recipe={
+				[1]="Despair",
+				[2]="Fear",
+				[3]="Fear"
+			},
 			skill=49984,
 			stats={
 				[1]="40% increased Spell Damage while wielding a Martial Weapon",
@@ -118537,6 +122187,11 @@ return {
 			name="Barrier of Venarius",
 			orbit=2,
 			orbitIndex=2,
+			recipe={
+				[1]="Despair",
+				[2]="Greed",
+				[3]="Envy"
+			},
 			skill=50062,
 			stats={
 				[1]="20% increased maximum Energy Shield",
@@ -118939,6 +122594,11 @@ return {
 			name="Mutewind Agility",
 			orbit=7,
 			orbitIndex=5,
+			recipe={
+				[1]="Suffering",
+				[2]="Envy",
+				[3]="Suffering"
+			},
 			skill=50239,
 			stats={
 				[1]="3% increased Movement Speed",
@@ -118956,6 +122616,11 @@ return {
 			name="Aftershocks",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Despair",
+				[2]="Guilt",
+				[3]="Greed"
+			},
 			skill=50253,
 			stats={
 				[1]="Slam Skills you use yourself have 30% increased Aftershock Area of Effect"
@@ -119145,6 +122810,11 @@ return {
 			name="Spring Well",
 			orbit=4,
 			orbitIndex=53,
+			recipe={
+				[1]="Guilt",
+				[2]="Guilt",
+				[3]="Despair"
+			},
 			skill=50362,
 			stats={
 				[1]="30% increased Life Recovery from Flasks",
@@ -119174,6 +122844,11 @@ return {
 			name="Brute Strength",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Ire",
+				[2]="Suffering",
+				[3]="Isolation"
+			},
 			skill=50392,
 			stats={
 				[1]="10% reduced maximum Mana",
@@ -119424,6 +123099,11 @@ return {
 			name="Zone of Control",
 			orbit=2,
 			orbitIndex=18,
+			recipe={
+				[1]="Isolation",
+				[2]="Isolation",
+				[3]="Envy"
+			},
 			skill=50485,
 			stats={
 				[1]="20% increased Area of Effect of Curses",
@@ -119441,6 +123121,11 @@ return {
 			name="Brain Storm",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Suffering",
+				[2]="Guilt",
+				[3]="Guilt"
+			},
 			skill=50498,
 			stats={
 				[1]="20% increased Lightning Damage",
@@ -119602,6 +123287,11 @@ return {
 			name="Barbaric Strength",
 			orbit=7,
 			orbitIndex=8,
+			recipe={
+				[1]="Guilt",
+				[2]="Despair",
+				[3]="Envy"
+			},
 			skill=50562,
 			stats={
 				[1]="35% increased Critical Damage Bonus",
@@ -119811,6 +123501,11 @@ return {
 			name="Avoiding Deflection",
 			orbit=3,
 			orbitIndex=18,
+			recipe={
+				[1]="Disgust",
+				[2]="Greed",
+				[3]="Suffering"
+			},
 			skill=50673,
 			stats={
 				[1]="-5% to amount of Damage Prevented by Deflection",
@@ -119827,6 +123522,11 @@ return {
 			name="Coursing Energy",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Envy",
+				[2]="Disgust",
+				[3]="Paranoia"
+			},
 			skill=50687,
 			stats={
 				[1]="Lightning Damage from Hits against enemies on Shocked Ground Contributes to Electrocution Buildup"
@@ -119864,6 +123564,11 @@ return {
 			name="Frozen Limit",
 			orbit=7,
 			orbitIndex=21,
+			recipe={
+				[1]="Greed",
+				[2]="Envy",
+				[3]="Fear"
+			},
 			skill=50715,
 			stats={
 				[1]="+1 to maximum Cold Infusions"
@@ -119969,6 +123674,11 @@ return {
 			name="Careful Aim",
 			orbit=7,
 			orbitIndex=7,
+			recipe={
+				[1]="Guilt",
+				[2]="Guilt",
+				[3]="Paranoia"
+			},
 			skill=50795,
 			stats={
 				[1]="15% increased Accuracy Rating",
@@ -120139,6 +123849,11 @@ return {
 			name="Primal Sundering",
 			orbit=7,
 			orbitIndex=14,
+			recipe={
+				[1]="Guilt",
+				[2]="Fear",
+				[3]="Ire"
+			},
 			skill=50884,
 			stats={
 				[1]="Damage Penetrates 12% Elemental Resistances",
@@ -120182,6 +123897,11 @@ return {
 			name="Imbibed Power",
 			orbit=7,
 			orbitIndex=20,
+			recipe={
+				[1]="Ire",
+				[2]="Disgust",
+				[3]="Paranoia"
+			},
 			skill=50912,
 			stats={
 				[1]="6% increased Attack Speed if you've used a Flask in the past 8 seconds",
@@ -120396,6 +124116,11 @@ return {
 			name="Ikiaho's Teachings",
 			orbit=1,
 			orbitIndex=5,
+			recipe={
+				[1]="Greed",
+				[2]="Ire",
+				[3]="Fear"
+			},
 			skill=51105,
 			stats={
 				[1]="Meta Skills have 10% increased Reservation Efficiency",
@@ -120420,6 +124145,11 @@ return {
 			name="Pile On",
 			orbit=7,
 			orbitIndex=16,
+			recipe={
+				[1]="Isolation",
+				[2]="Ire",
+				[3]="Ire"
+			},
 			skill=51129,
 			stats={
 				[1]="30% increased effect of Fully Broken Armour"
@@ -120471,6 +124201,11 @@ return {
 			name="Soul Bloom",
 			orbit=7,
 			orbitIndex=21,
+			recipe={
+				[1]="Despair",
+				[2]="Ire",
+				[3]="Isolation"
+			},
 			skill=51169,
 			stats={
 				[1]="15% faster start of Energy Shield Recharge"
@@ -120611,6 +124346,11 @@ return {
 			name="Wasting",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Guilt",
+				[2]="Fear",
+				[3]="Despair"
+			},
 			skill=51213,
 			stats={
 				[1]="15% increased Duration of Damaging Ailments on Enemies",
@@ -120889,6 +124629,11 @@ return {
 			name="Unimpeded",
 			orbit=3,
 			orbitIndex=2,
+			recipe={
+				[1]="Isolation",
+				[2]="Envy",
+				[3]="Isolation"
+			},
 			skill=51394,
 			stats={
 				[1]="24% reduced Slowing Potency of Debuffs on You"
@@ -120964,6 +124709,11 @@ return {
 			name="Leather Bound Gauntlets",
 			orbit=3,
 			orbitIndex=16,
+			recipe={
+				[1]="Greed",
+				[2]="Suffering",
+				[3]="Ire"
+			},
 			skill=51446,
 			stats={
 				[1]="+1 to Evasion Rating per 1 Item Armour on Equipped Gloves"
@@ -121060,6 +124810,11 @@ return {
 			name="Waters of Life",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Greed",
+				[2]="Fear",
+				[3]="Disgust"
+			},
 			skill=51509,
 			stats={
 				[1]="Recover 3% of maximum Life when you use a Mana Flask",
@@ -121201,6 +124956,11 @@ return {
 			name="Unsight",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Suffering",
+				[2]="Disgust",
+				[3]="Despair"
+			},
 			skill=51602,
 			stats={
 				[1]="Enemies near Enemies you Mark are Blinded",
@@ -121221,6 +124981,11 @@ return {
 			name="Freedom of Movement",
 			orbit=4,
 			orbitIndex=48,
+			recipe={
+				[1]="Greed",
+				[2]="Greed",
+				[3]="Envy"
+			},
 			skill=51606,
 			stats={
 				[1]="20% increased Evasion Rating",
@@ -121352,6 +125117,11 @@ return {
 			name="Enhanced Reflexes",
 			orbit=5,
 			orbitIndex=66,
+			recipe={
+				[1]="Fear",
+				[2]="Ire",
+				[3]="Envy"
+			},
 			skill=51707,
 			stats={
 				[1]="20% increased Evasion Rating",
@@ -121690,6 +125460,11 @@ return {
 			name="Arohongui's Crescent",
 			orbit=6,
 			orbitIndex=30,
+			recipe={
+				[1]="Despair",
+				[2]="Suffering",
+				[3]="Suffering"
+			},
 			skill=51820,
 			stats={
 				[1]="Totems' Action Speed cannot be modified to below base value",
@@ -121871,6 +125646,11 @@ return {
 			name="Finality",
 			orbit=1,
 			orbitIndex=10,
+			recipe={
+				[1]="Isolation",
+				[2]="Guilt",
+				[3]="Envy"
+			},
 			skill=51867,
 			stats={
 				[1]="60% increased Damage with Hits against Enemies that are on Low Life"
@@ -121894,6 +125674,11 @@ return {
 			name="Molten Carapace",
 			orbit=5,
 			orbitIndex=64,
+			recipe={
+				[1]="Guilt",
+				[2]="Disgust",
+				[3]="Suffering"
+			},
 			skill=51868,
 			stats={
 				[1]="50% increased Armour while Ignited",
@@ -121915,6 +125700,11 @@ return {
 			name="Immortal Thirst",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Guilt",
+				[2]="Suffering",
+				[3]="Guilt"
+			},
 			skill=51871,
 			stats={
 				[1]="15% increased maximum Energy Shield",
@@ -121935,6 +125725,11 @@ return {
 			name="Lucidity",
 			orbit=7,
 			orbitIndex=17,
+			recipe={
+				[1]="Envy",
+				[2]="Disgust",
+				[3]="Suffering"
+			},
 			skill=51891,
 			stats={
 				[1]="8% of Damage is taken from Mana before Life",
@@ -122045,6 +125840,11 @@ return {
 			name="Invocated Efficiency",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Isolation",
+				[2]="Envy",
+				[3]="Paranoia"
+			},
 			skill=51934,
 			stats={
 				[1]="10% increased Mana Cost Efficiency",
@@ -122467,6 +126267,11 @@ return {
 			name="Trained Deflection",
 			orbit=1,
 			orbitIndex=9,
+			recipe={
+				[1]="Suffering",
+				[2]="Despair",
+				[3]="Suffering"
+			},
 			skill=52180,
 			stats={
 				[1]="Prevent +6% of Damage from Deflected Hits"
@@ -122486,6 +126291,11 @@ return {
 			name="Event Horizon",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Despair",
+				[2]="Isolation",
+				[3]="Guilt"
+			},
 			skill=52191,
 			stats={
 				[1]="53% increased Chaos Damage",
@@ -122506,6 +126316,11 @@ return {
 			name="Overexposure",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Suffering",
+				[2]="Isolation",
+				[3]="Greed"
+			},
 			skill=52199,
 			stats={
 				[1]="40% increased Exposure Effect"
@@ -122552,6 +126367,11 @@ return {
 			name="Secrets of the Orb",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Disgust",
+				[2]="Suffering",
+				[3]="Despair"
+			},
 			skill=52229,
 			stats={
 				[1]="Orb Skills have +1 to Limit"
@@ -122585,6 +126405,11 @@ return {
 			name="Distant Dreamer",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Paranoia",
+				[2]="Suffering",
+				[3]="Envy"
+			},
 			skill=52245,
 			stats={
 				[1]="Gain 5% of Damage as Extra Chaos Damage",
@@ -122624,6 +126449,11 @@ return {
 			name="Conductive Embrace",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Paranoia",
+				[2]="Isolation",
+				[3]="Guilt"
+			},
 			skill=52257,
 			stats={
 				[1]="+10% to Lightning Resistance",
@@ -122784,6 +126614,11 @@ return {
 			name="Ready to Strike",
 			orbit=3,
 			orbitIndex=3,
+			recipe={
+				[1]="Guilt",
+				[2]="Greed",
+				[3]="Guilt"
+			},
 			skill=52308,
 			stats={
 				[1]="25% reduced Movement Speed Penalty while Readied"
@@ -122860,6 +126695,11 @@ return {
 			name="Tukohama's Fury",
 			orbit=7,
 			orbitIndex=22,
+			recipe={
+				[1]="Suffering",
+				[2]="Suffering",
+				[3]="Ire"
+			},
 			skill=52348,
 			stats={
 				[1]="Gain 3 Rage when you summon a Totem",
@@ -122980,6 +126820,11 @@ return {
 			name="Singular Purpose",
 			orbit=3,
 			orbitIndex=17,
+			recipe={
+				[1]="Disgust",
+				[2]="Envy",
+				[3]="Fear"
+			},
 			skill=52392,
 			stats={
 				[1]="5% reduced Attack Speed",
@@ -123358,6 +127203,11 @@ return {
 			name="Bond of the Owl",
 			orbit=2,
 			orbitIndex=4,
+			recipe={
+				[1]="Guilt",
+				[2]="Ire",
+				[3]="Despair"
+			},
 			skill=52568,
 			stats={
 				[1]="Gain 6% of Damage as Extra Cold Damage",
@@ -123443,6 +127293,11 @@ return {
 			name="Boon of the Beast",
 			orbit=3,
 			orbitIndex=18,
+			recipe={
+				[1]="Fear",
+				[2]="Suffering",
+				[3]="Paranoia"
+			},
 			skill=52618,
 			stats={
 				[1]="When you Shapeshift to Human form, gain 10% increased Spell Damage per second you were Shapeshifted, up to a maximum of 80%, for 8 seconds"
@@ -123502,6 +127357,11 @@ return {
 			name="Flamekeeper",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Guilt",
+				[2]="Ire",
+				[3]="Ire"
+			},
 			skill=52669,
 			stats={
 				[1]="20% increased Fire Damage",
@@ -123541,6 +127401,11 @@ return {
 			name="Blistering Sandstorm",
 			orbit=4,
 			orbitIndex=32,
+			recipe={
+				[1]="Guilt",
+				[2]="Fear",
+				[3]="Guilt"
+			},
 			skill=52684,
 			stats={
 				[1]="5% increased Physical Damage per Blinded Enemy in your Presence"
@@ -123654,6 +127519,11 @@ return {
 			name="Mystical Rage",
 			orbit=1,
 			orbitIndex=0,
+			recipe={
+				[1]="Isolation",
+				[2]="Greed",
+				[3]="Envy"
+			},
 			skill=52764,
 			stats={
 				[1]="Every Rage also grants 2% increased Spell Damage"
@@ -123767,6 +127637,11 @@ return {
 			name="Hale Traveller",
 			orbit=7,
 			orbitIndex=21,
+			recipe={
+				[1]="Envy",
+				[2]="Disgust",
+				[3]="Disgust"
+			},
 			skill=52803,
 			stats={
 				[1]="20% increased Evasion Rating if you've used a Life Flask in the past 8 seconds",
@@ -123890,6 +127765,11 @@ return {
 			name="Vampiric Transfusion",
 			orbit=7,
 			orbitIndex=8,
+			recipe={
+				[1]="Fear",
+				[2]="Isolation",
+				[3]="Envy"
+			},
 			skill=52880,
 			stats={
 				[1]="Regenerate 1% of maximum Life per second",
@@ -123914,6 +127794,11 @@ return {
 			name="The Soul Meridian",
 			orbit=4,
 			orbitIndex=45,
+			recipe={
+				[1]="Envy",
+				[2]="Disgust",
+				[3]="Fear"
+			},
 			skill=52971,
 			stats={
 				[1]="Gain Deflection Rating equal to 8% of Evasion Rating",
@@ -123962,6 +127847,11 @@ return {
 			name="Excruciation",
 			orbit=5,
 			orbitIndex=3,
+			recipe={
+				[1]="Ire",
+				[2]="Disgust",
+				[3]="Disgust"
+			},
 			skill=52977,
 			stats={
 				[1]="30% increased Damage with Hits against Pinned Enemies",
@@ -124060,6 +127950,11 @@ return {
 			name="Immolation",
 			orbit=2,
 			orbitIndex=2,
+			recipe={
+				[1]="Ire",
+				[2]="Despair",
+				[3]="Disgust"
+			},
 			skill=53030,
 			stats={
 				[1]="25% increased Ignite Magnitude",
@@ -124175,6 +128070,11 @@ return {
 			name="Tukohama's Brew",
 			orbit=7,
 			orbitIndex=16,
+			recipe={
+				[1]="Isolation",
+				[2]="Paranoia",
+				[3]="Greed"
+			},
 			skill=53131,
 			stats={
 				[1]="50% of Skill Mana costs Converted to Life Costs if you've used a Life Flask in the past 8 seconds"
@@ -124235,6 +128135,11 @@ return {
 			name="Honed Blade",
 			orbit=3,
 			orbitIndex=18,
+			recipe={
+				[1]="Guilt",
+				[2]="Disgust",
+				[3]="Ire"
+			},
 			skill=53150,
 			stats={
 				[1]="15% increased Accuracy Rating",
@@ -124269,6 +128174,11 @@ return {
 			name="The Winter Owl",
 			orbit=3,
 			orbitIndex=19,
+			recipe={
+				[1]="Greed",
+				[2]="Greed",
+				[3]="Fear"
+			},
 			skill=53185,
 			stats={
 				[1]="3% increased Evasion Rating per 10 Intelligence",
@@ -124294,6 +128204,11 @@ return {
 			name="Warlord Berserker",
 			orbit=2,
 			orbitIndex=22,
+			recipe={
+				[1]="Disgust",
+				[2]="Fear",
+				[3]="Fear"
+			},
 			skill=53187,
 			stats={
 				[1]="40% reduced Presence Area of Effect",
@@ -124398,6 +128313,11 @@ return {
 			name="Bladekeeper",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Disgust",
+				[2]="Paranoia",
+				[3]="Envy"
+			},
 			skill=53237,
 			stats={
 				[1]="2% increased Rage effect per Buried Blade in your Presence"
@@ -124432,6 +128352,11 @@ return {
 			name="Nature's Bite",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Ire",
+				[2]="Despair",
+				[3]="Suffering"
+			},
 			skill=53265,
 			stats={
 				[1]="20% increased Elemental Damage",
@@ -124528,6 +128453,11 @@ return {
 			name="Engineering Enigma",
 			orbit=3,
 			orbitIndex=15,
+			recipe={
+				[1]="Despair",
+				[2]="Ire",
+				[3]="Fear"
+			},
 			skill=53287,
 			stats={
 				[1]="Skills which Throw Traps have +1 Cooldown Use"
@@ -124547,6 +128477,11 @@ return {
 			name="Burn Away",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Fear",
+				[2]="Disgust",
+				[3]="Disgust"
+			},
 			skill=53294,
 			stats={
 				[1]="15% increased Fire Damage",
@@ -124667,6 +128602,11 @@ return {
 			name="Symbol of Defiance",
 			orbit=3,
 			orbitIndex=0,
+			recipe={
+				[1]="Despair",
+				[2]="Ire",
+				[3]="Greed"
+			},
 			skill=53367,
 			stats={
 				[1]="Recover 8% of maximum Life when you place a Banner",
@@ -124989,6 +128929,11 @@ return {
 			name="Shattering Blow",
 			orbit=7,
 			orbitIndex=0,
+			recipe={
+				[1]="Fear",
+				[2]="Guilt",
+				[3]="Guilt"
+			},
 			skill=53527,
 			stats={
 				[1]="50% increased Melee Damage against Heavy Stunned enemies"
@@ -125061,6 +129006,11 @@ return {
 			name="Run and Gun",
 			orbit=4,
 			orbitIndex=29,
+			recipe={
+				[1]="Suffering",
+				[2]="Paranoia",
+				[3]="Fear"
+			},
 			skill=53566,
 			stats={
 				[1]="5% reduced Movement Speed Penalty from using Skills while moving",
@@ -125148,6 +129098,11 @@ return {
 			name="Throne of Blades",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Disgust",
+				[2]="Greed",
+				[3]="Envy"
+			},
 			skill=53600,
 			stats={
 				[1]="35% increased Damage while at least 5 Buried Blades are in your Presence"
@@ -125163,6 +129118,11 @@ return {
 			name="Fortified Location",
 			orbit=4,
 			orbitIndex=3,
+			recipe={
+				[1]="Suffering",
+				[2]="Despair",
+				[3]="Disgust"
+			},
 			skill=53607,
 			stats={
 				[1]="10% increased Armour and Evasion Rating per Summoned Totem in your Presence",
@@ -125259,6 +129219,11 @@ return {
 			name="Efficient Loading",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Paranoia",
+				[2]="Despair",
+				[3]="Isolation"
+			},
 			skill=53683,
 			stats={
 				[1]="30% chance when you Reload a Crossbow to be immediate"
@@ -125585,6 +129550,11 @@ return {
 			name="Towering Shield",
 			orbit=3,
 			orbitIndex=18,
+			recipe={
+				[1]="Ire",
+				[2]="Despair",
+				[3]="Guilt"
+			},
 			skill=53823,
 			stats={
 				[1]="25% increased Chance to Block if you've Blocked a Hit with a Blocking Skill Recently",
@@ -125605,6 +129575,11 @@ return {
 			name="Lunaris' Despair",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Despair",
+				[2]="Ire",
+				[3]="Paranoia"
+			},
 			skill=53835,
 			stats={
 				[1]="Skills that have consumed a Frenzy Charge Gain 15% of Damage as Extra Cold Damage"
@@ -125624,6 +129599,11 @@ return {
 			name="Backup Plan",
 			orbit=7,
 			orbitIndex=19,
+			recipe={
+				[1]="Greed",
+				[2]="Greed",
+				[3]="Ire"
+			},
 			skill=53853,
 			stats={
 				[1]="20% increased Armour and Evasion Rating",
@@ -125742,6 +129722,11 @@ return {
 			name="Briny Carapace",
 			orbit=2,
 			orbitIndex=16,
+			recipe={
+				[1]="Guilt",
+				[2]="Ire",
+				[3]="Paranoia"
+			},
 			skill=53935,
 			stats={
 				[1]="100% increased Stun Threshold for each time you've been Stunned Recently"
@@ -125779,6 +129764,11 @@ return {
 			name="Shimmering",
 			orbit=3,
 			orbitIndex=10,
+			recipe={
+				[1]="Envy",
+				[2]="Envy",
+				[3]="Suffering"
+			},
 			skill=53941,
 			stats={
 				[1]="10% faster start of Energy Shield Recharge",
@@ -125931,6 +129921,11 @@ return {
 			name="The Great Boar",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Envy",
+				[2]="Suffering",
+				[3]="Guilt"
+			},
 			skill=54031,
 			stats={
 				[1]="+1 to Stun Threshold per Dexterity",
@@ -126134,6 +130129,11 @@ return {
 			name="Smoke Inhalation",
 			orbit=7,
 			orbitIndex=3,
+			recipe={
+				[1]="Isolation",
+				[2]="Envy",
+				[3]="Fear"
+			},
 			skill=54148,
 			stats={
 				[1]="Ignites you inflict deal Damage 12% faster",
@@ -126675,6 +130675,11 @@ return {
 			name="Celestial Concoction",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Fear",
+				[2]="Disgust",
+				[3]="Paranoia"
+			},
 			skill=54425,
 			stats={
 				[1]="Increases and Reductions to Mana Regeneration Rate also\napply to amount of Mana Recovered by Flasks"
@@ -126953,6 +130958,11 @@ return {
 			name="Cataclysm",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Envy",
+				[2]="Suffering",
+				[3]="Isolation"
+			},
 			skill=54603,
 			stats={
 				[1]="Your Molten Fissures Aftershock every 4 seconds"
@@ -127005,6 +131015,11 @@ return {
 			name="Constricting",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Fear",
+				[2]="Greed",
+				[3]="Greed"
+			},
 			skill=54640,
 			stats={
 				[1]="Debuffs you inflict have 5% increased Slow Magnitude",
@@ -127188,6 +131203,11 @@ return {
 			name="Hindered Capabilities",
 			orbit=5,
 			orbitIndex=27,
+			recipe={
+				[1]="Suffering",
+				[2]="Greed",
+				[3]="Envy"
+			},
 			skill=54805,
 			stats={
 				[1]="30% increased Damage with Hits against Hindered Enemies",
@@ -127257,6 +131277,11 @@ return {
 			name="Profane Commander",
 			orbit=2,
 			orbitIndex=14,
+			recipe={
+				[1]="Guilt",
+				[2]="Isolation",
+				[3]="Isolation"
+			},
 			skill=54814,
 			stats={
 				[1]="30% increased Presence Area of Effect",
@@ -127457,6 +131482,11 @@ return {
 			name="Firestarter",
 			orbit=2,
 			orbitIndex=6,
+			recipe={
+				[1]="Greed",
+				[2]="Isolation",
+				[3]="Guilt"
+			},
 			skill=54911,
 			stats={
 				[1]="80% increased Flammability Magnitude",
@@ -127510,6 +131540,11 @@ return {
 			name="Vengeful Fury",
 			orbit=1,
 			orbitIndex=9,
+			recipe={
+				[1]="Suffering",
+				[2]="Ire",
+				[3]="Despair"
+			},
 			skill=54937,
 			stats={
 				[1]="Gain 5 Rage when Hit by an Enemy",
@@ -127704,6 +131739,11 @@ return {
 			name="Bloodletting",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Fear",
+				[2]="Suffering",
+				[3]="Ire"
+			},
 			skill=54990,
 			stats={
 				[1]="20% increased Attack Damage against Bleeding Enemies",
@@ -127724,6 +131764,11 @@ return {
 			name="Protraction",
 			orbit=2,
 			orbitIndex=5,
+			recipe={
+				[1]="Despair",
+				[2]="Disgust",
+				[3]="Guilt"
+			},
 			skill=54998,
 			stats={
 				[1]="20% increased Skill Effect Duration",
@@ -127867,6 +131912,11 @@ return {
 			name="Shrapnel",
 			orbit=5,
 			orbitIndex=15,
+			recipe={
+				[1]="Guilt",
+				[2]="Guilt",
+				[3]="Disgust"
+			},
 			skill=55060,
 			stats={
 				[1]="30% chance to Pierce an Enemy",
@@ -128005,6 +132055,11 @@ return {
 			name="Specialty Sapper",
 			orbit=3,
 			orbitIndex=9,
+			recipe={
+				[1]="Paranoia",
+				[2]="Despair",
+				[3]="Envy"
+			},
 			skill=55114,
 			stats={
 				[1]="Electrocute you inflict with Hazards can be Consumed an additional time",
@@ -128044,6 +132099,11 @@ return {
 			name="Light on your Feet",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Disgust",
+				[2]="Isolation",
+				[3]="Greed"
+			},
 			skill=55131,
 			stats={
 				[1]="3% increased Movement Speed",
@@ -128082,6 +132142,11 @@ return {
 			name="Pure Chaos",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Envy",
+				[2]="Isolation",
+				[3]="Guilt"
+			},
 			skill=55149,
 			stats={
 				[1]="Gain 11% of Damage as Extra Chaos Damage"
@@ -128118,6 +132183,11 @@ return {
 			name="Relentless Fallen",
 			orbit=3,
 			orbitIndex=15,
+			recipe={
+				[1]="Despair",
+				[2]="Fear",
+				[3]="Isolation"
+			},
 			skill=55180,
 			stats={
 				[1]="3% increased Movement Speed",
@@ -128173,6 +132243,11 @@ return {
 			name="Subterfuge Mask",
 			orbit=1,
 			orbitIndex=4,
+			recipe={
+				[1]="Ire",
+				[2]="Suffering",
+				[3]="Paranoia"
+			},
 			skill=55193,
 			stats={
 				[1]="+1 to Evasion Rating per 1 Item Energy Shield on Equipped Helmet"
@@ -128442,6 +132517,11 @@ return {
 			name="Sling Shots",
 			orbit=7,
 			orbitIndex=12,
+			recipe={
+				[1]="Envy",
+				[2]="Ire",
+				[3]="Suffering"
+			},
 			skill=55308,
 			stats={
 				[1]="20% increased Projectile Damage",
@@ -128559,6 +132639,11 @@ return {
 			name="Licking Wounds",
 			orbit=2,
 			orbitIndex=21,
+			recipe={
+				[1]="Fear",
+				[2]="Disgust",
+				[3]="Ire"
+			},
 			skill=55375,
 			stats={
 				[1]="Minions have 15% increased maximum Life",
@@ -128759,6 +132844,11 @@ return {
 			name="Stopping Power",
 			orbit=3,
 			orbitIndex=11,
+			recipe={
+				[1]="Disgust",
+				[2]="Ire",
+				[3]="Guilt"
+			},
 			skill=55449,
 			stats={
 				[1]="15% increased Bolt Speed",
@@ -128787,6 +132877,11 @@ return {
 			name="Rallying Form",
 			orbit=7,
 			orbitIndex=7,
+			recipe={
+				[1]="Greed",
+				[2]="Isolation",
+				[3]="Fear"
+			},
 			skill=55450,
 			stats={
 				[1]="Companions in your Presence have Onslaught while you are Shapeshifted"
@@ -128988,6 +133083,11 @@ return {
 			name="Forthcoming",
 			orbit=2,
 			orbitIndex=21,
+			recipe={
+				[1]="Despair",
+				[2]="Greed",
+				[3]="Suffering"
+			},
 			skill=55568,
 			stats={
 				[1]="16% reduced Skill Effect Duration",
@@ -129323,6 +133423,11 @@ return {
 			name="Electric Amplification",
 			orbit=7,
 			orbitIndex=10,
+			recipe={
+				[1]="Isolation",
+				[2]="Fear",
+				[3]="Disgust"
+			},
 			skill=55708,
 			stats={
 				[1]="Gain 6% of Elemental Damage as Extra Lightning Damage",
@@ -129505,6 +133610,11 @@ return {
 			name="Alchemical Oil",
 			orbit=7,
 			orbitIndex=7,
+			recipe={
+				[1]="Ire",
+				[2]="Isolation",
+				[3]="Guilt"
+			},
 			skill=55817,
 			stats={
 				[1]="40% increased Exposure Effect"
@@ -129550,6 +133660,11 @@ return {
 			name="Exposed to the Cosmos",
 			orbit=2,
 			orbitIndex=2,
+			recipe={
+				[1]="Isolation",
+				[2]="Fear",
+				[3]="Paranoia"
+			},
 			skill=55835,
 			stats={
 				[1]="Damage Penetrates 18% Cold Resistance",
@@ -129601,6 +133716,11 @@ return {
 			name="Ice Walls",
 			orbit=7,
 			orbitIndex=19,
+			recipe={
+				[1]="Fear",
+				[2]="Paranoia",
+				[3]="Disgust"
+			},
 			skill=55847,
 			stats={
 				[1]="200% increased Ice Crystal Life"
@@ -129895,6 +134015,11 @@ return {
 			name="Sanguinic Corruption",
 			orbit=7,
 			orbitIndex=16,
+			recipe={
+				[1]="Despair",
+				[2]="Isolation",
+				[3]="Fear"
+			},
 			skill=55958,
 			stats={
 				[1]="Your Blood Ground applies Blood Fever on enemies, causing them to gain 2% of their maximum Life as Corrupted Blood per second"
@@ -129910,6 +134035,11 @@ return {
 			name="Necrosectomy",
 			orbit=4,
 			orbitIndex=6,
+			recipe={
+				[1]="Fear",
+				[2]="Suffering",
+				[3]="Suffering"
+			},
 			skill=55982,
 			stats={
 				[1]="15% increased Impale Magnitude per Necrotic Poison on target, up to a maximum of 45%"
@@ -129951,6 +134081,11 @@ return {
 			name="Passthrough Rounds",
 			orbit=2,
 			orbitIndex=2,
+			recipe={
+				[1]="Greed",
+				[2]="Guilt",
+				[3]="Isolation"
+			},
 			skill=56016,
 			stats={
 				[1]="Projectiles Pierce enemies with Fully Broken Armour",
@@ -130043,6 +134178,11 @@ return {
 			name="Lingering Horror",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Isolation",
+				[2]="Disgust",
+				[3]="Disgust"
+			},
 			skill=56063,
 			stats={
 				[1]="29% increased Chaos Damage",
@@ -130112,6 +134252,11 @@ return {
 			name="Extinguishing Exhalation",
 			orbit=3,
 			orbitIndex=18,
+			recipe={
+				[1]="Suffering",
+				[2]="Despair",
+				[3]="Paranoia"
+			},
 			skill=56112,
 			stats={
 				[1]="Remove Ignite when you Warcry"
@@ -130152,6 +134297,11 @@ return {
 			name="Tempered Chalice",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Ire",
+				[2]="Greed",
+				[3]="Guilt"
+			},
 			skill=56156,
 			stats={
 				[1]="+8% to Fire Resistance",
@@ -130331,6 +134481,11 @@ return {
 			name="Enhancing Attacks",
 			orbit=3,
 			orbitIndex=23,
+			recipe={
+				[1]="Envy",
+				[2]="Guilt",
+				[3]="Disgust"
+			},
 			skill=56237,
 			stats={
 				[1]="12% increased Spell Damage for each different Non-Instant Attack you've used in the past 8 seconds"
@@ -130350,6 +134505,11 @@ return {
 			name="Throatseeker",
 			orbit=2,
 			orbitIndex=8,
+			recipe={
+				[1]="Greed",
+				[2]="Envy",
+				[3]="Isolation"
+			},
 			skill=56265,
 			stats={
 				[1]="50% increased Critical Damage Bonus",
@@ -130560,6 +134720,11 @@ return {
 			name="Perandus Heirloom",
 			orbit=3,
 			orbitIndex=16,
+			recipe={
+				[1]="Despair",
+				[2]="Disgust",
+				[3]="Fear"
+			},
 			skill=56366,
 			stats={
 				[1]="+0.4 metres to Melee Strike Range with Daggers",
@@ -130594,6 +134759,11 @@ return {
 			name="Reinforced Rallying",
 			orbit=5,
 			orbitIndex=0,
+			recipe={
+				[1]="Ire",
+				[2]="Envy",
+				[3]="Isolation"
+			},
 			skill=56388,
 			stats={
 				[1]="Banner Skills have 15% increased Aura Magnitudes",
@@ -130666,6 +134836,11 @@ return {
 			name="Killer Instinct",
 			orbit=5,
 			orbitIndex=39,
+			recipe={
+				[1]="Greed",
+				[2]="Paranoia",
+				[3]="Greed"
+			},
 			skill=56453,
 			stats={
 				[1]="40% increased Attack Damage while on Full Life",
@@ -130722,6 +134897,11 @@ return {
 			name="Glancing Deflection",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Suffering",
+				[2]="Envy",
+				[3]="Envy"
+			},
 			skill=56488,
 			stats={
 				[1]="10% increased Deflection Rating"
@@ -130760,6 +134940,11 @@ return {
 			name="Agile Succession",
 			orbit=3,
 			orbitIndex=3,
+			recipe={
+				[1]="Greed",
+				[2]="Greed",
+				[3]="Disgust"
+			},
 			skill=56493,
 			stats={
 				[1]="6% increased Attack Speed",
@@ -130964,6 +135149,11 @@ return {
 			name="Desperate Times",
 			orbit=2,
 			orbitIndex=12,
+			recipe={
+				[1]="Despair",
+				[2]="Disgust",
+				[3]="Ire"
+			},
 			skill=56616,
 			stats={
 				[1]="Regenerate 1.5% of maximum Life per second while on Low Life",
@@ -131064,6 +135254,11 @@ return {
 			},
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Melancholy",
+				[2]="Disgust",
+				[3]="Isolation"
+			},
 			skill=56666,
 			stats={
 				[1]="Grants Thaumaturgical Dynamism"
@@ -131118,6 +135313,11 @@ return {
 			name="Swift Flight",
 			orbit=3,
 			orbitIndex=6,
+			recipe={
+				[1]="Suffering",
+				[2]="Suffering",
+				[3]="Guilt"
+			},
 			skill=56714,
 			stats={
 				[1]="15% increased Projectile Speed",
@@ -131218,6 +135418,11 @@ return {
 			name="Electrifying Daze",
 			orbit=7,
 			orbitIndex=13,
+			recipe={
+				[1]="Isolation",
+				[2]="Disgust",
+				[3]="Envy"
+			},
 			skill=56767,
 			stats={
 				[1]="Gain 15% of Physical Damage as Extra Lightning Damage against Dazed Enemies"
@@ -131241,6 +135446,11 @@ return {
 			name="Cooked",
 			orbit=3,
 			orbitIndex=3,
+			recipe={
+				[1]="Suffering",
+				[2]="Ire",
+				[3]="Envy"
+			},
 			skill=56776,
 			stats={
 				[1]="50% increased Critical Damage Bonus",
@@ -131277,6 +135487,11 @@ return {
 			name="Swift Blocking",
 			orbit=7,
 			orbitIndex=0,
+			recipe={
+				[1]="Ire",
+				[2]="Fear",
+				[3]="Ire"
+			},
 			skill=56806,
 			stats={
 				[1]="12% increased Block chance",
@@ -131433,6 +135648,11 @@ return {
 			name="Resolute Reprisal",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Despair",
+				[2]="Ire",
+				[3]="Despair"
+			},
 			skill=56860,
 			stats={
 				[1]="30% increased Parry Range",
@@ -131498,6 +135718,11 @@ return {
 			name="Thicket Warding",
 			orbit=7,
 			orbitIndex=16,
+			recipe={
+				[1]="Paranoia",
+				[2]="Fear",
+				[3]="Paranoia"
+			},
 			skill=56893,
 			stats={
 				[1]="20% chance for Charms you use to not consume Charges",
@@ -131748,6 +135973,11 @@ return {
 			name="Groundbreaking",
 			orbit=2,
 			orbitIndex=16,
+			recipe={
+				[1]="Fear",
+				[2]="Despair",
+				[3]="Despair"
+			},
 			skill=56959,
 			stats={
 				[1]="25% increased Magnitude of Jagged Ground you create",
@@ -131827,6 +136057,11 @@ return {
 			name="Electric Blood",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Isolation",
+				[2]="Isolation",
+				[3]="Guilt"
+			},
 			skill=56988,
 			stats={
 				[1]="+1% to Maximum Lightning Resistance",
@@ -131869,6 +136104,11 @@ return {
 			name="Heavy Contact",
 			orbit=4,
 			orbitIndex=6,
+			recipe={
+				[1]="Ire",
+				[2]="Envy",
+				[3]="Despair"
+			},
 			skill=56997,
 			stats={
 				[1]="Hits that Heavy Stun Enemies have Culling Strike"
@@ -131884,6 +136124,11 @@ return {
 			name="Locked On",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Despair",
+				[2]="Disgust",
+				[3]="Envy"
+			},
 			skill=56999,
 			stats={
 				[1]="15% increased Accuracy Rating",
@@ -132048,6 +136293,11 @@ return {
 			name="Polymathy",
 			orbit=5,
 			orbitIndex=48,
+			recipe={
+				[1]="Isolation",
+				[2]="Suffering",
+				[3]="Paranoia"
+			},
 			skill=57047,
 			stats={
 				[1]="7% increased Attributes"
@@ -132158,6 +136408,11 @@ return {
 			name="Infused Flesh",
 			orbit=7,
 			orbitIndex=5,
+			recipe={
+				[1]="Greed",
+				[2]="Envy",
+				[3]="Envy"
+			},
 			skill=57110,
 			stats={
 				[1]="+20 to maximum Life",
@@ -132285,6 +136540,11 @@ return {
 			name="Doomsayer",
 			orbit=1,
 			orbitIndex=5,
+			recipe={
+				[1]="Paranoia",
+				[2]="Guilt",
+				[3]="Disgust"
+			},
 			skill=57190,
 			stats={
 				[1]="Herald Skills have 25% increased Area of Effect",
@@ -132494,6 +136754,11 @@ return {
 			name="In Your Face",
 			orbit=7,
 			orbitIndex=10,
+			recipe={
+				[1]="Fear",
+				[2]="Greed",
+				[3]="Envy"
+			},
 			skill=57379,
 			stats={
 				[1]="40% increased Melee Damage with Hits on targets within 2 metres"
@@ -132543,6 +136808,11 @@ return {
 			name="Overwhelming Strike",
 			orbit=3,
 			orbitIndex=22,
+			recipe={
+				[1]="Despair",
+				[2]="Envy",
+				[3]="Disgust"
+			},
 			skill=57388,
 			stats={
 				[1]="25% increased Critical Damage Bonus for Attack Damage",
@@ -132668,6 +136938,11 @@ return {
 			name="Hunker Down",
 			orbit=3,
 			orbitIndex=8,
+			recipe={
+				[1]="Despair",
+				[2]="Despair",
+				[3]="Paranoia"
+			},
 			skill=57471,
 			stats={
 				[1]="Recover 20 Life when you Block",
@@ -132741,6 +137016,11 @@ return {
 			name="Blighted Barbs",
 			orbit=2,
 			orbitIndex=8,
+			recipe={
+				[1]="Despair",
+				[2]="Envy",
+				[3]="Greed"
+			},
 			skill=57538,
 			stats={
 				[1]="2% increased Magnitude of Curses you inflict on targets per Impale on them up to 20%"
@@ -132917,6 +137197,11 @@ return {
 			name="Shapeshifted Damage",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Greed",
+				[2]="Guilt",
+				[3]="Disgust"
+			},
 			skill=57617,
 			stats={
 				[1]="12% increased Damage while Shapeshifted"
@@ -133158,6 +137443,11 @@ return {
 			name="Trained Turrets",
 			orbit=7,
 			orbitIndex=4,
+			recipe={
+				[1]="Greed",
+				[2]="Despair",
+				[3]="Ire"
+			},
 			skill=57785,
 			stats={
 				[1]="20% increased Totem Duration",
@@ -133425,6 +137715,11 @@ return {
 			name="Wolf's Claw",
 			orbit=3,
 			orbitIndex=21,
+			recipe={
+				[1]="Disgust",
+				[2]="Paranoia",
+				[3]="Greed"
+			},
 			skill=57921,
 			stats={
 				[1]="40% increased Attack Damage if you have Shapeshifted to an Animal form Recently"
@@ -133618,6 +137913,11 @@ return {
 			name="All Natural",
 			orbit=4,
 			orbitIndex=42,
+			recipe={
+				[1]="Fear",
+				[2]="Fear",
+				[3]="Greed"
+			},
 			skill=58016,
 			stats={
 				[1]="+5% to all Elemental Resistances",
@@ -133739,6 +138039,11 @@ return {
 			name="Lasting Incantations",
 			orbit=3,
 			orbitIndex=20,
+			recipe={
+				[1]="Isolation",
+				[2]="Greed",
+				[3]="Disgust"
+			},
 			skill=58096,
 			stats={
 				[1]="20% increased Spell Damage",
@@ -134007,6 +138312,11 @@ return {
 			name="Ossification",
 			orbit=2,
 			orbitIndex=11,
+			recipe={
+				[1]="Despair",
+				[2]="Isolation",
+				[3]="Greed"
+			},
 			skill=58183,
 			stats={
 				[1]="Gain 15% of Damage as Extra Physical Damage against Pinned Enemies",
@@ -134054,6 +138364,11 @@ return {
 			name="Well of Power",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Fear",
+				[2]="Ire",
+				[3]="Ire"
+			},
 			skill=58198,
 			stats={
 				[1]="20% increased Critical Damage Bonus if you've consumed a Power Charge in the past 8 seconds",
@@ -134074,6 +138389,11 @@ return {
 			name="Sanguimantic Rituals",
 			orbit=4,
 			orbitIndex=8,
+			recipe={
+				[1]="Paranoia",
+				[2]="Suffering",
+				[3]="Isolation"
+			},
 			skill=58215,
 			stats={
 				[1]="Regenerate 1% of maximum Life per second",
@@ -134376,6 +138696,11 @@ return {
 			name="Proficiency",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Fear",
+				[2]="Guilt",
+				[3]="Paranoia"
+			},
 			skill=58397,
 			stats={
 				[1]="+25 to Dexterity"
@@ -134432,6 +138757,11 @@ return {
 			name="Pocket Sand",
 			orbit=7,
 			orbitIndex=20,
+			recipe={
+				[1]="Paranoia",
+				[2]="Guilt",
+				[3]="Paranoia"
+			},
 			skill=58426,
 			stats={
 				[1]="50% increased Blind Effect"
@@ -134785,6 +139115,11 @@ return {
 			name="Grenadier",
 			orbit=4,
 			orbitIndex=60,
+			recipe={
+				[1]="Paranoia",
+				[2]="Fear",
+				[3]="Isolation"
+			},
 			skill=58714,
 			stats={
 				[1]="Grenade Skills have +1 Cooldown Use"
@@ -135027,6 +139362,11 @@ return {
 			name="Artillery Strike",
 			orbit=3,
 			orbitIndex=5,
+			recipe={
+				[1]="Suffering",
+				[2]="Suffering",
+				[3]="Fear"
+			},
 			skill=58817,
 			stats={
 				[1]="+1 to Ballista Totem Limit",
@@ -135109,6 +139449,11 @@ return {
 			name="Dominus' Providence",
 			orbit=2,
 			orbitIndex=1,
+			recipe={
+				[1]="Guilt",
+				[2]="Suffering",
+				[3]="Envy"
+			},
 			skill=58894,
 			stats={
 				[1]="+8% of Armour also applies to Elemental Damage",
@@ -135211,6 +139556,11 @@ return {
 			name="Dispatch Foes",
 			orbit=2,
 			orbitIndex=8,
+			recipe={
+				[1]="Envy",
+				[2]="Envy",
+				[3]="Paranoia"
+			},
 			skill=58939,
 			stats={
 				[1]="50% increased Critical Damage Bonus against Enemies that are on Low Life"
@@ -135408,6 +139758,11 @@ return {
 			name="Enduring Archon",
 			orbit=7,
 			orbitIndex=13,
+			recipe={
+				[1]="Disgust",
+				[2]="Isolation",
+				[3]="Paranoia"
+			},
 			skill=59070,
 			stats={
 				[1]="30% increased Archon Buff duration"
@@ -135537,6 +139892,11 @@ return {
 			name="Frantic Fighter",
 			orbit=2,
 			orbitIndex=16,
+			recipe={
+				[1]="Ire",
+				[2]="Guilt",
+				[3]="Suffering"
+			},
 			skill=59208,
 			stats={
 				[1]="30% reduced Accuracy Rating while Surrounded",
@@ -135579,6 +139939,11 @@ return {
 			name="Fated End",
 			orbit=7,
 			orbitIndex=18,
+			recipe={
+				[1]="Disgust",
+				[2]="Isolation",
+				[3]="Despair"
+			},
 			skill=59214,
 			stats={
 				[1]="30% increased Curse Duration",
@@ -135618,6 +139983,11 @@ return {
 			name="Ripping Blade",
 			orbit=4,
 			orbitIndex=33,
+			recipe={
+				[1]="Despair",
+				[2]="Guilt",
+				[3]="Isolation"
+			},
 			skill=59263,
 			stats={
 				[1]="2% increased Attack Speed with Swords per Enemy killed Recently, up to a maximum of 20%"
@@ -135685,6 +140055,11 @@ return {
 			name="Lucky Rabbit Foot",
 			orbit=4,
 			orbitIndex=3,
+			recipe={
+				[1]="Isolation",
+				[2]="Disgust",
+				[3]="Ire"
+			},
 			skill=59303,
 			stats={
 				[1]="30% increased Damage while you have an active Charm",
@@ -135940,6 +140315,11 @@ return {
 			name="Infusion of Power",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Despair",
+				[2]="Guilt",
+				[3]="Fear"
+			},
 			skill=59387,
 			stats={
 				[1]="Gain a Power Charge when you consume an Elemental Infusion"
@@ -136026,6 +140406,11 @@ return {
 			name="Thirst for Endurance",
 			orbit=2,
 			orbitIndex=20,
+			recipe={
+				[1]="Despair",
+				[2]="Envy",
+				[3]="Ire"
+			},
 			skill=59433,
 			stats={
 				[1]="25% chance when you gain an Endurance Charge to gain an additional Endurance Charge"
@@ -136045,6 +140430,11 @@ return {
 			name="Flow of Life",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Suffering",
+				[2]="Envy",
+				[3]="Fear"
+			},
 			skill=59438,
 			stats={
 				[1]="10% of Damage taken Recouped as Life",
@@ -136284,6 +140674,11 @@ return {
 			name="Necrotised Flesh",
 			orbit=3,
 			orbitIndex=3,
+			recipe={
+				[1]="Fear",
+				[2]="Guilt",
+				[3]="Fear"
+			},
 			skill=59541,
 			stats={
 				[1]="Minions have 40% increased maximum Life",
@@ -136304,6 +140699,11 @@ return {
 			name="Heavy Armour",
 			orbit=3,
 			orbitIndex=23,
+			recipe={
+				[1]="Despair",
+				[2]="Fear",
+				[3]="Greed"
+			},
 			skill=59589,
 			stats={
 				[1]="Gain Armour equal to 150% of total Strength Requirements of Equipped Boots, Gloves and Helmet"
@@ -136459,6 +140859,11 @@ return {
 			name="First Teachings of the Keeper",
 			orbit=3,
 			orbitIndex=16,
+			recipe={
+				[1]="Disgust",
+				[2]="Greed",
+				[3]="Despair"
+			},
 			skill=59657,
 			stats={
 				[1]="+5% to Fire Resistance",
@@ -136554,6 +140959,11 @@ return {
 			name="Beastial Skin",
 			orbit=5,
 			orbitIndex=42,
+			recipe={
+				[1]="Greed",
+				[2]="Disgust",
+				[3]="Envy"
+			},
 			skill=59720,
 			stats={
 				[1]="100% increased Evasion Rating from Equipped Body Armour"
@@ -136779,6 +141189,11 @@ return {
 			name="Embodiment of Death",
 			orbit=2,
 			orbitIndex=19,
+			recipe={
+				[1]="Despair",
+				[2]="Greed",
+				[3]="Fear"
+			},
 			skill=59781,
 			stats={
 				[1]="Immune to Bleeding while affected by an Archon Buff"
@@ -137143,6 +141558,11 @@ return {
 			name="Against the Elements",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Disgust",
+				[2]="Ire",
+				[3]="Envy"
+			},
 			skill=59938,
 			stats={
 				[1]="30% increased Elemental Ailment Threshold",
@@ -137282,6 +141702,11 @@ return {
 			name="Thrill of the Hunt",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Isolation",
+				[2]="Paranoia",
+				[3]="Paranoia"
+			},
 			skill=60034,
 			stats={
 				[1]="Recover 3% of maximum Life on Killing a Bleeding Enemy",
@@ -137342,6 +141767,11 @@ return {
 			name="Pin and Run",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Disgust",
+				[2]="Despair",
+				[3]="Disgust"
+			},
 			skill=60083,
 			stats={
 				[1]="30% increased Pin Buildup",
@@ -137434,6 +141864,11 @@ return {
 			name="Stylebender",
 			orbit=5,
 			orbitIndex=3,
+			recipe={
+				[1]="Greed",
+				[2]="Paranoia",
+				[3]="Suffering"
+			},
 			skill=60138,
 			stats={
 				[1]="Hits Break 30% increased Armour on targets with Ailments",
@@ -137711,6 +142146,11 @@ return {
 			name="Roil",
 			orbit=7,
 			orbitIndex=19,
+			recipe={
+				[1]="Disgust",
+				[2]="Greed",
+				[3]="Ire"
+			},
 			skill=60269,
 			stats={
 				[1]="10% reduced Spell Area Damage",
@@ -137735,6 +142175,11 @@ return {
 			name="Hindering Obstacles",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Disgust",
+				[2]="Guilt",
+				[3]="Despair"
+			},
 			skill=60273,
 			stats={
 				[1]="Debuffs inflicted by Hazards have 30% increased Slow Magnitude",
@@ -137960,6 +142405,11 @@ return {
 			name="Perfect Opportunity",
 			orbit=2,
 			orbitIndex=8,
+			recipe={
+				[1]="Ire",
+				[2]="Suffering",
+				[3]="Suffering"
+			},
 			skill=60404,
 			stats={
 				[1]="30% increased Stun Buildup",
@@ -137984,6 +142434,11 @@ return {
 			name="Fan the Flames",
 			orbit=4,
 			orbitIndex=45,
+			recipe={
+				[1]="Suffering",
+				[2]="Paranoia",
+				[3]="Despair"
+			},
 			skill=60464,
 			stats={
 				[1]="40% increased Elemental Ailment Threshold",
@@ -138216,6 +142671,11 @@ return {
 			name="Scales of the Wyvern",
 			orbit=4,
 			orbitIndex=15,
+			recipe={
+				[1]="Fear",
+				[2]="Fear",
+				[3]="Suffering"
+			},
 			skill=60619,
 			stats={
 				[1]="20% faster start of Energy Shield Recharge while Shapeshifted",
@@ -138349,6 +142809,11 @@ return {
 			name="Echoing Flames",
 			orbit=7,
 			orbitIndex=12,
+			recipe={
+				[1]="Guilt",
+				[2]="Suffering",
+				[3]="Disgust"
+			},
 			skill=60692,
 			stats={
 				[1]="30% increased Elemental Damage if you've Ignited an Enemy Recently"
@@ -138472,6 +142937,11 @@ return {
 			name="Feathered Fletching",
 			orbit=5,
 			orbitIndex=12,
+			recipe={
+				[1]="Isolation",
+				[2]="Suffering",
+				[3]="Suffering"
+			},
 			skill=60764,
 			stats={
 				[1]="Increases and Reductions to Projectile Speed also apply to Damage with Bows"
@@ -138568,6 +143038,11 @@ return {
 			name="Lightning Storm",
 			orbit=7,
 			orbitIndex=12,
+			recipe={
+				[1]="Guilt",
+				[2]="Despair",
+				[3]="Isolation"
+			},
 			skill=60878,
 			stats={
 				[1]="Gain 6% of Lightning damage as Extra Cold damage",
@@ -138715,6 +143190,11 @@ return {
 			name="Kaom's Roar",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Envy",
+				[2]="Despair",
+				[3]="Ire"
+			},
 			skill=60955,
 			stats={
 				[1]="Your Warcries cause your Molten Fissures to Aftershock"
@@ -138752,6 +143232,11 @@ return {
 			name="Nurturing Guardian",
 			orbit=1,
 			orbitIndex=1,
+			recipe={
+				[1]="Paranoia",
+				[2]="Despair",
+				[3]="Suffering"
+			},
 			skill=60992,
 			stats={
 				[1]="Life Recovery from your Flasks also applies to your Companions"
@@ -138775,6 +143260,11 @@ return {
 			name="Crystalline Flesh",
 			orbit=3,
 			orbitIndex=0,
+			recipe={
+				[1]="Despair",
+				[2]="Paranoia",
+				[3]="Suffering"
+			},
 			skill=61026,
 			stats={
 				[1]="Minions have +20% to all Elemental Resistances",
@@ -138930,6 +143420,11 @@ return {
 			name="Staggering Wounds",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Paranoia",
+				[2]="Greed",
+				[3]="Guilt"
+			},
 			skill=61104,
 			stats={
 				[1]="15% increased Magnitude of Bleeding you inflict",
@@ -138972,6 +143467,11 @@ return {
 			name="Roll and Strike",
 			orbit=5,
 			orbitIndex=14,
+			recipe={
+				[1]="Guilt",
+				[2]="Paranoia",
+				[3]="Disgust"
+			},
 			skill=61112,
 			stats={
 				[1]="25% increased Damage with Spears",
@@ -139165,6 +143665,11 @@ return {
 			name="Sanguine Rite",
 			orbit=2,
 			orbitIndex=12,
+			recipe={
+				[1]="Disgust",
+				[2]="Disgust",
+				[3]="Paranoia"
+			},
 			skill=61197,
 			stats={
 				[1]="Gain 1 Satiated each second while standing on Blood Ground"
@@ -139300,6 +143805,11 @@ return {
 			name="Redblade Discipline",
 			orbit=7,
 			orbitIndex=15,
+			recipe={
+				[1]="Despair",
+				[2]="Despair",
+				[3]="Greed"
+			},
 			skill=61309,
 			stats={
 				[1]="+8% to Fire Resistance",
@@ -139384,6 +143894,11 @@ return {
 			name="Breath of Lightning",
 			orbit=4,
 			orbitIndex=6,
+			recipe={
+				[1]="Disgust",
+				[2]="Paranoia",
+				[3]="Isolation"
+			},
 			skill=61338,
 			stats={
 				[1]="Damage Penetrates 15% Lightning Resistance",
@@ -139422,6 +143937,11 @@ return {
 			name="Infernal Limit",
 			orbit=3,
 			orbitIndex=18,
+			recipe={
+				[1]="Envy",
+				[2]="Greed",
+				[3]="Fear"
+			},
 			skill=61354,
 			stats={
 				[1]="+1 to maximum Fire Infusions"
@@ -139644,6 +144164,11 @@ return {
 			name="Equilibrium",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Fear",
+				[2]="Suffering",
+				[3]="Despair"
+			},
 			skill=61404,
 			stats={
 				[1]="30% increased Attack Damage if you've Cast a Spell Recently",
@@ -139819,6 +144344,11 @@ return {
 			name="Wasting Casts",
 			orbit=3,
 			orbitIndex=2,
+			recipe={
+				[1]="Fear",
+				[2]="Envy",
+				[3]="Despair"
+			},
 			skill=61444,
 			stats={
 				[1]="25% increased Damage with Hits against Hindered Enemies",
@@ -140057,6 +144587,11 @@ return {
 			name="Finish the Job",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Ire",
+				[2]="Guilt",
+				[3]="Disgust"
+			},
 			skill=61601,
 			stats={
 				[1]="25% increased Critical Damage Bonus against High Alert Enemies",
@@ -140145,6 +144680,11 @@ return {
 			name="Sharpened Claw",
 			orbit=3,
 			orbitIndex=20,
+			recipe={
+				[1]="Ire",
+				[2]="Greed",
+				[3]="Greed"
+			},
 			skill=61703,
 			stats={
 				[1]="30% increased Physical Damage while Shapeshifted"
@@ -140228,6 +144768,11 @@ return {
 			name="Lasting Toxins",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Despair",
+				[2]="Isolation",
+				[3]="Envy"
+			},
 			skill=61741,
 			stats={
 				[1]="10% increased Skill Effect Duration",
@@ -140517,6 +145062,11 @@ return {
 			name="Storm Surge",
 			orbit=3,
 			orbitIndex=23,
+			recipe={
+				[1]="Envy",
+				[2]="Isolation",
+				[3]="Greed"
+			},
 			skill=61921,
 			stats={
 				[1]="Damage Penetrates 8% Cold Resistance",
@@ -140859,6 +145409,11 @@ return {
 			name="Sharpened Storm",
 			orbit=2,
 			orbitIndex=1,
+			recipe={
+				[1]="Despair",
+				[2]="Suffering",
+				[3]="Isolation"
+			},
 			skill=62001,
 			stats={
 				[1]="Dagger Skills have 20% chance to double number of Projectiles fired"
@@ -140917,6 +145472,11 @@ return {
 			name="Prism Guard",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Suffering",
+				[2]="Despair",
+				[3]="Ire"
+			},
 			skill=62034,
 			stats={
 				[1]="+30% of Armour also applies to Elemental Damage"
@@ -141087,6 +145647,11 @@ return {
 			name="Rattled",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Greed",
+				[2]="Fear",
+				[3]="Ire"
+			},
 			skill=62185,
 			stats={
 				[1]="+20 to maximum Mana",
@@ -141143,6 +145708,11 @@ return {
 			name="Endless Dance",
 			orbit=3,
 			orbitIndex=5,
+			recipe={
+				[1]="Greed",
+				[2]="Despair",
+				[3]="Fear"
+			},
 			skill=62210,
 			stats={
 				[1]="15% increased Mana Cost Efficiency of Command Skills",
@@ -141185,6 +145755,11 @@ return {
 			name="Patient Barrier",
 			orbit=6,
 			orbitIndex=0,
+			recipe={
+				[1]="Suffering",
+				[2]="Isolation",
+				[3]="Fear"
+			},
 			skill=62230,
 			stats={
 				[1]="50% increased maximum Energy Shield",
@@ -141218,6 +145793,11 @@ return {
 			name="Saqawal's Talon",
 			orbit=4,
 			orbitIndex=24,
+			recipe={
+				[1]="Disgust",
+				[2]="Fear",
+				[3]="Envy"
+			},
 			skill=62237,
 			stats={
 				[1]="+5% to Cold Resistance",
@@ -141279,6 +145859,11 @@ return {
 			name="Incendiary",
 			orbit=3,
 			orbitIndex=23,
+			recipe={
+				[1]="Isolation",
+				[2]="Disgust",
+				[3]="Guilt"
+			},
 			skill=62310,
 			stats={
 				[1]="60% increased Flammability Magnitude",
@@ -141565,6 +146150,11 @@ return {
 			name="Anticipation",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Disgust",
+				[2]="Ire",
+				[3]="Despair"
+			},
 			skill=62431,
 			stats={
 				[1]="Sealed Skills have 25% increased Seal gain frequency"
@@ -141644,6 +146234,11 @@ return {
 			name="Bannerman",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Suffering",
+				[2]="Greed",
+				[3]="Ire"
+			},
 			skill=62455,
 			stats={
 				[1]="Banner Buffs linger on you for 2 seconds after you leave the Area"
@@ -141918,6 +146513,11 @@ return {
 			name="Ramako's Solstice",
 			orbit=7,
 			orbitIndex=6,
+			recipe={
+				[1]="Suffering",
+				[2]="Fear",
+				[3]="Envy"
+			},
 			skill=62609,
 			stats={
 				[1]="8% increased Attack Speed while you have a Totem",
@@ -142270,6 +146870,11 @@ return {
 			name="Woodland Aspect",
 			orbit=4,
 			orbitIndex=51,
+			recipe={
+				[1]="Suffering",
+				[2]="Guilt",
+				[3]="Isolation"
+			},
 			skill=62803,
 			stats={
 				[1]="Charms applied to you have 25% increased Effect"
@@ -142357,6 +146962,11 @@ return {
 			name="Living Death",
 			orbit=2,
 			orbitIndex=16,
+			recipe={
+				[1]="Greed",
+				[2]="Suffering",
+				[3]="Disgust"
+			},
 			skill=62887,
 			stats={
 				[1]="Minions have +22% to all Elemental Resistances",
@@ -142438,6 +147048,11 @@ return {
 			name="Flamewalker",
 			orbit=7,
 			orbitIndex=18,
+			recipe={
+				[1]="Suffering",
+				[2]="Fear",
+				[3]="Greed"
+			},
 			skill=62963,
 			stats={
 				[1]="Gain 15% of Damage as Extra Fire Damage while on Ignited Ground",
@@ -142613,6 +147228,11 @@ return {
 			name="Glorious Anticipation",
 			orbit=4,
 			orbitIndex=56,
+			recipe={
+				[1]="Paranoia",
+				[2]="Despair",
+				[3]="Despair"
+			},
 			skill=63031,
 			stats={
 				[1]="Skills gain 1 Glory every 2 seconds for each Rare or Unique monster in your Presence"
@@ -142636,6 +147256,11 @@ return {
 			name="Sigil of Fire",
 			orbit=4,
 			orbitIndex=70,
+			recipe={
+				[1]="Suffering",
+				[2]="Guilt",
+				[3]="Ire"
+			},
 			skill=63037,
 			stats={
 				[1]="30% increased Damage with Hits against Ignited Enemies"
@@ -142697,6 +147322,11 @@ return {
 			name="Dark Entries",
 			orbit=1,
 			orbitIndex=2,
+			recipe={
+				[1]="Despair",
+				[2]="Isolation",
+				[3]="Isolation"
+			},
 			skill=63074,
 			stats={
 				[1]="+1 to Level of all Chaos Skills"
@@ -142764,6 +147394,11 @@ return {
 			name="Strike Fast",
 			orbit=6,
 			orbitIndex=44,
+			recipe={
+				[1]="Envy",
+				[2]="Envy",
+				[3]="Disgust"
+			},
 			skill=63086,
 			stats={
 				[1]="3% increased Attack Speed",
@@ -143064,6 +147699,11 @@ return {
 			name="Savagery",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Suffering",
+				[2]="Fear",
+				[3]="Paranoia"
+			},
 			skill=63255,
 			stats={
 				[1]="20% chance when you gain a Frenzy Charge to gain an additional Frenzy Charge"
@@ -143155,6 +147795,11 @@ return {
 			name="Lasting Anguish",
 			orbit=3,
 			orbitIndex=3,
+			recipe={
+				[1]="Fear",
+				[2]="Disgust",
+				[3]="Greed"
+			},
 			skill=63365,
 			stats={
 				[1]="20% reduced Life Regeneration Rate of targets per Impale you have Extracted from them in the past 8 seconds",
@@ -143208,6 +147853,11 @@ return {
 			name="Chakra of Elements",
 			orbit=2,
 			orbitIndex=8,
+			recipe={
+				[1]="Greed",
+				[2]="Suffering",
+				[3]="Greed"
+			},
 			skill=63400,
 			stats={
 				[1]="Gain 8% of Physical Damage as Extra Lightning Damage against Chilled Enemies",
@@ -143266,6 +147916,11 @@ return {
 			name="Leeching Toxins",
 			orbit=1,
 			orbitIndex=3,
+			recipe={
+				[1]="Greed",
+				[2]="Suffering",
+				[3]="Suffering"
+			},
 			skill=63431,
 			stats={
 				[1]="30% increased Magnitude of Poison you inflict",
@@ -143308,6 +147963,11 @@ return {
 			name="Cranial Impact",
 			orbit=6,
 			orbitIndex=6,
+			recipe={
+				[1]="Greed",
+				[2]="Paranoia",
+				[3]="Disgust"
+			},
 			skill=63451,
 			stats={
 				[1]="30% increased Stun Buildup",
@@ -143519,6 +148179,11 @@ return {
 			name="Brush Off",
 			orbit=2,
 			orbitIndex=9,
+			recipe={
+				[1]="Ire",
+				[2]="Suffering",
+				[3]="Ire"
+			},
 			skill=63541,
 			stats={
 				[1]="15% increased Armour",
@@ -143615,6 +148280,11 @@ return {
 			name="Thunderstruck",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Despair",
+				[2]="Paranoia",
+				[3]="Paranoia"
+			},
 			skill=63585,
 			stats={
 				[1]="50% increased Electrocute Buildup against Shocked Enemies",
@@ -143707,6 +148377,11 @@ return {
 			name="Clever Construction",
 			orbit=4,
 			orbitIndex=45,
+			recipe={
+				[1]="Disgust",
+				[2]="Isolation",
+				[3]="Isolation"
+			},
 			skill=63659,
 			stats={
 				[1]="+1 to Level of all Trap Skills",
@@ -143860,6 +148535,11 @@ return {
 			name="Vigorous Remnants",
 			orbit=7,
 			orbitIndex=14,
+			recipe={
+				[1]="Envy",
+				[2]="Despair",
+				[3]="Guilt"
+			},
 			skill=63739,
 			stats={
 				[1]="Regenerate 2% of maximum Life per second if you have collected a Remnant Recently"
@@ -143883,6 +148563,11 @@ return {
 			name="Stacking Toxins",
 			orbit=3,
 			orbitIndex=0,
+			recipe={
+				[1]="Isolation",
+				[2]="Disgust",
+				[3]="Paranoia"
+			},
 			skill=63759,
 			stats={
 				[1]="Targets can be affected by +1 of your Poisons at the same time",
@@ -144023,6 +148708,11 @@ return {
 			name="Marked for Sickness",
 			orbit=3,
 			orbitIndex=3,
+			recipe={
+				[1]="Guilt",
+				[2]="Disgust",
+				[3]="Isolation"
+			},
 			skill=63830,
 			stats={
 				[1]="Enemies you Mark have 10% reduced Accuracy Rating",
@@ -144251,6 +148941,11 @@ return {
 			name="Marathon Runner",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Paranoia",
+				[2]="Fear",
+				[3]="Guilt"
+			},
 			skill=64050,
 			stats={
 				[1]="12% increased Movement Speed while Sprinting"
@@ -144332,6 +149027,11 @@ return {
 			name="Rapid Reload",
 			orbit=7,
 			orbitIndex=20,
+			recipe={
+				[1]="Fear",
+				[2]="Guilt",
+				[3]="Suffering"
+			},
 			skill=64119,
 			stats={
 				[1]="40% increased Crossbow Reload speed"
@@ -144515,6 +149215,11 @@ return {
 			name="Battle Fever",
 			orbit=2,
 			orbitIndex=6,
+			recipe={
+				[1]="Disgust",
+				[2]="Guilt",
+				[3]="Isolation"
+			},
 			skill=64240,
 			stats={
 				[1]="4% increased Skill Speed",
@@ -144649,6 +149354,11 @@ return {
 			name="Stomped",
 			orbit=3,
 			orbitIndex=2,
+			recipe={
+				[1]="Greed",
+				[2]="Suffering",
+				[3]="Despair"
+			},
 			skill=64321,
 			stats={
 				[1]="50% increased Critical Damage Bonus against Stunned Enemies"
@@ -144705,6 +149415,11 @@ return {
 			name="Danger Close",
 			orbit=2,
 			orbitIndex=14,
+			recipe={
+				[1]="Guilt",
+				[2]="Despair",
+				[3]="Guilt"
+			},
 			skill=64326,
 			stats={
 				[1]="Skills consuming Heat Gain 15% of Damage as Extra Fire damage",
@@ -144947,6 +149662,11 @@ return {
 			name="Shattering Daze",
 			orbit=7,
 			orbitIndex=19,
+			recipe={
+				[1]="Disgust",
+				[2]="Isolation",
+				[3]="Envy"
+			},
 			skill=64415,
 			stats={
 				[1]="Gain 15% of Physical Damage as Extra Cold Damage against Dazed Enemies"
@@ -145003,6 +149723,11 @@ return {
 			name="Impact Force",
 			orbit=3,
 			orbitIndex=8,
+			recipe={
+				[1]="Fear",
+				[2]="Ire",
+				[3]="Fear"
+			},
 			skill=64443,
 			stats={
 				[1]="20% increased Stun Buildup",
@@ -145177,6 +149902,11 @@ return {
 			name="Easy Target",
 			orbit=7,
 			orbitIndex=4,
+			recipe={
+				[1]="Guilt",
+				[2]="Greed",
+				[3]="Fear"
+			},
 			skill=64525,
 			stats={
 				[1]="Your Hits cannot be Evaded by Heavy Stunned Enemies"
@@ -145192,6 +149922,11 @@ return {
 			name="Unbound Forces",
 			orbit=5,
 			orbitIndex=57,
+			recipe={
+				[1]="Disgust",
+				[2]="Envy",
+				[3]="Guilt"
+			},
 			skill=64543,
 			stats={
 				[1]="40% increased Chill Duration on Enemies",
@@ -145328,6 +150063,11 @@ return {
 			name="Wary Dodging",
 			orbit=2,
 			orbitIndex=12,
+			recipe={
+				[1]="Suffering",
+				[2]="Suffering",
+				[3]="Disgust"
+			},
 			skill=64650,
 			stats={
 				[1]="Cannot be Light Stunned if you haven't been Hit Recently"
@@ -145365,6 +150105,11 @@ return {
 			name="Lasting Boons",
 			orbit=3,
 			orbitIndex=21,
+			recipe={
+				[1]="Isolation",
+				[2]="Fear",
+				[3]="Greed"
+			},
 			skill=64659,
 			stats={
 				[1]="20% reduced Slowing Potency of Debuffs on You",
@@ -145572,6 +150317,11 @@ return {
 			name="Morgana, the Storm Seer",
 			orbit=3,
 			orbitIndex=19,
+			recipe={
+				[1]="Envy",
+				[2]="Despair",
+				[3]="Paranoia"
+			},
 			skill=64770,
 			stats={
 				[1]="+8% of Armour also applies to Elemental Damage",
@@ -145670,6 +150420,11 @@ return {
 			name="Flashy Parrying",
 			orbit=7,
 			orbitIndex=9,
+			recipe={
+				[1]="Greed",
+				[2]="Guilt",
+				[3]="Greed"
+			},
 			skill=64851,
 			stats={
 				[1]="12% increased Block chance",
@@ -145934,6 +150689,11 @@ return {
 			name="Intense Flames",
 			orbit=3,
 			orbitIndex=16,
+			recipe={
+				[1]="Guilt",
+				[2]="Suffering",
+				[3]="Fear"
+			},
 			skill=65016,
 			stats={
 				[1]="35% increased Damage with Hits against Burning Enemies"
@@ -145949,6 +150709,11 @@ return {
 			name="Impenetrable Shell",
 			orbit=3,
 			orbitIndex=6,
+			recipe={
+				[1]="Paranoia",
+				[2]="Paranoia",
+				[3]="Ire"
+			},
 			skill=65023,
 			stats={
 				[1]="Defend with 150% of Armour against Hits from Enemies that are further than 6m away"
@@ -146048,6 +150813,11 @@ return {
 			name="Titanic",
 			orbit=3,
 			orbitIndex=7,
+			recipe={
+				[1]="Despair",
+				[2]="Paranoia",
+				[3]="Guilt"
+			},
 			skill=65160,
 			stats={
 				[1]="30% increased Stun Buildup",
@@ -146199,6 +150969,11 @@ return {
 			name="Viciousness",
 			orbit=3,
 			orbitIndex=13,
+			recipe={
+				[1]="Disgust",
+				[2]="Greed",
+				[3]="Paranoia"
+			},
 			skill=65193,
 			stats={
 				[1]="3% increased Attack Speed per Enemy within 2 metres",
@@ -146223,6 +150998,11 @@ return {
 			name="Overflowing Power",
 			orbit=2,
 			orbitIndex=7,
+			recipe={
+				[1]="Isolation",
+				[2]="Envy",
+				[3]="Greed"
+			},
 			skill=65204,
 			stats={
 				[1]="+1 to Maximum Power Charges"
@@ -146319,6 +151099,11 @@ return {
 			name="Enveloping Presence",
 			orbit=2,
 			orbitIndex=22,
+			recipe={
+				[1]="Fear",
+				[2]="Greed",
+				[3]="Fear"
+			},
 			skill=65243,
 			stats={
 				[1]="30% increased Presence Area of Effect",
@@ -146357,6 +151142,11 @@ return {
 			name="Pefected Priming",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Guilt",
+				[2]="Disgust",
+				[3]="Despair"
+			},
 			skill=65256,
 			stats={
 				[1]="Hazards gain 25% Critical Damage Bonus per second while armed, up to 100%"
@@ -146380,6 +151170,11 @@ return {
 			name="Swift Interruption",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Guilt",
+				[2]="Envy",
+				[3]="Greed"
+			},
 			skill=65265,
 			stats={
 				[1]="12% increased Attack Speed if you've successfully Parried Recently",
@@ -146680,6 +151475,11 @@ return {
 			name="Repeating Explosives",
 			orbit=0,
 			orbitIndex=0,
+			recipe={
+				[1]="Suffering",
+				[2]="Despair",
+				[3]="Isolation"
+			},
 			skill=65468,
 			stats={
 				[1]="Grenades have 15% chance to activate a second time"

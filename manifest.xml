@@ -245,7 +245,7 @@
 	<File name="Data/QuestRewards.lua" part="program" sha1="cbf17400da177d6a7d2c0cc63a796a256b4e0308" />
 	<File name="Data/Rares.lua" part="program" sha1="8d91d3691894f9d7791b237a8586d39f66533692" />
 	<File name="Data/Skills/act_dex.lua" part="program" sha1="ee088a4bb248e803dfd0835c22486fcb9c0c9cc6" />
-	<File name="Data/Skills/act_int.lua" part="program" sha1="3054f061128d9f6dfc0369d5b57216aabac80541" />
+	<File name="Data/Skills/act_int.lua" part="program" sha1="8abeb2049e4592832124e7ea5c4074638d3833ce" />
 	<File name="Data/Skills/act_str.lua" part="program" sha1="d3b64208495dcf862c881439f5d0ac082152d5a9" />
 	<File name="Data/Skills/gem-backgrounds_700_372_BC7.dds.zst" part="program" sha1="476fa88b7e02b8e5b8ed7c91bb5e1e368988e310" />
 	<File name="Data/Skills/gem-backgrounds_708_380_BC7.dds.zst" part="program" sha1="67643e11311e282fc429e48284806ab5217e38d1" />
@@ -256,12 +256,12 @@
 	<File name="Data/Skills/minion.lua" part="program" sha1="459e2a4321e0c4c49f1226fffa9cec0f2f2d2cb8" />
 	<File name="Data/Skills/other.lua" part="program" sha1="bff7cbf60a159bd8c76cfb056ef88237a6704635" />
 	<File name="Data/Skills/SkillAssets.lua" part="program" sha1="3856911732e6f5603ba63ac18fbc496414940c86" />
-	<File name="Data/Skills/spectre.lua" part="program" sha1="abb6511add1e3a94e4fb6f435e50c2c2ad6568fd" />
-	<File name="Data/Skills/sup_dex.lua" part="program" sha1="55873fec6e3c0f4e9b1980edfe4ab6f652881963" />
+	<File name="Data/Skills/spectre.lua" part="program" sha1="f464416de0c85882435e6caaabc2cea512cbdd6a" />
+	<File name="Data/Skills/sup_dex.lua" part="program" sha1="3099348ca98e3b83d98f4850e8a32bebd6d88637" />
 	<File name="Data/Skills/sup_int.lua" part="program" sha1="76dc00c320f305625fc1b541dbdc76909f0c9bdb" />
 	<File name="Data/Skills/sup_str.lua" part="program" sha1="8c2eb401e2cf56dcaa4fde0da8cb6facf9e6e347" />
 	<File name="Data/SkillStatMap.lua" part="program" sha1="e020f84d1488362ff35d35492ef242f0f46c9ad6" />
-	<File name="Data/Spectres.lua" part="program" sha1="b8c85e057b47f0223d2c536586d294c64033e69b" />
+	<File name="Data/Spectres.lua" part="program" sha1="b79eb8461329dba6506a8878c831038efc66e957" />
 	<File name="Data/StatDescriptions/active_skill_gem_stat_descriptions.lua" part="program" sha1="32b34a3412dbe79a5d8a214fbf268f4e468e3a17" />
 	<File name="Data/StatDescriptions/advanced_mod_stat_descriptions.lua" part="program" sha1="47f6c418347443ff339ca09e8a1b2fc1eb20e30e" />
 	<File name="Data/StatDescriptions/gem_stat_descriptions.lua" part="program" sha1="e12b145543a934c1d0ef993bfdc225a5c6986ad1" />
@@ -1807,7 +1807,7 @@
 	<File name="TreeData/1_0/group-background.webp" part="tree" sha1="4cb2c8b8c3de64ba999dbf8f4c1ba2fae35c7a50" />
 	<File name="TreeData/1_0/mastery-effect-active.webp" part="tree" sha1="9a4620af494b14c6fbc240e186f693458a8fde97" />
 	<File name="TreeData/1_0/skills.webp" part="tree" sha1="de2c386b9200c6122f55b4aba97160fa47b04916" />
-	<File name="TreeData/1_0/tree.lua" part="tree" sha1="2d4557b547e460e0b6377b35219313114098f98c" />
+	<File name="TreeData/1_0/tree.lua" part="tree" sha1="fb26a9d74e7237702ecc61a8f9e2fd9bea240e97" />
 	<File name="TreeData/legion/skills-additional-3.jpg" part="tree" sha1="b98c0a2b9ac6dd585450789e2b53437e246592bf" />
 	<File name="TreeData/legion/skills-additional-disabled-3.jpg" part="tree" sha1="988e3d5a1b489fb8ae4eb3647f32fec689c6eddb" />
 	<File name="TreeData/legion/tree-legion.lua" part="tree" sha1="3b57c9eae4553c66407b8ce4981aca5c06c7ad92" />
