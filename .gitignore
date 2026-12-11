@@ -32,6 +32,9 @@ src/Export/ggpk/*.dll
 
 #tree data
 src/TreeData/**/*.scm
+# GGG skilltree-export inputs for passivetree_ggg.lua (copied in to generate, not committed)
+src/TreeData/data.json
+src/TreeData/assets/
 src/TreeData/**/*.txt
 src/TreeData/**/*.bat
 

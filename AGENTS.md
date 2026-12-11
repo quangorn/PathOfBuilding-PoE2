@@ -319,7 +319,8 @@ The suite runs from `src/` with `HeadlessWrapper.lua` as the busted helper
 ## Where new agent skills go
 
 - Reusable scripts: `tools/pob/` (`fetch.py`, `probe.lua`, `summary.py`,
-  `party.py`/`party.lua`/`party_dump.lua`, `fields.lua`, `boot.lua`, `pob.sh`).
+  `party.py`/`party.lua`/`party_dump.lua`, `fields.lua`, `boot.lua`, `pob.sh`,
+  `export_ggg_tree.lua` — headless runner for the GGG-JSON tree exporter).
   Saved support builds live in `tools/pob/supports/` (see "Party support analysis").
 - Longer-form notes for agents: `docs/agents/<topic>.md`, linked from here.
 - Skills that only make sense for one task: keep them next to that task and

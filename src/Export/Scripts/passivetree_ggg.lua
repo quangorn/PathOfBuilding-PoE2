@@ -1,5 +1,5 @@
 local basePath = GetWorkDir() .. "/../TreeData/"
-local version = "0_5"
+local version = "1_0"
 local path = basePath .. version .. "/"
 local fileTree = path .. "tree.lua"
 
@@ -359,36 +359,45 @@ for id, node in pairsSortByKey(data.nodes) do
 	end
 
 	-- build connections
-	local lengthIn, lengthOut, lengthEdge = #node["in"], #node["out"], #node.edges
-	local nodeInCount = lengthEdge - (lengthIn + lengthOut) + lengthIn
-	for index, nodeIdOut in ipairs(node.out) do
-		local edgeIndex = node.edges[nodeInCount + index] + 1
-		local orbitDataSearch = data.edges[edgeIndex]
-		if orbitDataSearch == nil then
-			printf("Edge index " ..  index .. " for " .. nodeIdOut .. " from " .. nodeId .. " not found")
-			goto nextOrbit
+	-- 1.0+ JSON: inline node.connections [{to, orbit, orbitX, orbitY}].
+	-- Older JSON: node.out plus node.edges indexes into top-level data.edges.
+	local connections = node.connections
+	if not connections then
+		connections = { }
+		if node.edges and data.edges then
+			local lengthIn, lengthOut, lengthEdge = #node["in"], #node["out"], #node.edges
+			local nodeInCount = lengthEdge - (lengthIn + lengthOut) + lengthIn
+			for index, nodeIdOut in ipairs(node.out) do
+				local edge = data.edges[node.edges[nodeInCount + index] + 1]
+				if edge then
+					connections[#connections + 1] = { to = nodeIdOut, orbit = edge.orbit, orbitX = edge.orbitX, orbitY = edge.orbitY }
+				else
+					printf("Edge index " .. index .. " for " .. nodeIdOut .. " from " .. nodeId .. " not found")
+				end
+			end
+		else
+			-- e.g. the root node: no connection art data, straight lines out
+			for _, nodeIdOut in ipairs(node.out) do
+				connections[#connections + 1] = { to = nodeIdOut, orbit = 0 }
+			end
 		end
-
-		local fromId = tonumber(orbitDataSearch.from == "root" and 0 or orbitDataSearch.from)
-		if fromId ~= nodeId or orbitDataSearch.to ~= tonumber(nodeIdOut) then
-			printf("Incorrect edge for " .. nodeId .. " " .. nodeIdOut )
-			printf(fromId.. " => " .. orbitDataSearch.to .. " = " .. edgeIndex .. " " .. index .. " " .. nodeInCount)
-			return
-		end
-
+	end
+	for _, connection in ipairs(connections) do
+		local nodeIdOut = connection.to
 		-- skip nodes that are not active
-		if data.nodes[nodeIdOut] and data.nodes[nodeIdOut].id == null then
+		if data.nodes[nodeIdOut] == nil or data.nodes[nodeIdOut].id == nil then
 			printf("Ignoring Out NodeId " .. nodeIdOut)
 			goto nextOrbit
 		end
 
-		-- TODO: minimal check
 		local nodeOrbit = 0
-		if orbitDataSearch.orbit ~= nil then
-			if orbitDataSearch.orbit == 0 and not orbitDataSearch.orbitX and not orbitDataSearch.orbitY then
-				nodeOrbit = 0x7FFFFFFF
+		if connection.orbit ~= nil then
+			if connection.orbitX == nil or connection.orbitY == nil then
+				-- straight-line connection, or no arc centre data: keep
+				-- the straight-line encoding for orbit 0, positive arc otherwise
+				nodeOrbit = connection.orbit == 0 and 0x7FFFFFFF or (connection.orbit + 1)
 			else
-				nodeOrbit = (orbitDataSearch.orbit + 1) * arcDirection(node, data.nodes[nodeIdOut], orbitDataSearch)
+				nodeOrbit = (connection.orbit + 1) * arcDirection(node, data.nodes[nodeIdOut], connection)
 			end
 		end
 
@@ -403,9 +412,21 @@ for id, node in pairsSortByKey(data.nodes) do
 	-- build unlock constraint
 	if node.unlockConstraint ~= nil then
 		nodeData["connectionArt"] = "CharacterPlanned"
+		-- Drop refs to nodes that won't be in the tree (absent from the JSON
+		-- or skipped id-less placeholders): PassiveTreeView indexes
+		-- spec.nodes[ref] unguarded and crashes on dangling refs.
+		local constraintNodes = { }
+		for _, refId in ipairs(node.unlockConstraint.nodes or { }) do
+			local refNode = data.nodes[tostring(refId)]
+			if refNode and refNode.id ~= nil then
+				constraintNodes[#constraintNodes + 1] = refId
+			else
+				printf("Dropping dangling unlockConstraint ref " .. refId .. " on node " .. nodeId)
+			end
+		end
 		nodeData["unlockConstraint"] = {
 			["ascendancy"] = ascendancySearchNameById[node.unlockConstraint.ascendancy],
-			["nodes"] = node.unlockConstraint.nodes,
+			["nodes"] = constraintNodes,
 		}
 
 		if not node.isMastery then
@@ -563,7 +584,14 @@ for i, classId in ipairs(classesNodeIds) do
 
 			local groupAscendancy = tree.groups[ascendancyNode.group]
 
-			local innerRadius= dat("ascendancy"):GetRow("Id", ascendancy.internalId).distanceTree
+			local ascendancyRow = dat("ascendancy"):GetRow("Id", ascendancy.internalId)
+			local innerRadius = ascendancyRow and ascendancyRow.distanceTree
+			if not innerRadius then
+				-- ascendancies added after the loaded .dat snapshot; every
+				-- shipped ascendancy uses 1332, so fall back to that
+				innerRadius = 1332
+				printf("No distanceTree for ascendancy " .. ascendancy.id .. ", using fallback " .. innerRadius)
+			end
 
 			local newInnerX = cX + math.cos(angleToCenter) * innerRadius
 			local newInnerY = cY + math.sin(angleToCenter) * innerRadius
