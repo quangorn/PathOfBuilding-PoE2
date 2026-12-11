@@ -25950,6 +25950,476 @@ return {
 			},
 			x=10477.30880833,
 			y=12413.174923093
+		},
+		[2047]={
+			nodes={
+				[1]=176
+			},
+			orbits={
+				[1]=0
+			},
+			x=10071.096861257,
+			y=-12666.443562248
+		},
+		[2048]={
+			nodes={
+				[1]=7897
+			},
+			orbits={
+				[1]=0
+			},
+			x=10154.216861257,
+			y=-12555.603562248
+		},
+		[2049]={
+			nodes={
+				[1]=53147
+			},
+			orbits={
+				[1]=0
+			},
+			x=12245.188127157,
+			y=-9791.9370518483
+		},
+		[2050]={
+			nodes={
+				[1]=51605
+			},
+			orbits={
+				[1]=0
+			},
+			x=12365.868127157,
+			y=-9723.8870518483
+		},
+		[2051]={
+			nodes={
+				[1]=9043
+			},
+			orbits={
+				[1]=0
+			},
+			x=12439.158127157,
+			y=-9606.3070518483
+		},
+		[2052]={
+			nodes={
+				[1]=53928
+			},
+			orbits={
+				[1]=0
+			},
+			x=12447.098127157,
+			y=-9467.9870518483
+		},
+		[2053]={
+			nodes={
+				[1]=12795
+			},
+			orbits={
+				[1]=0
+			},
+			x=16335.530948599,
+			y=4986.4063374418
+		},
+		[2054]={
+			nodes={
+				[1]=57253
+			},
+			orbits={
+				[1]=0
+			},
+			x=16282.340948599,
+			y=5114.3363374418
+		},
+		[2055]={
+			nodes={
+				[1]=60556
+			},
+			orbits={
+				[1]=0
+			},
+			x=-9351.0593690821,
+			y=-12933.418764748
+		},
+		[2056]={
+			nodes={
+				[1]=14424
+			},
+			orbits={
+				[1]=0
+			},
+			x=-9217.4493690821,
+			y=-12970.068764748
+		},
+		[2057]={
+			nodes={
+				[1]=10155
+			},
+			orbits={
+				[1]=0
+			},
+			x=-9082.6193690821,
+			y=-12938.168764748
+		},
+		[2058]={
+			nodes={
+				[1]=19496
+			},
+			orbits={
+				[1]=0
+			},
+			x=6551.5437015483,
+			y=15153.342013282
+		},
+		[2059]={
+			nodes={
+				[1]=49529
+			},
+			orbits={
+				[1]=0
+			},
+			x=6420.9937015483,
+			y=15199.722013282
+		},
+		[2060]={
+			nodes={
+				[1]=52303
+			},
+			orbits={
+				[1]=0
+			},
+			x=6284.1837015483,
+			y=15177.842013282
+		},
+		[2061]={
+			nodes={
+				[1]=20710
+			},
+			orbits={
+				[1]=0
+			},
+			x=2667.9867595976,
+			y=15544.850672599
+		},
+		[2062]={
+			nodes={
+				[1]=21650
+			},
+			orbits={
+				[1]=0
+			},
+			x=2561.8167595976,
+			y=15633.860672599
+		},
+		[2063]={
+			nodes={
+				[1]=44073
+			},
+			orbits={
+				[1]=0
+			},
+			x=2425.9767595976,
+			y=15661.080672599
+		},
+		[2064]={
+			nodes={
+				[1]=55212
+			},
+			orbits={
+				[1]=0
+			},
+			x=2293.7067595976,
+			y=15619.830672599
+		},
+		[2065]={
+			nodes={
+				[1]=4106
+			},
+			orbits={
+				[1]=0
+			},
+			x=2197.4067595976,
+			y=15520.220672599
+		},
+		[2066]={
+			nodes={
+				[1]=63530
+			},
+			orbits={
+				[1]=0
+			},
+			x=15750.116273504,
+			y=-1835.1576422217
+		},
+		[2067]={
+			nodes={
+				[1]=48096
+			},
+			orbits={
+				[1]=0
+			},
+			x=15846.106273504,
+			y=-1735.2576422217
+		},
+		[2068]={
+			nodes={
+				[1]=53592
+			},
+			orbits={
+				[1]=0
+			},
+			x=15882.446273504,
+			y=-1601.5576422217
+		},
+		[2069]={
+			nodes={
+				[1]=42427
+			},
+			orbits={
+				[1]=0
+			},
+			x=15850.236273504,
+			y=-1466.8076422217
+		},
+		[2070]={
+			nodes={
+				[1]=15108
+			},
+			orbits={
+				[1]=0
+			},
+			x=10750.818127157,
+			y=-10125.707051848
+		},
+		[2071]={
+			nodes={
+				[1]=42117
+			},
+			orbits={
+				[1]=0
+			},
+			x=10858.748127157,
+			y=-10038.837051848
+		},
+		[2072]={
+			nodes={
+				[1]=54955
+			},
+			orbits={
+				[1]=0
+			},
+			x=10911.818127157,
+			y=-9910.8570518483
+		},
+		[2073]={
+			nodes={
+				[1]=59542
+			},
+			orbits={
+				[1]=0
+			},
+			x=15875.607451509,
+			y=1662.3409880857
+		},
+		[2074]={
+			nodes={
+				[1]=41875
+			},
+			orbits={
+				[1]=0
+			},
+			x=15831.887451509,
+			y=1793.8109880857
+		},
+		[2075]={
+			nodes={
+				[1]=48839
+			},
+			orbits={
+				[1]=0
+			},
+			x=2352.5567595976,
+			y=15030.240672599
+		},
+		[2076]={
+			nodes={
+				[1]=996
+			},
+			orbits={
+				[1]=0
+			},
+			x=2214.2767595976,
+			y=15021.620672599
+		},
+		[2077]={
+			nodes={
+				[1]=664
+			},
+			orbits={
+				[1]=0
+			},
+			x=15804.386273504,
+			y=-1791.2376422217
+		},
+		[2078]={
+			nodes={
+				[1]=26283
+			},
+			orbits={
+				[1]=0
+			},
+			x=15872.676273504,
+			y=-1670.6876422217
+		},
+		[2079]={
+			nodes={
+				[1]=56331
+			},
+			orbits={
+				[1]=0
+			},
+			x=15874.806273504,
+			y=-1532.1576422217
+		},
+		[2080]={
+			nodes={
+				[1]=60964
+			},
+			orbits={
+				[1]=0
+			},
+			x=6551.5437015483,
+			y=15153.342013282
+		},
+		[2081]={
+			nodes={
+				[1]=14514
+			},
+			orbits={
+				[1]=0
+			},
+			x=6420.9937015483,
+			y=15199.722013282
+		},
+		[2082]={
+			nodes={
+				[1]=25284
+			},
+			orbits={
+				[1]=0
+			},
+			x=6284.1837015483,
+			y=15177.842013282
+		},
+		[2083]={
+			nodes={
+				[1]=38004
+			},
+			orbits={
+				[1]=0
+			},
+			x=15751.550948599,
+			y=4290.7363374418
+		},
+		[2084]={
+			nodes={
+				[1]=18940
+			},
+			orbits={
+				[1]=0
+			},
+			x=15801.700948599,
+			y=4419.8863374418
+		},
+		[2085]={
+			nodes={
+				[1]=56618
+			},
+			orbits={
+				[1]=0
+			},
+			x=15783.800948599,
+			y=4557.2763374418
+		},
+		[2086]={
+			nodes={
+				[1]=58379
+			},
+			orbits={
+				[1]=0
+			},
+			x=15702.220948599,
+			y=4669.2563374418
+		},
+		[2087]={
+			nodes={
+				[1]=9710
+			},
+			orbits={
+				[1]=0
+			},
+			x=15576.950948599,
+			y=4728.4263374418
+		},
+		[2088]={
+			nodes={
+				[1]=32952
+			},
+			orbits={
+				[1]=0
+			},
+			x=-7390.707281,
+			y=14438.817191954
+		},
+		[2089]={
+			nodes={
+				[1]=63259
+			},
+			orbits={
+				[1]=0
+			},
+			x=-7529.137281,
+			y=14433.137191954
+		},
+		[2090]={
+			nodes={
+				[1]=37397
+			},
+			orbits={
+				[1]=0
+			},
+			x=-7647.897281,
+			y=14361.787191954
+		},
+		[2091]={
+			nodes={
+				[1]=19007
+			},
+			orbits={
+				[1]=0
+			},
+			x=5670.0737015483,
+			y=14795.072013282
+		},
+		[2092]={
+			nodes={
+				[1]=19993
+			},
+			orbits={
+				[1]=0
+			},
+			x=5537.2037015483,
+			y=14834.302013282
+		},
+		[2093]={
+			nodes={
+				[1]=20051
+			},
+			orbits={
+				[1]=0
+			},
+			x=5401.7837015483,
+			y=14805.022013282
 		}
 	},
 	jewelSlots={
@@ -26494,6 +26964,22 @@ return {
 			stats={
 				[1]="8% increased Damage with Ambushing Skills",
 				[2]="+2 to Maximum Darkness"
+			}
+		},
+		[176]={
+			ascendancyName="Assassin",
+			connections={
+			},
+			group=2047,
+			icon="Art/2DArt/SkillIcons/passives/Assassin/AssassinIntoTheShadows.png",
+			isMultipleChoiceOption=true,
+			name="Into The Shadows",
+			orbit=0,
+			orbitIndex=0,
+			skill=176,
+			stats={
+				[1]="Deflected Hits do not break Stealth",
+				[2]="Grants Skill: Into The Shadows"
 			}
 		},
 		[178]={
@@ -27255,11 +27741,24 @@ return {
 				[5]={
 					id=65349,
 					orbit=-4
+				},
+				[6]={
+					id=19007,
+					orbit=0
+				},
+				[7]={
+					id=19993,
+					orbit=0
+				},
+				[8]={
+					id=20051,
+					orbit=0
 				}
 			},
 			flavourText="The warbands of Wraeclast wage war eternal.\nTo join them in arms, you must choose a side.",
 			group=1087,
 			icon="Art/2DArt/SkillIcons/passives/MasterAtArms/MasterAtArmsWarbandChoice.png",
+			isMultipleChoice=true,
 			isNotable=true,
 			name="Lessons in War",
 			nodeOverlay={
@@ -27290,6 +27789,21 @@ return {
 			stats={
 				[1]="+6% of Armour also applies to Elemental Damage",
 				[2]="Gain Deflection Rating equal to 4% of Evasion Rating"
+			}
+		},
+		[664]={
+			ascendancyName="Acolyte of Chayula",
+			connections={
+			},
+			group=2077,
+			icon="Art/2DArt/SkillIcons/passives/AcolyteofChayula/AcolyteOfChayulaFlameSelector.png",
+			isMultipleChoiceOption=true,
+			name="Choice of Power",
+			orbit=0,
+			orbitIndex=0,
+			skill=664,
+			stats={
+				[1]="All Flames of Chayula that you manifest are Purple"
 			}
 		},
 		[665]={
@@ -27783,6 +28297,22 @@ return {
 			skill=989,
 			stats={
 				[1]="20% increased Life Recovery from Flasks"
+			}
+		},
+		[996]={
+			ascendancyName="Knight",
+			connections={
+			},
+			group=2076,
+			icon="Art/2DArt/SkillIcons/passives/Knight/KnightChariotChargeMultichoice.png",
+			isMultipleChoiceOption=true,
+			name="15% more Damage while Surrounded",
+			orbit=0,
+			orbitIndex=0,
+			skill=996,
+			stats={
+				[1]="15% more Damage while Surrounded",
+				[2]="15% less Damage taken while a single Rare or Unique enemy is in your Presence"
 			}
 		},
 		[1019]={
@@ -30018,6 +30548,7 @@ return {
 			},
 			unlockConstraint={
 				nodes={
+					[1]=20051
 				}
 			}
 		},
@@ -32682,9 +33213,26 @@ return {
 		[3781]={
 			ascendancyName="Acolyte of Chayula",
 			connections={
+				[1]={
+					id=63530,
+					orbit=0
+				},
+				[2]={
+					id=48096,
+					orbit=0
+				},
+				[3]={
+					id=53592,
+					orbit=0
+				},
+				[4]={
+					id=42427,
+					orbit=0
+				}
 			},
 			group=2008,
 			icon="Art/2DArt/SkillIcons/passives/AcolyteofChayula/AcolyteOfChayulaUnravellingUnallocated.png",
+			isMultipleChoice=true,
 			isNotable=true,
 			name="Threads of Chaos",
 			nodeOverlay={
@@ -33284,6 +33832,21 @@ return {
 			skill=4091,
 			stats={
 				[1]="20% increased speed of Recoup Effects"
+			}
+		},
+		[4106]={
+			ascendancyName="Knight",
+			connections={
+			},
+			group=2065,
+			icon="Art/2DArt/SkillIcons/passives/Knight/KnightBannerBase.png",
+			isMultipleChoiceOption=true,
+			name="Kalguuran Standard",
+			orbit=0,
+			orbitIndex=0,
+			skill=4106,
+			stats={
+				[1]="Grants Skill: Kalguuran Standard"
 			}
 		},
 		[4113]={
@@ -35307,6 +35870,7 @@ return {
 			},
 			unlockConstraint={
 				nodes={
+					[1]=20051
 				}
 			}
 		},
@@ -39366,6 +39930,22 @@ return {
 				[1]="10% Chance to build an additional Combo on Hit"
 			}
 		},
+		[7897]={
+			ascendancyName="Assassin",
+			connections={
+			},
+			group=2048,
+			icon="Art/2DArt/SkillIcons/passives/Assassin/AssassinIntoTheShadows.png",
+			isMultipleChoiceOption=true,
+			name="Into The Shadows",
+			orbit=0,
+			orbitIndex=0,
+			skill=7897,
+			stats={
+				[1]="Deflect all Hits while in Stealth",
+				[2]="Grants Skill: Into The Shadows"
+			}
+		},
 		[7922]={
 			connections={
 				[1]={
@@ -41485,6 +42065,7 @@ return {
 			},
 			unlockConstraint={
 				nodes={
+					[1]=20051
 				}
 			}
 		},
@@ -41520,6 +42101,21 @@ return {
 			orbit=0,
 			orbitIndex=0,
 			skill=9040
+		},
+		[9043]={
+			ascendancyName="Infiltrator",
+			connections={
+			},
+			group=2051,
+			icon="Art/2DArt/SkillIcons/passives/Infiltrator/InflitratorTargetRunefatherForge.png",
+			isMultipleChoiceOption=true,
+			name="Conductive Runes",
+			orbit=0,
+			orbitIndex=0,
+			skill=9043,
+			stats={
+				[1]="Grants Skill: Conductive Runes"
+			}
 		},
 		[9046]={
 			connections={
@@ -42622,6 +43218,21 @@ return {
 				[2]="8% increased Physical Damage"
 			}
 		},
+		[9710]={
+			ascendancyName="Pathfinder",
+			connections={
+			},
+			group=2087,
+			icon="Art/2DArt/SkillIcons/passives/PathFinder/PathfinderBrewConcoction.png",
+			isMultipleChoiceOption=true,
+			name="Bleeding Concoction",
+			orbit=0,
+			orbitIndex=0,
+			skill=9710,
+			stats={
+				[1]="Grants Skill: Bleeding Concoction"
+			}
+		},
 		[9736]={
 			connections={
 				[1]={
@@ -43408,6 +44019,21 @@ return {
 			skill=10131,
 			stats={
 				[1]="+5 to any Attribute"
+			}
+		},
+		[10155]={
+			ascendancyName="Infernalist",
+			connections={
+			},
+			group=2057,
+			icon="Art/2DArt/SkillIcons/passives/Infernalist/ScorchTheEarth.png",
+			isMultipleChoiceOption=true,
+			name="Covenant of K'Tash",
+			orbit=0,
+			orbitIndex=0,
+			skill=10155,
+			stats={
+				[1]="Grants Skill: Covenant of K'Tash"
 			}
 		},
 		[10156]={
@@ -45560,10 +46186,19 @@ return {
 		[11312]={
 			ascendancyName="Assassin",
 			connections={
+				[1]={
+					id=176,
+					orbit=0
+				},
+				[2]={
+					id=7897,
+					orbit=0
+				}
 			},
 			flavourText="Shadows of the Underworld gather at your whim.\nThe darkness is where you belong.",
 			group=1982,
 			icon="Art/2DArt/SkillIcons/passives/Assassin/AssassinIntoTheShadows.png",
+			isMultipleChoice=true,
 			isNotable=true,
 			name="Into the Shadows",
 			nodeOverlay={
@@ -48188,6 +48823,21 @@ return {
 			orbit=0,
 			orbitIndex=0,
 			skill=12786
+		},
+		[12795]={
+			ascendancyName="Pathfinder",
+			connections={
+			},
+			group=2053,
+			icon="Art/2DArt/SkillIcons/passives/PathFinder/PathfinderMultichoicePath.png",
+			isMultipleChoiceOption=true,
+			name="Can Allocate Passive Skills from the Sorceress's",
+			orbit=0,
+			orbitIndex=0,
+			skill=12795,
+			stats={
+				[1]="Can Allocate Passive Skills from the Sorceress's starting point"
+			}
 		},
 		[12799]={
 			ascendancyName="Assassin",
@@ -51080,6 +51730,21 @@ return {
 				[1]="15% increased Evasion Rating"
 			}
 		},
+		[14424]={
+			ascendancyName="Infernalist",
+			connections={
+			},
+			group=2056,
+			icon="Art/2DArt/SkillIcons/passives/Infernalist/ScorchTheEarth.png",
+			isMultipleChoiceOption=true,
+			name="Covenant of Ghorr",
+			orbit=0,
+			orbitIndex=0,
+			skill=14424,
+			stats={
+				[1]="Grants Skill: Covenant of Ghorr"
+			}
+		},
 		[14428]={
 			connections={
 				[1]={
@@ -51343,6 +52008,22 @@ return {
 			stats={
 				[1]="10% increased Stun Buildup",
 				[2]="10% increased Melee Damage"
+			}
+		},
+		[14514]={
+			ascendancyName="Master at Arms",
+			connections={
+			},
+			group=2081,
+			icon="Art/2DArt/SkillIcons/passives/MasterAtArms/MasterAtArmsDefence.png",
+			isMultipleChoiceOption=true,
+			name="Life Leech can Overflow maximum Life",
+			orbit=0,
+			orbitIndex=0,
+			skill=14514,
+			stats={
+				[1]="Life Leech can Overflow maximum Life",
+				[2]="80% less amount of Life Leeched while on Full Life"
 			}
 		},
 		[14515]={
@@ -52347,6 +53028,21 @@ return {
 				[2]="25% increased Magnitude of Shock you inflict"
 			}
 		},
+		[15108]={
+			ascendancyName="Infiltrator",
+			connections={
+			},
+			group=2070,
+			icon="Art/2DArt/SkillIcons/passives/Infiltrator/InflitratorUltimateHeist.png",
+			isMultipleChoiceOption=true,
+			name="Maligaro's Perfection",
+			orbit=0,
+			orbitIndex=0,
+			skill=15108,
+			stats={
+				[1]="Grants Item: Maligaro's Perfection"
+			}
+		},
 		[15114]={
 			connections={
 				[1]={
@@ -52525,6 +53221,7 @@ return {
 			},
 			unlockConstraint={
 				nodes={
+					[1]=19007
 				}
 			}
 		},
@@ -52866,6 +53563,7 @@ return {
 			},
 			unlockConstraint={
 				nodes={
+					[1]=19007
 				}
 			}
 		},
@@ -53073,11 +53771,28 @@ return {
 				[2]={
 					id=13317,
 					orbit=2147483647
+				},
+				[3]={
+					id=53147,
+					orbit=0
+				},
+				[4]={
+					id=51605,
+					orbit=0
+				},
+				[5]={
+					id=9043,
+					orbit=0
+				},
+				[6]={
+					id=53928,
+					orbit=0
 				}
 			},
 			flavourText="The King of Kalguur's personal forge is tended by untold hammers. Legends of what they've wrought somehow have carried across the sea.",
 			group=1966,
 			icon="Art/2DArt/SkillIcons/passives/Infiltrator/InflitratorTargetRunefatherForge.png",
+			isMultipleChoice=true,
 			isNotable=true,
 			name="Target: Cadigan's Forge",
 			nodeOverlay={
@@ -54475,10 +55190,19 @@ return {
 				[1]={
 					id=36676,
 					orbit=2147483647
+				},
+				[2]={
+					id=12795,
+					orbit=0
+				},
+				[3]={
+					id=57253,
+					orbit=0
 				}
 			},
 			group=2001,
 			icon="Art/2DArt/SkillIcons/passives/PathFinder/PathfinderMultichoicePath.png",
+			isMultipleChoice=true,
 			isNotable=true,
 			name="Path Seeker",
 			nodeOverlay={
@@ -57798,9 +58522,22 @@ return {
 		[18158]={
 			ascendancyName="Infernalist",
 			connections={
+				[1]={
+					id=60556,
+					orbit=0
+				},
+				[2]={
+					id=14424,
+					orbit=0
+				},
+				[3]={
+					id=10155,
+					orbit=0
+				}
 			},
 			group=1000,
 			icon="Art/2DArt/SkillIcons/passives/Infernalist/ScorchTheEarth.png",
+			isMultipleChoice=true,
 			isNotable=true,
 			name="Infernal Covenant",
 			nodeOverlay={
@@ -59301,6 +60038,21 @@ return {
 				[1]="+5 to any Attribute"
 			}
 		},
+		[18940]={
+			ascendancyName="Pathfinder",
+			connections={
+			},
+			group=2084,
+			icon="Art/2DArt/SkillIcons/passives/PathFinder/PathfinderBrewConcoction.png",
+			isMultipleChoiceOption=true,
+			name="Shattering Concoction",
+			orbit=0,
+			orbitIndex=0,
+			skill=18940,
+			stats={
+				[1]="Grants Skill: Shattering Concoction"
+			}
+		},
 		[18959]={
 			connections={
 				[1]={
@@ -59459,6 +60211,21 @@ return {
 			stats={
 				[1]="Minions have 6% increased maximum Life",
 				[2]="Minions deal 6% increased Damage"
+			}
+		},
+		[19007]={
+			ascendancyName="Master at Arms",
+			connections={
+			},
+			group=2091,
+			icon="Art/2DArt/SkillIcons/passives/MasterAtArms/MasterAtArmsWarbandChoice.png",
+			isMultipleChoiceOption=true,
+			name="Forge of the Molten One",
+			orbit=0,
+			orbitIndex=0,
+			skill=19007,
+			stats={
+				[1]="Grants Skill: Forge of the Molten One"
 			}
 		},
 		[19011]={
@@ -60292,6 +61059,21 @@ return {
 				[1]="3% increased maximum Life"
 			}
 		},
+		[19496]={
+			ascendancyName="Master at Arms",
+			connections={
+			},
+			group=2058,
+			icon="Art/2DArt/SkillIcons/passives/MasterAtArms/MasterAtArmsUpbringingMainChoice.png",
+			isMultipleChoiceOption=true,
+			name="Blades of the Blackguard",
+			orbit=0,
+			orbitIndex=0,
+			skill=19496,
+			stats={
+				[1]="Grants Skill: Blades of the Blackguard"
+			}
+		},
 		[19530]={
 			ascendancyName="Assassin",
 			connections={
@@ -60847,6 +61629,21 @@ return {
 				}
 			}
 		},
+		[19993]={
+			ascendancyName="Master at Arms",
+			connections={
+			},
+			group=2092,
+			icon="Art/2DArt/SkillIcons/passives/MasterAtArms/MasterAtArmsWarbandChoice.png",
+			isMultipleChoiceOption=true,
+			name="Tempest of the Snowy Peaks",
+			orbit=0,
+			orbitIndex=0,
+			skill=19993,
+			stats={
+				[1]="Grants Skill: Tempest of the Snowy Peaks"
+			}
+		},
 		[19998]={
 			connections={
 				[1]={
@@ -60993,6 +61790,21 @@ return {
 			skill=20049,
 			stats={
 				[1]="10% increased Charm Charges gained"
+			}
+		},
+		[20051]={
+			ascendancyName="Master at Arms",
+			connections={
+			},
+			group=2093,
+			icon="Art/2DArt/SkillIcons/passives/MasterAtArms/MasterAtArmsWarbandChoice.png",
+			isMultipleChoiceOption=true,
+			name="Conduit of the Stormy Seas",
+			orbit=0,
+			orbitIndex=0,
+			skill=20051,
+			stats={
+				[1]="Grants Skill: Conduit of the Stormy Seas"
 			}
 		},
 		[20091]={
@@ -61853,6 +62665,21 @@ return {
 			stats={
 				[1]="You can equip a Focus while wielding a Staff",
 				[2]="50% reduced bonuses gained from Equipped Focus"
+			}
+		},
+		[20710]={
+			ascendancyName="Knight",
+			connections={
+			},
+			group=2061,
+			icon="Art/2DArt/SkillIcons/passives/Knight/KnightBannerBase.png",
+			isMultipleChoiceOption=true,
+			name="Maraketh Standard",
+			orbit=0,
+			orbitIndex=0,
+			skill=20710,
+			stats={
+				[1]="Grants Skill: Maraketh Standard"
 			}
 		},
 		[20718]={
@@ -63697,6 +64524,21 @@ return {
 			skill=21627,
 			stats={
 				[1]="5% increased Bleeding Duration"
+			}
+		},
+		[21650]={
+			ascendancyName="Knight",
+			connections={
+			},
+			group=2062,
+			icon="Art/2DArt/SkillIcons/passives/Knight/KnightBannerBase.png",
+			isMultipleChoiceOption=true,
+			name="Karui Standard",
+			orbit=0,
+			orbitIndex=0,
+			skill=21650,
+			stats={
+				[1]="Grants Skill: Karui Standard"
 			}
 		},
 		[21670]={
@@ -69601,6 +70443,22 @@ return {
 			orbitIndex=11,
 			skill=25281
 		},
+		[25284]={
+			ascendancyName="Master at Arms",
+			connections={
+			},
+			group=2082,
+			icon="Art/2DArt/SkillIcons/passives/MasterAtArms/MasterAtArmsDefence.png",
+			isMultipleChoiceOption=true,
+			name="Deflect Hits you take if you haven't Deflected R",
+			orbit=0,
+			orbitIndex=0,
+			skill=25284,
+			stats={
+				[1]="Deflect Hits you take if you haven't Deflected Recently",
+				[2]="Deflecting grants a Frenzy Charge if you haven't Deflected Recently"
+			}
+		},
 		[25300]={
 			connections={
 				[1]={
@@ -71319,6 +72177,21 @@ return {
 				[1]="Grants Skill: Exsanguinate"
 			}
 		},
+		[26283]={
+			ascendancyName="Acolyte of Chayula",
+			connections={
+			},
+			group=2078,
+			icon="Art/2DArt/SkillIcons/passives/AcolyteofChayula/AcolyteOfChayulaFlameSelector.png",
+			isMultipleChoiceOption=true,
+			name="Choice of Mana",
+			orbit=0,
+			orbitIndex=0,
+			skill=26283,
+			stats={
+				[1]="All Flames of Chayula that you manifest are Blue"
+			}
+		},
 		[26291]={
 			connections={
 				[1]={
@@ -72522,6 +73395,7 @@ return {
 			},
 			unlockConstraint={
 				nodes={
+					[1]=19993
 				}
 			}
 		},
@@ -76299,6 +77173,7 @@ return {
 			},
 			unlockConstraint={
 				nodes={
+					[1]=19007
 				}
 			}
 		},
@@ -79184,11 +80059,24 @@ return {
 				[3]={
 					id=27144,
 					orbit=3
+				},
+				[4]={
+					id=19496,
+					orbit=0
+				},
+				[5]={
+					id=49529,
+					orbit=0
+				},
+				[6]={
+					id=52303,
+					orbit=0
 				}
 			},
 			flavourText="The choices of your past inform the strategies of your future.",
 			group=1154,
 			icon="Art/2DArt/SkillIcons/passives/MasterAtArms/MasterAtArmsUpbringingMainChoice.png",
+			isMultipleChoice=true,
 			isNotable=true,
 			name="Formative Years",
 			nodeOverlay={
@@ -83346,6 +84234,21 @@ return {
 			skill=32951,
 			stats={
 				[1]="25% increased Skill Effect Duration"
+			}
+		},
+		[32952]={
+			ascendancyName="Gemling Legionnaire",
+			connections={
+			},
+			group=2088,
+			icon="Art/2DArt/SkillIcons/passives/Gemling/GemlingLevelAllSkillGems.png",
+			isMultipleChoiceOption=true,
+			name="+2 to Level of all Skills with a Strength requir",
+			orbit=0,
+			orbitIndex=0,
+			skill=32952,
+			stats={
+				[1]="+2 to Level of all Skills with a Strength requirement"
 			}
 		},
 		[32964]={
@@ -89493,10 +90396,31 @@ return {
 				[1]={
 					id=30474,
 					orbit=2147483647
+				},
+				[2]={
+					id=20710,
+					orbit=0
+				},
+				[3]={
+					id=21650,
+					orbit=0
+				},
+				[4]={
+					id=44073,
+					orbit=0
+				},
+				[5]={
+					id=55212,
+					orbit=0
+				},
+				[6]={
+					id=4106,
+					orbit=0
 				}
 			},
 			group=950,
 			icon="Art/2DArt/SkillIcons/passives/Knight/KnightBannerBase.png",
+			isMultipleChoice=true,
 			isNotable=true,
 			name="Bannerlord",
 			nodeOverlay={
@@ -91566,6 +92490,21 @@ return {
 				[1]="10% increased Attack Damage"
 			}
 		},
+		[37397]={
+			ascendancyName="Gemling Legionnaire",
+			connections={
+			},
+			group=2090,
+			icon="Art/2DArt/SkillIcons/passives/Gemling/GemlingLevelAllSkillGems.png",
+			isMultipleChoiceOption=true,
+			name="+2 to Level of all Skills with an Intelligence r",
+			orbit=0,
+			orbitIndex=0,
+			skill=37397,
+			stats={
+				[1]="+2 to Level of all Skills with an Intelligence requirement"
+			}
+		},
 		[37408]={
 			connections={
 				[1]={
@@ -92798,6 +93737,21 @@ return {
 				[1]="6% increased Curse Magnitudes"
 			}
 		},
+		[38004]={
+			ascendancyName="Pathfinder",
+			connections={
+			},
+			group=2083,
+			icon="Art/2DArt/SkillIcons/passives/PathFinder/PathfinderBrewConcoction.png",
+			isMultipleChoiceOption=true,
+			name="Explosive Concoction",
+			orbit=0,
+			orbitIndex=0,
+			skill=38004,
+			stats={
+				[1]="Grants Skill: Explosive Concoction"
+			}
+		},
 		[38010]={
 			connections={
 				[1]={
@@ -93164,6 +94118,7 @@ return {
 			},
 			unlockConstraint={
 				nodes={
+					[1]=19993
 				}
 			}
 		},
@@ -97374,6 +98329,7 @@ return {
 			},
 			unlockConstraint={
 				nodes={
+					[1]=19993
 				}
 			}
 		},
@@ -99386,6 +100342,21 @@ return {
 				[1]="20% increased Frenzy Charge Duration"
 			}
 		},
+		[41875]={
+			ascendancyName="Deadeye",
+			connections={
+			},
+			group=2074,
+			icon="Art/2DArt/SkillIcons/passives/DeadEye/DeadeyeProjectileDamageChoose.png",
+			isMultipleChoiceOption=true,
+			name="Projectiles deal 20% more Hit damage to targets ",
+			orbit=0,
+			orbitIndex=0,
+			skill=41875,
+			stats={
+				[1]="Projectiles deal 20% more Hit damage to targets in the first 3.5 metres of their movement, scaling down with distance travelled to reach 0% after 7 metres"
+			}
+		},
 		[41877]={
 			connections={
 				[1]={
@@ -99871,6 +100842,21 @@ return {
 				[1]="Break 20% increased Armour"
 			}
 		},
+		[42117]={
+			ascendancyName="Infiltrator",
+			connections={
+			},
+			group=2071,
+			icon="Art/2DArt/SkillIcons/passives/Infiltrator/InflitratorUltimateHeist.png",
+			isMultipleChoiceOption=true,
+			name="Izaro's Prototype",
+			orbit=0,
+			orbitIndex=0,
+			skill=42117,
+			stats={
+				[1]="Grants Skill: Izaro's Prototype"
+			}
+		},
 		[42118]={
 			connections={
 				[1]={
@@ -99955,10 +100941,23 @@ return {
 		[42151]={
 			ascendancyName="Infiltrator",
 			connections={
+				[1]={
+					id=15108,
+					orbit=0
+				},
+				[2]={
+					id=42117,
+					orbit=0
+				},
+				[3]={
+					id=54955,
+					orbit=0
+				}
 			},
 			flavourText="Put your life on the line for the ultimate prize.",
 			group=1906,
 			icon="Art/2DArt/SkillIcons/passives/Infiltrator/InflitratorUltimateHeist.png",
+			isMultipleChoice=true,
 			isNotable=true,
 			name="The Grand Heist",
 			nodeOverlay={
@@ -100424,9 +101423,18 @@ return {
 		[42416]={
 			ascendancyName="Deadeye",
 			connections={
+				[1]={
+					id=59542,
+					orbit=0
+				},
+				[2]={
+					id=41875,
+					orbit=0
+				}
 			},
 			group=1986,
 			icon="Art/2DArt/SkillIcons/passives/DeadEye/DeadeyeProjectileDamageChoose.png",
+			isMultipleChoice=true,
 			isNotable=true,
 			name="Projectile Proximity Specialisation",
 			nodeOverlay={
@@ -100437,6 +101445,21 @@ return {
 			orbit=5,
 			orbitIndex=24,
 			skill=42416
+		},
+		[42427]={
+			ascendancyName="Acolyte of Chayula",
+			connections={
+			},
+			group=2069,
+			icon="Art/2DArt/SkillIcons/passives/AcolyteofChayula/AcolyteOfChayulaUnravellingUnallocated.png",
+			isMultipleChoiceOption=true,
+			name="Grants Unravelling",
+			orbit=0,
+			orbitIndex=0,
+			skill=42427,
+			stats={
+				[1]="Grants Unravelling"
+			}
 		},
 		[42441]={
 			ascendancyName="Amazon",
@@ -103307,6 +104330,21 @@ return {
 			skill=44069,
 			stats={
 				[1]="15% increased Stun Buildup"
+			}
+		},
+		[44073]={
+			ascendancyName="Knight",
+			connections={
+			},
+			group=2063,
+			icon="Art/2DArt/SkillIcons/passives/Knight/KnightBannerBase.png",
+			isMultipleChoiceOption=true,
+			name="Vaal Standard",
+			orbit=0,
+			orbitIndex=0,
+			skill=44073,
+			stats={
+				[1]="Grants Skill: Vaal Standard"
 			}
 		},
 		[44074]={
@@ -110461,6 +111499,21 @@ return {
 				}
 			}
 		},
+		[48096]={
+			ascendancyName="Acolyte of Chayula",
+			connections={
+			},
+			group=2067,
+			icon="Art/2DArt/SkillIcons/passives/AcolyteofChayula/AcolyteOfChayulaUnravellingUnallocated.png",
+			isMultipleChoiceOption=true,
+			name="Chaos Damage from Hits also Contributes to Freez",
+			orbit=0,
+			orbitIndex=0,
+			skill=48096,
+			stats={
+				[1]="Chaos Damage from Hits also Contributes to Freeze Buildup"
+			}
+		},
 		[48103]={
 			connections={
 			},
@@ -112060,6 +113113,22 @@ return {
 				[1]="Bow Attacks have +10% Surpassing chance to fire an additional Projectile"
 			}
 		},
+		[48839]={
+			ascendancyName="Knight",
+			connections={
+			},
+			group=2075,
+			icon="Art/2DArt/SkillIcons/passives/Knight/KnightChariotChargeMultichoice.png",
+			isMultipleChoiceOption=true,
+			name="15% more Damage while a single Rare or Unique en",
+			orbit=0,
+			orbitIndex=0,
+			skill=48839,
+			stats={
+				[1]="15% more Damage while a single Rare or Unique enemy is in your Presence",
+				[2]="15% less Damage taken while Surrounded"
+			}
+		},
 		[48846]={
 			connections={
 				[1]={
@@ -113283,6 +114352,21 @@ return {
 			skill=49512,
 			stats={
 				[1]="+5 to any Attribute"
+			}
+		},
+		[49529]={
+			ascendancyName="Master at Arms",
+			connections={
+			},
+			group=2059,
+			icon="Art/2DArt/SkillIcons/passives/MasterAtArms/MasterAtArmsUpbringingMainChoice.png",
+			isMultipleChoiceOption=true,
+			name="Blood of the Arena",
+			orbit=0,
+			orbitIndex=0,
+			skill=49529,
+			stats={
+				[1]="Grants Skill: Blood of the Arena"
 			}
 		},
 		[49537]={
@@ -116759,6 +117843,21 @@ return {
 				[2]="Enemies you Mark cannot deal Critical Hits"
 			}
 		},
+		[51605]={
+			ascendancyName="Infiltrator",
+			connections={
+			},
+			group=2050,
+			icon="Art/2DArt/SkillIcons/passives/Infiltrator/InflitratorTargetRunefatherForge.png",
+			isMultipleChoiceOption=true,
+			name="Remnants of Kalguur",
+			orbit=0,
+			orbitIndex=0,
+			skill=51605,
+			stats={
+				[1]="Grants Skill: Remnants of Kalguur"
+			}
+		},
 		[51606]={
 			connections={
 				[1]={
@@ -117855,9 +118954,18 @@ return {
 		[52121]={
 			ascendancyName="Knight",
 			connections={
+				[1]={
+					id=48839,
+					orbit=0
+				},
+				[2]={
+					id=996,
+					orbit=0
+				}
 			},
 			group=939,
 			icon="Art/2DArt/SkillIcons/passives/Knight/KnightChariotChargeMultichoice.png",
+			isMultipleChoice=true,
 			isNotable=true,
 			name="Lead the Crusade",
 			nodeOverlay={
@@ -118240,6 +119348,21 @@ return {
 				[1]="Gain 1 Rage on Melee Axe Hit"
 			}
 		},
+		[52303]={
+			ascendancyName="Master at Arms",
+			connections={
+			},
+			group=2060,
+			icon="Art/2DArt/SkillIcons/passives/MasterAtArms/MasterAtArmsUpbringingMainChoice.png",
+			isMultipleChoiceOption=true,
+			name="Sand of the Dunes",
+			orbit=0,
+			orbitIndex=0,
+			skill=52303,
+			stats={
+				[1]="Grants Skill: Sand of the Dunes"
+			}
+		},
 		[52308]={
 			connections={
 			},
@@ -118447,9 +119570,22 @@ return {
 		[52395]={
 			ascendancyName="Acolyte of Chayula",
 			connections={
+				[1]={
+					id=664,
+					orbit=0
+				},
+				[2]={
+					id=26283,
+					orbit=0
+				},
+				[3]={
+					id=56331,
+					orbit=0
+				}
 			},
 			group=2008,
 			icon="Art/2DArt/SkillIcons/passives/AcolyteofChayula/AcolyteOfChayulaFlameSelector.png",
+			isMultipleChoice=true,
 			isNotable=true,
 			name="Lucid Dreaming",
 			nodeOverlay={
@@ -118639,6 +119775,7 @@ return {
 			},
 			unlockConstraint={
 				nodes={
+					[1]=19007
 				}
 			}
 		},
@@ -119552,6 +120689,21 @@ return {
 				[1]="50% of Skill Mana costs Converted to Life Costs if you've used a Life Flask in the past 8 seconds"
 			}
 		},
+		[53147]={
+			ascendancyName="Infiltrator",
+			connections={
+			},
+			group=2049,
+			icon="Art/2DArt/SkillIcons/passives/Infiltrator/InflitratorTargetRunefatherForge.png",
+			isMultipleChoiceOption=true,
+			name="Leylines",
+			orbit=0,
+			orbitIndex=0,
+			skill=53147,
+			stats={
+				[1]="Grants Skill: Leylines"
+			}
+		},
 		[53149]={
 			connections={
 				[1]={
@@ -120443,6 +121595,21 @@ return {
 				[1]="+5 to any Attribute"
 			}
 		},
+		[53592]={
+			ascendancyName="Acolyte of Chayula",
+			connections={
+			},
+			group=2068,
+			icon="Art/2DArt/SkillIcons/passives/AcolyteofChayula/AcolyteOfChayulaUnravellingUnallocated.png",
+			isMultipleChoiceOption=true,
+			name="Chaos Damage from Hits also Contributes to Shock",
+			orbit=0,
+			orbitIndex=0,
+			skill=53592,
+			stats={
+				[1]="Chaos Damage from Hits also Contributes to Shock Chance"
+			}
+		},
 		[53595]={
 			connections={
 				[1]={
@@ -121025,6 +122192,21 @@ return {
 				nodes={
 					[1]=5571
 				}
+			}
+		},
+		[53928]={
+			ascendancyName="Infiltrator",
+			connections={
+			},
+			group=2052,
+			icon="Art/2DArt/SkillIcons/passives/Infiltrator/InflitratorTargetRunefatherForge.png",
+			isMultipleChoiceOption=true,
+			name="Fragments Of The Past",
+			orbit=0,
+			orbitIndex=0,
+			skill=53928,
+			stats={
+				[1]="Grants Skill: Fragments Of The Past"
 			}
 		},
 		[53935]={
@@ -122739,6 +123921,21 @@ return {
 				[2]="Every Rage also grants 1% increased Armour"
 			}
 		},
+		[54955]={
+			ascendancyName="Infiltrator",
+			connections={
+			},
+			group=2072,
+			icon="Art/2DArt/SkillIcons/passives/Infiltrator/InflitratorUltimateHeist.png",
+			isMultipleChoiceOption=true,
+			name="Cadigan's Masterwork",
+			orbit=0,
+			orbitIndex=0,
+			skill=54955,
+			stats={
+				[1]="Grants Skill: Cadigan's Masterwork"
+			}
+		},
 		[54962]={
 			connections={
 				[1]={
@@ -122912,6 +124109,7 @@ return {
 			},
 			unlockConstraint={
 				nodes={
+					[1]=19993
 				}
 			}
 		},
@@ -123392,6 +124590,21 @@ return {
 			skill=55208,
 			stats={
 				[1]="You can equip a Wand while wielding a Bow\n50% less bonuses gained from Equipped Wand"
+			}
+		},
+		[55212]={
+			ascendancyName="Knight",
+			connections={
+			},
+			group=2064,
+			icon="Art/2DArt/SkillIcons/passives/Knight/KnightBannerBase.png",
+			isMultipleChoiceOption=true,
+			name="Ezomyte Standard",
+			orbit=0,
+			orbitIndex=0,
+			skill=55212,
+			stats={
+				[1]="Grants Skill: Ezomyte Standard"
 			}
 		},
 		[55227]={
@@ -125556,6 +126769,21 @@ return {
 				[1]="10% increased Magnitude of Bleeding you inflict"
 			}
 		},
+		[56331]={
+			ascendancyName="Acolyte of Chayula",
+			connections={
+			},
+			group=2079,
+			icon="Art/2DArt/SkillIcons/passives/AcolyteofChayula/AcolyteOfChayulaFlameSelector.png",
+			isMultipleChoiceOption=true,
+			name="Choice of Life",
+			orbit=0,
+			orbitIndex=0,
+			skill=56331,
+			stats={
+				[1]="All Flames of Chayula that you manifest are Red"
+			}
+		},
 		[56334]={
 			connections={
 				[1]={
@@ -126046,6 +127274,21 @@ return {
 			stats={
 				[1]="Regenerate 1.5% of maximum Life per second while on Low Life",
 				[2]="40% increased Life Recovery from Flasks used when on Low Life"
+			}
+		},
+		[56618]={
+			ascendancyName="Pathfinder",
+			connections={
+			},
+			group=2085,
+			icon="Art/2DArt/SkillIcons/passives/PathFinder/PathfinderBrewConcoction.png",
+			isMultipleChoiceOption=true,
+			name="Fulminating Concoction",
+			orbit=0,
+			orbitIndex=0,
+			skill=56618,
+			stats={
+				[1]="Grants Skill: Fulminating Concoction"
 			}
 		},
 		[56638]={
@@ -126958,10 +128201,23 @@ return {
 		[57008]={
 			ascendancyName="Master at Arms",
 			connections={
+				[1]={
+					id=60964,
+					orbit=0
+				},
+				[2]={
+					id=14514,
+					orbit=0
+				},
+				[3]={
+					id=25284,
+					orbit=0
+				}
 			},
 			flavourText="The first lesson of the arena? Stay alive.\nNone can slay you if they cannot hit you.",
 			group=1154,
 			icon="Art/2DArt/SkillIcons/passives/MasterAtArms/MasterAtArmsDefence.png",
+			isMultipleChoice=true,
 			isNotable=true,
 			name="Defensive Styles",
 			nodeOverlay={
@@ -127162,9 +128418,30 @@ return {
 		[57141]={
 			ascendancyName="Pathfinder",
 			connections={
+				[1]={
+					id=38004,
+					orbit=0
+				},
+				[2]={
+					id=18940,
+					orbit=0
+				},
+				[3]={
+					id=56618,
+					orbit=0
+				},
+				[4]={
+					id=58379,
+					orbit=0
+				},
+				[5]={
+					id=9710,
+					orbit=0
+				}
 			},
 			group=1997,
 			icon="Art/2DArt/SkillIcons/passives/PathFinder/PathfinderBrewConcoction.png",
+			isMultipleChoice=true,
 			isNotable=true,
 			name="Brew Concoction",
 			nodeOverlay={
@@ -127333,6 +128610,21 @@ return {
 			orbit=0,
 			orbitIndex=0,
 			skill=57242
+		},
+		[57253]={
+			ascendancyName="Pathfinder",
+			connections={
+			},
+			group=2054,
+			icon="Art/2DArt/SkillIcons/passives/PathFinder/PathfinderMultichoicePath.png",
+			isMultipleChoiceOption=true,
+			name="Can Allocate Passive Skills from the Warrior's s",
+			orbit=0,
+			orbitIndex=0,
+			skill=57253,
+			stats={
+				[1]="Can Allocate Passive Skills from the Warrior's starting point"
+			}
 		},
 		[57273]={
 			connections={
@@ -129150,6 +130442,21 @@ return {
 				nodes={
 					[1]=5571
 				}
+			}
+		},
+		[58379]={
+			ascendancyName="Pathfinder",
+			connections={
+			},
+			group=2086,
+			icon="Art/2DArt/SkillIcons/passives/PathFinder/PathfinderBrewConcoction.png",
+			isMultipleChoiceOption=true,
+			name="Acidic Concoction",
+			orbit=0,
+			orbitIndex=0,
+			skill=58379,
+			stats={
+				[1]="Grants Skill: Acidic Concoction"
 			}
 		},
 		[58387]={
@@ -131060,6 +132367,21 @@ return {
 				[2]="Minions have 10% reduced Life Recovery rate"
 			}
 		},
+		[59542]={
+			ascendancyName="Deadeye",
+			connections={
+			},
+			group=2073,
+			icon="Art/2DArt/SkillIcons/passives/DeadEye/DeadeyeProjectileDamageChoose.png",
+			isMultipleChoiceOption=true,
+			name="Projectiles deal 0% more Hit damage to targets i",
+			orbit=0,
+			orbitIndex=0,
+			skill=59542,
+			stats={
+				[1]="Projectiles deal 0% more Hit damage to targets in the first 3.5 metres of their movement, scaling up with distance travelled to reach 20% after 7 metres"
+			}
+		},
 		[59589]={
 			connections={
 				[1]={
@@ -132481,9 +133803,22 @@ return {
 		[60287]={
 			ascendancyName="Gemling Legionnaire",
 			connections={
+				[1]={
+					id=32952,
+					orbit=0
+				},
+				[2]={
+					id=63259,
+					orbit=0
+				},
+				[3]={
+					id=37397,
+					orbit=0
+				}
 			},
 			group=481,
 			icon="Art/2DArt/SkillIcons/passives/Gemling/GemlingLevelAllSkillGems.png",
+			isMultipleChoice=true,
 			isNotable=true,
 			name="Implanted Gems",
 			nodeOverlay={
@@ -132802,6 +134137,21 @@ return {
 			skill=60551,
 			stats={
 				[1]="20% increased Presence Area of Effect"
+			}
+		},
+		[60556]={
+			ascendancyName="Infernalist",
+			connections={
+			},
+			group=2055,
+			icon="Art/2DArt/SkillIcons/passives/Infernalist/ScorchTheEarth.png",
+			isMultipleChoiceOption=true,
+			name="Covenant of Beidat",
+			orbit=0,
+			orbitIndex=0,
+			skill=60556,
+			stats={
+				[1]="Grants Skill: Covenant of Beidat"
 			}
 		},
 		[60560]={
@@ -133362,6 +134712,22 @@ return {
 			skill=60955,
 			stats={
 				[1]="Your Warcries cause your Molten Fissures to Aftershock"
+			}
+		},
+		[60964]={
+			ascendancyName="Master at Arms",
+			connections={
+			},
+			group=2080,
+			icon="Art/2DArt/SkillIcons/passives/MasterAtArms/MasterAtArmsDefence.png",
+			isMultipleChoiceOption=true,
+			name="Prevent 0.5% of Life Loss from Hits per Rage, up",
+			orbit=0,
+			orbitIndex=0,
+			skill=60964,
+			stats={
+				[1]="Prevent 0.5% of Life Loss from Hits per Rage, up to a maximum of 50%, then lose\nthat much Life over 4 seconds",
+				[2]="30% less effects of Rage"
 			}
 		},
 		[60974]={
@@ -135850,6 +137216,7 @@ return {
 			},
 			unlockConstraint={
 				nodes={
+					[1]=20051
 				}
 			}
 		},
@@ -137519,6 +138886,21 @@ return {
 				[1]="20% chance when you gain a Frenzy Charge to gain an additional Frenzy Charge"
 			}
 		},
+		[63259]={
+			ascendancyName="Gemling Legionnaire",
+			connections={
+			},
+			group=2089,
+			icon="Art/2DArt/SkillIcons/passives/Gemling/GemlingLevelAllSkillGems.png",
+			isMultipleChoiceOption=true,
+			name="+2 to Level of all Skills with a Dexterity requi",
+			orbit=0,
+			orbitIndex=0,
+			skill=63259,
+			stats={
+				[1]="+2 to Level of all Skills with a Dexterity requirement"
+			}
+		},
 		[63267]={
 			connections={
 				[1]={
@@ -137934,6 +139316,21 @@ return {
 			skill=63526,
 			stats={
 				[1]="+5 to any Attribute"
+			}
+		},
+		[63530]={
+			ascendancyName="Acolyte of Chayula",
+			connections={
+			},
+			group=2066,
+			icon="Art/2DArt/SkillIcons/passives/AcolyteofChayula/AcolyteOfChayulaUnravellingUnallocated.png",
+			isMultipleChoiceOption=true,
+			name="Chaos Damage from Hits also Contributes to Flamm",
+			orbit=0,
+			orbitIndex=0,
+			skill=63530,
+			stats={
+				[1]="Chaos Damage from Hits also Contributes to Flammability and Ignite Magnitudes"
 			}
 		},
 		[63541]={

@@ -243,6 +243,33 @@ local attributesNodesId = {26297, 14927, 57022}
 local ascendancyGroups = { }
 local classesNodeIds = { }
 
+-- 1.0+ isMultipleChoiceVariant nodes carry their choices inline as
+-- variantEffects {effect=<skill id>, stats={...}} instead of separate
+-- option nodes (0.5 dat style). The runtime only understands the old
+-- representation (isMultipleChoice parent + isMultipleChoiceOption
+-- children linked by connections), so variants are converted below:
+-- synthetic child nodes are created per effect id. Names for effects
+-- that already existed as dat nodes in 0.5 (Lucid Dreaming) are kept.
+local variantChildNames = {
+	[664] = "Choice of Power",
+	[56331] = "Choice of Life",
+	[26283] = "Choice of Mana",
+}
+local variantEffectIds = { }
+local maxGroupId = 0
+for _, group in pairs(data.groups) do
+	maxGroupId = math.max(maxGroupId, tonumber(group.id) or 0)
+end
+for groupId in pairs(data.groups) do
+	maxGroupId = math.max(maxGroupId, tonumber(groupId) or 0)
+end
+local nextSyntheticGroupId = maxGroupId + 1
+for _, varNode in pairs(data.nodes) do
+	for _, variant in ipairs(varNode.variantEffects or { }) do
+		variantEffectIds[tostring(variant.effect)] = true
+	end
+end
+
 for id, node in pairsSortByKey(data.nodes) do
 	if node.id == nil then
 		printf("Node with id " .. id .. " has no id, skipping")
@@ -421,10 +448,11 @@ for id, node in pairsSortByKey(data.nodes) do
 		-- Drop refs to nodes that won't be in the tree (absent from the JSON
 		-- or skipped id-less placeholders): PassiveTreeView indexes
 		-- spec.nodes[ref] unguarded and crashes on dangling refs.
+		-- Variant effect ids are kept: they become synthetic child nodes below.
 		local constraintNodes = { }
 		for _, refId in ipairs(node.unlockConstraint.nodes or { }) do
 			local refNode = data.nodes[tostring(refId)]
-			if refNode and refNode.id ~= nil then
+			if (refNode and refNode.id ~= nil) or variantEffectIds[tostring(refId)] then
 				constraintNodes[#constraintNodes + 1] = refId
 			else
 				printf("Dropping dangling unlockConstraint ref " .. refId .. " on node " .. nodeId)
@@ -441,6 +469,67 @@ for id, node in pairsSortByKey(data.nodes) do
 				["path"] = "OracleFrameCanAllocate",
 				["unalloc"] = "OracleFrameUnallocated",
 			}
+		end
+	end
+
+	-- convert isMultipleChoiceVariant into parent + option children (see above)
+	if node.isMultipleChoiceVariant and node.variantEffects then
+		nodeData["isMultipleChoice"] = true
+		local parentGroup = tree.groups[node.group]
+		local baseAngle = parentGroup and math.atan2(parentGroup.y, parentGroup.x) or 0
+		local variantCount = #node.variantEffects
+		for index, variant in ipairs(node.variantEffects) do
+			local childId = tonumber(variant.effect)
+			if not childId then
+				printf("Variant without effect id on node " .. nodeId)
+			elseif tree.nodes[childId] then
+				printf("Variant effect node " .. childId .. " already exists, not creating child for " .. nodeId)
+			else
+				local childName = variantChildNames[childId]
+				if not childName then
+					for _, statLine in ipairs(variant.stats or { }) do
+						childName = statLine:match("Grants Skill: <underline>{([^}]+)}") or statLine:match("Grants Item: <underline>{([^}]+)}")
+						if childName then break end
+					end
+				end
+				if not childName then
+					local first = (variant.stats and variant.stats[1]) or ""
+					childName = sanitiseText(first:gsub("%[%w+|", ""):gsub("%[", ""):gsub("%]", ""):gsub("<[^>]+>", ""))
+					if #childName > 48 then childName = childName:sub(1, 48) end
+					if childName == "" then childName = node.name end
+				end
+				local childStats = { }
+				for _, statLine in ipairs(variant.stats or { }) do
+					table.insert(childStats, sanitiseText(escapeGGGString(statLine)))
+				end
+				local angle = baseAngle + (index - (variantCount + 1) / 2) * 0.5
+				local groupId = nextSyntheticGroupId
+				nextSyntheticGroupId = nextSyntheticGroupId + 1
+				local groupX = (parentGroup and parentGroup.x or 0) + math.cos(angle) * 280
+				local groupY = (parentGroup and parentGroup.y or 0) + math.sin(angle) * 280
+				tree.groups[groupId] = {
+					["x"] = round(groupX, 2),
+					["y"] = round(groupY, 2),
+					["orbits"] = { 0 },
+					["nodes"] = { childId },
+				}
+				if nodeData.ascendancyName and ascendancyGroups[nodeData.ascendancyName] then
+					ascendancyGroups[nodeData.ascendancyName][groupId] = true
+				end
+				tree.nodes[childId] = {
+					["group"] = groupId,
+					["orbit"] = 0,
+					["orbitIndex"] = 0,
+					["skill"] = childId,
+					["icon"] = node.icon,
+					["name"] = escapeGGGString(childName),
+					["isMultipleChoiceOption"] = true,
+					["ascendancyName"] = nodeData.ascendancyName,
+					["stats"] = childStats,
+					["connections"] = { },
+				}
+				table.insert(nodeData.connections, { id = childId, orbit = 0 })
+			end
 		end
 	end
 
