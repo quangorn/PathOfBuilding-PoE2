@@ -238,6 +238,25 @@ do
 		end
 		pf:close()
 	end
+	-- Tables removed in 1.0 (e.g. ModDomains) are still referenced by Enum/Key
+	-- columns in other tables. Dat64File.ReadValue returns nil for the whole
+	-- cell when the target table is missing, which silently empties exports
+	-- that compare raw enum indices (mods.lua Domain checks). Register stubs
+	-- so Enum cells fall back to their numeric value.
+	for _, spec in pairs(main.datSpecs) do
+		if type(spec) == "table" then
+			for _, col in ipairs(spec) do
+				local rt = col.refTo and col.refTo:lower()
+				if rt and rt ~= "" and not main.datFileByName[rt] then
+					main.datFileByName[rt] = {
+						name = rt,
+						rowCount = 0,
+						rowCache = setmetatable({ }, { __index = function() return nil end }),
+					}
+				end
+			end
+		end
+	end
 end
 
 -- NewFileSearch shim (headless stub is empty): dir /b listing + glob filter

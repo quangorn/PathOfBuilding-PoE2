@@ -229,17 +229,17 @@
 	<File name="Data/Minions.lua" part="program" sha1="ea818e5dae2c47407da5774cc01a5ab8ee8cfbd8" />
 	<File name="Data/Misc.lua" part="program" sha1="ff8eeaaa541b6d6ced6cc9708a89a0e431743dfa" />
 	<File name="Data/ModCache.lua" part="program" sha1="7932296470915023ee6c8b3d11f2364b30e5151a" />
-	<File name="Data/ModCharm.lua" part="program" sha1="af90c89e96adfc032f1bcd1b7c05dbd1bc8d0111" />
-	<File name="Data/ModCorrupted.lua" part="program" sha1="af90c89e96adfc032f1bcd1b7c05dbd1bc8d0111" />
-	<File name="Data/ModFlask.lua" part="program" sha1="af90c89e96adfc032f1bcd1b7c05dbd1bc8d0111" />
-	<File name="Data/ModIncursionLimb.lua" part="program" sha1="af90c89e96adfc032f1bcd1b7c05dbd1bc8d0111" />
-	<File name="Data/ModItem.lua" part="program" sha1="af90c89e96adfc032f1bcd1b7c05dbd1bc8d0111" />
-	<File name="Data/ModItemExclusive.lua" part="program" sha1="af90c89e96adfc032f1bcd1b7c05dbd1bc8d0111" />
-	<File name="Data/ModJewel.lua" part="program" sha1="af90c89e96adfc032f1bcd1b7c05dbd1bc8d0111" />
+	<File name="Data/ModCharm.lua" part="program" sha1="4efa873b93d35dd7b0e3a09306e20713409b0d49" />
+	<File name="Data/ModCorrupted.lua" part="program" sha1="6eec074d40f9a4ee63ed1b7497f7b44e209a4dd7" />
+	<File name="Data/ModFlask.lua" part="program" sha1="b64fe7feec19055e9f174e5ceebffafa06358acc" />
+	<File name="Data/ModIncursionLimb.lua" part="program" sha1="016c524ed64e89ccc727987c6a7f8afac00e74d1" />
+	<File name="Data/ModItem.lua" part="program" sha1="b18526bd75e04215c5b2ae160ef47861b3d7ecbd" />
+	<File name="Data/ModItemExclusive.lua" part="program" sha1="5cc0e913272cc750ced136ac70b00b11bb535bd3" />
+	<File name="Data/ModJewel.lua" part="program" sha1="6d4e5c7d576c27753401a7763ed0ed73b0deaf6b" />
 	<File name="Data/ModMap.lua" part="program" sha1="29edb01606d86bf46267fbe91ad1dd51eef52dae" />
 	<File name="Data/ModRunes.lua" part="program" sha1="9e7ded42b2c1a73ab04c5447a3044a9f9b9ccfcd" />
 	<File name="Data/ModScalability.lua" part="program" sha1="21b8b99eaa13eb8b5880f10aa27aea4c7f01c02d" />
-	<File name="Data/ModVeiled.lua" part="program" sha1="af90c89e96adfc032f1bcd1b7c05dbd1bc8d0111" />
+	<File name="Data/ModVeiled.lua" part="program" sha1="10e53683896bd57de30944f4979f89af60c3f728" />
 	<File name="Data/Pantheons.lua" part="program" sha1="7f329b513b11f51274a6c40a24d28958f71a2229" />
 	<File name="Data/QueryMods.lua" part="program" sha1="f0740431f7d05841ad597617f1f4b968a5b58d23" />
 	<File name="Data/QuestRewards.lua" part="program" sha1="cbf17400da177d6a7d2c0cc63a796a256b4e0308" />

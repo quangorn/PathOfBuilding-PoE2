@@ -1,0 +1,1607 @@
+Loading main script...
+Loading passive tree data for version '1_0'...
+Loading passive tree assets...
+Processing tree...
+Uniques loaded
+Rares loaded
+Startup time: 0 ms
+RUN mods
+stat_descriptions.csd loaded. (11390 stats)
+Mod 'TrapTriggerRadius1' has no stats
+Mod 'TrapTriggerRadius2' has no stats
+Mod 'TrapTriggerRadius3' has no stats
+Mod 'TrapTriggerRadius4' has no stats
+Mod 'TrapTriggerRadius5' has no stats
+Mod 'TrapCascadeSpeed1' has no stats
+Mod 'TrapCascadeSpeed2' has no stats
+Mod 'TrapCascadeSpeed3' has no stats
+Mod 'TrapCascadeSpeed4' has no stats
+Mod 'TrapCascadeSpeed5' has no stats
+Mod 'EssenceGrantedPassive' has no stats
+Mod 'ChaosLeechedAsLifeEssence1_' has no stats
+Mod 'SocketedGemsAddPercentageOfPhysicalAsLightningEssence1' has no stats
+====================================
+Mod 'ElementalDamageTakenWhileStationaryEssence1' is missing stats:
+essence_buff_elemental_damage_taken_+%
+Mod 'BurningGroundWhileMovingEssence1' has no stats
+====================================
+Mod 'SocketedSkillAlwaysIgniteEssence1' is missing stats:
+local_display_socketed_gems_have_%_chance_to_ignite_with_fire_damage
+Mod 'SocketedSkillAlwaysIgniteEssence1' has no stats
+Mod 'PoisonDamageEssence1' has no stats
+Mod 'SpellBlockOnLowLifeEssence1' has no stats
+Mod 'SpellBlockAmuletEssence1' has no stats
+Mod 'StormBladeExplicitLocalIncreasedCriticalStrikeChance' has no stats
+Mod 'StormBladeExplicitShockChance' has no stats
+Mod 'StormBladeExplicitAttackLightningConvertToChaos' has no stats
+Mod 'JewelTrapThrowSpeed' has no stats
+====================================
+Mod 'JewelRadiusMediumSize' is missing stats:
+local_jewel_effect_base_radius
+====================================
+Mod 'JewelRadiusLargeSize' is missing stats:
+local_jewel_effect_base_radius
+Mod 'JewelRadiusTrapThrowSpeed' has no stats
+====================================
+Mod 'CraftedJewelRadiusExtraLargeSize' is missing stats:
+local_jewel_effect_base_radius
+====================================
+Mod 'IncursionLimb' is missing stats:
+has_incursion_limb
+Mod 'IncursionLimb' has no stats
+====================================
+Mod 'SwordImplicitFireDamageAndIgniteSpeed1' is missing stats:
+local_weapon_implicit_hidden_%_base_damage_is_fire
+====================================
+Mod 'SwordImplicitFireDamageAndIgniteSpeed2' is missing stats:
+local_weapon_implicit_hidden_%_base_damage_is_fire
+====================================
+Mod 'AxeImplicitChaosDamage1' is missing stats:
+local_weapon_implicit_hidden_%_base_damage_is_chaos
+Mod 'AxeImplicitChaosDamage1' has no stats
+====================================
+Mod 'AxeImplicitFireDamage1' is missing stats:
+local_weapon_implicit_hidden_%_base_damage_is_fire
+Mod 'AxeImplicitFireDamage1' has no stats
+====================================
+Mod 'MaceImplicitFireDamage1' is missing stats:
+local_weapon_implicit_hidden_%_base_damage_is_fire
+Mod 'MaceImplicitFireDamage1' has no stats
+====================================
+Mod 'TalismanImplicitFireDamageAndFlammability1' is missing stats:
+local_weapon_implicit_hidden_%_base_damage_is_fire
+====================================
+Mod 'TalismanImplicitLightningDamageAndShockMagnitude1' is missing stats:
+local_weapon_implicit_hidden_%_base_damage_is_lightning
+Mod 'SpearImplicitDisableOffhandSlot1' has no stats
+====================================
+Mod 'SpearImplicitLightningDamage1' is missing stats:
+local_weapon_implicit_hidden_%_base_damage_is_lightning
+Mod 'SpearImplicitLightningDamage1' has no stats
+====================================
+Mod 'SpearImplicitLightningDamageUnique1' is missing stats:
+local_weapon_implicit_hidden_%_base_damage_is_lightning
+Mod 'SpearImplicitLightningDamageUnique1' has no stats
+====================================
+Mod 'DaggerImplicitColdDamage1' is missing stats:
+local_weapon_implicit_hidden_%_base_damage_is_cold
+Mod 'DaggerImplicitColdDamage1' has no stats
+====================================
+Mod 'DaggerImplicitLightningDamageAndElectricImpales1' is missing stats:
+local_weapon_implicit_hidden_%_base_damage_is_lightning
+====================================
+Mod 'TrapImplicitFireDamageAndSpread1' is missing stats:
+local_weapon_implicit_hidden_%_base_damage_is_fire
+====================================
+Mod 'TrapImplicitLightningDamage1' is missing stats:
+local_weapon_implicit_hidden_%_base_damage_is_lightning
+Mod 'TrapImplicitLightningDamage1' has no stats
+Mod 'TrapImplicitAlliesGainLife1' has no stats
+====================================
+Mod 'FlailImplicitColdDamage1' is missing stats:
+local_weapon_implicit_hidden_%_base_damage_is_cold
+Mod 'FlailImplicitColdDamage1' has no stats
+====================================
+Mod 'QuarterstaffImplicitLightningDamage1' is missing stats:
+local_weapon_implicit_hidden_%_base_damage_is_lightning
+Mod 'QuarterstaffImplicitLightningDamage1' has no stats
+====================================
+Mod 'QuarterstaffImplicitBaseLightningDamage1' is missing stats:
+local_weapon_implicit_hidden_added_maximum_lightning_damage
+local_weapon_implicit_hidden_added_minimum_lightning_damage
+Mod 'QuarterstaffImplicitBaseLightningDamage1' has no stats
+====================================
+Mod 'QuarterstaffImplicitBaseLightningDamage2' is missing stats:
+local_weapon_implicit_hidden_added_maximum_lightning_damage
+local_weapon_implicit_hidden_added_minimum_lightning_damage
+Mod 'QuarterstaffImplicitBaseLightningDamage2' has no stats
+====================================
+Mod 'QuarterstaffImplicitBaseLightningDamage3' is missing stats:
+local_weapon_implicit_hidden_added_maximum_lightning_damage
+local_weapon_implicit_hidden_added_minimum_lightning_damage
+Mod 'QuarterstaffImplicitBaseLightningDamage3' has no stats
+====================================
+Mod 'QuarterstaffImplicitFireDamageUnique1' is missing stats:
+local_weapon_implicit_hidden_%_base_damage_is_fire
+Mod 'QuarterstaffImplicitFireDamageUnique1' has no stats
+====================================
+Mod 'QuarterstaffImplicitColdDamageUnique1' is missing stats:
+local_weapon_implicit_hidden_%_base_damage_is_cold
+Mod 'QuarterstaffImplicitColdDamageUnique1' has no stats
+====================================
+Mod 'QuarterstaffImplicitLightningDamageUnique1' is missing stats:
+local_weapon_implicit_hidden_%_base_damage_is_lightning
+Mod 'QuarterstaffImplicitLightningDamageUnique1' has no stats
+====================================
+Mod 'BowImplicitChaosDamage1' is missing stats:
+local_weapon_implicit_hidden_%_base_damage_is_chaos
+Mod 'BowImplicitChaosDamage1' has no stats
+====================================
+Mod 'BowImplicitBaseChaosDamage1' is missing stats:
+local_weapon_implicit_hidden_added_maximum_chaos_damage
+local_weapon_implicit_hidden_added_minimum_chaos_damage
+Mod 'BowImplicitBaseChaosDamage1' has no stats
+====================================
+Mod 'BowImplicitBaseChaosDamage2' is missing stats:
+local_weapon_implicit_hidden_added_maximum_chaos_damage
+local_weapon_implicit_hidden_added_minimum_chaos_damage
+Mod 'BowImplicitBaseChaosDamage2' has no stats
+====================================
+Mod 'BowImplicitBaseChaosDamage3' is missing stats:
+local_weapon_implicit_hidden_added_maximum_chaos_damage
+local_weapon_implicit_hidden_added_minimum_chaos_damage
+Mod 'BowImplicitBaseChaosDamage3' has no stats
+====================================
+Mod 'CrossbowImplicitFireDamageAndIgniteDuration1' is missing stats:
+local_weapon_implicit_hidden_%_base_damage_is_fire
+====================================
+Mod 'CrossbowImplicitColdDamageUnique1' is missing stats:
+local_weapon_implicit_hidden_%_base_damage_is_cold
+Mod 'CrossbowImplicitColdDamageUnique1' has no stats
+====================================
+Mod 'CrossbowImplicitLightningDamageUnique1' is missing stats:
+local_weapon_implicit_hidden_added_maximum_lightning_damage
+local_weapon_implicit_hidden_added_minimum_lightning_damage
+Mod 'CrossbowImplicitLightningDamageUnique1' has no stats
+====================================
+Mod 'TargeImplicitRemainReadiedVerisium1' is missing stats:
+parry_cant_dash
+Mod 'SpearImplicitDisplaySpearThrow1' has no stats
+Mod 'ShieldImplicitDisplayRaiseShield1' has no stats
+Mod 'BucklerImplicitDisplayParry1' has no stats
+Mod 'SwordImplicitDisplayOffHandParry1' has no stats
+====================================
+Mod 'SwordImplicitGrantsTwoHandParry1' is missing stats:
+local_grants_skill_parry_two_handed_sword
+Mod 'SwordImplicitGrantsTwoHandParry1' has no stats
+====================================
+Mod 'DaggerImplicitGrantsOffHandParry1' is missing stats:
+local_grants_skill_parry_dagger_if_offhand
+Mod 'DaggerImplicitGrantsOffHandParry1' has no stats
+Mod 'TrapImplicitDisplayShrapnelTrap1' has no stats
+====================================
+Mod 'JewelRadiusImplicit' is missing stats:
+local_jewel_effect_base_radius
+Mod 'JewelRadiusImplicit' has no stats
+====================================
+Mod 'JewelRadiusImplicitMedium' is missing stats:
+local_jewel_effect_base_radius
+Mod 'JewelRadiusImplicitMedium' has no stats
+====================================
+Mod 'JewelRadiusImplicitLarge' is missing stats:
+local_jewel_effect_base_radius
+Mod 'JewelRadiusImplicitLarge' has no stats
+====================================
+Mod 'UniqueJewelRadiusGrantStatsFromNonNotables' is missing stats:
+local_jewel_effect_base_radius
+Unknown description function: %s	lesser_affinity
+Unknown description function: %s	lesser_affinity
+Unknown description function: %s	medium_affinity
+Unknown description function: %s	medium_affinity
+Unknown description function: %s	greater_affinity
+Unknown description function: %s	greater_affinity
+====================================
+Mod 'UniqueCannotDie' is missing stats:
+cannot_die
+Mod 'UniqueCannotDie' has no stats
+Mod 'UniqueEphemeralBow1' has no stats
+Mod 'UniqueCountsAsAllTwoHandedWeapons1' has no stats
+Mod 'UniqueGrantsCandlemakersIncinerate1' has no stats
+====================================
+Mod 'UniqueCountAsLowLife1' is missing stats:
+redbeak_sword_glows_red
+====================================
+Mod 'UniqueLoreweaveBlackflameIgniteDealsChaosDamageInstead1' is missing stats:
+use_unique_blackflame_ignite_effect
+====================================
+Mod 'UniqueBaseDamageOverrideForMaceAttacks1' is missing stats:
+local_display_facebreaker_damage_imitation_weapon
+Mod 'UniqueNothingHappened' has no stats
+====================================
+Mod 'UniqueEnemiesIgniteChaosDamage1' is missing stats:
+use_unique_blackflame_ignite_effect
+Mod 'UniqueMonsterSlowerAggro1' has no stats
+Mod 'UniqueGrantsHeartOfIce1' has no stats
+Mod 'UniqueHarbingerOfMadnessSkill1' has no stats
+Mod 'UniqueSanguineRevelrySkill1' has no stats
+Mod 'UniqueCacklingCompanionSkill1' has no stats
+Mod 'UniqueWerewolfPackSkill1' has no stats
+Mod 'UniqueMechanicalLimitsSkill1' has no stats
+====================================
+Mod 'UniquePackleader1' is missing stats:
+pack_companion_damage_+%_final_per_parent_melee_attack
+can_have_unlimited_pack_companions
+pack_companion_damage_+%_final_per_parent_melee_attack_max
+Mod 'UniqueFungalTerrainSkill1' has no stats
+Mod 'UniqueMidnightStarSkill1' has no stats
+Mod 'UniqueCrushingFearSkill1' has no stats
+Mod 'UniqueImpuritySkill1' has no stats
+Mod 'UniqueSoulforgedArrows1' has no stats
+Mod 'UniqueTangmazuConspiracySkill1' has no stats
+Mod 'UniqueMistRavenCompanionSkill1' has no stats
+Mod 'UniqueSoaringMidnightSkill1' has no stats
+Mod 'UniqueCoilingBoltsSkill1' has no stats
+Mod 'UniqueShatteringSpiteSkill1' has no stats
+Mod 'UniqueRighteousDescentSkill1' has no stats
+Mod 'UniqueGrantsArchmageSkill1' has no stats
+Mod 'UniqueGrantsManaTempestSkill1' has no stats
+Mod 'UniqueStarbornOnslaughtSkill1' has no stats
+====================================
+Mod 'UniqueMaceSkillFireDamageConvertedToCold1' is missing stats:
+mace_fire_skills_are_blue
+Mod 'UniqueEclipseSkill1' has no stats
+Mod 'UniqueAzmerianSwarmSkill1' has no stats
+Mod 'UniquePerfectSquallSkill1' has no stats
+Mod 'UniquePerfectDrawSkill1' has no stats
+====================================
+Mod 'UniqueGainEntropicWasting1' is missing stats:
+local_sheath_displays_as_if_one_handed
+====================================
+Mod 'UniqueSwordSkillsConvertPhysicalToChaos1' is missing stats:
+play_makoto_chaos_slash_effects_on_strikes
+Mod 'UniqueFangsOfAgnarSkill1' has no stats
+Mod 'UniqueEternalScreamsSkill1' has no stats
+====================================
+Mod 'UniqueHauntedByTheWendigo1' is missing stats:
+the_wendigo_manifestation_delay_randomisation_ms
+the_wendigo_manifests_+%_faster_per_enemy_power_in_your_presence
+====================================
+Mod 'UniqueBlindEnemiesInPresence1' is missing stats:
+has_gloomform_visuals
+====================================
+Mod 'UniqueBlindEnemiesInPresence2' is missing stats:
+has_gloomform_visuals
+Mod 'UniqueBlasphemySkill1' has no stats
+====================================
+Mod 'UniqueDivineArmourBrokenVisual1' is missing stats:
+armour_break_on_self_has_divine_visual_effect
+Mod 'UniqueDivineArmourBrokenVisual1' has no stats
+Mod 'UniqueSigilOfLifeSkill1' has no stats
+Mod 'UniqueAncientGiftsSkill1' has no stats
+Mod 'UniqueMinionCausticCloudOnDeath1' has no stats
+====================================
+Mod 'UniqueNoBlockChance1' is missing stats:
+local_no_block_chance
+Mod 'UniqueNoBlockChance1' has no stats
+Mod 'UniqueCanBlockAllDamage1' has no stats
+Mod 'UniqueGrantsIdleHands1' has no stats
+====================================
+Mod 'UniqueInsufficientManaDoesNotPreventSwordSkills1' is missing stats:
+bluetongue_sword_glows_blue
+Mod 'UniqueGrantsLifeRemnants1' has no stats
+====================================
+Mod 'UniqueDeflectAllHitsWhileYouHaveEnduranceCharges1' is missing stats:
+unique_kingsguard_endurance_art_variation
+====================================
+Mod 'UniqueDivineFlight1' is missing stats:
+base_is_floating
+====================================
+Mod 'UniqueRepeatNoEnemyInPresence' is missing stats:
+enable_lioneyes_glow_task
+Mod 'UniqueGrantsCastOnBlock1' has no stats
+Mod 'UniqueGrantsCastCurseOnBlock1' has no stats
+Mod 'UniqueGrantsCastOnCharmUseSkill1' has no stats
+Mod 'UniqueGrantsInfernalStep1' has no stats
+Mod 'UniqueGrantsTearThroughReality1' has no stats
+Mod 'UniqueGrantsSiegeOfSands1' has no stats
+Mod 'UniqueGrantsSiegeOfTime1' has no stats
+====================================
+Mod 'UniqueAlwaysCoatedInTimeSand1' is missing stats:
+local_coating_art_variation
+====================================
+Mod 'UniqueGrantsTriggeredEternalManaTempest1' is missing stats:
+trigger_eternal_mana_tempest_on_mana_flask_use
+Mod 'UniqueGrantsTriggeredEternalManaTempest1' has no stats
+Mod 'UniqueGrantsSerpentBearer1' has no stats
+Mod 'UniqueGrantsShadowIllusion1' has no stats
+Mod 'UniqueGrantsSkillFlameOaksworn1' has no stats
+Mod 'UniqueGrantsFlamewalker1' has no stats
+Mod 'UniqueGrantsSkillDancingMirages1' has no stats
+====================================
+Mod 'UniqueAttacksGainAddedPhysicalFromPercentLifeCosts1' is missing stats:
+blood_price_surge
+====================================
+Mod 'UniqueEnemiesInPresenceMonsterPower1' is missing stats:
+unique_redblade_banner_enemies_in_presence_monster_power_+%_final
+Mod 'UniqueEnemiesInPresenceMonsterPower1' has no stats
+====================================
+Mod 'UniqueNonChannellingSpellLifeCost1' is missing stats:
+rathpith_surge
+====================================
+Mod 'UniqueNonChannellingSpellDamage1' is missing stats:
+rathpith_surge
+====================================
+Mod 'UniqueNonChannellingSpellCriticalChance1' is missing stats:
+rathpith_surge
+====================================
+Mod 'UniqueParriedCausesSpellDamageTaken1' is missing stats:
+parry_skill_art_variation_from_item
+====================================
+Mod 'UniquePurpleShockEffect1' is missing stats:
+use_unique_purple_shock_effect
+Mod 'UniquePurpleShockEffect1' has no stats
+Mod 'UniqueGrantsCastLightningSpellOnHit1' has no stats
+Mod 'UniqueCriticalsCannotConsumeImpale1' has no stats
+Mod 'UniqueBatwingBrumeSkill1' has no stats
+====================================
+Mod 'UniqueCriticalHitsBreakArmour1' is missing stats:
+banished_knight_armour_break_art_variation
+====================================
+Mod 'UniqueProjectileParryInfiniteDistance1' is missing stats:
+parry_skill_art_variation_from_item
+====================================
+Mod 'UniqueTriggerPoisonToadOnKill' is missing stats:
+local_display_triggers_level_x_toad_on_kill
+Mod 'UniqueTriggerPoisonToadOnKill' has no stats
+====================================
+Mod 'UniqueTriggerInfusionOnReload' is missing stats:
+trigger_reload_infusion_on_reload
+Mod 'UniqueTriggerInfusionOnReload' has no stats
+Mod 'UniqueGrantsHeraldOfAsh1' has no stats
+Mod 'UniqueGrantsHeraldOfIce1' has no stats
+Mod 'UniqueGrantsHeraldOfThunder1' has no stats
+Mod 'UniqueGrantsWitheringPresence1' has no stats
+Mod 'UniqueGrantsChaosInfusion1' has no stats
+====================================
+Mod 'UniqueCharmCreateConsecratedGround1' is missing stats:
+charm_create_consecrated_ground_when_used_duration_ms
+charm_create_consecrated_ground_when_used_radius
+====================================
+Mod 'UniqueMaximumLifePerStackableJewel1' is missing stats:
+number_of_stackable_unique_jewels
+====================================
+Mod 'UniqueAllResistancePerStackableJewel1' is missing stats:
+number_of_stackable_unique_jewels
+====================================
+Mod 'UniqueMaximumSpiritPerStackableJewel1' is missing stats:
+number_of_stackable_unique_jewels
+Mod 'UniqueInsanity1' has no stats
+Unknown description function: %s	passive_keystone_index
+Unknown description function: %s	passive_keystone_index
+Mod 'UniqueGrantsBlessingOfLunaris1' has no stats
+====================================
+Mod 'UniqueKeeperOfTheFlame1' is missing stats:
+play_makoto_chaos_slash_effects_on_strikes
+====================================
+Mod 'UniqueGrantsBlinkSand1' is missing stats:
+unique_blink_sand
+Mod 'UniqueGrantsBlinkSand1' has no stats
+Mod 'UniqueChayulasGraspSkill1' has no stats
+Mod 'UniqueAbyssalLivingBomb1' has no stats
+====================================
+Mod 'UniqueRevealWeakness1' is missing stats:
+unique_reveal_weakness_art_variation
+Mod 'UniqueGrantsFrostflame1' has no stats
+Mod 'UniqueGrantsSpiritOfTheFox1' has no stats
+Mod 'UniqueGrantsGuillotineDrop1' has no stats
+Mod 'UniqueGrantsPowerLeylines1' has no stats
+Mod 'UniqueGrantsWarmthSkill1' has no stats
+Mod 'UniqueGrantsRadianceSkill1' has no stats
+Mod 'UniqueGrantsSirensScalesSkill1' has no stats
+Mod 'UniqueGrantsBonespearFieldSkill1' has no stats
+Mod 'UniqueGrantsBeetleSwarmSkill1' has no stats
+Mod 'UniqueGrantsArcticCycloneSkill1' has no stats
+====================================
+Mod 'DemigodActorSizeInTown1' is missing stats:
+actor_scale_+%_in_town_hideout
+Mod 'DemigodActorSizeInTown1' has no stats
+====================================
+Mod 'DemigodsDuty1' is missing stats:
+demigods_duty
+Mod 'DemigodsDuty1' has no stats
+====================================
+Mod 'DemigodsLoyalty1' is missing stats:
+demigods_loyalty
+Mod 'DemigodsLoyalty1' has no stats
+====================================
+Mod 'DemigodsValor1' is missing stats:
+demigods_valor
+Mod 'DemigodsValor1' has no stats
+====================================
+Mod 'DemigodsFortitude1' is missing stats:
+demigods_fortitude
+Mod 'DemigodsFortitude1' has no stats
+====================================
+Mod 'DemigodsJudgement1' is missing stats:
+demigods_judgement
+Mod 'DemigodsJudgement1' has no stats
+Mod 'DONTCROSSTHISLINE' has no stats
+Mod 'ChanceToAvoidFreezeAndChillUniqueStrHelmet2' has no stats
+Mod 'SpellBlockOnLowLifeUniqueShieldStrDex1' has no stats
+Mod 'SpellBlockUniqueShieldInt1' has no stats
+Mod 'SpellBlockUniqueShieldStrInt1' has no stats
+Mod 'SpellBlockUniqueBootsInt5' has no stats
+Mod 'SpellBlockUniqueTwoHandAxe6' has no stats
+Mod 'SpellBlockUniqueDescentShieldStr1' has no stats
+Mod 'SpellBlockUniqueShieldInt4' has no stats
+Mod 'SpellBlockPercentageOnLowLifeUniqueShieldStrDex1_' has no stats
+Mod 'SpellBlockPercentageUniqueShieldInt1' has no stats
+Mod 'SpellBlockPercentageUniqueShieldStrInt1' has no stats
+Mod 'SpellBlockPercentageUniqueBootsInt5' has no stats
+Mod 'SpellBlockPercentageUniqueTwoHandAxe6' has no stats
+Mod 'SpellBlockPercentageUniqueShieldInt4' has no stats
+Mod 'MaximumFireResistUniqueBodyStrDex5' has no stats
+Mod 'DisableOffhandSlot' has no stats
+Mod 'DisableOffHandSlotUnique__1' has no stats
+Mod 'ReducedMaximumResistsUniqueBelt8' has no stats
+Mod 'ItemActsAsAddedLightningDamageSupportUniqueBow18' has no stats
+Mod 'ItemActsAsElementalFocusSupportUniqueBow18' has no stats
+====================================
+Mod 'EnemiesCantLifeLeech' is missing stats:
+base_cannot_have_life_leeched_from
+Mod 'EnemiesCantLifeLeech' has no stats
+====================================
+Mod 'MaximumMinionCountUniqueTwoHandSword4' is missing stats:
+base_number_of_zombies_allowed
+====================================
+Mod 'MaximumMinionCountUniqueTwoHandSword4Updated' is missing stats:
+base_number_of_zombies_allowed
+====================================
+Mod 'MaximumMinionCountUniqueSceptre5' is missing stats:
+base_number_of_zombies_allowed
+====================================
+Mod 'MaximumMinionCountUniqueBootsStrInt2' is missing stats:
+base_number_of_zombies_allowed
+====================================
+Mod 'MaximumMinionCountUniqueBootsStrInt2Updated' is missing stats:
+base_number_of_zombies_allowed
+====================================
+Mod 'MaximumMinionCountUniqueBodyInt9' is missing stats:
+base_number_of_zombies_allowed
+====================================
+Mod 'MaximumMinionCountUnique__1__' is missing stats:
+base_number_of_zombies_allowed
+====================================
+Mod 'MaximumMinionCountUnique__2' is missing stats:
+base_number_of_zombies_allowed
+====================================
+Mod 'PhysicalDamageConvertedToChaosPerLevelUnique__1' is missing stats:
+krillsons_choice
+====================================
+Mod 'MaximumMinionCountUniqueWand2' is missing stats:
+base_number_of_zombies_allowed
+====================================
+Mod 'MaximumMinionCountUniqueWand2Updated' is missing stats:
+base_number_of_zombies_allowed
+====================================
+Mod 'ChanceToIgniteUniqueBodyInt2' is missing stats:
+base_chance_to_ignite_%
+Mod 'ChanceToIgniteUniqueBodyInt2' has no stats
+====================================
+Mod 'ChanceToIgniteUniqueTwoHandSword6' is missing stats:
+base_chance_to_ignite_%
+Mod 'ChanceToIgniteUniqueTwoHandSword6' has no stats
+====================================
+Mod 'ChanceToIgniteUniqueDescentOneHandMace1' is missing stats:
+base_chance_to_ignite_%
+Mod 'ChanceToIgniteUniqueDescentOneHandMace1' has no stats
+====================================
+Mod 'ChanceToIgniteUniqueBootsStrInt3' is missing stats:
+base_chance_to_ignite_%
+Mod 'ChanceToIgniteUniqueBootsStrInt3' has no stats
+====================================
+Mod 'ChanceToIgniteUniqueRing38' is missing stats:
+base_chance_to_ignite_%
+Mod 'ChanceToIgniteUniqueRing38' has no stats
+====================================
+Mod 'ChanceToIgniteUnique__1' is missing stats:
+base_chance_to_ignite_%
+Mod 'ChanceToIgniteUnique__1' has no stats
+====================================
+Mod 'ChanceToIgniteUnique__2' is missing stats:
+base_chance_to_ignite_%
+Mod 'ChanceToIgniteUnique__2' has no stats
+====================================
+Mod 'ChanceToIgniteUnique__3' is missing stats:
+base_chance_to_ignite_%
+Mod 'ChanceToIgniteUnique__3' has no stats
+====================================
+Mod 'ChanceToIgniteUnique__4' is missing stats:
+base_chance_to_ignite_%
+Mod 'ChanceToIgniteUnique__4' has no stats
+====================================
+Mod 'ChanceToIgniteUnique__5' is missing stats:
+base_chance_to_ignite_%
+Mod 'ChanceToIgniteUnique__5' has no stats
+====================================
+Mod 'ChanceToIgniteUnique__6' is missing stats:
+base_chance_to_ignite_%
+Mod 'ChanceToIgniteUnique__6' has no stats
+====================================
+Mod 'ArrowPierceImplicitQuiver12' is missing stats:
+arrows_pierce_1_additional_target_per_10_stat_value
+Mod 'ArrowPierceImplicitQuiver12' has no stats
+====================================
+Mod 'ArrowPierceEssence1' is missing stats:
+arrows_pierce_1_additional_target_per_10_stat_value
+Mod 'ArrowPierceEssence1' has no stats
+Mod 'ArmourPercent VsProjectilesUniqueShieldStr2' has no stats
+====================================
+Mod 'GroundTarOnCritTakenUniqueShieldInt2' is missing stats:
+ground_tar_on_take_crit_monvement_speed_pluspercent
+ground_tar_on_take_crit_duration_ms
+====================================
+Mod 'GroundTarOnHitTakenUnique__1' is missing stats:
+ground_tar_when_hit_base_area_of_effect_radius
+ground_tar_when_hit_duration_ms
+ground_tar_when_hit_movement_speed_+%
+Mod 'SkillEffectDurationThresholdJewel' has no stats
+Mod 'ChanceToDodgePerFrenzyChargeUniqueBootsStrDex2' has no stats
+====================================
+Mod 'RemoveStatsFromTabulaRasa' is missing stats:
+local_unique_tabula_rasa_no_requirement_or_energy_shield
+Mod 'RemoveStatsFromTabulaRasa' has no stats
+====================================
+Mod 'RemoveStatsUnique__1' is missing stats:
+local_unique_tabula_rasa_no_requirement_or_energy_shield
+Mod 'RemoveStatsUnique__1' has no stats
+Mod 'AdditionalTotemsUniqueBodyInt7' has no stats
+====================================
+Mod 'ConsecratedGroundOnBlockUniqueBodyInt8' is missing stats:
+consecrate_on_block_duration_ms
+consecrate_on_block_%_life_regen_per_minute
+consecrate_on_block_base_radius
+====================================
+Mod 'DesecratedGroundOnBlockUniqueBodyStrInt4' is missing stats:
+desecrate_on_block_base_radius
+desecrate_on_block_duration_ms
+desecrate_on_block_base_chaos_damage_to_deal_per_minute
+Mod 'EnduranceChargeDurationUniqueShieldStr4' has no stats
+Mod 'NoEnergyShieldRegenerationUnique__1' has no stats
+Mod 'NoEnergyShieldRechargeUnique__1' has no stats
+Mod 'EnergyShieldDamageTakenPerMinuteUnique__1' has no stats
+Mod 'GainGhostReaverOnFullLifeUnique__1' has no stats
+Mod 'LifeLeechAnyDamageUnique__1' has no stats
+====================================
+Mod 'UniqueSareshRaiseZombieArtVariation1' is missing stats:
+unique_arm_of_saresh_zombie_art_variation
+Mod 'UniqueSareshRaiseZombieArtVariation1' has no stats
+Mod 'ConvertFireToChaosUniqueBodyInt4' has no stats
+Mod 'ConvertFireToChaosUniqueDagger10' has no stats
+Mod 'ManaLeechPerPowerChargeUniqueBelt5' has no stats
+Mod 'ManaLeechPermyriadPerPowerChargeUniqueBelt5_' has no stats
+====================================
+Mod 'ItemBloodFootstepsUniqueBodyStr3' is missing stats:
+frenzy_charge_blood_dance_art_variation
+====================================
+Mod 'ItemBloodFootstepsUniqueBootsDex4' is missing stats:
+frenzy_charge_blood_dance_art_variation
+====================================
+Mod 'ItemBloodFootstepsUnique__1' is missing stats:
+frenzy_charge_blood_dance_art_variation
+====================================
+Mod 'EnemiesCannotLeechMana' is missing stats:
+base_cannot_have_mana_leeched_from
+Mod 'EnemiesCannotLeechMana' has no stats
+====================================
+Mod 'ChanceToIgniteUniqueOneHandSword4' is missing stats:
+base_chance_to_ignite_%
+Mod 'ChanceToIgniteUniqueOneHandSword4' has no stats
+Mod 'LocalFlaskChargesUsedUniqueFlask6' has no stats
+Mod 'LocalFlaskChargesUsedUnique__1' has no stats
+====================================
+Mod 'DamageCannotBeReflectedUnique__1' is missing stats:
+damage_cannot_be_reflected
+Mod 'DamageCannotBeReflectedUnique__1' has no stats
+Mod 'NonCriticalDamageMultiplierUniqueHelmetInt7' has no stats
+====================================
+Mod 'PurpleShockEffect' is missing stats:
+use_unique_purple_shock_effect
+Mod 'PurpleShockEffect' has no stats
+====================================
+Mod 'OffHandVisualIdentityOverrideUniqueTwoHandAxe6' is missing stats:
+local_off_hand_visual_identity_override_hash
+Mod 'OffHandVisualIdentityOverrideUniqueTwoHandAxe6' has no stats
+Mod 'ManaLeechFromPhysicalDamagePerBlueSocketUniqueOneHandSword5' has no stats
+====================================
+Mod 'MeleeRangePerWhiteSocketUniqueOneHandSword5' is missing stats:
+global_melee_range_+_per_white_socket_on_item
+Mod 'MeleeRangePerWhiteSocketUniqueOneHandSword5' has no stats
+====================================
+Mod 'MainHandChanceToIgniteUniqueOneHandAxe2' is missing stats:
+unique_ignite_chance_%_when_in_main_hand
+Mod 'MainHandChanceToIgniteUniqueOneHandAxe2' has no stats
+Mod 'BurningDamageToChilledEnemiesUniqueOneHandAxe2' has no stats
+Mod 'TrapThrowSpeedUniqueBootsDex6' has no stats
+Mod 'TrapThrowSpeedUnique__1_' has no stats
+Mod 'MovementSpeedOnTrapThrowUniqueBootsDex6' has no stats
+Mod 'MovementSpeedOnTrapThrowUnique__1' has no stats
+Mod 'TrapsTriggerAtEndOfDurationUniqueBelt6' has no stats
+Mod 'PoisonSpreadAndHealOnPoisonedKillUniqueDagger8' has no stats
+Mod 'MinionUnholyMightOnKillUniqueBodyInt9' has no stats
+Mod 'ElementalDamageLeechedAsLifeUniqueSceptre7' has no stats
+Mod 'ElementalDamageLeechedAsLifePermyriadUniqueSceptre7_' has no stats
+====================================
+Mod 'ProjectileIgniteChanceUniqueDagger6' is missing stats:
+projectile_ignite_chance_%
+Mod 'ProjectileIgniteChanceUniqueDagger6' has no stats
+Mod 'WeaponPhysicalDamageAddedAsRandomElementUniqueBow11' has no stats
+Mod 'WeaponPhysicalDamageAddedAsRandomElementDescentUniqueQuiver1' has no stats
+Mod 'WeaponPhysicalDamageAddedAsRandomElementUnique__1__' has no stats
+Mod 'WeaponPhysicalDamageAddedAsColdOrLightningUnique__1' has no stats
+====================================
+Mod 'SoundOnKillUniqueOneHandSword6' is missing stats:
+sound_on_kill_wolf_call
+Mod 'SoundOnKillUniqueOneHandSword6' has no stats
+====================================
+Mod 'SoundOnKillRareUnique__1' is missing stats:
+play_debeons_dirge_sounds
+Mod 'SoundOnKillRareUnique__1' has no stats
+Mod 'PowerChargeOnTrapThrowChanceUniqueShieldDexInt1' has no stats
+====================================
+Mod 'IncreasedChanceToIgniteUniqueRing24' is missing stats:
+base_chance_to_ignite_%
+Mod 'IncreasedChanceToIgniteUniqueRing24' has no stats
+====================================
+Mod 'IncreasedChanceToIgniteUniqueRing31' is missing stats:
+base_chance_to_ignite_%
+Mod 'IncreasedChanceToIgniteUniqueRing31' has no stats
+====================================
+Mod 'IncreasedChanceToIgniteUnique__1' is missing stats:
+base_chance_to_ignite_%
+Mod 'IncreasedChanceToIgniteUnique__1' has no stats
+Mod 'SpellBlockIncreasedDuringFlaskEffectUniqueFlask7' has no stats
+Mod 'SpellBlockIncreasedDuringFlaskEffectUnique__1_' has no stats
+Mod 'ReducedLifeLeechRateUniqueOneHandAxe5' has no stats
+Mod 'IncreasedManaLeechRateUniqueAmulet20' has no stats
+====================================
+Mod 'TalkingAxeUniqueOneHandAxe5' is missing stats:
+play_jack_the_axe_sounds
+Mod 'TalkingAxeUniqueOneHandAxe5' has no stats
+Mod 'LifeLeechOnCritUniqueTwoHandAxe8' has no stats
+Mod 'LifeLeechOnCritPermyriadUniqueTwoHandAxe8' has no stats
+Mod 'UnholyMightOnRampageUniqueGlovesDexInt6' has no stats
+====================================
+Mod 'ReducedLevelRequirementUniqueRing25' is missing stats:
+local_level_requirement_+
+Mod 'ReducedLevelRequirementUniqueRing25' has no stats
+====================================
+Mod 'ReducedLevelRequirementUnique__1' is missing stats:
+local_level_requirement_+
+Mod 'ReducedLevelRequirementUnique__1' has no stats
+====================================
+Mod 'ReducedLevelRequirementUnique__2_' is missing stats:
+local_level_requirement_+
+Mod 'ReducedLevelRequirementUnique__2_' has no stats
+Mod 'ManaLeechFromLightningDamageUniqueStaff8' has no stats
+Mod 'ManaLeechPermyriadFromLightningDamageUniqueStaff8' has no stats
+Mod 'PunishmentOnMeleeBlockUniqueShieldInt4' has no stats
+Mod 'TemporalChainsOnProjectileBlockUniqueShieldInt4' has no stats
+Mod 'ElementalWeaknessOnSpellBlockUniqueShieldInt4' has no stats
+Mod 'VulnerabilityOnBlockUniqueStaff9' has no stats
+Mod 'VulnerabilityOnBlockUniqueShieldStrDex3' has no stats
+Mod 'PlasmaBallEffectUniqueBelt12' has no stats
+Mod 'DarkShadowEffectUniqueBelt13' has no stats
+====================================
+Mod 'SqueakingWhenTakingFireDamageUniqueBodyStrDex5' is missing stats:
+unique_rat_cage_chance_to_squeak_when_hit_by_fire_damage
+Mod 'SqueakingWhenTakingFireDamageUniqueBodyStrDex5' has no stats
+Mod 'ChargeDurationUniqueGlovesStrDex6' has no stats
+====================================
+Mod 'UniqueWerebearArtVariation1' is missing stats:
+werebear_unique_art_variation
+Mod 'UniqueWerebearArtVariation1' has no stats
+Mod 'UniqueVesselOfWrathSkill1' has no stats
+====================================
+Mod 'UniqueEnemiesInPresenceHaveFireExposure1' is missing stats:
+exposure_art_variation
+Mod 'LifeLeechFromAttacksAgainstChilledEnemiesUniqueBelt14' has no stats
+Mod 'LifeLeechPermyriadFromAttacksAgainstChilledEnemiesUniqueBelt14' has no stats
+Mod 'ChaosDamagePoisonsUniqueDagger10' has no stats
+Mod 'ChaosDamageChanceToPoisonUnique__1' has no stats
+Mod 'LifeLeechUniqueOneHandAxe6' has no stats
+Mod 'LifeRegenerationAuraUniqueAmulet21' has no stats
+Mod 'LifeAndManaLeechImplicitMarakethClaw1' has no stats
+====================================
+Mod 'IcestormUniqueStaff12' is missing stats:
+sound_on_rare_kill_ice_whisper
+Mod 'UnholyMightOnMeleeCritUniqueSceptre10' has no stats
+Mod 'UnholyMightOnCritUniqueSceptre10' has no stats
+Mod 'TrapThrowSpeedJewel' has no stats
+Mod 'LifeLeechJewel' has no stats
+Mod 'ManaLeechJewel' has no stats
+Mod 'SpellLifeLeechJewel' has no stats
+Mod 'SpellLifeLeechPermyriadJewel' has no stats
+Mod 'SpellManaLeechJewel' has no stats
+Mod 'SpellManaLeechPermyriadJewel' has no stats
+====================================
+Mod 'ChanceToIgniteJewel_' is missing stats:
+base_chance_to_ignite_%
+Mod 'ChanceToIgniteJewel_' has no stats
+Mod 'DualWieldingSpellBlockForJewel' has no stats
+Mod 'ShieldSpellBlockJewel' has no stats
+Mod 'StaffSpellBlockJewel' has no stats
+====================================
+Mod 'IgniteChanceAndDurationJewel' is missing stats:
+base_chance_to_ignite_%
+Mod 'PoisonDamageForJewel' has no stats
+Mod 'BleedDamageForJewel' has no stats
+====================================
+Mod 'JewelStrToDex' is missing stats:
+local_jewel_effect_base_radius
+====================================
+Mod 'JewelStrToDexUniqueJewel13' is missing stats:
+local_jewel_effect_base_radius
+====================================
+Mod 'JewelDexToInt' is missing stats:
+local_jewel_effect_base_radius
+====================================
+Mod 'JewelDexToIntUniqueJewel11' is missing stats:
+local_jewel_effect_base_radius
+====================================
+Mod 'JewelIntToStr' is missing stats:
+local_jewel_effect_base_radius
+====================================
+Mod 'JewelIntToStrUniqueJewel34' is missing stats:
+local_jewel_effect_base_radius
+====================================
+Mod 'JewelStrToInt' is missing stats:
+local_jewel_effect_base_radius
+====================================
+Mod 'JewelStrToIntUniqueJewel35' is missing stats:
+local_jewel_effect_base_radius
+====================================
+Mod 'JewelIntToDex' is missing stats:
+local_jewel_effect_base_radius
+====================================
+Mod 'JewelIntToDexUniqueJewel36' is missing stats:
+local_jewel_effect_base_radius
+====================================
+Mod 'JewelDexToStr' is missing stats:
+local_jewel_effect_base_radius
+====================================
+Mod 'JewelDexToStrUniqueJewel37' is missing stats:
+local_jewel_effect_base_radius
+Mod 'LifeLeechLocalUniqueOneHandMace8' has no stats
+====================================
+Mod 'JewelUniqueAllocateDisconnectedPassives' is missing stats:
+local_jewel_effect_base_radius
+====================================
+Mod 'StealRareModUniqueJewel3' is missing stats:
+local_jewel_effect_base_radius
+====================================
+Mod 'UniqueJewelMeleeToBow' is missing stats:
+local_jewel_effect_base_radius
+====================================
+Mod 'ChaosDamageIncreasedPerIntUniqueJewel2' is missing stats:
+local_jewel_effect_base_radius
+====================================
+Mod 'PassivesApplyToMinionsUniqueJewel7' is missing stats:
+local_jewel_effect_base_radius
+some_passives_apply_to_minions
+Mod 'NearbyAlliesHaveFortifyUnique__1__' has no stats
+====================================
+Mod 'TotemLifePerStrengthUniqueJewel15' is missing stats:
+local_jewel_effect_base_radius
+====================================
+Mod 'MinionDodgeChanceUniqueJewel16' is missing stats:
+minion_spell_suppression_chance_%
+Mod 'MinionDodgeChanceUniqueJewel16' has no stats
+====================================
+Mod 'MinionDodgeChanceUnique__1' is missing stats:
+minion_spell_suppression_chance_%
+Mod 'MinionDodgeChanceUnique__1' has no stats
+Mod 'UnholyMightOnMeleeKillUniqueJewel28' has no stats
+Mod 'ItemLimitUniqueJewel4' has no stats
+Mod 'ItemLimitUniqueJewel14' has no stats
+Mod 'ItemLimitUniqueJewel15' has no stats
+Mod 'ItemLimitUniqueJewel17' has no stats
+Mod 'ItemLimitUniqueJewel18' has no stats
+Mod 'ItemLimitUniqueJewel20' has no stats
+Mod 'ItemLimitUniqueJewel25' has no stats
+Mod 'ItemLimitUniqueJewel26' has no stats
+Mod 'ItemLimitUniqueJewel30' has no stats
+Mod 'ItemLimitUniqueJewel32' has no stats
+Mod 'ItemLimitUniqueJewel33' has no stats
+Mod 'ItemLimitUniqueJewel41' has no stats
+Mod 'ItemLimitUniqueJewel42' has no stats
+Mod 'ItemLimitUniqueJewel43' has no stats
+Mod 'ItemLimitUniqueJewel44' has no stats
+Mod 'ItemLimitUniqueJewel45' has no stats
+Mod 'ItemLimitUniqueJewel46' has no stats
+Mod 'ItemLimitUnique__1' has no stats
+Mod 'ItemLimitUnique__2' has no stats
+Mod 'ItemLimitUnique__3' has no stats
+Mod 'ItemLimitUnique__4' has no stats
+Mod 'ItemLimitUnique__5' has no stats
+Mod 'ItemLimitUnique__6' has no stats
+Mod 'ItemLimitUnique__7' has no stats
+Mod 'ItemLimitUnique__8' has no stats
+Mod 'ItemLimitUnique__9' has no stats
+Mod 'ItemLimitUnique__10' has no stats
+Mod 'ItemLimitUnique__11' has no stats
+Mod 'ItemLimitUnique__12' has no stats
+Mod 'ItemLimitUnique__13' has no stats
+Mod 'ItemLimitUnique__14' has no stats
+Mod 'ItemLimitUnique__15' has no stats
+Mod 'ItemLimitUnique__16' has no stats
+Mod 'ItemLimitUnique__17' has no stats
+Mod 'ItemLimitUnique__18' has no stats
+Mod 'ItemLimitUnique___19' has no stats
+Mod 'ItemLimitUnique__20' has no stats
+Mod 'ItemLimitUnique__21' has no stats
+Mod 'ItemLimitUnique__22' has no stats
+Mod 'ItemLimitUnique__23' has no stats
+Mod 'ItemLimitUnique___24' has no stats
+Mod 'ItemLimitUnique__25' has no stats
+Mod 'ItemLimitUnique__26' has no stats
+Mod 'ItemLimitUnique__27' has no stats
+Mod 'ItemLimitUnique__28' has no stats
+Mod 'ItemLimitUnique_29' has no stats
+Mod 'ItemLimitUnique_30' has no stats
+Mod 'ItemLimitUnique_31' has no stats
+Mod 'ItemLimitUnique_32' has no stats
+Mod 'ItemLimitUnique_33' has no stats
+Mod 'ItemLimitUnique_34' has no stats
+Mod 'ItemLimitUnique_35' has no stats
+Mod 'ItemLimitUnique_36' has no stats
+Mod 'ItemLimitUnique_37' has no stats
+Mod 'ItemLimitUnique_38' has no stats
+Mod 'ItemLimitUniqueCorruptedJewel7' has no stats
+Mod 'ItemLimitUniqueCorruptedJewel8' has no stats
+Mod 'ItemLimitUniqueCorruptedJewel9' has no stats
+Mod 'ItemLimitUniqueCorruptedJewel10' has no stats
+Mod 'ItemLimitUniqueCorruptedJewel11' has no stats
+Mod 'ItemLimitUniqueCorruptedJewel12_' has no stats
+Mod 'ItemLimitUniqueCorruptedJewel13' has no stats
+Mod 'CurseEffectivenessUnique__1' has no stats
+Mod 'CorruptThresholdPhysBypassesESUniqueCorruptedJewel12' has no stats
+Mod 'CorruptThresholdLifeLeechUsesChaosDamageUniqueCorruptedJewel10' has no stats
+====================================
+Mod 'ClawPhysDamageAndEvasionPerDexUniqueJewel47' is missing stats:
+local_jewel_effect_base_radius
+====================================
+Mod 'ColdAndPhysicalNodesInRadiusSwapPropertiesUniqueJewel48_' is missing stats:
+local_jewel_effect_base_radius
+====================================
+Mod 'AllDamageInRadiusBecomesFireUniqueJewel49' is missing stats:
+local_jewel_effect_base_radius
+====================================
+Mod 'EnergyShieldInRadiusIncreasesArmourUniqueJewel50' is missing stats:
+local_jewel_effect_base_radius
+====================================
+Mod 'LifeInRadiusBecomesEnergyShieldAtHalfValueUniqueJewel51' is missing stats:
+local_jewel_effect_base_radius
+====================================
+Mod 'LifePerIntelligenceInRadusUniqueJewel52' is missing stats:
+local_jewel_effect_base_radius
+====================================
+Mod 'AddedLightningDamagePerDexInRadiusUniqueJewel53' is missing stats:
+local_jewel_effect_base_radius
+====================================
+Mod 'LifePassivesBecomeManaPassivesInRadiusUniqueJewel54' is missing stats:
+local_jewel_effect_base_radius
+====================================
+Mod 'DexterityAndIntelligenceGiveStrengthMeleeBonusInRadiusUniqueJewel55' is missing stats:
+local_jewel_effect_base_radius
+====================================
+Mod 'TalkingSwordUniqueOneHandSword10' is missing stats:
+use_goddess_player_audio
+Mod 'TalkingSwordUniqueOneHandSword10' has no stats
+====================================
+Mod 'LifeLeechPhysicalAgainstBleedingEnemiesUniqueOneHandMace8' is missing stats:
+base_life_leech_from_physical_attack_damage_permyriad_vs_bleeding_enemies
+Mod 'LifeLeechPhysicalAgainstBleedingEnemiesUniqueOneHandMace8' has no stats
+Mod 'GrantEnemiesUnholyMightOnKillUnique__1' has no stats
+Mod 'UnholyMightOnKillPercentChanceUnique__1' has no stats
+====================================
+Mod 'BarrageThresholdUnique__1' is missing stats:
+local_jewel_effect_base_radius
+Mod 'BarrageThresholdUnique__1' has no stats
+====================================
+Mod 'GroundSlamThresholdUnique__1' is missing stats:
+local_jewel_effect_base_radius
+====================================
+Mod 'SummonSkeletonsThresholdUnique__1' is missing stats:
+local_jewel_effect_base_radius
+Mod 'BlindAuraUnique__1' has no stats
+Mod 'FireDamageToNearbyEnemiesOnKillUnique__1' has no stats
+====================================
+Mod 'NearbyEnemiesAreHinderedUnique__1' is missing stats:
+hinder_aura_behaviour_variation
+Mod 'NearbyEnemiesAreHinderedUnique__1' has no stats
+====================================
+Mod 'DisplaySupportedByBonechillUnique__1' is missing stats:
+local_display_socketed_gems_supported_by_level_x_bonechill
+Mod 'DisplaySupportedByBonechillUnique__1' has no stats
+====================================
+Mod 'SummonWolfOnCritUnique__1' is missing stats:
+local_use_skill_on_crit_%
+Mod 'IncreasedManaPerSpellBlockChanceUnique__1' has no stats
+====================================
+Mod 'UtilityFlaskOnslaught' is missing stats:
+gain_onslaught_during_flask_effect
+Mod 'UtilityFlaskOnslaught' has no stats
+====================================
+Mod 'LightningDegenAuraUnique__1' is missing stats:
+base_lightning_damage_taken_per_second
+Mod 'LightningDegenAuraUnique__1' has no stats
+Mod 'CriticalStrikeAttackLifeLeechUnique__1' has no stats
+====================================
+Mod 'TempestuousSteelSounds' is missing stats:
+play_tempestuous_steel_sounds
+Mod 'TempestuousSteelSounds' has no stats
+====================================
+Mod 'DamnedWeaponEffectsUnique__1' is missing stats:
+unique_insanity_do_weird_things
+Mod 'DamnedWeaponEffectsUnique__1' has no stats
+====================================
+Mod 'ItemDestroyedOnDeath' is missing stats:
+item_destroyed_on_death
+Mod 'ItemDestroyedOnDeath' has no stats
+====================================
+Mod 'ManaPerStackableJewelUnique__1' is missing stats:
+number_of_stackable_unique_jewels
+====================================
+Mod 'ArmourPerStackableJewelUnique__1' is missing stats:
+number_of_stackable_unique_jewels
+====================================
+Mod 'IncreasedDamagePerStackableJewelUnique__1' is missing stats:
+number_of_stackable_unique_jewels
+====================================
+Mod 'CriticalStrikeChancePerStackableJewelUnique__1' is missing stats:
+number_of_stackable_unique_jewels
+====================================
+Mod 'AllResistancePerStackableJewelUnique__1' is missing stats:
+number_of_stackable_unique_jewels
+====================================
+Mod 'MaximumLifePerStackableJewelUnique__1' is missing stats:
+number_of_stackable_unique_jewels
+====================================
+Mod 'AvoidElementalAilmentsPerStackableJewelUnique__1' is missing stats:
+number_of_stackable_unique_jewels
+====================================
+Mod 'MinionCriticalStrikeMultiplierPerStackableJewelUnique__1' is missing stats:
+number_of_stackable_unique_jewels
+====================================
+Mod 'MinimumEnduranceChargesPerStackableJewelUnique__1' is missing stats:
+number_of_stackable_unique_jewels
+====================================
+Mod 'MinimumFrenzyChargesPerStackableJewelUnique__1' is missing stats:
+number_of_stackable_unique_jewels
+====================================
+Mod 'MinimumPowerChargesPerStackableJewelUnique__1' is missing stats:
+number_of_stackable_unique_jewels
+Mod 'ReflectsShockToEnemiesInRadiusUnique__1' has no stats
+Mod 'GainArmourIfBlockedRecentlyUnique__2' has no stats
+Mod 'GlobalIgniteProlifUnique__1' has no stats
+Mod 'ColdResistConvertedToDodgeChanceScaledJewelUnique__1' has no stats
+Mod 'LightningResistConvertedToSpellBlockChanceScaledJewelUnique__1' has no stats
+====================================
+Mod 'FireResistAlsoGrantsEnduranceChargeOnKillJewelUnique__1' is missing stats:
+local_jewel_effect_base_radius
+====================================
+Mod 'ColdResistAlsoGrantsFrenzyChargeOnKillJewelUnique__1' is missing stats:
+local_jewel_effect_base_radius
+====================================
+Mod 'LightningResistAlsoGrantsPowerChargeOnKillJewelUnique__1' is missing stats:
+local_jewel_effect_base_radius
+====================================
+Mod 'JewelEffectBaseRadiusUnique__1' is missing stats:
+local_jewel_effect_base_radius
+Mod 'JewelEffectBaseRadiusUnique__1' has no stats
+Mod 'MinionLeechOnPoisonedEnemiesUnique__1' has no stats
+Mod 'ChilledGroundEffectUnique__1' has no stats
+====================================
+Mod 'AttackDamageLifeLeechAgainstBleedingEnemiesUnique_1' is missing stats:
+base_life_leech_from_physical_attack_damage_permyriad_vs_bleeding_enemies
+Mod 'AttackDamageLifeLeechAgainstBleedingEnemiesUnique_1' has no stats
+Mod 'AttackDamageManaLeechAgainstPoisonedEnemiesUnique_1' has no stats
+Mod 'AttackDamageManaLeechAgainstPoisonedEnemiesUnique_2' has no stats
+Mod 'CriticalStrikesDoNotFreezeUnique___1' has no stats
+Mod 'AdditionalChanceToBlockAgainstTauntedEnemiesUnique_1' has no stats
+====================================
+Mod 'GlobalDefensesPerWhiteSocketUnique__1' is missing stats:
+global_armour_evasion_energy_shield_+%_per_white_socket_on_item
+Mod 'GlobalDefensesPerWhiteSocketUnique__1' has no stats
+Mod 'PhasingOnTrapTriggeredUnique__1' has no stats
+Mod 'GainEnergyShieldOnTrapTriggeredUnique__1_' has no stats
+Mod 'GainLifeOnTrapTriggeredUnique__1' has no stats
+Mod 'GainLifeOnTrapTriggeredUnique__2__' has no stats
+Mod 'GainFrenzyChargeOnTrapTriggeredUnique__1' has no stats
+Mod 'LifeLeechVsCursedEnemiesUnique__1' has no stats
+====================================
+Mod 'HeistContractNPCPerksDoubled' is missing stats:
+heist_contract_lockdown_timer_+%
+Mod 'FireDamageLeechedAsLifeWhileIgnitedUnique__1' has no stats
+====================================
+Mod 'ChanceForSpectersToGainSoulEaterOnKillUnique__1' is missing stats:
+local_jewel_effect_base_radius
+Mod 'IncreasedDamageOverTimeDuringFlaskEffectUnique__1' has no stats
+Mod 'VulnerabilityAuraDuringFlaskEffectUnique__1' has no stats
+====================================
+Mod 'IsSpiderUnique__1' is missing stats:
+is_spider
+Mod 'IsSpiderUnique__1' has no stats
+====================================
+Mod 'DamageAgainstSpidersWhileSpiderUnique___1' is missing stats:
+damage_vs_spiders_while_spider_+%
+Mod 'DamageAgainstSpidersWhileSpiderUnique___1' has no stats
+====================================
+Mod 'DamageTakenFromSpidersWhileSpiderUnique__1' is missing stats:
+damage_taken_from_spiders_while_spider_+%
+Mod 'DamageTakenFromSpidersWhileSpiderUnique__1' has no stats
+====================================
+Mod 'MovementSpeedWhileSpiderUnique__1' is missing stats:
+movement_velocity_while_spider_+%
+Mod 'MovementSpeedWhileSpiderUnique__1' has no stats
+====================================
+Mod 'PhasingWhileSpiderUnique__1' is missing stats:
+phase_through_objects_while_spider
+Mod 'PhasingWhileSpiderUnique__1' has no stats
+Mod 'LocalFlaskUnholyMightUnique__1' has no stats
+Mod 'MinionDamageWhileASpiderUnique__1' has no stats
+Mod 'BreachFireUnique__1' has no stats
+Mod 'BreachColdUnique__1' has no stats
+Mod 'BreachLightningUnique__1_' has no stats
+Mod 'BreachPhysicalUnique__1' has no stats
+Mod 'BreachChaosUnique__1' has no stats
+Mod 'BreachChaosUniqueJewel1' has no stats
+Mod 'BreachFireUniqueUnleashed__1' has no stats
+Mod 'BreachColdUniqueUnleashed__1' has no stats
+Mod 'BreachLightningUniqueUnleashed__1' has no stats
+Mod 'BreachPhysicalUniqueUnleashed__1' has no stats
+Mod 'BreachChaosUniqueUnleashed__1_' has no stats
+Mod 'BreachChaosUniqueJewelUnleashed1' has no stats
+Mod 'ZombiesLeechLifeToYouAt1000StrengthUnique__1' has no stats
+Mod 'BurningArrowThresholdJewel__3' has no stats
+====================================
+Mod 'ChestDropReliquaryItemsLegacy' is missing stats:
+chest_drop_reliquary_items
+Mod 'ChestDropReliquaryItemsLegacy' has no stats
+====================================
+Mod 'ChestDropReliquaryItems340' is missing stats:
+chest_drop_reliquary_items
+Mod 'ChestDropReliquaryItems340' has no stats
+====================================
+Mod 'ChestDropReliquaryItemsVaal' is missing stats:
+chest_drop_reliquary_items
+Mod 'ChestDropReliquaryItemsVaal' has no stats
+====================================
+Mod 'ChestDropReliquaryItemsVenarius' is missing stats:
+chest_drop_reliquary_items
+Mod 'ChestDropReliquaryItemsVenarius' has no stats
+====================================
+Mod 'ChestDropReliquaryItemsEaterOfWorlds' is missing stats:
+chest_drop_reliquary_items
+Mod 'ChestDropReliquaryItemsEaterOfWorlds' has no stats
+====================================
+Mod 'ChestDropReliquaryItemsMaven' is missing stats:
+chest_drop_reliquary_items
+Mod 'ChestDropReliquaryItemsMaven' has no stats
+====================================
+Mod 'ChestDropReliquaryItemsSearingExarch' is missing stats:
+chest_drop_reliquary_items
+Mod 'ChestDropReliquaryItemsSearingExarch' has no stats
+====================================
+Mod 'ChestDropReliquaryItemsSirus' is missing stats:
+chest_drop_reliquary_items
+Mod 'ChestDropReliquaryItemsSirus' has no stats
+====================================
+Mod 'ChestDropReliquaryItemsShaper' is missing stats:
+chest_drop_reliquary_items
+Mod 'ChestDropReliquaryItemsShaper' has no stats
+====================================
+Mod 'ChestDropReliquaryItemsUberElder' is missing stats:
+chest_drop_reliquary_items
+Mod 'ChestDropReliquaryItemsUberElder' has no stats
+====================================
+Mod 'ChestDropReliquaryItemsCosmic' is missing stats:
+chest_drop_reliquary_items
+Mod 'ChestDropReliquaryItemsCosmic' has no stats
+Mod 'AdditionalSpellBlockWhileCursedUnique__1' has no stats
+Mod 'PoisonDamageUnique__1' has no stats
+Mod 'BleedDamageUnique__1_' has no stats
+Mod 'GrantsFireChasmUnique__1' has no stats
+====================================
+Mod 'TriggeredAbyssalCryUnique__1' is missing stats:
+local_use_skill_on_hit_%
+====================================
+Mod 'TriggeredLightningWarpUnique__1__' is missing stats:
+local_use_skill_on_hit_%
+local_skills_granted_by_item_are_supported_by_level_x_unique_trigger_support
+Mod 'PoisonDamagePerFrenzyChargeUnique__1' has no stats
+Mod 'PoisonDamageWithOver300DexterityUnique__1' has no stats
+Mod 'LifeLeechFromAttackDamageAgainstMaimedEnemiesUnique__1' has no stats
+====================================
+Mod 'SocketedGemsInWhiteSocketEffectUnique__1' is missing stats:
+local_socketed_gems_in_white_sockets_get_nothing
+Mod 'SocketedGemsInWhiteSocketEffectUnique__1' has no stats
+====================================
+Mod 'PassiveEffectivenessJewelUnique__1_' is missing stats:
+local_jewel_effect_base_radius
+Mod 'SocketedCursesUncastableUnique' has no stats
+Mod 'SocketedCursesUncastableUnique__2_' has no stats
+Mod 'SharedSufferingUnique__1' has no stats
+Mod 'ChanceToDodgeWhileOffhandIsEmpty' has no stats
+Mod 'SpiritBurstOnSkillUseUnique' has no stats
+Mod 'GainLifeWhenSpiritChargeExpiresOrConsumedUnique__1_' has no stats
+====================================
+Mod 'ElderChargeVariationUnique__1' is missing stats:
+charge_elder_art_variation
+Mod 'ElderChargeVariationUnique__1' has no stats
+Mod 'AttackDamageLeechPerFrenzyChargeUnique__1' has no stats
+Mod 'ChanceToBlockSpellsPerPowerChargeUnique__1' has no stats
+Mod 'ChanceToBlockSpellsPerPowerChargeUnique__2_' has no stats
+Mod 'DamageTakenPerEnduranceChargeWhenHitUnique__1_' has no stats
+Mod 'DamageTakenPerFrenzyChargeMovingUnique__1' has no stats
+Mod 'DamageTakenPerPowerChargeOnCritUnique__1' has no stats
+Mod 'SiphoningChargeOnSkillUseUnique__1' has no stats
+Mod 'MaximumSiphoningChargePerElderOrShaperItemUnique__1' has no stats
+Mod 'PhysicalDamageToAttacksPerSiphoningChargeUnique__1' has no stats
+Mod 'LifeLeechPerSiphoningChargeUnique__1' has no stats
+Mod 'NonChaosDamageAddedAsChaosPerSiphoningChargeUnique__1' has no stats
+Mod 'AdditionalPhysicalDamageReductionPerSiphoningChargeUnique__1' has no stats
+Mod 'DamageTakenPerSiphoningChargeOnSkillUseUnique__1' has no stats
+====================================
+Mod 'TalkingSwordUniqueOneHandSword26' is missing stats:
+use_goddess_player_audio
+Mod 'TalkingSwordUniqueOneHandSword26' has no stats
+====================================
+Mod 'ElementalHitDisableFireUniqueJewel_1' is missing stats:
+local_jewel_effect_base_radius
+====================================
+Mod 'ElementalHitDisableColdUniqueJewel_1' is missing stats:
+local_jewel_effect_base_radius
+====================================
+Mod 'ElementalHitDisableLightningUniqueJewel_1' is missing stats:
+local_jewel_effect_base_radius
+Mod 'ChargeBonusDodgeChancePerEnduranceCharge' has no stats
+Mod 'ChargeBonusDodgeChancePerFrenzyCharge' has no stats
+Mod 'ChargeBonusDodgeChancePerPowerCharge' has no stats
+Mod 'ChargeBonusVaalPactEnduranceCharges' has no stats
+Mod 'EnergyShieldLeechPerCurseUnique__1_' has no stats
+Mod 'ShockProliferationUnique__1' has no stats
+Mod 'ShockProliferationDuringFlaskEffectUnique__1' has no stats
+Mod 'ShockEffectDuringFlaskEffectUnique__1__' has no stats
+Mod 'MaximumLifeLeechAmountUnique__1' has no stats
+Mod 'MaximumLifeLeechAmountUnique__2' has no stats
+====================================
+Mod 'UniqueJewelAlternateTreeInRadiusVaal' is missing stats:
+local_jewel_effect_base_radius
+====================================
+Mod 'UniqueJewelAlternateTreeInRadiusKarui' is missing stats:
+local_jewel_effect_base_radius
+====================================
+Mod 'UniqueJewelAlternateTreeInRadiusMaraketh' is missing stats:
+local_jewel_effect_base_radius
+====================================
+Mod 'UniqueJewelAlternateTreeInRadiusTemplar' is missing stats:
+local_jewel_effect_base_radius
+====================================
+Mod 'UniqueJewelAlternateTreeInRadiusEternal' is missing stats:
+local_jewel_effect_base_radius
+====================================
+Mod 'UniqueJewelAlternateTreeInRadiusKalguur' is missing stats:
+local_jewel_effect_base_radius
+====================================
+Mod 'UniqueJewelAlternateTreeInRadiusAbyssal' is missing stats:
+local_jewel_effect_base_radius
+Mod 'LegionVaalJewel_' has no stats
+Mod 'LegionKaruiJewel' has no stats
+Mod 'LegionMarakethJewel__' has no stats
+Mod 'LegionTemplarJewel' has no stats
+Mod 'LegionEternalEmpireJewel_' has no stats
+Mod 'GrantedPassive' has no stats
+Mod 'GrantedPassive2' has no stats
+Mod 'GrantedPassive3' has no stats
+Mod 'GrantedPassive4' has no stats
+====================================
+Mod 'JewelleryQualityLife' is missing stats:
+jewellery_life_quality
+Mod 'JewelleryQualityLife' has no stats
+====================================
+Mod 'JewelleryQualityMana' is missing stats:
+jewellery_mana_quality
+Mod 'JewelleryQualityMana' has no stats
+====================================
+Mod 'JewelleryQualityDefence' is missing stats:
+jewellery_defense_quality
+Mod 'JewelleryQualityDefence' has no stats
+====================================
+Mod 'JewelleryQualityPhysical' is missing stats:
+jewellery_physical_quality
+Mod 'JewelleryQualityPhysical' has no stats
+====================================
+Mod 'JewelleryQualityFire' is missing stats:
+jewellery_fire_quality
+Mod 'JewelleryQualityFire' has no stats
+====================================
+Mod 'JewelleryQualityCold' is missing stats:
+jewellery_cold_quality
+Mod 'JewelleryQualityCold' has no stats
+====================================
+Mod 'JewelleryQualityLightning' is missing stats:
+jewellery_lightning_quality
+Mod 'JewelleryQualityLightning' has no stats
+====================================
+Mod 'JewelleryQualityChaos' is missing stats:
+jewellery_chaos_quality
+Mod 'JewelleryQualityChaos' has no stats
+====================================
+Mod 'JewelleryQualityAttack' is missing stats:
+jewellery_attack_quality
+Mod 'JewelleryQualityAttack' has no stats
+====================================
+Mod 'JewelleryQualityCaster' is missing stats:
+jewellery_caster_quality
+Mod 'JewelleryQualityCaster' has no stats
+====================================
+Mod 'JewelleryQualitySpeed' is missing stats:
+jewellery_speed_quality
+Mod 'JewelleryQualitySpeed' has no stats
+====================================
+Mod 'JewelleryQualityAttribute' is missing stats:
+jewellery_attribute_quality
+Mod 'JewelleryQualityAttribute' has no stats
+====================================
+Mod 'LocalAfflictionJewelDisplaySmallNodesGrantNothingUnique_1' is missing stats:
+local_affliction_jewel_display_small_nodes_grant_nothing
+Mod 'LocalAfflictionJewelDisplaySmallNodesGrantNothingUnique_1' has no stats
+Mod 'PhysicalDamageConvertToChaosPerLevelUnique__1_' has no stats
+Mod 'StormBladeImplicitLocalLightningDamage_1' has no stats
+Mod 'StormBladeEnchantmentLocalIncreasedAttackSpeed' has no stats
+Mod 'StormBladeEnchantmentLocalLightningPenetration' has no stats
+====================================
+Mod 'InfernalCryThresholdJewel' is missing stats:
+local_jewel_effect_base_radius
+Mod 'EnemiesChilledLessDamageDealtUnique__1' has no stats
+====================================
+Mod 'JewelUniqueAllocateDisconnectedPassivesAroundKeystone' is missing stats:
+local_jewel_effect_base_radius
+Mod 'JewelUniqueAllocateDisconnectedPassivesAroundKeystone' has no stats
+Mod 'UniqueJewelGrantedPassive1' has no stats
+Mod 'UniqueJewelGrantedPassive2' has no stats
+Mod 'UniqueJewelGrantedPassive3' has no stats
+Unknown description function: %s	specific_skill
+Unknown description function: %s	specific_skill
+Unknown description function: %s	specific_skill
+Unknown description function: %s	specific_skill
+Unknown description function: %s	specific_skill
+Unknown description function: %s	specific_skill
+====================================
+Mod 'ChestDropReliquaryItemsTwilightOrder' is missing stats:
+chest_drop_reliquary_items
+Mod 'ChestDropReliquaryItemsTwilightOrder' has no stats
+====================================
+Mod 'UniqueGrantsElementalPowerSkill' is missing stats:
+visual_use_power_charges_elemental_epk
+power_siphon_unique_elemental_art_variation
+Mod 'UniqueGrantsElementalPowerSkill' has no stats
+====================================
+Mod 'UniqueGrantsRequiemSkill' is missing stats:
+enable_grand_design_clip_handling
+Mod 'UniqueGrantsRequiemSkill' has no stats
+Mod 'UniqueGrantsIcestormSkill' has no stats
+Mod 'UniqueLightlessStalker1' has no stats
+Mod 'GhostfuseArrowUnique_1' has no stats
+Mod 'HammerOfNgamahuUnique__1' has no stats
+====================================
+Mod 'BlackPowderBlitzUnique__1' is missing stats:
+cannon_ball_footsteps
+footstep_effect_variation
+Mod 'BlackPowderBlitzUnique__1' has no stats
+====================================
+Mod 'ValakosLuckUnique__1' is missing stats:
+lightning_coil_replace_damage_hit_effect_index
+Mod 'ValakosLuckUnique__1' has no stats
+====================================
+Mod 'ThunderfistUnique__1' is missing stats:
+use_thunderfist_art_variation
+Mod 'ThunderfistUnique__1' has no stats
+Mod 'ForesightUnique__1' has no stats
+Mod 'RunicTemperingUnique__1' has no stats
+====================================
+Mod 'UniqueSwordCanEntrapSouls' is missing stats:
+can_entrap_souls
+Unknown description function: %s	soul_entrapment_soul_name
+Unknown description function: %s	soul_entrapment_soul_name
+Mod 'UniqueDomhanTemplar1' has no stats
+Mod 'UniqueDomhanTemplar2' has no stats
+Mod 'UniqueDomhanTemplar3' has no stats
+Mod 'UniqueDomhanTemplar4' has no stats
+Mod 'UniqueDomhanTemplar5' has no stats
+Mod 'UniqueDomhanTemplar6' has no stats
+Mod 'UniqueDomhanMarauder1' has no stats
+Mod 'UniqueDomhanMarauder2' has no stats
+Mod 'UniqueDomhanMarauder3' has no stats
+Mod 'UniqueDomhanMarauder4' has no stats
+Mod 'UniqueDomhanMarauder5' has no stats
+Mod 'UniqueDomhanMarauder6' has no stats
+Mod 'UniqueDomhanTorGul1' has no stats
+Mod 'UniqueDomhanTorGul2' has no stats
+Mod 'UniqueDomhanTorGul3' has no stats
+Mod 'UniqueDomhanTorGul4' has no stats
+Mod 'UniqueDomhanTorGul5' has no stats
+Mod 'UniqueDomhanTorGulEndgame1' has no stats
+Mod 'UniqueDomhanTorGulEndgame2' has no stats
+Mod 'UniqueDomhanTorGulEndgame3' has no stats
+Mod 'UniqueDomhanTorGulEndgame4' has no stats
+Mod 'UniqueDomhanTorGulEndgame5' has no stats
+Mod 'UniqueDomhanTorGulEndgame6' has no stats
+Mod 'UniqueDomhanMidwifeEndgame1' has no stats
+Mod 'UniqueDomhanMidwifeEndgame2' has no stats
+Mod 'UniqueDomhanMidwifeEndgame3' has no stats
+Mod 'UniqueDomhanMidwifeEndgame4' has no stats
+Mod 'UniqueDomhanMidwifeEndgame5' has no stats
+Mod 'UniqueDomhanMidwifeEndgame6' has no stats
+Mod 'UniqueDomhanSiroEndgame1' has no stats
+Mod 'UniqueDomhanSiroEndgame2' has no stats
+Mod 'UniqueDomhanSiroEndgame3' has no stats
+Mod 'UniqueDomhanSiroEndgame4' has no stats
+Mod 'UniqueDomhanSiroEndgame5' has no stats
+Mod 'UniqueDomhanSiroEndgame6' has no stats
+Mod 'UniqueDomhanKulemak1' has no stats
+Mod 'UniqueDomhanKulemak2' has no stats
+Mod 'UniqueDomhanKulemak3' has no stats
+Mod 'UniqueDomhanKulemak4' has no stats
+Mod 'UniqueDomhanKulemak5' has no stats
+Mod 'UniqueDomhanKulemak6' has no stats
+Mod 'UniqueDomhanKulemak7' has no stats
+Mod 'UniqueTheStarsAnswerSkill1' has no stats
+====================================
+Mod 'UniqueKineticOverloadSkill1' is missing stats:
+unique_hazardous_holdout_shield_block_effect
+Mod 'UniqueKineticOverloadSkill1' has no stats
+Mod 'UniqueEnduringLegacySkill1' has no stats
+====================================
+Mod 'UniqueSpiritVesselSkill1' is missing stats:
+enable_ancient_order_task
+Mod 'UniqueSpiritVesselSkill1' has no stats
+Mod 'UniqueBloodHarvest1' has no stats
+Mod 'UniqueHolyflameLink1' has no stats
+Mod 'UniqueWerewolfShred1' has no stats
+Mod 'UniqueBearMaul1' has no stats
+Mod 'UniqueWyvernRend1' has no stats
+Mod 'UniqueReflectionSkill1' has no stats
+====================================
+Mod 'UniquePackleaderCompanion_1' is missing stats:
+discipline_art_variation
+Mod 'UniquePackleaderCompanion_1' has no stats
+====================================
+Mod 'UniqueStormhuntSkill1' is missing stats:
+werewolf_art_variation_from_unique
+Mod 'UniqueStormhuntSkill1' has no stats
+====================================
+Mod 'UniqueVaalWerewolfVisuals1' is missing stats:
+unique_vaal_werewolf_effects_visuals
+Mod 'UniqueVaalWerewolfVisuals1' has no stats
+====================================
+Mod 'TheFlawedEdictUnique__1' is missing stats:
+local_maximum_edict_declaration
+Mod 'UniqueMutatedVaalHiddenNonStat' has no stats
+Mod 'UniqueMutatedVaalHiddenNonStat1' has no stats
+====================================
+Mod 'UniqueMutatedVaalSelfSacrificedGainedAsEnergyShield1' is missing stats:
+self_sacrifice_recover_%_of_sacrificed_life_as_energy_shield
+Mod 'UniqueMutatedVaalSelfSacrificedGainedAsEnergyShield1' has no stats
+Unknown description function: %s	passive_keystone_index
+Unknown description function: %s	passive_keystone_index
+Mod 'HandWrapsUniqueCriticalStrikesCannotBeRerolled1' has no stats
+Mod 'HandWrapsUniqueElementalDamageConvertToCold1' has no stats
+Mod 'HandWrapsUniqueElementalDamageConvertToLightning1' has no stats
+Mod 'HandWrapsUniqueShockImmunityWhenShocked1' has no stats
+Mod 'HandWrapsThunderfistUnique__1' has no stats
+====================================
+Mod 'HandWrapsUniqueBaseDamageOverrideForMaceAttacks1' is missing stats:
+local_display_facebreaker_damage_imitation_weapon
+Mod 'HandWrapsUniqueStunDamageIncrease1' has no stats
+====================================
+Mod 'ExpeditionSentinelTagLimit' is missing stats:
+expedition_sentinel_tag_limit
+Mod 'ExpeditionSentinelTagLimit' has no stats
+Unknown description function: %s	mages_legacy_index
+Unknown description function: %s	mages_legacy_index
+Unknown description function: %s	mages_legacy_index
+Unknown description function: %s	mages_legacy_index
+Unknown description function: %s	mages_legacy_index
+Unknown description function: %s	mages_legacy_index
+Unknown description function: %s	mages_legacy_index
+Unknown description function: %s	mages_legacy_index
+====================================
+Mod 'UniqueBiomeTabletWater' is missing stats:
+map_water_biome
+Mod 'UniqueBiomeTabletWater' has no stats
+====================================
+Mod 'UniqueBiomeTabletMountain' is missing stats:
+map_mountain_biome
+Mod 'UniqueBiomeTabletMountain' has no stats
+====================================
+Mod 'UniqueBiomeTabletGrass' is missing stats:
+map_grass_biome
+Mod 'UniqueBiomeTabletGrass' has no stats
+====================================
+Mod 'UniqueBiomeTabletForest' is missing stats:
+map_forest_biome
+Mod 'UniqueBiomeTabletForest' has no stats
+====================================
+Mod 'UniqueBiomeTabletSwamp' is missing stats:
+map_swamp_biome
+Mod 'UniqueBiomeTabletSwamp' has no stats
+====================================
+Mod 'UniqueBiomeTabletDesert' is missing stats:
+map_desert_biome
+Mod 'UniqueBiomeTabletDesert' has no stats
+Unknown description function: %s	subtract_one
+Unknown description function: %s	subtract_one
+Unknown description function: %s	subtract_one
+Unknown description function: %s	subtract_one
+Unknown description function: %s	subtract_one
+Unknown description function: %s	subtract_one
+====================================
+Mod 'HandWrapsImplicitLocalBaseEvasionAndEnergyShieldPerLevel' is missing stats:
+local_level_requirement_override
+====================================
+Mod 'HandWrapsImplicitLocalBaseEvasionEnergyShieldAndWardPerLevel' is missing stats:
+local_level_requirement_override
+====================================
+Mod 'HandWrapsImplicitLocalCopyPlayerLevelValue' is missing stats:
+local_hand_wraps_player_level_to_use
+Mod 'HandWrapsImplicitLocalCopyPlayerLevelValue' has no stats
+====================================
+Mod 'UniqueMoltenShowerSkill1' is missing stats:
+local_display_grants_level_X_molten_shower
+Mod 'UniqueBlazingVortexSkill1' has no stats
+====================================
+Mod 'UniqueBowAttackIgniteProliferation1' is missing stats:
+visual_flaming_arrows
+Mod 'UniqueInternecineDraw1' has no stats
+====================================
+Mod 'FrostBreathVerisiumImplicitLocalColdConvert1' is missing stats:
+local_weapon_implicit_hidden_%_base_damage_is_cold
+Mod 'FrostBreathVerisiumImplicitLocalColdConvert1' has no stats
+====================================
+Mod 'BrainRattlerVerisiumImplicitLightningConvert1' is missing stats:
+local_weapon_implicit_hidden_%_base_damage_is_lightning
+Mod 'BrainRattlerVerisiumImplicitLightningConvert1' has no stats
+====================================
+Mod 'SaithaVerisiumImplicitLocalFireConvert1' is missing stats:
+local_weapon_implicit_hidden_%_base_damage_is_fire
+Mod 'SaithaVerisiumImplicitLocalFireConvert1' has no stats
+====================================
+Mod 'PillarOfCagedGodVerisiumImplicitLocalColdConvert1' is missing stats:
+local_weapon_implicit_hidden_%_base_damage_is_cold
+Mod 'PillarOfCagedGodVerisiumImplicitLocalColdConvert1' has no stats
+====================================
+Mod 'GatecrasherVerisiumImplicitLocalLightningConvert1' is missing stats:
+local_weapon_implicit_hidden_%_base_damage_is_lightning
+Mod 'GatecrasherVerisiumImplicitLocalLightningConvert1' has no stats
+====================================
+Mod 'BrutusLeadSprinklerVerisiumImplicitLocalFireConvert1' is missing stats:
+local_weapon_implicit_hidden_%_base_damage_is_fire
+Mod 'BrutusLeadSprinklerVerisiumImplicitLocalFireConvert1' has no stats
+====================================
+Mod 'AgnarVerisiumImplicitLocalColdConvert1' is missing stats:
+local_weapon_implicit_hidden_%_base_damage_is_cold
+Mod 'AgnarVerisiumImplicitLocalColdConvert1' has no stats
+====================================
+Mod 'OlrovasaraVerisiumWeaponImplicitDamageIsCold1' is missing stats:
+local_weapon_implicit_hidden_%_base_damage_is_cold
+Mod 'OlrovasaraVerisiumWeaponImplicitDamageIsCold1' has no stats
+====================================
+Mod 'MjolnerVerisiumImplicitLocalLightningConvert1' is missing stats:
+local_weapon_implicit_hidden_%_base_damage_is_lightning
+Mod 'MjolnerVerisiumImplicitLocalLightningConvert1' has no stats
+====================================
+Mod 'TwistedEmpyreanVerisiumImplicitLocalColdConvert1' is missing stats:
+local_weapon_implicit_hidden_%_base_damage_is_cold
+Mod 'TwistedEmpyreanVerisiumImplicitLocalColdConvert1' has no stats
+====================================
+Mod 'UniqueLocalNoEnergyShield1' is missing stats:
+local_hidden_no_energy_shield
+Mod 'UniqueLocalNoEnergyShield1' has no stats
+Mod 'UniqueAtziriHeraldSkill1' has no stats
+Mod 'UniqueTasaliosChargeSkill1' has no stats
+Mod 'UniqueThunderousImpact1' has no stats
+====================================
+Mod 'UniqueLocalAddedPhysicalPerSpirit1' is missing stats:
+totem_art_variation_from_ancestral_commander_unique
+====================================
+Mod 'UniquePowerChargeRedflareConduitArtVariation1' is missing stats:
+power_charge_redflare_conduit_art_variation
+Mod 'UniquePowerChargeRedflareConduitArtVariation1' has no stats
+Mod 'UniqueGrantsStoneWard1' has no stats
+Mod 'UniqueArcticTombSkill1' has no stats
+====================================
+Mod 'UniqueWerewolfArtVariation1' is missing stats:
+werewolf_art_variation_from_unique
+Mod 'UniqueWerewolfArtVariation1' has no stats
+Mod 'UniqueGrantsSkillLiguriumSelfSacrifice1' has no stats
+====================================
+Mod 'UniqueFrenzyChargeBloodCoatedArtVariation1' is missing stats:
+frenzy_charge_blood_coated_art_variation
+Mod 'UniqueFrenzyChargeBloodCoatedArtVariation1' has no stats
+====================================
+Mod 'UniqueFrenzyChargePerSecondAtMaximumSacrificialFlame1' is missing stats:
+unique_oros_sacrifice_frenzy_art_variation
+====================================
+Mod 'UniqueStoneOfLazhwarBlockEffect' is missing stats:
+visual_hit_effect_stone_of_lazhwar_on_block
+Mod 'UniqueStoneOfLazhwarBlockEffect' has no stats
+====================================
+Mod 'UniqueConsumeManaFlaskChargesForChaosDamageOverTimeFinalOnSpellCast1' is missing stats:
+feast_of_entropy_surge
+Mod 'UniqueGrantsBlazingGlareSkill1' has no stats
+Mod 'UniqueSummonSpiritOfNgamahu1' has no stats
+Mod 'UniqueGrantsEmpoweredMedallion1' has no stats
+====================================
+Mod 'UniqueShadowstepSkill1' is missing stats:
+unique_shadowstep
+Mod 'UniqueShadowstepSkill1' has no stats
+Mod 'UniqueGrantsSkillBunkerbuster1' has no stats
+====================================
+Mod 'UniqueEternalManaTempestEffectOnManaFlaskUse1' is missing stats:
+gain_eternal_mana_tempest_buff_effect_buff_on_mana_flask_use
+Mod 'UniqueEternalManaTempestEffectOnManaFlaskUse1' has no stats
+Mod 'HandWrapsUniqueGrantsChargedflame1' has no stats
+Unknown description function: %s	headhunter_indexable_monster_mod_name
+Unknown description function: %s	headhunter_indexable_monster_mod_name
+Unknown description function: %s	headhunter_indexable_monster_mod_name
+Unknown description function: %s	headhunter_indexable_monster_mod_name
+Unknown description function: %s	headhunter_indexable_monster_mod_name
+Unknown description function: %s	headhunter_indexable_monster_mod_name
+Unknown description function: %s	headhunter_indexable_monster_mod_name
+Unknown description function: %s	headhunter_indexable_monster_mod_name
+Unknown description function: %s	headhunter_indexable_monster_mod_name
+Unknown description function: %s	headhunter_indexable_monster_mod_name
+Mod 'UniqueGrantsBastionOfLight1' has no stats
+Mod 'UniqueGrantsGravenStakesSkill1' has no stats
+Mod 'UniqueGrantsRedirection1' has no stats
+Mod 'UniqueGrantsRaiseHuskSkill1' has no stats
+Mod 'UniqueGrantsRendingDash1' has no stats
+Mod 'UniqueGrantsBloodSacrifice1' has no stats
+Mod 'UniqueGrantsPoisonCoating1' has no stats
+====================================
+Mod 'UniqueCurtainCall1' is missing stats:
+spotlight_marked_targets_and_self_while_not_in_stealth
+====================================
+Mod 'HandWrapsUniqueDivineLowESVisual1' is missing stats:
+divine_visual_effect_while_on_low_energy_shield
+Mod 'HandWrapsUniqueDivineLowESVisual1' has no stats
+====================================
+Mod 'UniqueNonChannellingSpellLifeCostCritAndDamagePerLife1' is missing stats:
+rathpith_surge
+====================================
+Mod 'IterExsiliumRequiredLevel' is missing stats:
+local_level_requirement_override
+Mod 'IterExsiliumRequiredLevel' has no stats
+Mod 'UniqueGrantsReflection1' has no stats
+Mod 'UniqueTheFallenFormationLegacy1' has no stats
+Mod 'UniqueTheFallenFormationLegacy2' has no stats
+Mod 'HistoricAbyssJewelNotableOverride1' has no stats
+Mod 'HistoricAbyssJewelNotableOverride2' has no stats
+====================================
+Mod 'AbyssModJewelPrefixMinionAreaAndLife' is missing stats:
+minion_area_of_effect_+%
+Mod 'UniqueKulemakHisWinnowingFlame_1' has no stats
+Mod 'UniqueKulemakHisFoulEmergence_1' has no stats
+Mod 'UniqueKulemakHisDarkHorizon_1' has no stats
+Mod 'UniqueKulemakHisVileIntrusion_1' has no stats
+Mod 'UniqueKulemakHisScatteringCalamity_1' has no stats
+====================================
+Mod 'UniqueKulemakHisGraveCommand_1' is missing stats:
+has_grave_command
+Mod 'UniqueKulemakHisGraveCommand_1' has no stats
+Mods exported.
+OK mods
+export_data: all scripts OK
