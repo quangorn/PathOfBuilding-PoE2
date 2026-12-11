@@ -271,6 +271,25 @@ local variantChildNames = {
 -- tree (TreeData/0_5/tree.lua) for effects that already existed there, so
 -- they render where they did in 0.5 (within-cluster offsets survive the
 -- ascendancy repositioning, which is a pure translation per cluster).
+-- stringIds of variant children that existed as dat nodes in 0.5
+-- (from TreeData/0_5/tree.lua); others fall back to the numeric id.
+local variantChildStringIds = {
+	[664] = "AscendancyMonk3Notable6",
+	[56331] = "AscendancyMonk3Notable6_3",
+	[26283] = "AscendancyMonk3Notable6_2",
+	[32952] = "AscendancyMercenary3Notable2_1",
+	[63259] = "AscendancyMercenary3Notable2_2_",
+	[37397] = "AscendancyMercenary3Notable2_3_",
+	[12795] = "AscendancyRanger3Notable8_1",
+	[57253] = "AscendancyRanger3Notable8_3",
+	[59542] = "AscendancyRanger1Notable2_1",
+	[41875] = "AscendancyRanger1Notable2_2",
+	[38004] = "AscendancyRanger3Notable7_1",
+	[18940] = "AscendancyRanger3Notable7_2",
+	[56618] = "AscendancyRanger3Notable7_3",
+	[58379] = "AscendancyRanger3Notable7_4",
+	[9710] = "AscendancyRanger3Notable7_5",
+}
 local variantChildOffsets = {
 	[664] = { 358, 526 },
 	[26283] = { 465, 344 },
@@ -317,6 +336,9 @@ for id, node in pairsSortByKey(data.nodes) do
 		["orbitIndex"] = node.orbitIndex,
 		["icon"] = node.icon,
 		["name"] = escapeGGGString(node.name),
+		-- runtime copies stringId to node.iname (dev Alt tooltip concatenates
+		-- it unguarded); GGPK-generated trees carry it, GGG JSON's `id` is it
+		["stringId"] = node.id,
 		["isNotable"] = node.isNotable,
 		["isKeystone"] = node.isKeystone,
 		["isOnlyImage"] = node.isMastery,
@@ -578,6 +600,7 @@ for id, node in pairsSortByKey(data.nodes) do
 					["skill"] = childId,
 					["icon"] = node.icon,
 					["name"] = escapeGGGString(childName),
+					["stringId"] = variantChildStringIds[childId] or tostring(childId),
 					["isMultipleChoiceOption"] = true,
 					["ascendancyName"] = nodeData.ascendancyName,
 					["stats"] = childStats,
