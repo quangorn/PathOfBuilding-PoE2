@@ -584,17 +584,17 @@ statMap = {
 #mods
 #skillEnd
 
-#skill ShockburstShardsAmmoPlayer
-#set ShockburstShardsAmmoPlayer
+#skill GalvanicRoundsAmmoPlayer
+#set GalvanicRoundsAmmoPlayer
 #flags
 #mods
 #skillEnd
 
-#skill ShockburstShardsPlayer
-#set ShockburstShardsPlayer
+#skill GalvanicRoundsPlayer
+#set GalvanicRoundsPlayer
 #flags attack projectile
 #mods
-#set ShockburstShardsExplosionPlayer
+#set GalvanicRoundsBeamPlayer
 #flags attack projectile
 #mods
 #skillEnd
@@ -711,17 +711,17 @@ end,
 #mods
 #skillEnd
 
-#skill GalvanicRoundsAmmoPlayer
-#set GalvanicRoundsAmmoPlayer
+#skill ShockburstShardsAmmoPlayer
+#set ShockburstShardsAmmoPlayer
 #flags
 #mods
 #skillEnd
 
-#skill GalvanicRoundsPlayer
-#set GalvanicRoundsPlayer
+#skill ShockburstShardsPlayer
+#set ShockburstShardsPlayer
 #flags attack projectile
 #mods
-#set GalvanicRoundsBeamPlayer
+#set ShockburstShardsExplosionPlayer
 #flags attack projectile area
 #mods
 #skillEnd
@@ -1302,398 +1302,341 @@ statMap = {
 
 #skill ArcaneParryPlayer
 #set ArcaneParryPlayer
-#autoFlags
+#flags
 #mods
 #skillEnd
 
 #skill ArcaneParryExplosionPlayer
 #set ArcaneParryExplosionPlayer
-#autoFlags
+#flags
 #mods
 #skillEnd
 
 #skill ArcticCyclonePlayer
 #set ArcticCyclonePlayer
-#autoFlags
+#flags
 #mods
 #set ArcticCycloneSandPlayer
-#autoFlags
+#flags
 #mods
 #set ArcticCycloneBloodPlayer
-#autoFlags
+#flags
 #mods
 #skillEnd
 
 #skill BladeConduitPlayer
 #set BladeConduitPlayer
-#autoFlags
+#flags
 #mods
 #skillEnd
 
 #skill BladePlungePlayer
 #set BladePlungePlayer
-#autoFlags
+#flags
 #mods
 #set BladePlungeFinalExplosionPlayer
-#autoFlags
+#flags
 #mods
 #set BladePlungeLightningBeamsPlayer
-#autoFlags
+#flags
 #mods
 #set BladePlungeBloodGroundPlayer
-#autoFlags
+#flags
 #mods
 #set BladePlungeSandDisksPlayer
-#autoFlags
+#flags
 #mods
 #skillEnd
 
 #skill TriggeredBladePillarPlayer
 #set TriggeredBladePillarPlayer
-#autoFlags
+#flags
 #mods
 #set TriggeredBladePillarZapPlayer
-#autoFlags
+#flags
 #mods
 #skillEnd
 
 #skill BlessingOfLunarisPlayer
 #set BlessingOfLunarisPlayer
-#autoFlags
+#flags
 #mods
 #skillEnd
 
 #skill BlessingOfLunarisBeamSpellPlayer
 #set BlessingOfLunarisBeamSpellPlayer
-#autoFlags
+#flags
 #mods
 #skillEnd
 
 #skill BloodRagePlayer
 #set BloodRagePlayer
-#autoFlags
+#flags
 #mods
 #skillEnd
 
 #skill ChannelledBloodiedBladePlayer
 #set ChannelledBloodiedBladePlayer
-#autoFlags
+#flags
 #mods
 #set ChannelledBloodiedBladeExplodePlayer
-#autoFlags
+#flags
 #mods
 #skillEnd
 
 #skill ReadiedStancePlayer
 #set ReadiedStancePlayer
-#autoFlags
+#flags
 #mods
 #skillEnd
 
 #skill ChargedSlashPlayer
 #set ChargedSlashPlayer
-#autoFlags
+#flags
 #mods
 #set ChargedSlashReadyStancePlayer
-#autoFlags
+#flags
 #mods
 #set ChargedSlashReadyStanceBeamPlayer
-#autoFlags
+#flags
 #mods
 #skillEnd
 
 #skill CyclonePlayer
 #set CyclonePlayer
-#autoFlags
+#flags
 #mods
 #set CycloneSandPlayer
-#autoFlags
+#flags
 #mods
 #set CycloneBloodPlayer
-#autoFlags
+#flags
 #mods
 #skillEnd
 
 #skill EarthrendPlayer
 #set EarthrendPlayer
-#autoFlags
+#flags
 #mods
 #set EarthrendReadiedPlayer
-#autoFlags
+#flags
 #mods
 #skillEnd
 
 #skill EchoingStrikesPlayer
 #set EchoingStrikesPlayer
-#autoFlags
+#flags
 #mods
 #skillEnd
 
 #skill EngagePlayer
 #set EngagePlayer
-#autoFlags
+#flags
 #mods
 #set EngageShockwavePlayer
-#autoFlags
+#flags
 #mods
 #skillEnd
 
 #skill EvisceratePlayer
 #set EvisceratePlayer
-#autoFlags
+#flags
 #mods
 #skillEnd
 
 #skill FangsOfAgnarDividePlayer
 #set FangsOfAgnarPlayer
-#autoFlags
+#flags
 #mods
 #set FangsOfAgnarCrystalPlayer
-#autoFlags
+#flags
 #mods
 #set FangsOfAgnarSlashPlayer
-#autoFlags
+#flags
 #mods
 #skillEnd
 
 #skill GladiatorsProwessPlayer
 #set GladiatorsProwessPlayer
-#autoFlags
+#flags
 #mods
 #set GladiatorsProwessExplodePlayer
-#autoFlags
+#flags
 #mods
 #set GladiatorsProwessSandSlashPlayer
-#autoFlags
+#flags
 #mods
 #skillEnd
 
 #skill GuillotineDropPlayer
 #set GuillotineDropPlayer
-#autoFlags
+#flags
 #mods
 #skillEnd
 
 #skill HaemorrhagePlayer
 #set HaemorrhagePlayer
-#autoFlags
+#flags
 #mods
 #set HaemorrhageFinalStrikePlayer
-#autoFlags
+#flags
 #mods
 #set HaemorrhageExplodePlayer
-#autoFlags
+#flags
 #mods
 #skillEnd
 
 #skill IntimidatePlayer
 #set IntimidatePlayer
-#autoFlags
+#flags
 #mods
 #skillEnd
 
 #skill TriggeredIntimidateShockwavePlayer
 #set TriggeredIntimidateShockwavePlayer
-#autoFlags
+#flags
 #mods
 #skillEnd
 
 #skill MoltenForgeFallPlayer
 #set MoltenForgeFallPlayer
-#autoFlags
+#flags
 #mods
 #skillEnd
 
 #skill MoltenForgeAnvilPlayer
 #set MoltenForgeAnvilPlayer
-#autoFlags
+#flags
 #mods
 #set MoltenForgeShockwavePlayer
-#autoFlags
+#flags
 #mods
 #skillEnd
 
 #skill PerforatePlayer
 #set PerforatePlayer
-#autoFlags
+#flags
 #mods
 #set PerforateFinalStrikeDrillPlayer
-#autoFlags
+#flags
 #mods
 #set PerforateFinalStrikeBloodSlashPlayer
-#autoFlags
+#flags
 #mods
 #set PerforateFinalStrikeMiniSandPlayer
-#autoFlags
-#mods
-#skillEnd
-
-#skill PrimalAvatarPlayer
-#set PrimalAvatarPlayer
-#autoFlags
+#flags
 #mods
 #skillEnd
 
 #skill RainOfSteelPlayer
 #set RainOfSteelPlayer
-#autoFlags
+#flags
 #mods
 #skillEnd
 
 #skill TriggeredBladePillarPlayerHighLimit
 #set TriggeredBladePillarPlayerHighLimit
-#autoFlags
+#flags
 #mods
 #set TriggeredBladePillarZapPlayer
-#autoFlags
+#flags
 #mods
 #skillEnd
 
 #skill RendingDashPlayer
 #set RendingDashPlayer
-#autoFlags
+#flags
 #mods
 #skillEnd
 
 #skill ChannelledSandScourPlayer
 #set ChannelledSandScourPlayer
-#autoFlags
+#flags
 #mods
 #set ChannelledSandScourSandSlashPlayer
-#autoFlags
+#flags
 #mods
 #skillEnd
 
 #skill SandblastPlayer
 #set SandblastPlayer
-#autoFlags
+#flags
 #mods
 #set SandblastSandDiskPlayer
-#autoFlags
+#flags
 #mods
 #skillEnd
 
 #skill SeethingMetalReservationPlayer
 #set SeethingMetalReservationPlayer
-#autoFlags
+#flags
 #mods
 #skillEnd
 
 #skill SeethingMetalProjectilePlayer
 #set SeethingMetalProjectilePlayer
-#autoFlags
+#flags
 #mods
 #skillEnd
 
 #skill ShieldThrowPlayer
 #set ShieldThrowPlayer
-#autoFlags
+#flags
 #mods
 #skillEnd
 
 #skill ShockAndAwePlayer
 #set ShockAndAwePlayer
-#autoFlags
+#flags
 #mods
 #skillEnd
 
+#noGem
 #skill ChargedArcBoltsPlayer
 #set ChargedArcBoltsPlayer
-#autoFlags
+#flags
 #mods
 #skillEnd
 
 #skill SkewerPlayer
 #set SkewerPlayer
-#autoFlags
+#flags
 #mods
 #skillEnd
 
 #skill SlicingWindsPlayer
 #set SlicingWindsPlayer
-#autoFlags
+#flags
 #mods
 #skillEnd
 
 #skill SlicingWindsShockwavePlayer
 #set SlicingWindsShockwavePlayer
-#autoFlags
+#flags
 #mods
 #skillEnd
 
 #skill WorldcutterPlayer
 #set WorldcutterPlayer
-#autoFlags
+#flags
 #mods
 #set WorldcutterBloodPlayer
-#autoFlags
+#flags
 #mods
 #set WorldcutterSandPlayer
-#autoFlags
-#mods
-#skillEnd
-
-
-						--------- Support Strength ---------
-
-#skill TriggeredArmourImplosionPlayer
-#set TriggeredArmourImplosionPlayer
-#autoFlags
-#mods
-#skillEnd
-
-#skill TriggeredSupportGougePlayer
-#set TriggeredSupportGougePlayer
-#autoFlags
-#mods
-#skillEnd
-
-#skill TriggeredSevirasWrathBeamPlayer
-#set TriggeredSevirasWrathBeamPlayer
-#autoFlags
-#mods
-#skillEnd
-
-#skill TriggeredInfernalEmpowermentExplosionPlayer
-#set TriggeredInfernalEmpowermentExplosionPlayer
-#autoFlags
-#mods
-#skillEnd
-
-#skill TriggeredBloodNovaPlayer
-#set TriggeredBloodNovaPlayer
-#autoFlags
-#mods
-#set TriggeredBloodNovaGroundPlayer
-#autoFlags
+#flags
 #mods
 #skillEnd
 
 #skill AnchorDropPlayer
 #set AnchorDropPlayer
-#autoFlags
-#mods
-#skillEnd
-
-#skill MetaCastWhenDamageTakenPlayer
-#set MetaCastWhenDamageTakenPlayer
-#autoFlags
-#mods
-#skillEnd
-
-#skill SpinningInfernoPlayer
-#set SpinningInfernoPlayer
-#autoFlags
+#flags
 #mods
 #skillEnd
 
 #skill SulphiteGrenadePlayer
 #set SulphiteGrenadePlayer
-#autoFlags
+#flags
 #mods
 #skillEnd
-
-
-						--------- Active Dexterity ---------
-
 end

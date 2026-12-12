@@ -2937,4 +2937,14 @@ itemBases["Metadata/Items/Armours/Helmets/HelmetDemigods1"] = {
 	armour = { },
 	req = { level = 12, },
 }
+itemBases["Metadata/Items/Armours/Helmets/FourHelmetDemigod"] = {
+	name = "Golden Visage",
+	type = "Helmet",
+	quality = 20,
+	socketLimit = 3,
+	tags = { armour = true, default = true, helmet = true, },
+	implicitModTypes = { },
+	armour = { },
+	req = { },
+}
 			end

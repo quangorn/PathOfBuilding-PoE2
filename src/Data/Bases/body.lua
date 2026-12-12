@@ -4267,4 +4267,14 @@ itemBases["Metadata/Items/Armours/BodyArmours/BodyDemigods1"] = {
 	armour = { Armour = 216, Evasion = 187, EnergyShield = 74, },
 	req = { level = 20, str = 7, dex = 7, int = 7, },
 }
+itemBases["Metadata/Items/Armours/BodyArmours/FourBodyDemigod"] = {
+	name = "Golden Plate",
+	type = "Body Armour",
+	quality = 20,
+	socketLimit = 4,
+	tags = { armour = true, body_armour = true, default = true, },
+	implicitModTypes = { },
+	armour = { MovementPenalty = 0.05, },
+	req = { },
+}
 			end

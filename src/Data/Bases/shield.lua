@@ -2257,4 +2257,14 @@ itemBases["Metadata/Items/Armours/Shields/ShieldDemigods"] = {
 	armour = { BlockChance = 25, },
 	req = { level = 15, },
 }
+itemBases["Metadata/Items/Armours/Shields/FourShieldDemigod"] = {
+	name = "Golden Shield",
+	type = "Shield",
+	quality = 20,
+	socketLimit = 3,
+	tags = { armour = true, default = true, shield = true, },
+	implicitModTypes = { },
+	armour = { BlockChance = 25, MovementPenalty = 0.03, },
+	req = { },
+}
 			end

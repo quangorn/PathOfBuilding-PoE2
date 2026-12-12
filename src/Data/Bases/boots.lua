@@ -2163,4 +2163,14 @@ itemBases["Metadata/Items/Armours/Boots/BootsDemigods1"] = {
 	armour = { },
 	req = { level = 12, },
 }
+itemBases["Metadata/Items/Armours/Boots/FourBootsDemigod"] = {
+	name = "Golden Greaves",
+	type = "Boots",
+	quality = 20,
+	socketLimit = 3,
+	tags = { armour = true, boots = true, default = true, },
+	implicitModTypes = { },
+	armour = { },
+	req = { },
+}
 			end

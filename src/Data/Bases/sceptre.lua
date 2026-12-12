@@ -167,4 +167,16 @@ itemBases["Metadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptre13"] = {
 	implicitModTypes = { },
 	req = { level = 61, int = 108, },
 }
+itemBases["Metadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptreUnique1"] = {
+	name = "Shrine Sceptre",
+	type = "Sceptre",
+	quality = 20,
+	spirit = 100,
+	hidden = true,
+	socketLimit = 3,
+	tags = { default = true, onehand = true, sceptre = true, },
+	implicit = "Grants Skill: Level (1-20) Impurity",
+	implicitModTypes = { },
+	req = { level = 26, str = 17, int = 38, },
+}
 			end

@@ -250,10 +250,10 @@ statMap = {
 #set ChargedStaffPlayer
 statMap = {
 	["charged_staff_attack_minimum_added_lightning_damage_per_stack"] = {
-		mod("LightningMin", "BASE", nil, 0, 0, { type = "Multiplier", var = "RemovablePowerCharge", scalar = "ConsumedPowerChargeEffect" }, { type = "GlobalEffect", effectType = "Buff", effectName = "Charged Staff", effectCond = "UsePowerCharges" }),
+		mod("LightningMin", "BASE", nil, bit.bor(ModFlag.Attack, ModFlag.Staff), 0, { type = "Multiplier", var = "RemovablePowerCharge", scalar = "ConsumedPowerChargeEffect" }, { type = "GlobalEffect", effectType = "Buff", effectName = "Charged Staff", effectCond = "UsePowerCharges" }),
 	},
 	["charged_staff_attack_maximum_added_lightning_damage_per_stack"] = {
-		mod("LightningMax", "BASE", nil, 0, 0, { type = "Multiplier", var = "RemovablePowerCharge", scalar = "ConsumedPowerChargeEffect" }, { type = "GlobalEffect", effectType = "Buff", effectName = "Charged Staff", effectCond = "UsePowerCharges" }),
+		mod("LightningMax", "BASE", nil, bit.bor(ModFlag.Attack, ModFlag.Staff), 0, { type = "Multiplier", var = "RemovablePowerCharge", scalar = "ConsumedPowerChargeEffect" }, { type = "GlobalEffect", effectType = "Buff", effectName = "Charged Staff", effectCond = "UsePowerCharges" }),
 	},
 	["charged_staff_buff_duration_per_stack_ms"] = {
 		mod("ChargedStaffBuffDuration", "BASE", nil, 0, 0, { type = "Multiplier", var = "RemovablePowerCharge", scalar = "ConsumedPowerChargeEffect" }, { type = "GlobalEffect", effectType = "Buff", effectName = "Charged Staff", effectCond = "UsePowerCharges" }),
@@ -669,8 +669,13 @@ statMap = {
 
 #skill FlickerStrikePlayer
 preDamageFunc = function(activeSkill, output, breakdown)
-	local strikesPerCharge = activeSkill.skillModList:Sum("BASE", activeSkill.skillCfg, "AdditionalFlickersPerPowerCharge")
-	activeSkill.skillData.averageBurstHits = 1 + strikesPerCharge
+	local additionalStrikes = activeSkill.skillModList:Sum("BASE", activeSkill.skillCfg, "AdditionalFlickersPerPowerCharge")
+	activeSkill.skillData.averageBurstHits = 1 + additionalStrikes
+	-- Only the additional strikes have 285% more Attack Speed, so average it over the whole sequence
+	if additionalStrikes > 0 then
+		local averageMore = (1 + additionalStrikes) / (1 + additionalStrikes / 3.85)
+		activeSkill.skillModList:NewMod("Speed", "MORE", (averageMore - 1) * 100, "Flicker Strike additional strikes", ModFlag.Attack)
+	end
 end,
 #set FlickerStrikePlayer
 #flags attack melee area
@@ -685,7 +690,6 @@ statMap = {
 		-- Override
 	},
 },
-#baseMod mod("Speed", "MORE", 285, ModFlag.Attack)
 #mods
 #skillEnd
 
@@ -1644,613 +1648,412 @@ statMap = {
 #mods
 #skillEnd
 
-#skill AbyssalPactPlayer
-#set AbyssalPactPlayer
-#autoFlags
-#mods
-#skillEnd
-
 #skill ArohonguiBloodMoonPlayer
 #set ArohonguiBloodMoonPlayer
-#autoFlags
+#flags
 #mods
 #skillEnd
 
 #skill ArohonguiBloodMoonFragmentsPlayer
 #set ArohonguiBloodMoonIceFragmentsPlayer
-#autoFlags
+#flags
 #mods
 #skillEnd
 
 #skill BladeVortexPlayer
 #set BladeVortexPlayer
-#autoFlags
+#flags
 #mods
 #set BladeVortexStormPlayer
-#autoFlags
+#flags
 #mods
 #set BladeVortexDisplayOnlyDoNotEdit
-#autoFlags
+#flags
 #mods
 #skillEnd
 
 #skill BladeOfNightPlayer
 #set BladeOfNightPlayer
-#autoFlags
+#flags
 #mods
 #set BladeOfNightStealthPlayer
-#autoFlags
+#flags
 #mods
 #skillEnd
 
 #skill EngulfedInDarknessPlayer
 #set EngulfedInDarknessPlayer
-#autoFlags
+#flags
 #mods
 #skillEnd
 
 #skill FlameEffigyPlayer
 #set FlameEffigyPlayer
-#autoFlags
+#flags
 #mods
 #skillEnd
 
 #skill FlameEffigyProjectilePlayer
 #set FlameEffigyProjectilePlayer
-#autoFlags
+#flags
 #mods
 #skillEnd
 
 #skill CandlemakersIncineratePlayer
 #set CandlemakersIncineratePlayer
-#autoFlags
-#mods
-#skillEnd
-
-#skill MetaCastOnDeathPlayer
-#set MetaCastOnDeathPlayer
-#autoFlags
+#flags
 #mods
 #skillEnd
 
 #skill CloakOfDarknessPlayer
 #set CloakOfDarknessPlayer
-#autoFlags
+#flags
 #mods
 #skillEnd
 
 #skill ClusterTrapThrowPlayer
 #set ClusterTrapThrowPlayer
-#autoFlags
+#flags
 #mods
 #skillEnd
 
 #skill ClusterTrapPlayer
 #set ClusterTrapPlayer
-#autoFlags
+#flags
 #mods
 #set ClusterTrapBombletPlayer
-#autoFlags
+#flags
 #mods
 #skillEnd
 
 #skill CobraLashPlayer
 #set CobraLashPlayer
-#autoFlags
+#flags
 #mods
 #skillEnd
 
 #skill ConcussiveTrapThrowPlayer
 #set ConcussiveTrapThrowPlayer
-#autoFlags
+#flags
 #mods
 #skillEnd
 
 #skill ConcussiveTrapPlayer
 #set ConcussiveTrapPlayer
-#autoFlags
+#flags
 #mods
 #set ConcussiveTrapFrozenExplosionPlayer
-#autoFlags
+#flags
 #mods
 #set ConcussiveTrapFireExplosionPlayer
-#autoFlags
-#mods
-#skillEnd
-
-#skill ConductivityPlayer
-#set ConductivityPlayer
-#autoFlags
+#flags
 #mods
 #skillEnd
 
 #skill ContingencyPlanPlayer
 #set ContingencyPlanPlayer
-#autoFlags
+#flags
 #mods
 #skillEnd
 
 #skill CrushingEarthPlayer
 #set CrushingEarthPlayer
-#autoFlags
+#flags
 #mods
 #skillEnd
 
 #skill DeadRingerPlayer
 #set DeadRingerPlayer
-#autoFlags
+#flags
+#mods
+#skillEnd
+
+#skill SupportDeadRingerPlayer
+#set SupportDeadRingerPlayer
 #mods
 #skillEnd
 
 #skill DuplicityPlayer
 #set DuplicityPlayer
-#autoFlags
+#flags
 #mods
 #skillEnd
 
 #skill EclipsePlayer
 #set EclipsePlayer
-#autoFlags
+#flags
 #mods
 #skillEnd
 
 #skill ElectrocutionTrapThrowPlayer
 #set ElectrocutionTrapThrowPlayer
-#autoFlags
+#flags
 #mods
 #skillEnd
 
 #skill ElectrocutionTrapPlayer
 #set ElectrocutionTrapPlayer
-#autoFlags
+#flags
 #mods
 #skillEnd
 
 #skill EtherealKnivesPlayer
 #set EtherealKnivesPlayer
-#autoFlags
+#flags
 #mods
 #set EtherealKnivesStealthPlayer
-#autoFlags
+#flags
 #mods
 #skillEnd
 
 #skill FireTrapThrowPlayer
 #set FireTrapThrowPlayer
-#autoFlags
+#flags
 #mods
 #skillEnd
 
 #skill FireTrapPlayer
 #set FireTrapPlayer
-#autoFlags
-#mods
-#skillEnd
-
-#skill FlammabilityPlayer
-#set FlammabilityPlayer
-#autoFlags
+#flags
 #mods
 #skillEnd
 
 #skill FreezingTrapThrowPlayer
 #set FreezingTrapThrowPlayer
-#autoFlags
+#flags
 #mods
 #skillEnd
 
 #skill FreezingTrapPlayer
 #set FreezingTrapPlayer
-#autoFlags
+#flags
 #mods
 #set FreezingTrapSecondaryPlayer
-#autoFlags
+#flags
 #mods
 #skillEnd
 
 #skill IceFragmentsFreezingTrapPlayer
 #set IceFragmentsFreezingTrapPlayer
-#autoFlags
+#flags
 #mods
 #skillEnd
 
 #skill FungalTerrainPlayer
 #set FungalTerrainPlayer
-#autoFlags
+#flags
 #mods
 #set FungalTerrainMushroomPlayer
-#autoFlags
+#flags
 #mods
 #skillEnd
 
 #skill GeyserPlayer
 #set GeyserPlayer
-#autoFlags
+#flags
 #mods
 #skillEnd
 
 #skill GrimBargainPlayer
 #set GrimBargainPlayer
-#autoFlags
-#mods
-#skillEnd
-
-#skill HypothermiaPlayer
-#set HypothermiaPlayer
-#autoFlags
+#flags
 #mods
 #skillEnd
 
 #skill JaggedEdgePlayer
 #set JaggedEdgePlayer
-#autoFlags
+#flags
 #mods
 #skillEnd
 
 #skill EternalManaTempestPlayer
 #set EternalManaTempestPlayer
-#autoFlags
+#flags
 #mods
 #skillEnd
 
 #skill NightmarePlayer
 #set NightmarePlayer
-#autoFlags
+#flags
 #mods
 #skillEnd
 
 #skill NightmareStrikePlayer
 #set NightmareStrikePlayer
-#autoFlags
+#flags
 #mods
 #skillEnd
 
 #skill NullTrapThrowPlayer
 #set NullTrapThrowPlayer
-#autoFlags
+#flags
 #mods
 #skillEnd
 
 #skill NullTrapPlayer
 #set NullTrapPlayer
-#autoFlags
+#flags
 #mods
 #skillEnd
 
 #skill PestilentVolleyPlayer
 #set PestilentVolleyPlayer
-#autoFlags
+#flags
 #mods
 #set PestilentVolleyGasDegenPlayer
-#autoFlags
+#flags
 #mods
 #set PestilentVolleyGasExplosionPlayer
-#autoFlags
+#flags
 #mods
 #skillEnd
 
 #skill PoisonTrapThrowPlayer
 #set PoisonTrapThrowPlayer
-#autoFlags
+#flags
 #mods
 #skillEnd
 
 #skill PoisonTrapPlayer
 #set PoisonTrapPlayer
-#autoFlags
+#flags
 #mods
 #set PoisonTrapGasExplosionPlayer
-#autoFlags
+#flags
 #mods
 #skillEnd
 
 #skill RaiseHuskPlayer
 #set RaiseHuskPlayer
-#autoFlags
+#flags
 #mods
 #skillEnd
 
 #skill ScrapCollectorPlayer
 #set ScrapCollectorPlayer
-#autoFlags
+#flags
 #mods
 #skillEnd
 
 #skill ShadowAssaultPlayer
 #set ShadowAssaultPlayer
-#autoFlags
+#flags
 #mods
 #skillEnd
 
 #skill ShadowAssaultShadeStabPlayer
 #set ShadowAssaultShadeStabPlayer
-#autoFlags
+#flags
 #mods
 #skillEnd
 
 #skill ShadowExtractionPlayer
 #set ShadowExtractionPlayer
-#autoFlags
+#flags
 #mods
 #skillEnd
 
 #skill ShadowExtractionBackstabPlayer
 #set ShadowExtractionBackstabPlayer
-#autoFlags
+#flags
 #mods
 #skillEnd
 
 #skill ShardOfWinterPlayer
 #set ShardOfWinterPlayer
-#autoFlags
+#flags
 #mods
 #skillEnd
 
 #skill ShardOfWinterFragmentsPlayer
 #set ShardOfWinterIceFragmentsPlayer
-#autoFlags
+#flags
 #mods
 #skillEnd
 
 #skill ShroudPlayer
 #set ShroudPlayer
-#autoFlags
+#flags
 #mods
 #skillEnd
 
-#skill CommandSkeletalArsonistPlayer
-#set CommandSkeletalArsonistPlayer
-#autoFlags
-#mods
-#skillEnd
-
-#skill CommandSkeletalBrutesPlayer
-#set CommandSkeletalBrutesPlayer
-#autoFlags
-#mods
-#skillEnd
-
-#skill CommandSkeletalFrostMagePlayer
-#set CommandSkeletalFrostMagePlayer
-#autoFlags
-#mods
-#skillEnd
-
-#skill CommandSkeletalReaversPlayer
-#set CommandSkeletalReaversPlayer
-#autoFlags
-#mods
-#skillEnd
-
-#skill CommandSkeletalSniperPlayer
-#set CommandSkeletalSniperPlayer
-#autoFlags
-#mods
-#skillEnd
-
-#skill CommandSkeletalStormMagePlayer
-#set CommandSkeletalStormMagePlayer
-#autoFlags
+#skill SoulCrystalPlayer
+#set SoulCrystalPlayer
+#flags
 #mods
 #skillEnd
 
 #skill SoulExtractionPlayer
 #set SoulExtractionPlayer
-#autoFlags
+#flags
 #mods
 #skillEnd
 
 #skill TransiencePlayer
 #set TransiencePlayer
-#autoFlags
-#mods
-#skillEnd
-
-#skill AbyssalLivingBomb
-#set AbyssalLivingBomb
-#autoFlags
+#flags
 #mods
 #skillEnd
 
 #skill ViperStrikePlayer
 #set ViperStrikePlayer
-#autoFlags
+#flags
 #mods
 #skillEnd
 
 #skill TriggeredViperStrikeNovaPlayer
 #set TriggeredViperStrikeNovaPlayer
-#autoFlags
+#flags
 #mods
 #skillEnd
 
 #skill VipersBitePlayer
 #set VipersBitePlayer
-#autoFlags
+#flags
 #mods
 #set VipersBiteSerpentPlayer
-#autoFlags
+#flags
 #mods
 #skillEnd
 
 #skill WeaverTrapThrowPlayer
 #set WeaverTrapThrowPlayer
-#autoFlags
+#flags
+#mods
+#skillEnd
+
+#skill SupportWeaverTrapPlayer
+#set SupportWeaverTrapPlayer
 #mods
 #skillEnd
 
 #skill WhirlingBladesPlayer
 #set WhirlingBladesPlayer
-#autoFlags
+#flags
 #mods
 #skillEnd
 
 #skill WhispersOfTheDamnedPlayer
 #set WhispersOfTheDamnedPlayer
-#autoFlags
-#mods
-#skillEnd
-
-#skill TriggeredBoneSpirePlayer
-#set TriggeredBoneSpirePlayer
-#autoFlags
-#mods
-#skillEnd
-
-#skill TriggeredFrozenVortexPlayer
-#set TriggeredFrozenVortexPlayer
-#autoFlags
-#mods
-#skillEnd
-
-#skill TriggeredLightningBurstPlayer
-#set TriggeredLightningBurstPlayer
-#autoFlags
-#mods
-#skillEnd
-
-#skill TriggeredHoarfrostPlayer
-#set TriggeredHoarfrostPlayer
-#autoFlags
-#mods
-#skillEnd
-
-#skill DoomBlastPlayerTwo
-#set DoomBlastPlayerTwo
-#autoFlags
-#mods
-#skillEnd
-
-#skill TriggeredLunarBombardmentPlayer
-#set TriggeredLunarBombardmentPlayer
-#autoFlags
-#mods
-#skillEnd
-
-#skill TriggeredLundarasGalePlayer
-#set TriggeredLundarasGalePlayer
-#autoFlags
-#mods
-#skillEnd
-
-#skill TriggeredManaFlareTwoPlayer
-#set TriggeredManaFlareTwoPlayer
-#autoFlags
-#mods
-#skillEnd
-
-#skill TriggeredManaFlareTwoAttackPlayer
-#set TriggeredManaFlareTwoAttackPlayer
-#autoFlags
-#mods
-#skillEnd
-
-#skill TriggeredReprievePlayer
-#set TriggeredReprievePlayer
-#autoFlags
-#mods
-#skillEnd
-
-#skill TriggeredSoulbreakerPlayer
-#set TriggeredSoulbreakerPlayer
-#autoFlags
-#mods
-#skillEnd
-
-#skill TriggeredSupportSplinteringIceIceFragmentSpellPlayer
-#set TriggeredSupportSplinteringIceIceFragmentSpellPlayer
-#autoFlags
-#mods
-#skillEnd
-
-#skill TriggeredSupportSplinteringIceIceFragmentAttackPlayer
-#set TriggeredSupportSplinteringIceIceFragmentAttackPlayer
-#autoFlags
-#mods
-#skillEnd
-
-#skill TriggeredVolatileShadesExplosionPlayer
-#set TriggeredVolatileShadesExplosionPlayer
-#autoFlags
-#mods
-#skillEnd
-
-#skill TriggeredWastingHexPlayer
-#set TriggeredWastingHexPlayer
-#autoFlags
-#mods
-#skillEnd
-
-#skill BindSpectrePlayer
-#set BindSpectrePlayer
-#autoFlags
-#mods
-#skillEnd
-
-#skill MetaCastOnFreezePlayer
-#set MetaCastOnFreezePlayer
-#autoFlags
-#mods
-#skillEnd
-
-#skill MetaCastOnIgnitePlayer
-#set MetaCastOnIgnitePlayer
-#autoFlags
-#mods
-#skillEnd
-
-#skill MetaCastOnShockPlayer
-#set MetaCastOnShockPlayer
-#autoFlags
-#mods
-#skillEnd
-
-#skill MetaCastWhenStunnedPlayer
-#set MetaCastWhenStunnedPlayer
-#autoFlags
-#mods
-#skillEnd
-
-#skill MetaCastWhileChannellingPlayer
-#set MetaCastWhileChannellingPlayer
-#autoFlags
-#mods
-#skillEnd
-
-#skill DarkPactPlayer
-#set DarkPactPlayer
-#autoFlags
+#flags
 #mods
 #skillEnd
 
 #skill DetonatePlayer
 #set DetonatePlayer
-#autoFlags
-#mods
-#skillEnd
-
-#skill GraveCommandPlayer
-#set GraveCommandPlayer
-#autoFlags
-#mods
-#skillEnd
-
-#skill HydraPlayer
-#set HydraPlayer
-#autoFlags
+#flags
 #mods
 #skillEnd
 
 #skill SpiritsOfSoleraiPlayer
 #set SpiritsOfSoleraiPlayer
-#autoFlags
+#flags
 #mods
 #skillEnd
 
 #skill SpiritsOfSoleraiSpell
 #set SpiritsOfSoleraiSpell
-#autoFlags
+#flags
 #mods
 #skillEnd
-
 end

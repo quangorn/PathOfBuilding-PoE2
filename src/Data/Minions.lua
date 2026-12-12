@@ -806,6 +806,8 @@ minions["LivingLightning"] = {
 	},
 	skillList = {
 		"MinionMeleeStep",
+		"LivingLightningZapAttack",
+		"LivingLightningZapSpell",
 	},
 	modList = {
 		-- MonsterNoDropsOrExperience [monster_no_drops_or_experience = 1]

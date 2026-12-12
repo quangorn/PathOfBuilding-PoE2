@@ -52,6 +52,8 @@ local weaponClassMap = {
 
 local gems = { }
 local trueGemNames = { }
+local exportedSkills = { }
+local currentTemplate
 
 local directiveTable = { }
 
@@ -132,16 +134,9 @@ directiveTable.skill = function(state, args, out)
 	state.infoGrantedId = grantedId
 	local granted = dat("GrantedEffects"):GetRow("Id", grantedId)
 	if not granted then
-		-- stale template entry (skill removed/renamed in this game version):
-		-- skip the whole block instead of emitting a dangling header and
-		-- crashing downstream handlers on nil state
-		ConPrintf('Unknown GE: "'..grantedId..'" (skipping)')
-		state.skill = nil
-		state.set = nil
-		state.skipSkill = true
-		return
+		error(("Skills/%s.txt: #skill %s is not in GrantedEffects. It was probably renamed or removed in the game data"):format(currentTemplate, grantedId), 0)
 	end
-	state.skipSkill = nil
+	exportedSkills[grantedId] = true
 	out:write('skills["', grantedId, '"] = {\n')
 	local gemEffect = dat("GemEffects"):GetRow("GrantedEffect", granted)
 	local secondaryEffect
@@ -200,11 +195,6 @@ directiveTable.skill = function(state, args, out)
 	else
 		if displayName == args and not granted.IsSupport then
 			displayName = gemEffect and trueGemNames[gemEffect.Id] or granted.ActiveSkill.DisplayName
-		end
-		-- Monster skills often have no display name; fall back to the granted id
-		-- so the skill is still identifiable in the UI instead of showing blank.
-		if displayName == "" then
-			displayName = grantedId
 		end
 		skill.displayName = sanitiseText(displayName)
 		out:write('\tname = "', displayName, '",\n')
@@ -485,12 +475,6 @@ directiveTable.skill = function(state, args, out)
 end
 
 directiveTable.skillEnd = function(state, args, out)
-	if state.skipSkill then
-		state.skipSkill = nil
-		state.skill = nil
-		state.set = nil
-		return
-	end
 	if next(state.skill.sets) ~= nil then
 		out:write('\t}\n')
 	end
@@ -503,17 +487,10 @@ end
 -- #set <GrantedEffectStatSetsId>
 -- Initialises the statSet data and emits information pertaining to statSet
 directiveTable.set = function(state, args, out)
-	if state.skipSkill then
-		return
-	end
 	local statSetId = args
 	local originalGrantedEffectStatSet = dat("GrantedEffectStatSets"):GetRow("Id", statSetId)
-	if originalGrantedEffectStatSet == nil or dat("GrantedEffectStatSetsPerLevel"):GetRowList("GrantedEffectStatSets", originalGrantedEffectStatSet) == nil then
-		-- stale template entry (skill/stat set removed in this game version):
-		-- warn and skip instead of crashing the whole export on copyTable(nil)
-		ConPrintf(args.." is not a valid Granted Effect")
-		state.set = nil
-		return
+	if not originalGrantedEffectStatSet then
+		error(("Skills/%s.txt: #set %s in skill %s is not in GrantedEffectStatSets. It was probably renamed or removed in the game data"):format(currentTemplate, statSetId, state.infoGrantedId), 0)
 	end
 	local grantedEffectStatSet = copyTableSafe(originalGrantedEffectStatSet, false, true)
 	local statsPerLevel = copyTableSafe(dat("GrantedEffectStatSetsPerLevel"):GetRowList("GrantedEffectStatSets", originalGrantedEffectStatSet), false, true)
@@ -821,9 +798,10 @@ end
 
 -- #autoFlags
 -- Sets the base flags from the active skill's skill types. Used by the
--- auto-generated #skill blocks merged from SkillGemsExport.txt, where the
--- template author has not chosen the flags yet: without the `attack` flag an
--- attack skill gets no weapon damage at all (CalcActiveSkill.lua:170).
+-- auto-generated #skill blocks merged from SkillGemsExport.txt (see
+-- tools/pob/add_missing_skills.py), where the template author has not chosen the
+-- flags yet: without the `attack` flag an attack skill gets no weapon damage at
+-- all (CalcActiveSkill.lua:170).
 directiveTable.autoFlags = function(state, args, out)
 	if state.skipSkill or not state.set then
 		return
@@ -856,13 +834,10 @@ directiveTable.autoFlags = function(state, args, out)
 	end
 end
 
--- #flags <flag>[ <flag>[...]]
+-- #flags <flag>[ <flag>[ ...]]
 -- Sets the base flags for this active set
 directiveTable.flags = function(state, args, out)
 	local set = state.set
-	if state.skipSkill or not set then
-		return
-	end
 	for flag in args:gmatch("%a+") do
 		table.insert(set.baseFlags, flag)
 	end
@@ -872,9 +847,6 @@ end
 -- Adds a base modifier to the set
 directiveTable.baseMod = function(state, args, out)
 	local set = state.set
-	if state.skipSkill or not set then
-		return
-	end
 	table.insert(set.mods, args)
 end
 
@@ -882,9 +854,6 @@ end
 -- Emits the set modifiers
 directiveTable.mods = function(state, args, out)
 	local set = state.set
-	if state.skipSkill then
-		return
-	end
 	if not set then
 		print("No statSet set, you're likely missing a #set directive in the .txt file")
 		return
@@ -980,6 +949,7 @@ directiveTable.mods = function(state, args, out)
 end
 
 for _, name in pairs({"act_str","act_dex","act_int","other","minion","spectre","sup_str","sup_dex","sup_int"}) do
+	currentTemplate = name
 	processTemplateFile(name, "Skills/", "../Data/Skills/", directiveTable)
 end
 
@@ -1006,6 +976,9 @@ for skillGem in dat("SkillGems"):Rows() do
 			if gemEffect.AdditionalGrantedEffects then
 				for count, additionalGrantedEffect in ipairs(gemEffect.AdditionalGrantedEffects) do
 					out:write('\t\tadditionalGrantedEffectId' .. tostring(count) .. ' = "', additionalGrantedEffect.Id, '",\n')
+					if not exportedSkills[additionalGrantedEffect.Id] then
+						ConPrintf("Gem %s grants %s, which has no #skill in the skill templates", gemEffect.Id, additionalGrantedEffect.Id)
+					end
 				end
 			end
 			if gemEffect.GrantedEffectDisplayOrder then

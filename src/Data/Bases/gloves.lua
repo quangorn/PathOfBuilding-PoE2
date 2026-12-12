@@ -2246,7 +2246,27 @@ itemBases["Metadata/Items/Armours/Gloves/FourGlovesStrDexInt1VerisiumUnique1"] =
 	req = { level = 65, str = 32, dex = 32, int = 32, },
 }
 
-
+itemBases["Metadata/Items/Armours/Gloves/GlovesDemigods1"] = {
+	name = "Golden Bracers",
+	type = "Gloves",
+	quality = 20,
+	socketLimit = 3,
+	tags = { armour = true, default = true, demigods = true, gloves = true, not_for_sale = true, },
+	implicit = "+(20-30) to maximum Life",
+	implicitModTypes = { { "resource", "life" }, },
+	armour = { },
+	req = { level = 12, },
+}
+itemBases["Metadata/Items/Armours/Gloves/FourGlovesDemigod"] = {
+	name = "Golden Bracers",
+	type = "Gloves",
+	quality = 20,
+	socketLimit = 3,
+	tags = { armour = true, default = true, gloves = true, },
+	implicitModTypes = { },
+	armour = { },
+	req = { },
+}
 itemBases["Metadata/Items/Armours/Gloves/FourGlovesDexIntAscendancy"] = {
 	name = "Fists of Stone",
 	type = "Gloves",

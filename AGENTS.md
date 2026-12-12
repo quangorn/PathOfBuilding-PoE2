@@ -259,7 +259,9 @@ Builds saved by older PoB versions routinely declare an older tree, and that is
   `latestTreeVersion` (`Build.lua:780`, `:812`), in the GUI and headless alike,
   so agent numbers and the UI agree.
 - Node IDs are stable across the supported trees, so old exports allocate
-  cleanly. `showConvert` stays `false` and no conversion prompt appears.
+  cleanly. Since 0.25.0 `latestTreeVersion` is `1_0`, so a build saved on `0_5`
+  reports `showConvert: true` — that is the UI's conversion offer, not a
+  problem, and the numbers are still computed on the saved tree.
 
 If a tree version is ever added to `GameVersions.lua`, re-check the counts
 below before trusting a build; that is the only situation where nodes can be
@@ -268,8 +270,8 @@ dropped silently.
 `probe.lua` reports them in its `tree` block:
 
 ```json
-"tree": {"version": "0_5", "latest": "0_5", "targetVersion": "0_1",
-         "declaredNodes": 152, "allocatedNodes": 152, "showConvert": false}
+"tree": {"version": "0_5", "latest": "1_0", "targetVersion": "0_1",
+         "declaredNodes": 152, "allocatedNodes": 152, "showConvert": true}
 ```
 
 `allocatedNodes >= declaredNodes` is healthy — the class and ascendancy start
@@ -296,37 +298,39 @@ Compare against a baseline before treating them as a symptom.
 
 ## Local src/ changes (fork-only)
 
-- None in calc/runtime code. (The former CalcPerform "Selfless Remnants" routing hack
-  was removed when upstream #2613 implemented remnant-to-minion buffs properly in
-  `22163e4f8`; do not re-add it.)
-- `src/Modules/Data.lua` `unarmedWeaponData[3]/[4]`: Duelist/Shadow unarmed entries
-  (1.0 classes absent from 0.5 game data; values from `Characters.datc64`
-  MinDamage/MaxDamage). Without them an unarmed Duelist/Shadow build crashes in
-  `CalcSetup.lua` `copyTable(nil)`. (Upstream added the same in #2699.)
-- `src/Modules/Data.lua` vaal-gem loop: the "Vaal" substring check now also
-  requires `gem.vaalGem` and a `secondaryGrantedEffectId`. 1.0 has the ordinary
-  banner gem "Vaal Standard" (`CulturalBannerVaalPlayer`), whose id matches
-  `Vaal` but which has no secondary effect, so the old check crashed boot on
-  `data.gemGrantedEffectIdForVaalGemId[nil]`.
-- `src/Data/Global.lua` `SkillType`: the 1.0 `ActiveSkillType` table renamed
-  `Damage` to `Hit` (kept as an alias of `7` so `SkillType.Damage` checks in
-  `CalcActiveSkill`/`CalcPerform` keep working) and added
-  `ThrowsTrap`/`RequiresBothHands`/`ReadiedStance`/… which upstream's enum did
-  not have; without them the generated skill data fails to load
-  (`table index is nil`). Both are data-compat fixes, not calc changes.
-- `src/Export/Scripts/skills.lua` gained the `#autoFlags` directive: the skill
-  snippets in `SkillGemsExport.txt` only have a bare `#flags`, and an attack
-  without `baseFlags.attack` computes no weapon damage. `#autoFlags` derives
-  the base flags from the granted skill's types and is used only by the
-  auto-merged blocks (see below).
-- `src/Export/Skills/*.txt`: `tools/pob/add_missing_skills.py` appends the
-  minimal blocks from `SkillGemsExport.txt` for every gem the templates did not
-  cover (the 1.0 export only hand-added a subset, so e.g. all sword skills —
-  Charged Slash, Cyclone, Eviscerate, Blade Conduit, Perforate, … — had no gem
-  and were absent from the Skills tab). 385 gems / 464 blocks were added; the
-  script is idempotent, so re-run it after a data refresh and then
-  `tools/pob/pob.sh tools/pob/export_data.lua skills`.
-
+- **No calc/runtime changes.** Everything this fork used to patch in the runtime
+  is upstream's now (merged with 0.25.0): Duelist/Shadow `unarmedWeaponData`,
+  the Vaal-gem guard in `src/Modules/Data.lua`, the 1.0 `SkillType` enum in
+  `src/Data/Global.lua` and the 1.0 passive tree export. Do not re-add them.
+- **Generated 1.0 data follows upstream.** The 0.25.0 merge replaced our own
+  `src/Data/**` + `src/Export/Skills/*.txt` export with upstream's ("1.0 Export"
+  #2725). Upstream's set is smaller in two places, so these are *currently
+  absent from the shipped data*; re-run the pipelines below to restore them:
+  - spectres: 611 upstream vs 865 in our export, and 260 vs 956 spectre skills;
+  - gems: `python tools/pob/add_missing_skills.py --dry-run` still reports
+    ~118 gems missing from `src/Data/Gems.lua`.
+- `src/Export/Scripts/mods.lua`: `Domains.IncursionLimb = 39` (the 1.0 dat
+  domain; upstream still uses 0.5's 37, which exports an empty
+  `src/Data/ModIncursionLimb.lua`) alongside upstream's `AssassinCoin = 40`.
+- `src/Export/Scripts/passivetree_ggg.lua`: emits a node's `recipe` (anoint)
+  with the tier prefixes stripped to the short liquid names the runtime filters
+  on (`LiquidEnvy` -> `Envy`). Without it every node fails `IsAnointableNode`
+  and the anoint popup is empty (960 anointable nodes, was 0). The generated
+  `src/TreeData/1_0/tree.lua` therefore carries our recipe data on top of
+  upstream's tree (which upstream keeps changing for passive IDs / warbands).
+- Spectre export pipeline (ours, upstream has no equivalent):
+  `src/Export/Scripts/spectreSkills.lua`, `spectreSkillCheck.lua`, the
+  `minions.lua` tweaks and `src/Export/Skills/spectre.txt`. Restore our fuller
+  spectre data with
+  `tools/pob/pob.sh tools/pob/export_data.lua spectres` (needs the extracted
+  GGPK cache, see below).
+- `src/Export/Scripts/skills.lua`: the `#autoFlags` directive, used only by
+  `tools/pob/add_missing_skills.py`. That script appends the minimal
+  `#skill/#set/#autoFlags/#mods` blocks from `SkillGemsExport.txt` for every gem
+  missing from the hand-written templates (an attack without `baseFlags.attack`
+  computes no weapon damage). It is idempotent — re-run it, then
+  `tools/pob/pob.sh tools/pob/export_data.lua skills`, to bring the missing
+  gems back into the Skills tab.
 - Export tooling only, all in `src/Export/Tree/`: `nvtt.lua` tries a shipped
   `texconv.exe` (DirectXTex) in `src/Export/ggpk/` for DDS->PNG before falling back
   to `nvtt_export.exe`; `gimpbatch/gimp_batch.lua` resolves `gimp-console-3.exe`

@@ -28929,7 +28929,7 @@ return {
 						[2]="#"
 					}
 				},
-				text="Provides a Buff that causes your next {0} Spell casts to Trigger Charged Sparks when you generate a Power Charge with Supported Skills"
+				text="Generate a Power Charge with Supported Skills provides a Buff that causes your next {0} Spell casts to Trigger Spark"
 			}
 		},
 		stats={

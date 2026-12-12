@@ -384,7 +384,7 @@ UniqueEnergyShieldDelay2
 UniqueRechargeNotInterruptedRecently1
 ]],[[
 Silks of Veneration
-Arcane Raiment
+Enlightened Robe
 League: Dawn of the Hunt
 Variant: Pre 0.4.0
 Variant: Current

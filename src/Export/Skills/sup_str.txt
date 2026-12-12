@@ -75,7 +75,7 @@ statMap = {
 #mods
 #skillEnd
 
-#skill TriggeredArmourExplosionPlayer Armour Explosion
+#skill TriggeredArmourExplosionPlayer
 #set TriggeredArmourExplosionPlayer
 #flags attack area
 #mods
@@ -1845,11 +1845,6 @@ statMap = {
 #mods
 #skillEnd
 
-#skill SupportAftershockChancePlayerThree
-#set SupportAftershockChancePlayerThree
-#mods
-#skillEnd
-
 #skill SupportAncestralCallPlayerThree
 #set SupportAncestralCallPlayerThree
 #mods
@@ -1870,13 +1865,14 @@ statMap = {
 #mods
 #skillEnd
 
-#skill SupportBloodRagePlayer
-#set SupportBloodRagePlayer
+#skill TriggeredArmourImplosionPlayer
+#set TriggeredArmourImplosionPlayer
+#flags
 #mods
 #skillEnd
 
-#skill SupportEnduranceChargeOnArmourBreak
-#set SupportEnduranceChargeOnArmourBreak
+#skill SupportBloodRagePlayer
+#set SupportBloodRagePlayer
 #mods
 #skillEnd
 
@@ -1890,23 +1886,8 @@ statMap = {
 #mods
 #skillEnd
 
-#skill SupportDazingCryPlayer
-#set SupportDazingCryPlayer
-#mods
-#skillEnd
-
 #skill SupportDefensiveStancePlayer
 #set SupportDefensiveStancePlayer
-#mods
-#skillEnd
-
-#skill SupportDesperationPlayer
-#set SupportDesperationPlayer
-#mods
-#skillEnd
-
-#skill SupportDevastatePlayer
-#set SupportDevastatePlayer
 #mods
 #skillEnd
 
@@ -1920,23 +1901,25 @@ statMap = {
 #mods
 #skillEnd
 
+#skill TriggeredFanTheFlamesSpellPlayer
+#set TriggeredFanTheFlamesSpellPlayer
+#flags
+#mods
+#skillEnd
+
+#skill TriggeredFanTheFlamesSpellPlayerTwo
+#set TriggeredFanTheFlamesSpellPlayerTwo
+#flags
+#mods
+#skillEnd
+
 #skill SupportFireInhibitionPlayer
 #set SupportFireInhibitionPlayer
 #mods
 #skillEnd
 
-#skill SupportFirstBloodPlayer
-#set SupportFirstBloodPlayer
-#mods
-#skillEnd
-
 #skill SupportFontofAngerPlayer
 #set SupportFontofAngerPlayer
-#mods
-#skillEnd
-
-#skill SupportRageFountainPlayer
-#set SupportRageFountainPlayer
 #mods
 #skillEnd
 
@@ -1950,18 +1933,31 @@ statMap = {
 #mods
 #skillEnd
 
+#skill TriggeredSupportGougePlayer
+#set TriggeredSupportGougePlayer
+#flags
+#mods
+#skillEnd
+
 #skill SupportSevirasWrathPlayer
 #set SupportSevirasWrathPlayer
 #mods
 #skillEnd
 
-#skill SupportGreatwoodPlayerTwo
-#set SupportGreatwoodPlayerTwo
+#skill TriggeredSevirasWrathBeamPlayer
+#set TriggeredSevirasWrathBeamPlayer
+#flags
 #mods
 #skillEnd
 
 #skill SupportInfernalEmpowermentPlayer
 #set SupportInfernalEmpowermentPlayer
+#mods
+#skillEnd
+
+#skill TriggeredInfernalEmpowermentExplosionPlayer
+#set TriggeredInfernalEmpowermentExplosionPlayer
+#flags
 #mods
 #skillEnd
 
@@ -1980,13 +1976,13 @@ statMap = {
 #mods
 #skillEnd
 
-#skill SupportOpenWoundPlayer
-#set SupportOpenWoundPlayer
+#skill SupportOpenWoundPlayerTwo
+#set SupportOpenWoundPlayerTwo
 #mods
 #skillEnd
 
-#skill SupportOpenWoundPlayerTwo
-#set SupportOpenWoundPlayerTwo
+#skill SupportOpenWoundPlayer
+#set SupportOpenWoundPlayer
 #mods
 #skillEnd
 
@@ -2000,28 +1996,8 @@ statMap = {
 #mods
 #skillEnd
 
-#skill SupportEmpoweredDamagePlayer
-#set SupportEmpoweredDamagePlayer
-#mods
-#skillEnd
-
-#skill ProlongedDurationSupportPlayerThree
-#set ProlongedDurationSupportPlayerThree
-#mods
-#skillEnd
-
-#skill SupportRallyPlayer
-#set SupportRallyPlayer
-#mods
-#skillEnd
-
 #skill SupportDeadlyIgnitesPlayerThree
 #set SupportDeadlyIgnitesPlayerThree
-#mods
-#skillEnd
-
-#skill SupportSeeRedPlayer
-#set SupportSeeRedPlayer
 #mods
 #skillEnd
 
@@ -2030,23 +2006,17 @@ statMap = {
 #mods
 #skillEnd
 
+#skill TriggeredBloodNovaPlayer
+#set TriggeredBloodNovaPlayer
+#flags
+#mods
+#set TriggeredBloodNovaGroundPlayer
+#flags
+#mods
+#skillEnd
+
 #skill SupportStunforgedPlayer
 #set SupportStunforgedPlayer
-#mods
-#skillEnd
-
-#skill SupportTremorsPlayer
-#set SupportTremorsPlayer
-#mods
-#skillEnd
-
-#skill SupportUnabatingPlayer
-#set SupportUnabatingPlayer
-#mods
-#skillEnd
-
-#skill UnbreakableSupportPlayer
-#set UnbreakableSupportPlayer
 #mods
 #skillEnd
 
@@ -2054,20 +2024,4 @@ statMap = {
 #set SupportJaggedGroundThreePlayer
 #mods
 #skillEnd
-
-#skill SupportUnsteadyTempoPlayer
-#set SupportUnsteadyTempoPlayer
-#mods
-#skillEnd
-
-#skill SupportUnyieldingPlayer
-#set SupportUnyieldingPlayer
-#mods
-#skillEnd
-
-#skill SupportMetaCastWhenDamageTakenPlayer
-#set SupportMetaCastWhenDamageTakenPlayer
-#mods
-#skillEnd
-
 end

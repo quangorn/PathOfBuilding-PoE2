@@ -631,6 +631,9 @@ statMap = {
 #set ToxicDomainPlayer
 #flags
 #mods
+#skillEnd
+
+#skill ToxicDomainPustulePlayer
 #set ToxicDomainPustulePlayer
 #flags attack area duration
 #mods
@@ -668,6 +671,10 @@ statMap = {
 	},
 	["twister_damage_+%_final_per_whirling_slash_stage"] = {
 		mod("Damage", "MORE", nil, 0, 0, { type = "Multiplier", var = "WhirlwindStages" }),
+	},
+	["twister_hit_interval_ms"] = {
+		skill("hitTimeOverride", nil),
+		div = 1000,
 	},
 },
 #mods
@@ -788,104 +795,31 @@ statMap = {
 
 #skill BonespearFieldPlayer
 #set BonespearFieldPlayer
-#autoFlags
+#flags
 #mods
 #set BonespearFieldHazardPlayer
-#autoFlags
-#mods
-#skillEnd
-
-#skill ElementalSiphonPlayer
-#set ElementalSiphonPlayer
-#autoFlags
-#mods
-#set ElementalSiphonColdPlayer
-#autoFlags
-#mods
-#set ElementalSiphonFirePlayer
-#autoFlags
-#mods
-#set ElementalSiphonLightningPlayer
-#autoFlags
+#flags
 #mods
 #skillEnd
 
 #skill SerpentBearerPlayer
 #set SerpentBearerPlayer
-#autoFlags
+#flags
 #mods
 #skillEnd
 
 #skill SerpentBearerNovaPlayer
 #set SerpentBearerNovaPlayer
-#autoFlags
-#mods
-#skillEnd
-
-#skill TriggeredBladePillarOnHitPlayer
-#set TriggeredBladePillarOnHitPlayer
-#autoFlags
-#mods
-#set TriggeredBladePillarZapPlayer
-#autoFlags
-#mods
-#skillEnd
-
-#skill CloudOfVipersAttackPlayer
-#set CloudOfVipersAttackPlayer
-#autoFlags
-#mods
-#skillEnd
-
-#skill CloudOfVipersSpellPlayer
-#set CloudOfVipersSpellPlayer
-#autoFlags
-#mods
-#skillEnd
-
-#skill TriggeredSupportDismemberPlayer
-#set TriggeredSupportDismemberPlayer
-#autoFlags
-#mods
-#skillEnd
-
-#skill TriggeredExplosiveRetreatPlayer
-#set TriggeredExplosiveRetreatPlayer
-#autoFlags
-#mods
-#skillEnd
-
-#skill TriggeredImpalingBladePlayer
-#set TriggeredImpalingBladePlayer
-#autoFlags
-#mods
-#skillEnd
-
-#skill TriggeredImpalingBladePlayerTwo
-#set TriggeredImpalingBladePlayerTwo
-#autoFlags
-#mods
-#skillEnd
-
-#skill TriggeredImpalingBladePlayerThree
-#set TriggeredImpalingBladePlayerThree
-#autoFlags
-#mods
-#skillEnd
-
-#skill TriggeredOverchannelPlayer
-#set TriggeredOverchannelPlayer
-#autoFlags
+#flags
 #mods
 #skillEnd
 
 #skill BlazingVortexPlayer
 #set BlazingVortexPlayer
-#autoFlags
+#flags
 #mods
 #set BlazingVortexNovaPlayer
-#autoFlags
+#flags
 #mods
 #skillEnd
-
 end

@@ -8145,7 +8145,7 @@ worldAreas["Conquerors_Prison_Endgame"] = {
 		"Spined Necromancer",
 	},
 	bossVarieties = {
-		"Veynar, the Frostbane",
+		"Oswin, the Dread Warden",
 	},
 }
 
@@ -8298,7 +8298,7 @@ worldAreas["Conquerors_FaridunQimah_Endgame"] = {
 		"Faridun Wind-slicer",
 	},
 	bossVarieties = {
-		"Zahmir, the Blade Sovereign",
+		"Meslar, the Time Sworn",
 	},
 }
 
@@ -8342,7 +8342,7 @@ worldAreas["Conquerors_SerpentClan_Endgame"] = {
 		"Serpent Clan",
 	},
 	bossVarieties = {
-		"Serath, the Scaled One",
+		"Ihemod, the Rattling King",
 	},
 }
 
@@ -8398,7 +8398,7 @@ worldAreas["Conquerors_FaridunGates_Endgame"] = {
 		"Faridun Wind-slicer",
 	},
 	bossVarieties = {
-		"Morvak, the Infernal",
+		"Ryaldon, the Flaming Tyrant",
 	},
 }
 
@@ -8436,8 +8436,8 @@ worldAreas["Conquerors_Carver_Endgame"] = {
 		"Azak Throatcutter",
 	},
 	bossVarieties = {
-		"Ixlitzi, the Blood Drinker",
-		"Jikatzi, the Flesh Tearer",
+		"Amatili, the Blood Boiler",
+		"Apokito, the Skin Flayer",
 	},
 }
 
@@ -8499,7 +8499,7 @@ worldAreas["Conquerors_Picts_Ritual_Endgame"] = {
 		"Skeleton Spriggan",
 	},
 	bossVarieties = {
-		"Thraeven, Wing of Winter",
+		"Crizar, the Glacial Screech",
 	},
 }
 
@@ -8557,7 +8557,7 @@ worldAreas["Conquerors_Picts_Village_Endgame"] = {
 		"Scorpion Monkey",
 	},
 	bossVarieties = {
-		"Morwyn, the Kinslayer",
+		"Vasya, the Mistbound",
 	},
 }
 
@@ -8640,7 +8640,7 @@ worldAreas["Conquerors_LostMen_Ritual_Endgame"] = {
 		"Walking Goliath",
 	},
 	bossVarieties = {
-		"Tek Bor Gug, the Bonemancer",
+		"Rek Tak Por, the Vile Tongued",
 	},
 }
 
@@ -8819,7 +8819,7 @@ worldAreas["Conquerors_QuarryCamp_Endgame"] = {
 		"Twilight Order Soldier",
 	},
 	bossVarieties = {
-		"Valen, the Dread Carnifex",
+		"Bodom, the Scorned Axe",
 	},
 }
 
@@ -8850,7 +8850,7 @@ worldAreas["Conquerors_Temples_Endgame"] = {
 	monsterVarieties = {
 	},
 	bossVarieties = {
-		"Kyros, the Ruptured",
+		"Paron, the Suffering",
 	},
 }
 
@@ -8888,7 +8888,7 @@ worldAreas["Conquerors_Docks_Endgame"] = {
 		"Twilight Order Soldier",
 	},
 	bossVarieties = {
-		"Pruvius, the Unbroken",
+		"Avalius, the Faithless",
 	},
 }
 
