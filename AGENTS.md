@@ -303,6 +303,30 @@ Compare against a baseline before treating them as a symptom.
   (1.0 classes absent from 0.5 game data; values from `Characters.datc64`
   MinDamage/MaxDamage). Without them an unarmed Duelist/Shadow build crashes in
   `CalcSetup.lua` `copyTable(nil)`. (Upstream added the same in #2699.)
+- `src/Modules/Data.lua` vaal-gem loop: the "Vaal" substring check now also
+  requires `gem.vaalGem` and a `secondaryGrantedEffectId`. 1.0 has the ordinary
+  banner gem "Vaal Standard" (`CulturalBannerVaalPlayer`), whose id matches
+  `Vaal` but which has no secondary effect, so the old check crashed boot on
+  `data.gemGrantedEffectIdForVaalGemId[nil]`.
+- `src/Data/Global.lua` `SkillType`: the 1.0 `ActiveSkillType` table renamed
+  `Damage` to `Hit` (kept as an alias of `7` so `SkillType.Damage` checks in
+  `CalcActiveSkill`/`CalcPerform` keep working) and added
+  `ThrowsTrap`/`RequiresBothHands`/`ReadiedStance`/… which upstream's enum did
+  not have; without them the generated skill data fails to load
+  (`table index is nil`). Both are data-compat fixes, not calc changes.
+- `src/Export/Scripts/skills.lua` gained the `#autoFlags` directive: the skill
+  snippets in `SkillGemsExport.txt` only have a bare `#flags`, and an attack
+  without `baseFlags.attack` computes no weapon damage. `#autoFlags` derives
+  the base flags from the granted skill's types and is used only by the
+  auto-merged blocks (see below).
+- `src/Export/Skills/*.txt`: `tools/pob/add_missing_skills.py` appends the
+  minimal blocks from `SkillGemsExport.txt` for every gem the templates did not
+  cover (the 1.0 export only hand-added a subset, so e.g. all sword skills —
+  Charged Slash, Cyclone, Eviscerate, Blade Conduit, Perforate, … — had no gem
+  and were absent from the Skills tab). 385 gems / 464 blocks were added; the
+  script is idempotent, so re-run it after a data refresh and then
+  `tools/pob/pob.sh tools/pob/export_data.lua skills`.
+
 - Export tooling only, all in `src/Export/Tree/`: `nvtt.lua` tries a shipped
   `texconv.exe` (DirectXTex) in `src/Export/ggpk/` for DDS->PNG before falling back
   to `nvtt_export.exe`; `gimpbatch/gimp_batch.lua` resolves `gimp-console-3.exe`

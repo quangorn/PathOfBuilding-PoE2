@@ -1299,4 +1299,401 @@ statMap = {
 #flags minion
 #mods
 #skillEnd
+
+#skill ArcaneParryPlayer
+#set ArcaneParryPlayer
+#autoFlags
+#mods
+#skillEnd
+
+#skill ArcaneParryExplosionPlayer
+#set ArcaneParryExplosionPlayer
+#autoFlags
+#mods
+#skillEnd
+
+#skill ArcticCyclonePlayer
+#set ArcticCyclonePlayer
+#autoFlags
+#mods
+#set ArcticCycloneSandPlayer
+#autoFlags
+#mods
+#set ArcticCycloneBloodPlayer
+#autoFlags
+#mods
+#skillEnd
+
+#skill BladeConduitPlayer
+#set BladeConduitPlayer
+#autoFlags
+#mods
+#skillEnd
+
+#skill BladePlungePlayer
+#set BladePlungePlayer
+#autoFlags
+#mods
+#set BladePlungeFinalExplosionPlayer
+#autoFlags
+#mods
+#set BladePlungeLightningBeamsPlayer
+#autoFlags
+#mods
+#set BladePlungeBloodGroundPlayer
+#autoFlags
+#mods
+#set BladePlungeSandDisksPlayer
+#autoFlags
+#mods
+#skillEnd
+
+#skill TriggeredBladePillarPlayer
+#set TriggeredBladePillarPlayer
+#autoFlags
+#mods
+#set TriggeredBladePillarZapPlayer
+#autoFlags
+#mods
+#skillEnd
+
+#skill BlessingOfLunarisPlayer
+#set BlessingOfLunarisPlayer
+#autoFlags
+#mods
+#skillEnd
+
+#skill BlessingOfLunarisBeamSpellPlayer
+#set BlessingOfLunarisBeamSpellPlayer
+#autoFlags
+#mods
+#skillEnd
+
+#skill BloodRagePlayer
+#set BloodRagePlayer
+#autoFlags
+#mods
+#skillEnd
+
+#skill ChannelledBloodiedBladePlayer
+#set ChannelledBloodiedBladePlayer
+#autoFlags
+#mods
+#set ChannelledBloodiedBladeExplodePlayer
+#autoFlags
+#mods
+#skillEnd
+
+#skill ReadiedStancePlayer
+#set ReadiedStancePlayer
+#autoFlags
+#mods
+#skillEnd
+
+#skill ChargedSlashPlayer
+#set ChargedSlashPlayer
+#autoFlags
+#mods
+#set ChargedSlashReadyStancePlayer
+#autoFlags
+#mods
+#set ChargedSlashReadyStanceBeamPlayer
+#autoFlags
+#mods
+#skillEnd
+
+#skill CyclonePlayer
+#set CyclonePlayer
+#autoFlags
+#mods
+#set CycloneSandPlayer
+#autoFlags
+#mods
+#set CycloneBloodPlayer
+#autoFlags
+#mods
+#skillEnd
+
+#skill EarthrendPlayer
+#set EarthrendPlayer
+#autoFlags
+#mods
+#set EarthrendReadiedPlayer
+#autoFlags
+#mods
+#skillEnd
+
+#skill EchoingStrikesPlayer
+#set EchoingStrikesPlayer
+#autoFlags
+#mods
+#skillEnd
+
+#skill EngagePlayer
+#set EngagePlayer
+#autoFlags
+#mods
+#set EngageShockwavePlayer
+#autoFlags
+#mods
+#skillEnd
+
+#skill EvisceratePlayer
+#set EvisceratePlayer
+#autoFlags
+#mods
+#skillEnd
+
+#skill FangsOfAgnarDividePlayer
+#set FangsOfAgnarPlayer
+#autoFlags
+#mods
+#set FangsOfAgnarCrystalPlayer
+#autoFlags
+#mods
+#set FangsOfAgnarSlashPlayer
+#autoFlags
+#mods
+#skillEnd
+
+#skill GladiatorsProwessPlayer
+#set GladiatorsProwessPlayer
+#autoFlags
+#mods
+#set GladiatorsProwessExplodePlayer
+#autoFlags
+#mods
+#set GladiatorsProwessSandSlashPlayer
+#autoFlags
+#mods
+#skillEnd
+
+#skill GuillotineDropPlayer
+#set GuillotineDropPlayer
+#autoFlags
+#mods
+#skillEnd
+
+#skill HaemorrhagePlayer
+#set HaemorrhagePlayer
+#autoFlags
+#mods
+#set HaemorrhageFinalStrikePlayer
+#autoFlags
+#mods
+#set HaemorrhageExplodePlayer
+#autoFlags
+#mods
+#skillEnd
+
+#skill IntimidatePlayer
+#set IntimidatePlayer
+#autoFlags
+#mods
+#skillEnd
+
+#skill TriggeredIntimidateShockwavePlayer
+#set TriggeredIntimidateShockwavePlayer
+#autoFlags
+#mods
+#skillEnd
+
+#skill MoltenForgeFallPlayer
+#set MoltenForgeFallPlayer
+#autoFlags
+#mods
+#skillEnd
+
+#skill MoltenForgeAnvilPlayer
+#set MoltenForgeAnvilPlayer
+#autoFlags
+#mods
+#set MoltenForgeShockwavePlayer
+#autoFlags
+#mods
+#skillEnd
+
+#skill PerforatePlayer
+#set PerforatePlayer
+#autoFlags
+#mods
+#set PerforateFinalStrikeDrillPlayer
+#autoFlags
+#mods
+#set PerforateFinalStrikeBloodSlashPlayer
+#autoFlags
+#mods
+#set PerforateFinalStrikeMiniSandPlayer
+#autoFlags
+#mods
+#skillEnd
+
+#skill PrimalAvatarPlayer
+#set PrimalAvatarPlayer
+#autoFlags
+#mods
+#skillEnd
+
+#skill RainOfSteelPlayer
+#set RainOfSteelPlayer
+#autoFlags
+#mods
+#skillEnd
+
+#skill TriggeredBladePillarPlayerHighLimit
+#set TriggeredBladePillarPlayerHighLimit
+#autoFlags
+#mods
+#set TriggeredBladePillarZapPlayer
+#autoFlags
+#mods
+#skillEnd
+
+#skill RendingDashPlayer
+#set RendingDashPlayer
+#autoFlags
+#mods
+#skillEnd
+
+#skill ChannelledSandScourPlayer
+#set ChannelledSandScourPlayer
+#autoFlags
+#mods
+#set ChannelledSandScourSandSlashPlayer
+#autoFlags
+#mods
+#skillEnd
+
+#skill SandblastPlayer
+#set SandblastPlayer
+#autoFlags
+#mods
+#set SandblastSandDiskPlayer
+#autoFlags
+#mods
+#skillEnd
+
+#skill SeethingMetalReservationPlayer
+#set SeethingMetalReservationPlayer
+#autoFlags
+#mods
+#skillEnd
+
+#skill SeethingMetalProjectilePlayer
+#set SeethingMetalProjectilePlayer
+#autoFlags
+#mods
+#skillEnd
+
+#skill ShieldThrowPlayer
+#set ShieldThrowPlayer
+#autoFlags
+#mods
+#skillEnd
+
+#skill ShockAndAwePlayer
+#set ShockAndAwePlayer
+#autoFlags
+#mods
+#skillEnd
+
+#skill ChargedArcBoltsPlayer
+#set ChargedArcBoltsPlayer
+#autoFlags
+#mods
+#skillEnd
+
+#skill SkewerPlayer
+#set SkewerPlayer
+#autoFlags
+#mods
+#skillEnd
+
+#skill SlicingWindsPlayer
+#set SlicingWindsPlayer
+#autoFlags
+#mods
+#skillEnd
+
+#skill SlicingWindsShockwavePlayer
+#set SlicingWindsShockwavePlayer
+#autoFlags
+#mods
+#skillEnd
+
+#skill WorldcutterPlayer
+#set WorldcutterPlayer
+#autoFlags
+#mods
+#set WorldcutterBloodPlayer
+#autoFlags
+#mods
+#set WorldcutterSandPlayer
+#autoFlags
+#mods
+#skillEnd
+
+
+						--------- Support Strength ---------
+
+#skill TriggeredArmourImplosionPlayer
+#set TriggeredArmourImplosionPlayer
+#autoFlags
+#mods
+#skillEnd
+
+#skill TriggeredSupportGougePlayer
+#set TriggeredSupportGougePlayer
+#autoFlags
+#mods
+#skillEnd
+
+#skill TriggeredSevirasWrathBeamPlayer
+#set TriggeredSevirasWrathBeamPlayer
+#autoFlags
+#mods
+#skillEnd
+
+#skill TriggeredInfernalEmpowermentExplosionPlayer
+#set TriggeredInfernalEmpowermentExplosionPlayer
+#autoFlags
+#mods
+#skillEnd
+
+#skill TriggeredBloodNovaPlayer
+#set TriggeredBloodNovaPlayer
+#autoFlags
+#mods
+#set TriggeredBloodNovaGroundPlayer
+#autoFlags
+#mods
+#skillEnd
+
+#skill AnchorDropPlayer
+#set AnchorDropPlayer
+#autoFlags
+#mods
+#skillEnd
+
+#skill MetaCastWhenDamageTakenPlayer
+#set MetaCastWhenDamageTakenPlayer
+#autoFlags
+#mods
+#skillEnd
+
+#skill SpinningInfernoPlayer
+#set SpinningInfernoPlayer
+#autoFlags
+#mods
+#skillEnd
+
+#skill SulphiteGrenadePlayer
+#set SulphiteGrenadePlayer
+#autoFlags
+#mods
+#skillEnd
+
+
+						--------- Active Dexterity ---------
+
 end

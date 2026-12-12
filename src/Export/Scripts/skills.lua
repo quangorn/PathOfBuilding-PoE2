@@ -819,6 +819,43 @@ directiveTable.minionList = function(state, args, out)
 	end
 end
 
+-- #autoFlags
+-- Sets the base flags from the active skill's skill types. Used by the
+-- auto-generated #skill blocks merged from SkillGemsExport.txt, where the
+-- template author has not chosen the flags yet: without the `attack` flag an
+-- attack skill gets no weapon damage at all (CalcActiveSkill.lua:170).
+directiveTable.autoFlags = function(state, args, out)
+	if state.skipSkill or not state.set then
+		return
+	end
+	local active = state.granted and state.granted.ActiveSkill
+	if not active then
+		return
+	end
+	local flagForType = {
+		Attack = "attack",
+		Spell = "spell",
+		Melee = "melee",
+		Area = "area",
+		Projectile = "projectile",
+		Duration = "duration",
+		Totemable = "totem",
+		Chains = "chaining",
+		Warcry = "warcry",
+		Minion = "minion",
+		RequiresShield = "shieldAttack",
+		ShieldSkill = "shieldAttack",
+	}
+	local seen = { }
+	for _, typeRow in ipairs(active.SkillTypes) do
+		local flag = flagForType[skillTypeMap[typeRow._rowIndex]]
+		if flag and not seen[flag] then
+			seen[flag] = true
+			table.insert(state.set.baseFlags, flag)
+		end
+	end
+end
+
 -- #flags <flag>[ <flag>[...]]
 -- Sets the base flags for this active set
 directiveTable.flags = function(state, args, out)

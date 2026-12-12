@@ -785,4 +785,107 @@ statMap = {
 #flags attack area melee
 #mods
 #skillEnd
+
+#skill BonespearFieldPlayer
+#set BonespearFieldPlayer
+#autoFlags
+#mods
+#set BonespearFieldHazardPlayer
+#autoFlags
+#mods
+#skillEnd
+
+#skill ElementalSiphonPlayer
+#set ElementalSiphonPlayer
+#autoFlags
+#mods
+#set ElementalSiphonColdPlayer
+#autoFlags
+#mods
+#set ElementalSiphonFirePlayer
+#autoFlags
+#mods
+#set ElementalSiphonLightningPlayer
+#autoFlags
+#mods
+#skillEnd
+
+#skill SerpentBearerPlayer
+#set SerpentBearerPlayer
+#autoFlags
+#mods
+#skillEnd
+
+#skill SerpentBearerNovaPlayer
+#set SerpentBearerNovaPlayer
+#autoFlags
+#mods
+#skillEnd
+
+#skill TriggeredBladePillarOnHitPlayer
+#set TriggeredBladePillarOnHitPlayer
+#autoFlags
+#mods
+#set TriggeredBladePillarZapPlayer
+#autoFlags
+#mods
+#skillEnd
+
+#skill CloudOfVipersAttackPlayer
+#set CloudOfVipersAttackPlayer
+#autoFlags
+#mods
+#skillEnd
+
+#skill CloudOfVipersSpellPlayer
+#set CloudOfVipersSpellPlayer
+#autoFlags
+#mods
+#skillEnd
+
+#skill TriggeredSupportDismemberPlayer
+#set TriggeredSupportDismemberPlayer
+#autoFlags
+#mods
+#skillEnd
+
+#skill TriggeredExplosiveRetreatPlayer
+#set TriggeredExplosiveRetreatPlayer
+#autoFlags
+#mods
+#skillEnd
+
+#skill TriggeredImpalingBladePlayer
+#set TriggeredImpalingBladePlayer
+#autoFlags
+#mods
+#skillEnd
+
+#skill TriggeredImpalingBladePlayerTwo
+#set TriggeredImpalingBladePlayerTwo
+#autoFlags
+#mods
+#skillEnd
+
+#skill TriggeredImpalingBladePlayerThree
+#set TriggeredImpalingBladePlayerThree
+#autoFlags
+#mods
+#skillEnd
+
+#skill TriggeredOverchannelPlayer
+#set TriggeredOverchannelPlayer
+#autoFlags
+#mods
+#skillEnd
+
+#skill BlazingVortexPlayer
+#set BlazingVortexPlayer
+#autoFlags
+#mods
+#set BlazingVortexNovaPlayer
+#autoFlags
+#mods
+#skillEnd
+
 end

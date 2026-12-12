@@ -9265,4 +9265,1937 @@ skills["SupportZenithPlayerTwo"] = {
 			},
 		},
 	}
-}			end
+}
+skills["SupportMetaCastOnDeathPlayer"] = {
+	name = "SupportMetaCastOnDeathPlayer",
+	hidden = true,
+	support = true,
+	requireSkillTypes = { SkillType.Spell, SkillType.Triggerable, SkillType.AND, },
+	addSkillTypes = { SkillType.Triggered, },
+	excludeSkillTypes = { SkillType.InbuiltTrigger, },
+	isTrigger = true,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[14] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "SupportMetaCastOnDeathPlayer",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "meta_gem_stat_descriptions",
+			baseFlags = {
+			},
+			constantStats = {
+				{ "trigger_meta_gem_damage_+%_final", 150 },
+			},
+			stats = {
+				"triggered_by_generic_ongoing_trigger",
+				"generic_ongoing_trigger_triggers_at_maximum_energy",
+				"display_generic_ongoing_trigger_hide_energy_stats",
+			},
+			levels = {
+				[14] = { actorLevel = 58.147998809814, },
+			},
+		},
+	}
+}
+skills["SupportDeadRingerPlayer"] = {
+	name = "SupportDeadRingerPlayer",
+	hidden = true,
+	support = true,
+	requireSkillTypes = { SkillType.Spell, },
+	addSkillTypes = { SkillType.UsedByTotem, SkillType.UsedByProxy, SkillType.SupportedByDeadRinger, },
+	excludeSkillTypes = { SkillType.InbuiltTrigger, SkillType.CreatesMinion, SkillType.Meta, SkillType.HasUsageCondition, SkillType.Triggered, SkillType.Persistent, SkillType.UsedByProxy, SkillType.SupportedByDeadRinger, SkillType.NOT, SkillType.AND, },
+	ignoreMinionTypes = true,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+		[2] = { levelRequirement = 0, },
+		[3] = { levelRequirement = 0, },
+		[4] = { levelRequirement = 0, },
+		[5] = { levelRequirement = 0, },
+		[6] = { levelRequirement = 0, },
+		[7] = { levelRequirement = 0, },
+		[8] = { levelRequirement = 0, },
+		[9] = { levelRequirement = 0, },
+		[10] = { levelRequirement = 0, },
+		[11] = { levelRequirement = 0, },
+		[12] = { levelRequirement = 0, },
+		[13] = { levelRequirement = 0, },
+		[14] = { levelRequirement = 0, },
+		[15] = { levelRequirement = 0, },
+		[16] = { levelRequirement = 0, },
+		[17] = { levelRequirement = 0, },
+		[18] = { levelRequirement = 0, },
+		[19] = { levelRequirement = 0, },
+		[20] = { levelRequirement = 0, },
+		[21] = { levelRequirement = 0, },
+		[22] = { levelRequirement = 0, },
+		[23] = { levelRequirement = 0, },
+		[24] = { levelRequirement = 0, },
+		[25] = { levelRequirement = 0, },
+		[26] = { levelRequirement = 0, },
+		[27] = { levelRequirement = 0, },
+		[28] = { levelRequirement = 0, },
+		[29] = { levelRequirement = 0, },
+		[30] = { levelRequirement = 0, },
+		[31] = { levelRequirement = 0, },
+		[32] = { levelRequirement = 0, },
+		[33] = { levelRequirement = 0, },
+		[34] = { levelRequirement = 0, },
+		[35] = { levelRequirement = 0, },
+		[36] = { levelRequirement = 0, },
+		[37] = { levelRequirement = 0, },
+		[38] = { levelRequirement = 0, },
+		[39] = { levelRequirement = 0, },
+		[40] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "SupportDeadRingerPlayer",
+			incrementalEffectiveness = 0.092720001935959,
+			statDescriptionScope = "meta_gem_stat_descriptions",
+			baseFlags = {
+			},
+			constantStats = {
+				{ "skill_disabled_unless_cloned", 1 },
+			},
+			stats = {
+				"triggered_by_meta_minion",
+			},
+			notMinionStat = {
+				"triggered_by_meta_minion",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+				[2] = { actorLevel = 3.4519999027252, },
+				[3] = { actorLevel = 6.7670001983643, },
+				[4] = { actorLevel = 10.307999610901, },
+				[5] = { actorLevel = 14.074999809265, },
+				[6] = { actorLevel = 18.068000793457, },
+				[7] = { actorLevel = 22.287000656128, },
+				[8] = { actorLevel = 26.732000350952, },
+				[9] = { actorLevel = 31.40299987793, },
+				[10] = { actorLevel = 36.299999237061, },
+				[11] = { actorLevel = 41.423000335693, },
+				[12] = { actorLevel = 46.771999359131, },
+				[13] = { actorLevel = 52.34700012207, },
+				[14] = { actorLevel = 58.147998809814, },
+				[15] = { actorLevel = 64.175003051758, },
+				[16] = { actorLevel = 70.428001403809, },
+				[17] = { actorLevel = 76.906997680664, },
+				[18] = { actorLevel = 83.611999511719, },
+				[19] = { actorLevel = 90.542999267578, },
+				[20] = { actorLevel = 97.699996948242, },
+				[21] = { actorLevel = 105.08300018311, },
+				[22] = { actorLevel = 112.69200134277, },
+				[23] = { actorLevel = 120.52700042725, },
+				[24] = { actorLevel = 128.58799743652, },
+				[25] = { actorLevel = 136.875, },
+				[26] = { actorLevel = 145.38800048828, },
+				[27] = { actorLevel = 154.12699890137, },
+				[28] = { actorLevel = 163.09199523926, },
+				[29] = { actorLevel = 172.28300476074, },
+				[30] = { actorLevel = 181.69999694824, },
+				[31] = { actorLevel = 191.34300231934, },
+				[32] = { actorLevel = 201.21200561523, },
+				[33] = { actorLevel = 211.30700683594, },
+				[34] = { actorLevel = 221.62800598145, },
+				[35] = { actorLevel = 232.17500305176, },
+				[36] = { actorLevel = 242.94799804688, },
+				[37] = { actorLevel = 253.94700622559, },
+				[38] = { actorLevel = 265.17199707031, },
+				[39] = { actorLevel = 276.62298583984, },
+				[40] = { actorLevel = 288.29998779297, },
+			},
+		},
+	}
+}
+skills["SupportWeaverTrapPlayer"] = {
+	name = "SupportWeaverTrapPlayer",
+	hidden = true,
+	support = true,
+	requireSkillTypes = { SkillType.ThrowsTrap, SkillType.TriggeredByTrap, },
+	addSkillTypes = { },
+	excludeSkillTypes = { },
+	qualityStats = {
+		{ "base_cooldown_speed_+%", 0.5, {  } },
+	},
+	altQualityStats = {
+		{ "trap_rearm_surpassing_%_chance", 0.5, {  } },
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+		[2] = { levelRequirement = 0, },
+		[3] = { levelRequirement = 0, },
+		[4] = { levelRequirement = 0, },
+		[5] = { levelRequirement = 0, },
+		[6] = { levelRequirement = 0, },
+		[7] = { levelRequirement = 0, },
+		[8] = { levelRequirement = 0, },
+		[9] = { levelRequirement = 0, },
+		[10] = { levelRequirement = 0, },
+		[11] = { levelRequirement = 0, },
+		[12] = { levelRequirement = 0, },
+		[13] = { levelRequirement = 0, },
+		[14] = { levelRequirement = 0, },
+		[15] = { levelRequirement = 0, },
+		[16] = { levelRequirement = 0, },
+		[17] = { levelRequirement = 0, },
+		[18] = { levelRequirement = 0, },
+		[19] = { levelRequirement = 0, },
+		[20] = { levelRequirement = 0, },
+		[21] = { levelRequirement = 0, },
+		[22] = { levelRequirement = 0, },
+		[23] = { levelRequirement = 0, },
+		[24] = { levelRequirement = 0, },
+		[25] = { levelRequirement = 0, },
+		[26] = { levelRequirement = 0, },
+		[27] = { levelRequirement = 0, },
+		[28] = { levelRequirement = 0, },
+		[29] = { levelRequirement = 0, },
+		[30] = { levelRequirement = 0, },
+		[31] = { levelRequirement = 0, },
+		[32] = { levelRequirement = 0, },
+		[33] = { levelRequirement = 0, },
+		[34] = { levelRequirement = 0, },
+		[35] = { levelRequirement = 0, },
+		[36] = { levelRequirement = 0, },
+		[37] = { levelRequirement = 0, },
+		[38] = { levelRequirement = 0, },
+		[39] = { levelRequirement = 0, },
+		[40] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "SupportWeaverTrapPlayer",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "meta_gem_stat_descriptions",
+			baseFlags = {
+			},
+			stats = {
+				"base_cooldown_speed_+%",
+			},
+			notMinionStat = {
+				"base_cooldown_speed_+%",
+			},
+			levels = {
+				[1] = { -9, statInterpolation = { 1, }, actorLevel = 1, },
+				[2] = { -8, statInterpolation = { 1, }, actorLevel = 3.4519999027252, },
+				[3] = { -7, statInterpolation = { 1, }, actorLevel = 6.7670001983643, },
+				[4] = { -6, statInterpolation = { 1, }, actorLevel = 10.307999610901, },
+				[5] = { -5, statInterpolation = { 1, }, actorLevel = 14.074999809265, },
+				[6] = { -4, statInterpolation = { 1, }, actorLevel = 18.068000793457, },
+				[7] = { -3, statInterpolation = { 1, }, actorLevel = 22.287000656128, },
+				[8] = { -2, statInterpolation = { 1, }, actorLevel = 26.732000350952, },
+				[9] = { -1, statInterpolation = { 1, }, actorLevel = 31.40299987793, },
+				[10] = { 0, statInterpolation = { 1, }, actorLevel = 36.299999237061, },
+				[11] = { 1, statInterpolation = { 1, }, actorLevel = 41.423000335693, },
+				[12] = { 2, statInterpolation = { 1, }, actorLevel = 46.771999359131, },
+				[13] = { 3, statInterpolation = { 1, }, actorLevel = 52.34700012207, },
+				[14] = { 4, statInterpolation = { 1, }, actorLevel = 58.147998809814, },
+				[15] = { 5, statInterpolation = { 1, }, actorLevel = 64.175003051758, },
+				[16] = { 6, statInterpolation = { 1, }, actorLevel = 70.428001403809, },
+				[17] = { 7, statInterpolation = { 1, }, actorLevel = 76.906997680664, },
+				[18] = { 8, statInterpolation = { 1, }, actorLevel = 83.611999511719, },
+				[19] = { 9, statInterpolation = { 1, }, actorLevel = 90.542999267578, },
+				[20] = { 10, statInterpolation = { 1, }, actorLevel = 97.699996948242, },
+				[21] = { 11, statInterpolation = { 1, }, actorLevel = 105.08300018311, },
+				[22] = { 12, statInterpolation = { 1, }, actorLevel = 112.69200134277, },
+				[23] = { 13, statInterpolation = { 1, }, actorLevel = 120.52700042725, },
+				[24] = { 14, statInterpolation = { 1, }, actorLevel = 128.58799743652, },
+				[25] = { 15, statInterpolation = { 1, }, actorLevel = 136.875, },
+				[26] = { 16, statInterpolation = { 1, }, actorLevel = 145.38800048828, },
+				[27] = { 17, statInterpolation = { 1, }, actorLevel = 154.12699890137, },
+				[28] = { 18, statInterpolation = { 1, }, actorLevel = 163.09199523926, },
+				[29] = { 19, statInterpolation = { 1, }, actorLevel = 172.28300476074, },
+				[30] = { 20, statInterpolation = { 1, }, actorLevel = 181.69999694824, },
+				[31] = { 21, statInterpolation = { 1, }, actorLevel = 191.34300231934, },
+				[32] = { 22, statInterpolation = { 1, }, actorLevel = 201.21200561523, },
+				[33] = { 23, statInterpolation = { 1, }, actorLevel = 211.30700683594, },
+				[34] = { 24, statInterpolation = { 1, }, actorLevel = 221.62800598145, },
+				[35] = { 25, statInterpolation = { 1, }, actorLevel = 232.17500305176, },
+				[36] = { 26, statInterpolation = { 1, }, actorLevel = 242.94799804688, },
+				[37] = { 27, statInterpolation = { 1, }, actorLevel = 253.94700622559, },
+				[38] = { 28, statInterpolation = { 1, }, actorLevel = 265.17199707031, },
+				[39] = { 29, statInterpolation = { 1, }, actorLevel = 276.62298583984, },
+				[40] = { 30, statInterpolation = { 1, }, actorLevel = 288.29998779297, },
+			},
+		},
+	}
+}
+skills["SupportAdditionalRemnantPlayer"] = {
+	name = "Abundant Remnants I",
+	description = "Supports Skills which create Remnants, causing those Skills to create additional Remnants. ",
+	color = 3,
+	support = true,
+	requireSkillTypes = { SkillType.GeneratesRemnants, },
+	addSkillTypes = { },
+	excludeSkillTypes = { },
+	gemFamily = { "AdditionalRemnants",},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "Abundant Remnants I",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "gem_stat_descriptions",
+			baseFlags = {
+			},
+			constantStats = {
+				{ "chance_%_to_create_additional_remnant", 25 },
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["SupportAdditionalRemnantTwoPlayer"] = {
+	name = "Abundant Remnants II",
+	description = "Supports Skills which create Remnants, causing those Skills to create additional Remnants. ",
+	color = 3,
+	support = true,
+	requireSkillTypes = { SkillType.GeneratesRemnants, },
+	addSkillTypes = { },
+	excludeSkillTypes = { },
+	gemFamily = { "AdditionalRemnants",},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "Abundant Remnants II",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "gem_stat_descriptions",
+			baseFlags = {
+			},
+			constantStats = {
+				{ "chance_%_to_create_additional_remnant", 35 },
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["SupportAtmosphericManaPlayer"] = {
+	name = "Atmospheric Mana",
+	description = "Supports Persistent Buff Skills, causing reaching Low Mana to cause insufficient Mana to not prevent your Spell casts or Triggers for a short duration.",
+	color = 3,
+	support = true,
+	requireSkillTypes = { SkillType.Persistent, SkillType.Buff, SkillType.AND, },
+	addSkillTypes = { },
+	excludeSkillTypes = { },
+	gemFamily = { "AtmosphericMana",},
+	levels = {
+		[1] = { levelRequirement = 0, spiritReservationFlat = 30, },
+	},
+	statSets = {
+		[1] = {
+			label = "Atmospheric Mana",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "gem_stat_descriptions",
+			baseFlags = {
+			},
+			constantStats = {
+				{ "support_atmospheric_mana_spells_usable_without_mana_cost_for_X_ms_on_reaching_low_mana", 4000 },
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["SupportBeguilingShadesPlayer"] = {
+	name = "Beguiling Shades",
+	description = "Supports Skills which can put you into Stealth, causing them to sacrifice your nearest Shade when you are about to be detected to avoid detection for a short time. This can occur multiple times.",
+	color = 3,
+	support = true,
+	requireSkillTypes = { SkillType.GrantsStealth, },
+	addSkillTypes = { },
+	excludeSkillTypes = { },
+	gemFamily = { "BeguilingShades",},
+	levels = {
+		[1] = { levelRequirement = 0, manaMultiplier = 10, },
+	},
+	statSets = {
+		[1] = {
+			label = "Beguiling Shades",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "gem_stat_descriptions",
+			baseFlags = {
+			},
+			constantStats = {
+				{ "support_sacrificial_shades_detection_immunity_ms", 1000 },
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["SupportCalculatedTrapsPlayer"] = {
+	name = "Calculated Traps",
+	description = "Supports Trap Skills, preventing them from being Triggered when enemies approach them, but instead allow them to be Detonated by Detonators, dealing more Damage.",
+	color = 3,
+	support = true,
+	requireSkillTypes = { SkillType.ThrowsTrap, SkillType.TriggeredByTrap, },
+	addSkillTypes = { },
+	excludeSkillTypes = { },
+	gemFamily = { "CalculatedTrap",},
+	levels = {
+		[1] = { levelRequirement = 0, manaMultiplier = 10, },
+	},
+	statSets = {
+		[1] = {
+			label = "Calculated Traps",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "gem_stat_descriptions",
+			baseFlags = {
+			},
+			constantStats = {
+				{ "support_trap_damage_+%_final", 15 },
+			},
+			stats = {
+				"support_planned_trap_cannot_be_triggered_by_enemies",
+				"hazard_can_be_detonated_by_detonator_skills",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["SupportColdInhibitionPlayer"] = {
+	name = "Cold Inhibitor",
+	description = "Supports Infusible Spells you use or Trigger yourself, causing them to deal more Fire and Lightning Damage if you have a Cold Infusion but prevents them from consuming Cold Infusions.",
+	color = 3,
+	support = true,
+	requireSkillTypes = { SkillType.ConsumesInfusion, },
+	addSkillTypes = { },
+	excludeSkillTypes = { SkillType.UsedByProxy, SkillType.Persistent, },
+	gemFamily = { "InfusionInhibitor",},
+	ignoreMinionTypes = true,
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "Cold Inhibitor",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "gem_stat_descriptions",
+			baseFlags = {
+			},
+			constantStats = {
+				{ "support_cold_inhibitor_fire_and_lightning_damage_+%_final_if_you_have_a_cold_infusion", 15 },
+			},
+			stats = {
+				"cannot_consume_cold_infusions",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["SupportBoneSpirePlayer"] = {
+	name = "Darktongue's Reproach",
+	description = "Supports Skills which Hit enemies. Supported Skills cannot cause Pin buildup, but trigger Bone Spire when hitting Pinned enemies, Consuming their Pin and dealing heavy Physical Spell Damage.",
+	color = 3,
+	support = true,
+	requireSkillTypes = { SkillType.Hit, },
+	addSkillTypes = { },
+	excludeSkillTypes = { SkillType.SkillGrantedBySupport, },
+	gemFamily = { "DarktonguesReproach",},
+	isLineage = true,
+	flavourText = {"The coven tore into her body. With wonder, they examined", "her viscera, pulling her apart. Doedre taught them the power", "of flesh, as every bone shot through their curious heads.", },
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "Support",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "gem_stat_descriptions",
+			baseFlags = {
+			},
+			stats = {
+				"support_bone_spire_trigger_on_hit",
+				"cannot_pin",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["SupportDecayPlayer"] = {
+	name = "Decay",
+	description = "Supports Skills that inflict Decay, causing the Skill to apply more Decay but deal less damage.",
+	color = 3,
+	support = true,
+	requireSkillTypes = { SkillType.AppliesDecay, },
+	addSkillTypes = { },
+	excludeSkillTypes = { },
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "Decay",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "gem_stat_descriptions",
+			baseFlags = {
+			},
+			constantStats = {
+				{ "support_decay_decay_inflicted_+%_final", 100 },
+				{ "support_decay_damage_+%_final", -25 },
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["SupportElementalPenetrationPlayer"] = {
+	name = "Elemental Penetration",
+	description = "Supports any Skill that Hits, making those Hits Penetrate target Elemental resistances.",
+	color = 3,
+	support = true,
+	requireSkillTypes = { SkillType.Hit, },
+	addSkillTypes = { },
+	excludeSkillTypes = { },
+	gemFamily = { "ElementalPenetration",},
+	levels = {
+		[1] = { levelRequirement = 0, manaMultiplier = 20, },
+	},
+	statSets = {
+		[1] = {
+			label = "Elemental Penetration",
+			incrementalEffectiveness = 0.092720001935959,
+			statDescriptionScope = "gem_stat_descriptions",
+			baseFlags = {
+			},
+			constantStats = {
+				{ "base_penetrate_elemental_resistances_%", 30 },
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["SupportEnergyBarrierPlayer"] = {
+	name = "Energy Barrier",
+	description = "Supports any Skill you use yourself, causing Energy Shield recharge to begin immediately if you are Stunned while using it.",
+	color = 3,
+	support = true,
+	requireSkillTypes = { },
+	addSkillTypes = { },
+	excludeSkillTypes = { SkillType.Instant, SkillType.Persistent, },
+	gemFamily = { "EnergyBarrier",},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "Energy Barrier",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "gem_stat_descriptions",
+			baseFlags = {
+			},
+			constantStats = {
+				{ "support_no_energy_shield_recharge_delay_for_duration_ms_on_stunned", 2000 },
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["SupportCrazedMinionsTwoPlayer"] = {
+	name = "From the Icy Brink",
+	description = "Supports Minion Skills which summon Reviving Minions. Supported Minions which have Revived Recently are empowered by the icy cold of death.",
+	color = 3,
+	support = true,
+	requireSkillTypes = { SkillType.Minion, SkillType.Persistent, SkillType.AND, },
+	addSkillTypes = { },
+	excludeSkillTypes = { SkillType.MinionsAreUndamagable, },
+	gemFamily = { "CrazedMinions",},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "From the Icy Brink",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "gem_stat_descriptions",
+			baseFlags = {
+			},
+			constantStats = {
+				{ "support_crazed_minions_non_skill_base_all_damage_%_to_gain_as_cold_if_revived_recently", 40 },
+				{ "support_crazed_minions_minion_hit_damage_freeze_multiplier_+%_final_if_revived_recently", 200 },
+				{ "support_crazed_minions_minion_non_skill_base_physical_damage_%_to_convert_to_cold_if_revived_recently", 100 },
+			},
+			stats = {
+				"support_crazed_minions_two_revived_recently_visual",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["SupportFrozenVortexPlayer"] = {
+	name = "Frozen Vortex",
+	description = "Supports any Skill that Hits, causing it to create an icy vortex on Shattering a target.",
+	color = 3,
+	support = true,
+	requireSkillTypes = { SkillType.Hit, },
+	addSkillTypes = { SkillType.DamageOverTime, SkillType.Area, SkillType.Duration, },
+	excludeSkillTypes = { },
+	gemFamily = { "FrozenVortex",},
+	levels = {
+		[1] = { levelRequirement = 0, manaMultiplier = 20, },
+	},
+	statSets = {
+		[1] = {
+			label = "Frozen Vortex",
+			incrementalEffectiveness = 0.092720001935959,
+			statDescriptionScope = "gem_stat_descriptions",
+			baseFlags = {
+			},
+			stats = {
+				"trigger_frozen_vortex_on_shattering_enemy",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["SupportGroundingRodPlayer"] = {
+	name = "Grounding Rod",
+	description = "Supports Attacks which Hit, applying the Grounding Rod Debuff to enemies you Electrocute with Supported Skills. Hitting an enemy afflicted by Grounding Rod with a Chaining Lightning beam Triggers Lightning Burst. Grounding Rod is removed when the enemy is no longer Electrocuted.",
+	color = 3,
+	support = true,
+	requireSkillTypes = { SkillType.Attack, },
+	addSkillTypes = { },
+	excludeSkillTypes = { SkillType.Minion, SkillType.SkillGrantedBySupport, },
+	gemFamily = { "GroundingRod",},
+	ignoreMinionTypes = true,
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "Grounding Rod",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "gem_stat_descriptions",
+			baseFlags = {
+			},
+			stats = {
+				"grounding_rod_create_rod_on_electrocuting_enemy",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["SupportGrowingStormsPlayer"] = {
+	name = "Growing Storm",
+	description = "Supports Storm Skills, causing them to increase in area every second.",
+	color = 3,
+	support = true,
+	requireSkillTypes = { SkillType.Area, SkillType.Storm, SkillType.AND, },
+	addSkillTypes = { },
+	excludeSkillTypes = { },
+	gemFamily = { "IncreasedAreaOfEffect",},
+	levels = {
+		[1] = { levelRequirement = 0, manaMultiplier = 10, },
+	},
+	statSets = {
+		[1] = {
+			label = "Growing Storm",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "gem_stat_descriptions",
+			baseFlags = {
+			},
+			constantStats = {
+				{ "skill_area_of_effect_+%_per_second_of_storm_current_lifetime_up_to_cap", 10 },
+				{ "skill_area_of_effect_+%_from_storm_current_lifetime_cap", 100 },
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["SupportHinderPlayer"] = {
+	name = "Hinder",
+	description = "Supports Spells that deal non-Ailment Chaos damage over time, causing damage over time they inflict to also Hinder targets. Cannot Support Skills used by Minions.",
+	color = 3,
+	support = true,
+	requireSkillTypes = { SkillType.Spell, SkillType.DamageOverTime, SkillType.Chaos, SkillType.AND, SkillType.AND, },
+	addSkillTypes = { },
+	excludeSkillTypes = { },
+	gemFamily = { "Hinder",},
+	ignoreMinionTypes = true,
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "Hinder",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "gem_stat_descriptions",
+			baseFlags = {
+			},
+			stats = {
+				"support_hinder_dots_also_apply_hinder",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["SupportHoarfrostPlayer"] = {
+	name = "Hoarfrost",
+	description = "Supports Skills which create Ice Crystals. Supported Skills create chilling areas which deal Cold damage over time instead of creating Ice Crystals.",
+	color = 3,
+	support = true,
+	requireSkillTypes = { SkillType.IceCrystal, },
+	addSkillTypes = { SkillType.Duration, SkillType.Hit, SkillType.Cold, SkillType.DamageOverTime, },
+	excludeSkillTypes = { },
+	gemFamily = { "Hoarfrost",},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "Hoarfrost",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "gem_stat_descriptions",
+			baseFlags = {
+			},
+			constantStats = {
+				{ "hoarfrost_cold_damage_to_deal_per_minute_per_1000_ice_crystal_life", 500 },
+			},
+			stats = {
+				"ice_crystals_are_hoarfrost",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["SupportImpendingDoomTwoPlayer"] = {
+	name = "Imminent Doom",
+	description = "Supports Curse Skills you cast yourself, causing them to trigger Doom Blast shortly after their Curses are removed from targets.",
+	color = 3,
+	support = true,
+	requireSkillTypes = { SkillType.AppliesCurse, },
+	addSkillTypes = { },
+	excludeSkillTypes = { SkillType.UsedByProxy, SkillType.Triggered, SkillType.Persistent, SkillType.Aura, },
+	gemFamily = { "ImpendingDoom",},
+	ignoreMinionTypes = true,
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "Support",
+			incrementalEffectiveness = 0.092720001935959,
+			statDescriptionScope = "gem_stat_descriptions",
+			baseFlags = {
+			},
+			constantStats = {
+				{ "support_impending_doom_curse_duration_+%_final", -60 },
+				{ "vicious_hex_explosion_delay_ms_maximum", 400 },
+			},
+			stats = {
+				"trigger_doom_blast_when_curse_is_removed",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["SupportInfusionInhibitionPlayer"] = {
+	name = "Infusion Inhibitor",
+	description = "Supports Infusible Spells you use or Trigger yourself, causing them to deal more Damage if you have an Infusion but prevents them from consuming Infusions.",
+	color = 3,
+	support = true,
+	requireSkillTypes = { SkillType.ConsumesInfusion, },
+	addSkillTypes = { },
+	excludeSkillTypes = { SkillType.UsedByProxy, SkillType.Persistent, },
+	gemFamily = { "InfusionInhibitor",},
+	ignoreMinionTypes = true,
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "Infusion Inhibitor",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "gem_stat_descriptions",
+			baseFlags = {
+			},
+			constantStats = {
+				{ "support_infusion_inhibitor_damage_+%_final_if_you_have_infusion", 15 },
+			},
+			stats = {
+				"cannot_consume_infusions",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["SupportLunarBombardmentPlayer"] = {
+	name = "Lunar Bombardment",
+	description = "Supports Skills which generate Charges. Generating a Frenzy Charge with Supported Skills provides a Buff that causes your next Attacks to Trigger Moonbeams.",
+	color = 3,
+	support = true,
+	requireSkillTypes = { SkillType.GeneratesCharges, },
+	addSkillTypes = { },
+	excludeSkillTypes = { },
+	gemFamily = { "LunarBombardment",},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "Lunar Bombardment",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "gem_stat_descriptions",
+			baseFlags = {
+			},
+			constantStats = {
+				{ "support_on_frenzy_charge_gain_next_X_attacks_trigger_empowered_moonbeam_on_use", 1 },
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["SupportLundarasGalePlayer"] = {
+	name = "Lundara's Gale",
+	description = "Supports Storm Skills, causing them to Trigger Gale repeatedly for their duration, firing twisters that deal spell damage and gain extra damage from Elemental Ground Surfaces.",
+	color = 3,
+	support = true,
+	requireSkillTypes = { SkillType.Storm, },
+	addSkillTypes = { },
+	excludeSkillTypes = { },
+	gemFamily = { "LundarasGale",},
+	isLineage = true,
+	flavourText = {"Lundara rode, swift as a storm, racing the night.", "She charged toward the furious sun, her", "anguished cries sweeping the desert clean.", },
+	levels = {
+		[1] = { levelRequirement = 0, manaMultiplier = 40, },
+	},
+	statSets = {
+		[1] = {
+			label = "Lundara's Gale",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "gem_stat_descriptions",
+			baseFlags = {
+			},
+			constantStats = {
+				{ "support_lundaras_gale_base_repeat_interval_ms", 2500 },
+			},
+			stats = {
+				"support_lundaras_gale_cooldown_recovery_modifiers_also_apply_to_repeat_interval",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["SupportManaFlareTwoPlayer"] = {
+	name = "Mana Burst",
+	description = "Supports any Skill that Hits, causing it to trigger a Mana Flare when cast at full mana. The Mana Flare consumes your Mana to deal Fire damage. Cannot Support Skills used by Minions.",
+	color = 3,
+	support = true,
+	requireSkillTypes = { SkillType.Hit, },
+	addSkillTypes = { },
+	excludeSkillTypes = { SkillType.SkillGrantedBySupport, },
+	gemFamily = { "ManaFlare",},
+	ignoreMinionTypes = true,
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "Support",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "gem_stat_descriptions",
+			baseFlags = {
+			},
+			stats = {
+				"support_trigger_mana_flare_on_cast_if_on_full_mana_and_mana_cost",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["SupportPinnedPlayer"] = {
+	name = "Pinned",
+	description = "Supports any Skill that Hits, causing any Pin it inflicts to last longer.",
+	color = 3,
+	support = true,
+	requireSkillTypes = { SkillType.Hit, },
+	addSkillTypes = { },
+	excludeSkillTypes = { },
+	gemFamily = { "Pinned",},
+	levels = {
+		[1] = { levelRequirement = 0, manaMultiplier = 20, },
+	},
+	statSets = {
+		[1] = {
+			label = "Pinned",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "gem_stat_descriptions",
+			baseFlags = {
+			},
+			constantStats = {
+				{ "support_pinned_pin_duration_+%_final", 50 },
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["SupportEmpoweredSparksPlayerTwo"] = {
+	name = "Polar Sparks",
+	description = "Supports Skills which generate Charges. Generating a Power Charge with Supported Skills provides a Buff that causes your next Spell casts  to Trigger Polar Sparks.",
+	color = 3,
+	support = true,
+	requireSkillTypes = { SkillType.GeneratesCharges, },
+	addSkillTypes = { },
+	excludeSkillTypes = { },
+	gemFamily = { "EmpoweredSparks",},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "Polar Sparks",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "gem_stat_descriptions",
+			baseFlags = {
+			},
+			constantStats = {
+				{ "support_on_power_charge_gain_next_X_spells_trigger_charged_spark_on_use", 3 },
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["SupportPotentialPlayer"] = {
+	name = "Potential",
+	description = "Supports Skills that you use yourself. Supported Skills will consume a Power Charge on use if possible, and will be much more likely to Critically Hit if they do. Supported Skills cannot generate Power Charges. Cannot Support Skills which already consume Power Charges.",
+	color = 3,
+	support = true,
+	requireSkillTypes = { SkillType.Hit, },
+	addSkillTypes = { SkillType.ConsumesCharges, SkillType.SupportedByPotential, SkillType.SkillConsumesPowerChargesOnUse, },
+	excludeSkillTypes = { SkillType.UsedByProxy, SkillType.Triggered, SkillType.Persistent, SkillType.SkillConsumesPowerChargesOnUse, SkillType.SupportedByPotential, SkillType.NOT, SkillType.AND, },
+	gemFamily = { "Potential",},
+	ignoreMinionTypes = true,
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "Potential",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "gem_stat_descriptions",
+			baseFlags = {
+			},
+			constantStats = {
+				{ "skill_consume_power_charge_to_gain_critical_strike_chance_+%_final", 40 },
+			},
+			stats = {
+				"skill_cannot_generate_power_charges",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["SupportProlongedElectrocutionPlayer"] = {
+	name = "Prolonged Electrocution",
+	description = "Supports any Skill that Hits, causing Electrocution it inflicts to last longer and apply Jolt stacks on targets, increasing the Lightning Damage they take.",
+	color = 3,
+	support = true,
+	requireSkillTypes = { SkillType.Hit, },
+	addSkillTypes = { },
+	excludeSkillTypes = { },
+	gemFamily = { "ProlongedElectrocution",},
+	levels = {
+		[1] = { levelRequirement = 0, manaMultiplier = 20, },
+	},
+	statSets = {
+		[1] = {
+			label = "Prolonged Electrocution",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "gem_stat_descriptions",
+			baseFlags = {
+			},
+			constantStats = {
+				{ "active_skill_electrocute_duration_+%_final", 25 },
+				{ "jolt_lightning_damage_taken_+%_per_stack", 5 },
+			},
+			stats = {
+				"targets_electrocuted_by_you_gain_1_jolt_per_second",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["SupportPuppetMasterPlayer"] = {
+	name = "Puppet Master I",
+	description = "Supports Persistent Buff Skills, granting you a chance to gain a Puppet Master stack when one of your Minions is Revived while the Supported Skill is active.",
+	color = 3,
+	support = true,
+	requireSkillTypes = { SkillType.Persistent, SkillType.Buff, SkillType.AND, },
+	addSkillTypes = { },
+	excludeSkillTypes = { },
+	gemFamily = { "PuppetMaster",},
+	levels = {
+		[1] = { levelRequirement = 0, spiritReservationFlat = 15, },
+	},
+	statSets = {
+		[1] = {
+			label = "Puppet Master I",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "gem_stat_descriptions",
+			baseFlags = {
+			},
+			constantStats = {
+				{ "support_puppet_master_surpassing_chance_%_to_gain_1_puppeteer_stack_when_one_of_your_minions_is_revived", 30 },
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["SupportPuppetMasterTwoPlayer"] = {
+	name = "Puppet Master II",
+	description = "Supports Persistent Buff Skills, granting you a chance to gain a Puppet Master stack when one of your Minions is Revived while the Supported Skill is active.",
+	color = 3,
+	support = true,
+	requireSkillTypes = { SkillType.Persistent, SkillType.Buff, SkillType.AND, },
+	addSkillTypes = { },
+	excludeSkillTypes = { },
+	gemFamily = { "PuppetMaster",},
+	levels = {
+		[1] = { levelRequirement = 0, spiritReservationFlat = 30, },
+	},
+	statSets = {
+		[1] = {
+			label = "Puppet Master II",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "gem_stat_descriptions",
+			baseFlags = {
+			},
+			constantStats = {
+				{ "support_puppet_master_surpassing_chance_%_to_gain_1_puppeteer_stack_when_one_of_your_minions_is_revived", 50 },
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["SupportReprievePlayer"] = {
+	name = "Reprieve",
+	description = "Supports Skills you use yourself, causing nearby targets to be briefly Slowed on Skill use.",
+	color = 3,
+	support = true,
+	requireSkillTypes = { },
+	addSkillTypes = { },
+	excludeSkillTypes = { SkillType.Persistent, SkillType.Triggered, SkillType.UsedByProxy, },
+	gemFamily = { "Reprieve",},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "Reprieve",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "gem_stat_descriptions",
+			baseFlags = {
+			},
+			stats = {
+				"skill_triggers_reprieve_on_skill_use",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["SupportResilientShadesPlayer"] = {
+	name = "Resilient Shades I",
+	description = "Supports Skills which create Shades, bolstering the maximum life of the Shades created.",
+	color = 3,
+	support = true,
+	requireSkillTypes = { SkillType.CreatesShades, },
+	addSkillTypes = { },
+	excludeSkillTypes = { },
+	gemFamily = { "ResilientShades",},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "Resilient Shades I",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "gem_stat_descriptions",
+			baseFlags = {
+			},
+			constantStats = {
+				{ "support_shade_maximum_life_+%_final", 50 },
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["SupportResilientShadesPlayerTwo"] = {
+	name = "Resilient Shades II",
+	description = "Supports Skills which create Shades, bolstering the Elemental Resistances and maximum life of the Shades created.",
+	color = 3,
+	support = true,
+	requireSkillTypes = { SkillType.CreatesShades, },
+	addSkillTypes = { },
+	excludeSkillTypes = { },
+	gemFamily = { "ResilientShades",},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "Resilient Shades II",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "gem_stat_descriptions",
+			baseFlags = {
+			},
+			constantStats = {
+				{ "support_shade_maximum_life_+%_final", 50 },
+				{ "support_shade_all_elemental_resistance_%", 30 },
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["SupportRimePlayer"] = {
+	name = "Rime",
+	description = "Supports Skills which create Ground Surfaces, causing targets Chilled by those Surfaces to be more easily Frozen at the cost of Chill magnitude.",
+	color = 3,
+	support = true,
+	requireSkillTypes = { SkillType.CreatesGroundEffect, },
+	addSkillTypes = { },
+	excludeSkillTypes = { },
+	gemFamily = { "Rime",},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "Rime",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "gem_stat_descriptions",
+			baseFlags = {
+			},
+			constantStats = {
+				{ "chilled_ground_applies_%_freeze_multiplier_taken", -20 },
+				{ "support_winterblast_chill_effect_+%_final", -30 },
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["SupportSevirasMalicePlayer"] = {
+	name = "Sevira's Malice",
+	description = "Supports any Skill that Hits, causing it to Consume Freeze on the target to inflict Corrupted Blood. Cannot Support Skills that already Consume Freeze.",
+	color = 3,
+	support = true,
+	requireSkillTypes = { SkillType.Hit, },
+	addSkillTypes = { SkillType.SkillConsumesFreeze, SkillType.SupportedByBitingFrost, },
+	excludeSkillTypes = { SkillType.SkillConsumesFreeze, SkillType.SupportedByBitingFrost, SkillType.NOT, SkillType.AND, },
+	gemFamily = { "BitingFrost",},
+	isLineage = true,
+	flavourText = {"\"Wring blood from ice, as water from stone.\"", "A cloud of breath was all that stirred until", "frozen veins burst with crimson warmth.", },
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "Sevira's Malice",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "gem_stat_descriptions",
+			baseFlags = {
+			},
+			constantStats = {
+				{ "consume_freeze_on_hit_to_inflict_corrupted_blood_%_damage_dealt", 60 },
+			},
+			stats = {
+				"never_freeze",
+				"hits_cannot_consume_corrupted_blood",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["SupportSkitterbotsPlayer"] = {
+	name = "Skitterbots",
+	description = "Supports Trap Skills, attaching mechanical legs that allow the Trap to run at enemies.",
+	color = 3,
+	support = true,
+	requireSkillTypes = { SkillType.ThrowsTrap, SkillType.TriggeredByTrap, },
+	addSkillTypes = { },
+	excludeSkillTypes = { },
+	gemFamily = { "Skitterbots",},
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "Skitterbots",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "gem_stat_descriptions",
+			baseFlags = {
+			},
+			constantStats = {
+				{ "trap_detonation_radius_+%", -60 },
+				{ "throw_trap_target_distance_override", 14 },
+			},
+			stats = {
+				"traps_have_legs",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["SupportSoulbreakerPlayer"] = {
+	name = "Soulbreaker",
+	description = "Supports Skills you use yourself, causing them to Trigger a Chaos damage nova when breaking target Energy Shield.",
+	color = 3,
+	support = true,
+	requireSkillTypes = { },
+	addSkillTypes = { },
+	excludeSkillTypes = { SkillType.UsedByProxy, SkillType.Triggered, SkillType.Persistent, },
+	gemFamily = { "Soulbreaker",},
+	ignoreMinionTypes = true,
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "Support",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "gem_stat_descriptions",
+			baseFlags = {
+			},
+			stats = {
+				"triggers_soulbreaker_on_breaking_enemy_energy_shield",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["SupportSplinteringIcePlayer"] = {
+	name = "Splintering Ice",
+	description = "Supports Skills which create Ice Crystals, causing the Ice Crystals to Trigger the Matching Ice Fragments skill when they lose life.",
+	color = 3,
+	support = true,
+	requireSkillTypes = { SkillType.IceCrystal, },
+	addSkillTypes = { },
+	excludeSkillTypes = { },
+	gemFamily = { "SplinteringIce",},
+	levels = {
+		[1] = { levelRequirement = 0, manaMultiplier = 20, },
+	},
+	statSets = {
+		[1] = {
+			label = "Splintering Ice",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "gem_stat_descriptions",
+			baseFlags = {
+			},
+			stats = {
+				"support_frozen_fragments_create_ice_fragment_every_X_life_lost",
+			},
+			levels = {
+				[1] = { 10, statInterpolation = { 1, }, actorLevel = 1, },
+				[2] = { 18, statInterpolation = { 1, }, actorLevel = 3.4519999027252, },
+				[3] = { 31, statInterpolation = { 1, }, actorLevel = 6.7670001983643, },
+				[4] = { 47, statInterpolation = { 1, }, actorLevel = 10.307999610901, },
+				[5] = { 68, statInterpolation = { 1, }, actorLevel = 14.074999809265, },
+				[6] = { 93, statInterpolation = { 1, }, actorLevel = 18.068000793457, },
+				[7] = { 127, statInterpolation = { 1, }, actorLevel = 22.287000656128, },
+				[8] = { 172, statInterpolation = { 1, }, actorLevel = 26.732000350952, },
+				[9] = { 230, statInterpolation = { 1, }, actorLevel = 31.40299987793, },
+				[10] = { 302, statInterpolation = { 1, }, actorLevel = 36.299999237061, },
+				[11] = { 392, statInterpolation = { 1, }, actorLevel = 41.423000335693, },
+				[12] = { 506, statInterpolation = { 1, }, actorLevel = 46.771999359131, },
+				[13] = { 650, statInterpolation = { 1, }, actorLevel = 52.34700012207, },
+				[14] = { 830, statInterpolation = { 1, }, actorLevel = 58.147998809814, },
+				[15] = { 1051, statInterpolation = { 1, }, actorLevel = 64.175003051758, },
+				[16] = { 1331, statInterpolation = { 1, }, actorLevel = 70.428001403809, },
+				[17] = { 1682, statInterpolation = { 1, }, actorLevel = 76.906997680664, },
+				[18] = { 2114, statInterpolation = { 1, }, actorLevel = 83.611999511719, },
+				[19] = { 2639, statInterpolation = { 1, }, actorLevel = 90.542999267578, },
+				[20] = { 3302, statInterpolation = { 1, }, actorLevel = 97.699996948242, },
+				[21] = { 3452, statInterpolation = { 1, }, actorLevel = 105.08300018311, },
+				[22] = { 3609, statInterpolation = { 1, }, actorLevel = 112.69200134277, },
+				[23] = { 3755, statInterpolation = { 1, }, actorLevel = 120.52700042725, },
+				[24] = { 3925, statInterpolation = { 1, }, actorLevel = 128.58799743652, },
+				[25] = { 4103, statInterpolation = { 1, }, actorLevel = 136.875, },
+				[26] = { 4289, statInterpolation = { 1, }, actorLevel = 145.38800048828, },
+				[27] = { 4462, statInterpolation = { 1, }, actorLevel = 154.12699890137, },
+				[28] = { 4664, statInterpolation = { 1, }, actorLevel = 163.09199523926, },
+				[29] = { 4874, statInterpolation = { 1, }, actorLevel = 172.28300476074, },
+				[30] = { 5095, statInterpolation = { 1, }, actorLevel = 181.69999694824, },
+				[31] = { 5300, statInterpolation = { 1, }, actorLevel = 191.34300231934, },
+				[32] = { 5539, statInterpolation = { 1, }, actorLevel = 201.21200561523, },
+				[33] = { 5788, statInterpolation = { 1, }, actorLevel = 211.30700683594, },
+				[34] = { 6077, statInterpolation = { 1, }, actorLevel = 221.62800598145, },
+				[35] = { 6268, statInterpolation = { 1, }, actorLevel = 232.17500305176, },
+				[36] = { 6581, statInterpolation = { 1, }, actorLevel = 242.94799804688, },
+				[37] = { 6827, statInterpolation = { 1, }, actorLevel = 253.94700622559, },
+				[38] = { 7168, statInterpolation = { 1, }, actorLevel = 265.17199707031, },
+				[39] = { 7435, statInterpolation = { 1, }, actorLevel = 276.62298583984, },
+				[40] = { 7807, statInterpolation = { 1, }, actorLevel = 288.29998779297, },
+			},
+		},
+	}
+}
+skills["SupportUnbendingPlayer"] = {
+	name = "Unbending",
+	description = "Supports Spells you cast yourself. While casting Supported Skills, a percentage of damage taken is Recouped as Mana, with the percentage scaling higher the longer the Cast time of the Supported Skill. Cannot Support Channelling Skills.",
+	color = 3,
+	support = true,
+	requireSkillTypes = { SkillType.Spell, },
+	addSkillTypes = { },
+	excludeSkillTypes = { SkillType.UsedByProxy, SkillType.Triggered, SkillType.Persistent, },
+	gemFamily = { "Unbending",},
+	ignoreMinionTypes = true,
+	levels = {
+		[1] = { levelRequirement = 0, manaMultiplier = 20, },
+	},
+	statSets = {
+		[1] = {
+			label = "Unbending",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "gem_stat_descriptions",
+			baseFlags = {
+			},
+			constantStats = {
+				{ "damage_taken_%_recouped_as_mana_while_performing_spell_per_250_ms_cast_time", 8 },
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["SupportVolatilePowerPlayer"] = {
+	name = "Volatile Power",
+	description = "Supports Skills you use yourself. On using Supported Skills while they are Empowered, you gain Volatility.",
+	color = 3,
+	support = true,
+	requireSkillTypes = { },
+	addSkillTypes = { },
+	excludeSkillTypes = { SkillType.UsedByProxy, SkillType.Triggered, SkillType.Persistent, },
+	gemFamily = { "VolatilePower",},
+	ignoreMinionTypes = true,
+	levels = {
+		[1] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "Volatile Power",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "gem_stat_descriptions",
+			baseFlags = {
+			},
+			constantStats = {
+				{ "gain_X_volatility_on_empowered_skill_use", 5 },
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["SupportVolatileShadesPlayer"] = {
+	name = "Volatile Shades",
+	description = "Supports Skills which create Shades, causing them to Trigger an explosion on death.",
+	color = 3,
+	support = true,
+	requireSkillTypes = { SkillType.CreatesShades, },
+	addSkillTypes = { },
+	excludeSkillTypes = { },
+	gemFamily = { "VolatileShades",},
+	levels = {
+		[1] = { levelRequirement = 0, manaMultiplier = 20, },
+	},
+	statSets = {
+		[1] = {
+			label = "Volatile Shades",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "gem_stat_descriptions",
+			baseFlags = {
+			},
+			stats = {
+				"trigger_volatile_shades_explosion_on_shade_death",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["SupportWastingHexPlayer"] = {
+	name = "Wasting Hex",
+	description = "Supports Curse Skills. Supported Skills Trigger Wasting Torment on each target they curse to inflict a damaging Debuff.",
+	color = 3,
+	support = true,
+	requireSkillTypes = { SkillType.AppliesCurse, },
+	addSkillTypes = { SkillType.Chaos, SkillType.AppliesDecay, },
+	excludeSkillTypes = { },
+	gemFamily = { "DecayingHex",},
+	levels = {
+		[1] = { levelRequirement = 0, manaMultiplier = 30, },
+	},
+	statSets = {
+		[1] = {
+			label = "Wasting Hex",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "gem_stat_descriptions",
+			baseFlags = {
+			},
+			stats = {
+				"curse_triggers_wasting_hex",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+skills["SupportMetaCastOnFreezePlayer"] = {
+	name = "SupportMetaCastOnFreezePlayer",
+	hidden = true,
+	support = true,
+	requireSkillTypes = { SkillType.Spell, SkillType.Triggerable, SkillType.AND, },
+	addSkillTypes = { SkillType.Triggered, },
+	excludeSkillTypes = { SkillType.InbuiltTrigger, },
+	isTrigger = true,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+		[2] = { levelRequirement = 0, },
+		[3] = { levelRequirement = 0, },
+		[4] = { levelRequirement = 0, },
+		[5] = { levelRequirement = 0, },
+		[6] = { levelRequirement = 0, },
+		[7] = { levelRequirement = 0, },
+		[8] = { levelRequirement = 0, },
+		[9] = { levelRequirement = 0, },
+		[10] = { levelRequirement = 0, },
+		[11] = { levelRequirement = 0, },
+		[12] = { levelRequirement = 0, },
+		[13] = { levelRequirement = 0, },
+		[14] = { levelRequirement = 0, },
+		[15] = { levelRequirement = 0, },
+		[16] = { levelRequirement = 0, },
+		[17] = { levelRequirement = 0, },
+		[18] = { levelRequirement = 0, },
+		[19] = { levelRequirement = 0, },
+		[20] = { levelRequirement = 0, },
+		[21] = { levelRequirement = 0, },
+		[22] = { levelRequirement = 0, },
+		[23] = { levelRequirement = 0, },
+		[24] = { levelRequirement = 0, },
+		[25] = { levelRequirement = 0, },
+		[26] = { levelRequirement = 0, },
+		[27] = { levelRequirement = 0, },
+		[28] = { levelRequirement = 0, },
+		[29] = { levelRequirement = 0, },
+		[30] = { levelRequirement = 0, },
+		[31] = { levelRequirement = 0, },
+		[32] = { levelRequirement = 0, },
+		[33] = { levelRequirement = 0, },
+		[34] = { levelRequirement = 0, },
+		[35] = { levelRequirement = 0, },
+		[36] = { levelRequirement = 0, },
+		[37] = { levelRequirement = 0, },
+		[38] = { levelRequirement = 0, },
+		[39] = { levelRequirement = 0, },
+		[40] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "SupportMetaCastOnFreezePlayer",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "meta_gem_stat_descriptions",
+			baseFlags = {
+			},
+			constantStats = {
+				{ "generic_ongoing_trigger_1_maximum_energy_per_Xms_total_cast_time", 10 },
+			},
+			stats = {
+				"triggered_by_generic_ongoing_trigger",
+				"generic_ongoing_trigger_triggers_at_maximum_energy",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+				[2] = { actorLevel = 3.4519999027252, },
+				[3] = { actorLevel = 6.7670001983643, },
+				[4] = { actorLevel = 10.307999610901, },
+				[5] = { actorLevel = 14.074999809265, },
+				[6] = { actorLevel = 18.068000793457, },
+				[7] = { actorLevel = 22.287000656128, },
+				[8] = { actorLevel = 26.732000350952, },
+				[9] = { actorLevel = 31.40299987793, },
+				[10] = { actorLevel = 36.299999237061, },
+				[11] = { actorLevel = 41.423000335693, },
+				[12] = { actorLevel = 46.771999359131, },
+				[13] = { actorLevel = 52.34700012207, },
+				[14] = { actorLevel = 58.147998809814, },
+				[15] = { actorLevel = 64.175003051758, },
+				[16] = { actorLevel = 70.428001403809, },
+				[17] = { actorLevel = 76.906997680664, },
+				[18] = { actorLevel = 83.611999511719, },
+				[19] = { actorLevel = 90.542999267578, },
+				[20] = { actorLevel = 97.699996948242, },
+				[21] = { actorLevel = 105.08300018311, },
+				[22] = { actorLevel = 112.69200134277, },
+				[23] = { actorLevel = 120.52700042725, },
+				[24] = { actorLevel = 128.58799743652, },
+				[25] = { actorLevel = 136.875, },
+				[26] = { actorLevel = 145.38800048828, },
+				[27] = { actorLevel = 154.12699890137, },
+				[28] = { actorLevel = 163.09199523926, },
+				[29] = { actorLevel = 172.28300476074, },
+				[30] = { actorLevel = 181.69999694824, },
+				[31] = { actorLevel = 191.34300231934, },
+				[32] = { actorLevel = 201.21200561523, },
+				[33] = { actorLevel = 211.30700683594, },
+				[34] = { actorLevel = 221.62800598145, },
+				[35] = { actorLevel = 232.17500305176, },
+				[36] = { actorLevel = 242.94799804688, },
+				[37] = { actorLevel = 253.94700622559, },
+				[38] = { actorLevel = 265.17199707031, },
+				[39] = { actorLevel = 276.62298583984, },
+				[40] = { actorLevel = 288.29998779297, },
+			},
+		},
+	}
+}
+skills["SupportMetaCastOnIgnitePlayer"] = {
+	name = "SupportMetaCastOnIgnitePlayer",
+	hidden = true,
+	support = true,
+	requireSkillTypes = { SkillType.Spell, SkillType.Triggerable, SkillType.AND, },
+	addSkillTypes = { SkillType.Triggered, },
+	excludeSkillTypes = { SkillType.InbuiltTrigger, },
+	isTrigger = true,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+		[2] = { levelRequirement = 0, },
+		[3] = { levelRequirement = 0, },
+		[4] = { levelRequirement = 0, },
+		[5] = { levelRequirement = 0, },
+		[6] = { levelRequirement = 0, },
+		[7] = { levelRequirement = 0, },
+		[8] = { levelRequirement = 0, },
+		[9] = { levelRequirement = 0, },
+		[10] = { levelRequirement = 0, },
+		[11] = { levelRequirement = 0, },
+		[12] = { levelRequirement = 0, },
+		[13] = { levelRequirement = 0, },
+		[14] = { levelRequirement = 0, },
+		[15] = { levelRequirement = 0, },
+		[16] = { levelRequirement = 0, },
+		[17] = { levelRequirement = 0, },
+		[18] = { levelRequirement = 0, },
+		[19] = { levelRequirement = 0, },
+		[20] = { levelRequirement = 0, },
+		[21] = { levelRequirement = 0, },
+		[22] = { levelRequirement = 0, },
+		[23] = { levelRequirement = 0, },
+		[24] = { levelRequirement = 0, },
+		[25] = { levelRequirement = 0, },
+		[26] = { levelRequirement = 0, },
+		[27] = { levelRequirement = 0, },
+		[28] = { levelRequirement = 0, },
+		[29] = { levelRequirement = 0, },
+		[30] = { levelRequirement = 0, },
+		[31] = { levelRequirement = 0, },
+		[32] = { levelRequirement = 0, },
+		[33] = { levelRequirement = 0, },
+		[34] = { levelRequirement = 0, },
+		[35] = { levelRequirement = 0, },
+		[36] = { levelRequirement = 0, },
+		[37] = { levelRequirement = 0, },
+		[38] = { levelRequirement = 0, },
+		[39] = { levelRequirement = 0, },
+		[40] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "SupportMetaCastOnIgnitePlayer",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "meta_gem_stat_descriptions",
+			baseFlags = {
+			},
+			constantStats = {
+				{ "generic_ongoing_trigger_1_maximum_energy_per_Xms_total_cast_time", 10 },
+			},
+			stats = {
+				"triggered_by_generic_ongoing_trigger",
+				"generic_ongoing_trigger_triggers_at_maximum_energy",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+				[2] = { actorLevel = 3.4519999027252, },
+				[3] = { actorLevel = 6.7670001983643, },
+				[4] = { actorLevel = 10.307999610901, },
+				[5] = { actorLevel = 14.074999809265, },
+				[6] = { actorLevel = 18.068000793457, },
+				[7] = { actorLevel = 22.287000656128, },
+				[8] = { actorLevel = 26.732000350952, },
+				[9] = { actorLevel = 31.40299987793, },
+				[10] = { actorLevel = 36.299999237061, },
+				[11] = { actorLevel = 41.423000335693, },
+				[12] = { actorLevel = 46.771999359131, },
+				[13] = { actorLevel = 52.34700012207, },
+				[14] = { actorLevel = 58.147998809814, },
+				[15] = { actorLevel = 64.175003051758, },
+				[16] = { actorLevel = 70.428001403809, },
+				[17] = { actorLevel = 76.906997680664, },
+				[18] = { actorLevel = 83.611999511719, },
+				[19] = { actorLevel = 90.542999267578, },
+				[20] = { actorLevel = 97.699996948242, },
+				[21] = { actorLevel = 105.08300018311, },
+				[22] = { actorLevel = 112.69200134277, },
+				[23] = { actorLevel = 120.52700042725, },
+				[24] = { actorLevel = 128.58799743652, },
+				[25] = { actorLevel = 136.875, },
+				[26] = { actorLevel = 145.38800048828, },
+				[27] = { actorLevel = 154.12699890137, },
+				[28] = { actorLevel = 163.09199523926, },
+				[29] = { actorLevel = 172.28300476074, },
+				[30] = { actorLevel = 181.69999694824, },
+				[31] = { actorLevel = 191.34300231934, },
+				[32] = { actorLevel = 201.21200561523, },
+				[33] = { actorLevel = 211.30700683594, },
+				[34] = { actorLevel = 221.62800598145, },
+				[35] = { actorLevel = 232.17500305176, },
+				[36] = { actorLevel = 242.94799804688, },
+				[37] = { actorLevel = 253.94700622559, },
+				[38] = { actorLevel = 265.17199707031, },
+				[39] = { actorLevel = 276.62298583984, },
+				[40] = { actorLevel = 288.29998779297, },
+			},
+		},
+	}
+}
+skills["SupportMetaCastOnShockPlayer"] = {
+	name = "SupportMetaCastOnShockPlayer",
+	hidden = true,
+	support = true,
+	requireSkillTypes = { SkillType.Spell, SkillType.Triggerable, SkillType.AND, },
+	addSkillTypes = { SkillType.Triggered, },
+	excludeSkillTypes = { SkillType.InbuiltTrigger, },
+	isTrigger = true,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[1] = { levelRequirement = 0, },
+		[2] = { levelRequirement = 0, },
+		[3] = { levelRequirement = 0, },
+		[4] = { levelRequirement = 0, },
+		[5] = { levelRequirement = 0, },
+		[6] = { levelRequirement = 0, },
+		[7] = { levelRequirement = 0, },
+		[8] = { levelRequirement = 0, },
+		[9] = { levelRequirement = 0, },
+		[10] = { levelRequirement = 0, },
+		[11] = { levelRequirement = 0, },
+		[12] = { levelRequirement = 0, },
+		[13] = { levelRequirement = 0, },
+		[14] = { levelRequirement = 0, },
+		[15] = { levelRequirement = 0, },
+		[16] = { levelRequirement = 0, },
+		[17] = { levelRequirement = 0, },
+		[18] = { levelRequirement = 0, },
+		[19] = { levelRequirement = 0, },
+		[20] = { levelRequirement = 0, },
+		[21] = { levelRequirement = 0, },
+		[22] = { levelRequirement = 0, },
+		[23] = { levelRequirement = 0, },
+		[24] = { levelRequirement = 0, },
+		[25] = { levelRequirement = 0, },
+		[26] = { levelRequirement = 0, },
+		[27] = { levelRequirement = 0, },
+		[28] = { levelRequirement = 0, },
+		[29] = { levelRequirement = 0, },
+		[30] = { levelRequirement = 0, },
+		[31] = { levelRequirement = 0, },
+		[32] = { levelRequirement = 0, },
+		[33] = { levelRequirement = 0, },
+		[34] = { levelRequirement = 0, },
+		[35] = { levelRequirement = 0, },
+		[36] = { levelRequirement = 0, },
+		[37] = { levelRequirement = 0, },
+		[38] = { levelRequirement = 0, },
+		[39] = { levelRequirement = 0, },
+		[40] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "SupportMetaCastOnShockPlayer",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "meta_gem_stat_descriptions",
+			baseFlags = {
+			},
+			constantStats = {
+				{ "generic_ongoing_trigger_1_maximum_energy_per_Xms_total_cast_time", 10 },
+			},
+			stats = {
+				"triggered_by_generic_ongoing_trigger",
+				"generic_ongoing_trigger_triggers_at_maximum_energy",
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+				[2] = { actorLevel = 3.4519999027252, },
+				[3] = { actorLevel = 6.7670001983643, },
+				[4] = { actorLevel = 10.307999610901, },
+				[5] = { actorLevel = 14.074999809265, },
+				[6] = { actorLevel = 18.068000793457, },
+				[7] = { actorLevel = 22.287000656128, },
+				[8] = { actorLevel = 26.732000350952, },
+				[9] = { actorLevel = 31.40299987793, },
+				[10] = { actorLevel = 36.299999237061, },
+				[11] = { actorLevel = 41.423000335693, },
+				[12] = { actorLevel = 46.771999359131, },
+				[13] = { actorLevel = 52.34700012207, },
+				[14] = { actorLevel = 58.147998809814, },
+				[15] = { actorLevel = 64.175003051758, },
+				[16] = { actorLevel = 70.428001403809, },
+				[17] = { actorLevel = 76.906997680664, },
+				[18] = { actorLevel = 83.611999511719, },
+				[19] = { actorLevel = 90.542999267578, },
+				[20] = { actorLevel = 97.699996948242, },
+				[21] = { actorLevel = 105.08300018311, },
+				[22] = { actorLevel = 112.69200134277, },
+				[23] = { actorLevel = 120.52700042725, },
+				[24] = { actorLevel = 128.58799743652, },
+				[25] = { actorLevel = 136.875, },
+				[26] = { actorLevel = 145.38800048828, },
+				[27] = { actorLevel = 154.12699890137, },
+				[28] = { actorLevel = 163.09199523926, },
+				[29] = { actorLevel = 172.28300476074, },
+				[30] = { actorLevel = 181.69999694824, },
+				[31] = { actorLevel = 191.34300231934, },
+				[32] = { actorLevel = 201.21200561523, },
+				[33] = { actorLevel = 211.30700683594, },
+				[34] = { actorLevel = 221.62800598145, },
+				[35] = { actorLevel = 232.17500305176, },
+				[36] = { actorLevel = 242.94799804688, },
+				[37] = { actorLevel = 253.94700622559, },
+				[38] = { actorLevel = 265.17199707031, },
+				[39] = { actorLevel = 276.62298583984, },
+				[40] = { actorLevel = 288.29998779297, },
+			},
+		},
+	}
+}
+skills["SupportMetaCastWhenStunnedPlayer"] = {
+	name = "SupportMetaCastWhenStunnedPlayer",
+	hidden = true,
+	support = true,
+	requireSkillTypes = { SkillType.Spell, SkillType.Triggerable, SkillType.AND, },
+	addSkillTypes = { SkillType.Triggered, },
+	excludeSkillTypes = { SkillType.InbuiltTrigger, },
+	isTrigger = true,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[11] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "SupportMetaCastWhenStunnedPlayer",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "meta_gem_stat_descriptions",
+			baseFlags = {
+			},
+			constantStats = {
+				{ "generic_ongoing_trigger_1_maximum_energy_per_Xms_total_cast_time", 10 },
+			},
+			stats = {
+				"triggered_by_generic_ongoing_trigger",
+				"generic_ongoing_trigger_triggers_at_maximum_energy",
+			},
+			levels = {
+				[11] = { actorLevel = 41.423000335693, },
+			},
+		},
+	}
+}
+skills["SupportMetaCastWhileChannellingPlayer"] = {
+	name = "SupportMetaCastWhileChannellingPlayer",
+	hidden = true,
+	support = true,
+	requireSkillTypes = { SkillType.Spell, SkillType.Triggerable, SkillType.AND, },
+	addSkillTypes = { SkillType.Triggered, },
+	excludeSkillTypes = { SkillType.InbuiltTrigger, },
+	isTrigger = true,
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[11] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "SupportMetaCastWhileChannellingPlayer",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "meta_gem_stat_descriptions",
+			baseFlags = {
+			},
+			constantStats = {
+				{ "generic_ongoing_trigger_1_maximum_energy_per_Xms_total_cast_time", 10 },
+			},
+			stats = {
+				"triggered_by_generic_ongoing_trigger",
+				"generic_ongoing_trigger_triggers_at_maximum_energy",
+			},
+			levels = {
+				[11] = { actorLevel = 41.423000335693, },
+			},
+		},
+	}
+}
+skills["SupportHydraPlayer"] = {
+	name = "SupportHydraPlayer",
+	hidden = true,
+	support = true,
+	requireSkillTypes = { SkillType.Spell, SkillType.Triggerable, SkillType.AND, },
+	addSkillTypes = { },
+	excludeSkillTypes = { },
+	qualityStats = {
+	},
+	altQualityStats = {
+	},
+	levels = {
+		[8] = { levelRequirement = 0, },
+	},
+	statSets = {
+		[1] = {
+			label = "SupportHydraPlayer",
+			incrementalEffectiveness = 0.054999999701977,
+			statDescriptionScope = "meta_gem_stat_descriptions",
+			baseFlags = {
+			},
+			constantStats = {
+				{ "skill_disabled_unless_cloned", 1 },
+			},
+			stats = {
+			},
+			levels = {
+				[1] = { actorLevel = 1, },
+			},
+		},
+	}
+}
+			end

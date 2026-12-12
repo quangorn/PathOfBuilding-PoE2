@@ -641,7 +641,9 @@ SkillType = {
 	CreatesShades = 301,
 	DoesNotBreakStealth = 302,
 	Fragment = 303,
-	Hit = 304,
+	-- 1.0 renamed the "Damage" (skill hits) type to "Hit"; the calc code
+	-- checks SkillType.Damage, so keep both names on the same value.
+	Hit = 7,
 	IceFragment = 305,
 	IsTempestBell = 306,
 	Merging = 307,
@@ -652,6 +654,31 @@ SkillType = {
 	SupportedByBrutusBrain = 312,
 	TriggeredByTrap = 313,
 	TriggersOtherSkill = 314,
+	-- 1.0 ActiveSkillType rows that upstream's enum does not have yet.
+	ThrowsTrap = 315,
+	RequiresBothHands = 316,
+	AppliesCoating = 317,
+	ConsumesCoating = 318,
+	RequiresReadiedStance = 319,
+	EntersReadiedStance = 320,
+	ReadiedStance = 321,
+	AffectedByMinionDuration = 322,
+	SupportedByDarkInvocation = 323,
+	SupportedByDemonMagus = 324,
+	OnlyGrantedFromOffhand = 325,
+	CreatesSandDisk = 326,
+	KillingBlowsSliceEnemies = 327,
+	AppliesWindBlades = 328,
+	CreatesBuriedBlades = 329,
+	BuriedBlade = 330,
+	OverchannelSkill = 331,
+	GrantsStealth = 332,
+	TicksCooldownInStealth = 333,
+	UsedByDemonShade = 334,
+	SupportedByMeginordLineage = 335,
+	SupportedByArmourImplosion = 336,
+	SupportedByDeadRinger = 337,
+	SupportedBySoleraisSpite = 338,
 }
 
 -- build reverse lookup
