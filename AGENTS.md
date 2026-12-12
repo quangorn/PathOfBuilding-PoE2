@@ -354,7 +354,10 @@ The suite runs from `src/` with `HeadlessWrapper.lua` as the busted helper
   `party.py`/`party.lua`/`party_dump.lua`, `fields.lua`, `boot.lua`, `pob.sh`,
   `export_ggg_tree.lua` — headless runner for the GGG-JSON tree exporter,
   `export_data.lua` — headless runner for the GGPK data exporters; refresh the
-  extracted cache in `src/Export/ggpk/` with `bun_extract_file` first).
+  extracted cache in `src/Export/ggpk/` with `bun_extract_file` first,
+  `install_delta.py` — builds a zip of every file that differs from a released
+  tag's manifest, laid out for extraction over an installed PoB
+  (`python tools/pob/install_delta.py --ref v0.25.0 --out overlay.zip`)).
   Saved support builds live in `tools/pob/supports/` (see "Party support analysis").
 - Longer-form notes for agents: `docs/agents/<topic>.md`, linked from here.
 - Skills that only make sense for one task: keep them next to that task and
