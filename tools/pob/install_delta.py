@@ -5,7 +5,8 @@ installation expects it (root files flat, program/tree files under src/).
 manifest.xml itself is not shipped — the installation keeps its own, otherwise
 PoB would drop into dev mode (see the comment in main()).
 
-    python tools/pob/install_delta.py --ref v0.25.0 --out path/to/overlay.zip
+    python tools/pob/install_delta.py --ref v0.25.0 \
+        --out overlay.zip --manifest-out manifest.xml
 """
 
 import argparse
@@ -37,15 +38,19 @@ def files_of(root: ET.Element):
 
 
 def install_path(part: str, name: str) -> str:
-    if part in ("program", "tree"):
-        return f"src/{name}"
+    """Path inside an installation. An installed PoB has everything flat next to
+    the executable (Launch.lua, Classes/, Data/, TreeData/, the DLLs) — the
+    repository's src/ directory is not part of the layout, the updater writes
+    every non-runtime file into the script directory."""
     return name
 
 
 def repo_path(part: str, name: str) -> pathlib.Path:
     if part == "runtime":
         return ROOT / "runtime" / name
-    return ROOT / install_path(part, name)
+    if part in ("program", "tree"):
+        return ROOT / "src" / name
+    return ROOT / name
 
 
 def sha1_of(path: pathlib.Path) -> str:
@@ -57,10 +62,39 @@ def sha1_of(path: pathlib.Path) -> str:
     return hashlib.sha1(data).hexdigest()
 
 
+def install_manifest_text(args) -> str:
+    """Our manifest with the attributes an installed copy carries and the update
+    sources pointed at the fork, so the update check compares against the fork
+    (and finds nothing to download while the fork has not moved)."""
+    tree = ET.parse(ROOT / "manifest.xml")
+    root = tree.getroot()
+    version = root.find("Version")
+    version.set("platform", args.platform)
+    version.set("branch", args.branch)
+    for source in root.findall("Source"):
+        url = source.get("url", "").replace(
+            "PathOfBuildingCommunity/PathOfBuilding-PoE2", args.repo)
+        source.set("url", url)
+    ET.indent(tree, "\t")
+    body = ET.tostring(root, encoding="unicode")
+    return "<?xml version='1.0' encoding='UTF-8'?>\n" + body + "\n"
+
+
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--ref", default="v0.25.0")
     parser.add_argument("--out", required=True)
+    parser.add_argument(
+        "--manifest-out", default=None,
+        help="also write an installed-copy manifest.xml (platform/branch set, "
+             "update sources pointed at --repo) to this path",
+    )
+    parser.add_argument("--branch", default="dev")
+    parser.add_argument("--platform", default="win32")
+    parser.add_argument(
+        "--repo", default="quangorn/PathOfBuilding-PoE2",
+        help="GitHub owner/name the install manifest pulls updates from",
+    )
     args = parser.parse_args()
 
     current = files_of(ET.parse(ROOT / "manifest.xml").getroot())
@@ -89,12 +123,16 @@ def main() -> int:
     out = pathlib.Path(args.out)
     out.parent.mkdir(parents=True, exist_ok=True)
     with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED) as archive:
-        # manifest.xml is deliberately NOT included: a repository manifest has no
-        # branch/platform attributes, and dropping it into an installed copy
-        # flips PoB into dev mode (no updates, user path moved to the install
-        # dir).  The install keeps its own manifest.
+        # manifest.xml is deliberately not part of the overlay: it is written
+        # separately (--manifest-out) so the install can keep/replace its own.
         for part, name, path in changed + added:
             archive.write(path, install_path(part, name))
+
+    if args.manifest_out:
+        manifest = pathlib.Path(args.manifest_out)
+        manifest.parent.mkdir(parents=True, exist_ok=True)
+        manifest.write_text(install_manifest_text(args), encoding="utf-8")
+        print(f"manifest: {manifest} (branch {args.branch}, sources {args.repo})")
 
     total = len(changed) + len(added)
     print(f"{out} : {total} files ({len(added)} new, {len(changed)} changed) "
