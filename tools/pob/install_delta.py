@@ -2,6 +2,9 @@
 released manifest (a tag) and our current manifest, laid out the way a PoB
 installation expects it (root files flat, program/tree files under src/).
 
+manifest.xml itself is not shipped — the installation keeps its own, otherwise
+PoB would drop into dev mode (see the comment in main()).
+
     python tools/pob/install_delta.py --ref v0.25.0 --out path/to/overlay.zip
 """
 
@@ -86,10 +89,10 @@ def main() -> int:
     out = pathlib.Path(args.out)
     out.parent.mkdir(parents=True, exist_ok=True)
     with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED) as archive:
-        # The manifest itself is never listed in <File> entries, but the install
-        # must end up with ours: it carries the version number and the hashes
-        # the next update check compares against.
-        archive.write(ROOT / "manifest.xml", "manifest.xml")
+        # manifest.xml is deliberately NOT included: a repository manifest has no
+        # branch/platform attributes, and dropping it into an installed copy
+        # flips PoB into dev mode (no updates, user path moved to the install
+        # dir).  The install keeps its own manifest.
         for part, name, path in changed + added:
             archive.write(path, install_path(part, name))
 
