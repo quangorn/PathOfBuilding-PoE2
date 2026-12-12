@@ -73,10 +73,21 @@ def create_manifest(version: str | None = None, replace: bool = False) -> None:
         logging.critical(f"Manifest configuration file not found in path '{base_path}'")
         return
 
-    base_url = "https://raw.githubusercontent.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/{branch}/"
+    # Fork-specific: the program, tree and root files ship from this fork's
+    # branch, while the runtime (SimpleGraphic/exe/DLLs) is built upstream and is
+    # pulled from there, so an installed copy picks up a new runtime without the
+    # fork having to re-host the binaries.
+    source_repos = {
+        "default": "quangorn/PathOfBuilding-PoE2",
+        "program": "quangorn/PathOfBuilding-PoE2",
+        "tree": "quangorn/PathOfBuilding-PoE2",
+        "runtime": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+    }
+    base_url = "https://raw.githubusercontent.com/{repo}/{branch}/"
     parts: list[dict[str, str]] = []
     for part in config.sections():
-        url = base_url + config[part]["path"]
+        repo = source_repos.get(part, "quangorn/PathOfBuilding-PoE2")
+        url = base_url.replace("{repo}", repo) + config[part]["path"]
         url_with_trailing_slash = url if url.endswith("/") else url + "/"
         attributes = (
             {"part": part, "platform": "win32", "url": url_with_trailing_slash}

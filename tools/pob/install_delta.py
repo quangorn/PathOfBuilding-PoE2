@@ -1,12 +1,10 @@
 """Build an install-overlay zip: every file whose content differs between the
 released manifest (a tag) and our current manifest, laid out the way a PoB
-installation expects it (root files flat, program/tree files under src/).
+installation expects it (everything flat next to the executable), plus an
+installed-copy manifest.xml (platform/branch set, updates pinned to this fork
+while the runtime is pulled from upstream).
 
-manifest.xml itself is not shipped — the installation keeps its own, otherwise
-PoB would drop into dev mode (see the comment in main()).
-
-    python tools/pob/install_delta.py --ref v0.25.0 \
-        --out overlay.zip --manifest-out manifest.xml
+    python tools/pob/install_delta.py --ref v0.25.0 --out overlay.zip
 """
 
 import argparse
@@ -63,18 +61,15 @@ def sha1_of(path: pathlib.Path) -> str:
 
 
 def install_manifest_text(args) -> str:
-    """Our manifest with the attributes an installed copy carries and the update
-    sources pointed at the fork, so the update check compares against the fork
-    (and finds nothing to download while the fork has not moved)."""
+    """Our manifest with the attributes an installed copy carries.  The Source
+    URLs are left as update_manifest.py generates them (runtime from upstream,
+    everything else from this fork), so the update check compares against the
+    fork and takes new runtimes from upstream."""
     tree = ET.parse(ROOT / "manifest.xml")
     root = tree.getroot()
     version = root.find("Version")
     version.set("platform", args.platform)
     version.set("branch", args.branch)
-    for source in root.findall("Source"):
-        url = source.get("url", "").replace(
-            "PathOfBuildingCommunity/PathOfBuilding-PoE2", args.repo)
-        source.set("url", url)
     ET.indent(tree, "\t")
     body = ET.tostring(root, encoding="unicode")
     return "<?xml version='1.0' encoding='UTF-8'?>\n" + body + "\n"
@@ -86,15 +81,11 @@ def main() -> int:
     parser.add_argument("--out", required=True)
     parser.add_argument(
         "--manifest-out", default=None,
-        help="also write an installed-copy manifest.xml (platform/branch set, "
-             "update sources pointed at --repo) to this path",
+        help="also write the installed-copy manifest.xml (platform/branch set) "
+             "to this path; it is included in the zip either way",
     )
     parser.add_argument("--branch", default="dev")
     parser.add_argument("--platform", default="win32")
-    parser.add_argument(
-        "--repo", default="quangorn/PathOfBuilding-PoE2",
-        help="GitHub owner/name the install manifest pulls updates from",
-    )
     args = parser.parse_args()
 
     current = files_of(ET.parse(ROOT / "manifest.xml").getroot())
@@ -122,17 +113,20 @@ def main() -> int:
 
     out = pathlib.Path(args.out)
     out.parent.mkdir(parents=True, exist_ok=True)
+    manifest_text = install_manifest_text(args)
     with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED) as archive:
-        # manifest.xml is deliberately not part of the overlay: it is written
-        # separately (--manifest-out) so the install can keep/replace its own.
+        # The install manifest goes into the archive: it is the installed-copy
+        # variant (platform/branch set, so PoB does not switch to dev mode) and
+        # pins updates to this fork while the runtime keeps coming from upstream.
+        archive.writestr("manifest.xml", manifest_text)
         for part, name, path in changed + added:
             archive.write(path, install_path(part, name))
 
     if args.manifest_out:
         manifest = pathlib.Path(args.manifest_out)
         manifest.parent.mkdir(parents=True, exist_ok=True)
-        manifest.write_text(install_manifest_text(args), encoding="utf-8")
-        print(f"manifest: {manifest} (branch {args.branch}, sources {args.repo})")
+        manifest.write_text(manifest_text, encoding="utf-8")
+        print(f"manifest (also in the zip): {manifest}")
 
     total = len(changed) + len(added)
     print(f"{out} : {total} files ({len(added)} new, {len(changed)} changed) "
